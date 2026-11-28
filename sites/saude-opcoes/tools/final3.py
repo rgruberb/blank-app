@@ -168,8 +168,8 @@ T = {
  "foot1": ("RG AI Ltda · Rafael Gruber Bernstein", "RG AI Ltda · Rafael Gruber Bernstein"),
  "foot2": ("Telas de demonstração com dados fictícios.", "Demo screens with fictional data."),
 }
-UI = {"pt": {"copied": "E-mail copiado", "sel": "E-mail selecionado. Use Ctrl+C ou Cmd+C.", "toLight": "Mudar para o tema claro", "toDark": "Mudar para o tema escuro", "lang": "Idioma", "close": "Fechar", "zoom": "Ampliar tela", "screens": "Telas", "projects": "Projetos", "pause": "Pausar animações", "play": "Retomar animações"},
-      "en": {"copied": "Email copied", "sel": "Email selected. Press Ctrl+C or Cmd+C.", "toLight": "Switch to light theme", "toDark": "Switch to dark theme", "lang": "Language", "close": "Close", "zoom": "Enlarge screen", "screens": "Screens", "projects": "Projects", "pause": "Pause animations", "play": "Resume animations"}}
+UI = {"pt": {"copied": "E-mail copiado", "sel": "E-mail selecionado. Use Ctrl+C ou Cmd+C.", "toLight": "Mudar para o tema claro", "toDark": "Mudar para o tema escuro", "lang": "Idioma", "close": "Fechar", "zoom": "Ampliar tela", "screens": "Telas", "prev": "Tela anterior", "next": "Próxima tela", "projects": "Projetos", "pause": "Pausar animações", "play": "Retomar animações"},
+      "en": {"copied": "Email copied", "sel": "Email selected. Press Ctrl+C or Cmd+C.", "toLight": "Switch to light theme", "toDark": "Switch to dark theme", "lang": "Language", "close": "Close", "zoom": "Enlarge screen", "screens": "Screens", "prev": "Previous screen", "next": "Next screen", "projects": "Projects", "pause": "Pause animations", "play": "Resume animations"}}
 
 def tx(k): return E(T[k][0])
 def ti(k): return f'data-i18n="{k}"'
@@ -210,6 +210,7 @@ def tabs_html():
             <button type="button" class="stage{" phone" if f0[0] in PHONE else ""}" data-zoom aria-label="{E(UI['pt']['zoom'])}">
               <img class="main" src="{IMG}{f0[0]}" width="1500" height="938" alt="{tx(f0[2])}" data-i18n-alt="{f0[2]}" loading="lazy">
             </button>
+            <button type="button" class="nav prev" aria-label="Tela anterior"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4.5L7 10l5.5 5.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" class="nav next" aria-label="Próxima tela"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 4.5L13 10l-5.5 5.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="cnt" aria-hidden="true">1/{len(p["shots"])}</span>
           </div>
         </div>
         <div class="info">
@@ -707,6 +708,17 @@ html,body{overflow-x:clip}
 .spec3 dt{font:500 .72rem/1.3 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
 .spec3 dd{margin:0;font-size:.98rem;line-height:1.6;color:var(--ink-2);max-width:46ch}
 @media(max-width:900px){.spec3{grid-template-columns:1fr}}
+
+/* setas de navegação nas telas dos projetos */
+.panel .browser{position:relative}
+.nav{position:absolute;top:calc(18px + 50%);z-index:2;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(255,255,255,.28);background:rgba(7,9,11,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#fff;cursor:pointer;opacity:0;transform:translateY(-50%);transition:opacity .2s var(--ease),transform .16s var(--ease),background-color .2s var(--ease)}
+.nav svg{width:18px;height:18px}
+.nav.prev{left:12px}.nav.next{right:12px}
+.panel .browser:hover .nav,.nav:focus-visible{opacity:1}
+.nav:hover{background:rgba(7,9,11,.8)}
+.nav:active{transform:translateY(-50%) scale(.92)}
+@media(hover:none){.nav{opacity:1;width:40px;height:40px}}
+.cnt{position:absolute;right:12px;bottom:12px;z-index:2;font:500 .72rem/1 var(--f-mono);letter-spacing:.04em;padding:6px 9px;border-radius:999px;background:rgba(7,9,11,.6);color:#fff;pointer-events:none;font-variant-numeric:tabular-nums}
 @media(prefers-reduced-transparency:reduce){.browser,.badge,.float,.tablist,.top.scrolled{backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--surface)}}
 """
 
@@ -762,6 +774,7 @@ function setLang(l,save){lang=l;var d=D();
  [].forEach.call(sg.querySelectorAll('button'),function(b){b.setAttribute('aria-pressed',b.getAttribute('data-setlang')===l?'true':'false')});
  [].forEach.call(document.querySelectorAll('[data-zoom]'),function(b){b.setAttribute('aria-label',UI[l].zoom)});
  [].forEach.call(document.querySelectorAll('.thumbs'),function(b){b.setAttribute('aria-label',UI[l].screens)});
+ [].forEach.call(document.querySelectorAll('.nav.prev'),function(b){b.setAttribute('aria-label',UI[l].prev)});[].forEach.call(document.querySelectorAll('.nav.next'),function(b){b.setAttribute('aria-label',UI[l].next)});
  document.querySelector('.tablist').setAttribute('aria-label',UI[l].projects);
  if(save){try{localStorage.setItem('rgai-lang',l)}catch(e){}}paint();movePill(false);if(typeof pbLabel==='function')pbLabel()}
 [].forEach.call(document.querySelectorAll('[data-setlang]'),function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-setlang'),true)})});
@@ -890,6 +903,20 @@ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){mov
   var go=function(){st.classList.toggle('phone',th.getAttribute('data-phone')==='1');st.appendChild(n);n.offsetWidth;n.classList.remove('in');
    old.forEach(function(o){o.classList.add('out')});setTimeout(function(){old.forEach(function(o){if(o.parentNode)o.remove()})},RM.matches?0:760)};
   (n.decode?n.decode():Promise.resolve()).then(go,go)})})});
+
+/* ---------- setas, contador, deslizar e teclado nas telas dos projetos ---------- */
+[].forEach.call(document.querySelectorAll('.panel'),function(p){var th=[].slice.call(p.querySelectorAll('.thumb')),br=p.querySelector('.browser'),cnt=p.querySelector('.cnt'),st=p.querySelector('.stage');
+ function idx(){return th.findIndex(function(t){return t.classList.contains('on')})}
+ function upd(){cnt.textContent=(idx()+1)+'/'+th.length}
+ function go(d){var i=(idx()+d+th.length)%th.length;th[i].click();upd()}
+ p.querySelector('.nav.prev').addEventListener('click',function(){go(-1)});p.querySelector('.nav.next').addEventListener('click',function(){go(1)});
+ th.forEach(function(t){t.addEventListener('click',function(){setTimeout(upd,0)})});
+ br.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}else if(e.key==='ArrowRight'){e.preventDefault();go(1)}});
+ var x0=null,y0=0,sw=false;
+ br.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;y0=e.touches[0].clientY;sw=false},{passive:true});
+ br.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;x0=null;if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)*1.3){sw=true;go(dx<0?1:-1)}},{passive:true});
+ st.addEventListener('click',function(e){if(sw){sw=false;e.stopImmediatePropagation();e.preventDefault()}},true);
+ upd()});
 /* ---------- lightbox ---------- */
 var last=null;
 function closeLb(lb){lb.classList.remove('on');document.body.style.overflow='';setTimeout(function(){lb.remove()},250);if(last)last.focus()}
