@@ -184,17 +184,17 @@ def tt(k, tag="span", cls=""):
 
 IMG = "portfolio/img/"
 PROJECTS = [
- dict(id="riskai", name="RiskAI FIDC", p="ra", own=False, rows=[("dt_prob","ra_prob"),("dt_what","ra_what"),("dt_how","ra_how"),("dt_stat","ra_stat")],
+ dict(id="riskai", name="RiskAI FIDC", p="ra", own=False, rows=[("dt_prob","ra_prob"),("dt_what","ra_what"),("dt_how","ra_how")],
       shots=[("riskai-1.webp","ra_s1","ra_a1"),("riskai-2.webp","ra_s2","ra_a2"),("riskai-4.webp","ra_s3","ra_a3"),("riskai-5.webp","ra_s4","ra_a4")]),
- dict(id="leadscout", name="LeadScout", p="ls", own=False, rows=[("dt_prob","ls_prob"),("dt_what","ls_what"),("dt_how","ls_how"),("dt_stat","ls_stat")],
+ dict(id="leadscout", name="LeadScout", p="ls", own=False, rows=[("dt_prob","ls_prob"),("dt_what","ls_what"),("dt_how","ls_how")],
       shots=[("leadscout-1.webp","ls_s1","ls_a1"),("leadscout-2.webp","ls_s2","ls_a2"),("leadscout-3.webp","ls_s3","ls_a3")]),
- dict(id="carteira360", name="Carteira360", p="c3", own=False, rows=[("dt_prob","c3_prob"),("dt_what","c3_what"),("dt_how","c3_how"),("dt_stat","c3_stat")],
+ dict(id="carteira360", name="Carteira360", p="c3", own=False, rows=[("dt_prob","c3_prob"),("dt_what","c3_what"),("dt_how","c3_how")],
       shots=[("carteira360-3.webp","c3_s1","c3_a1"),("carteira360-4.webp","c3_s2","c3_a2"),("carteira360-5.webp","c3_s3","c3_a3"),("carteira360-1.webp","c3_s4","c3_a4"),("carteira360-m1.webp","c3_s5","c3_a5")]),
- dict(id="wonespace", name="Wonespace", p="wn", own=True, rows=[("dt_for","wn_for"),("dt_what","wn_what"),("dt_stat","wn_stat")],
+ dict(id="wonespace", name="Wonespace", p="wn", own=True, rows=[("dt_for","wn_for"),("dt_what","wn_what")],
       shots=[("wonespace-1.webp","wn_s1","wn_a1"),("wonespace-m1.webp","wn_s2","wn_a2")]),
 ]
 PHONE = {"carteira360-m1.webp", "wonespace-m1.webp"}
-BADGES = {"riskai": ["bd_ra1", "bd_ra2"], "leadscout": ["bd_ls1", "bd_ls2"], "carteira360": ["bd_c31", "bd_c32"], "wonespace": ["bd_wn1", "bd_wn2"]}
+BADGES = {"riskai": ["bd_ra1", "bd_ra2"], "leadscout": ["bd_ls1", "bd_ls2"], "carteira360": ["bd_c31", "bd_c32"], "wonespace": ["bd_wn1"]}
 
 def tabs_html():
     btns = "".join(f'<button role="tab" id="tab-{p["id"]}" aria-controls="pan-{p["id"]}" aria-selected="{"true" if i==0 else "false"}" tabindex="{0 if i==0 else -1}">{p["name"]}</button>'
@@ -225,7 +225,7 @@ def tabs_html():
           <div class="badges">{''.join(f'<span {ti(b)}>{tx(b)}</span>' for b in BADGES[p["id"]])}</div>
           <ol class="tline" aria-label="Etapas">
             <li class="done"><span {ti("tl1")}>{tx("tl1")}</span></li><li class="done"><span {ti("tl2")}>{tx("tl2")}</span></li>
-            <li class="{"wip" if p["own"] else "done"}"><span {ti("tl3b" if p["own"] else "tl3")}>{tx("tl3b" if p["own"] else "tl3")}</span></li>
+            <li class="done"><span {ti("tl3")}>{tx("tl3")}</span></li>
           </ol>
           <dl class="spec">{rows}</dl>
         </div>
@@ -369,7 +369,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
 /* números */
 .metrics{position:relative;border-block:1px solid var(--rule);background:linear-gradient(180deg,var(--bg),var(--bg-2))}
-.metrics .w{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.metrics .w{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
 .metric{padding:clamp(28px,4vw,44px) 24px;display:grid;gap:10px;align-content:start;border-left:1px solid var(--rule)}
 .metric:first-child{border-left:0;padding-left:0}
 .metric .n{font:300 clamp(1.9rem,1.1rem + 3.4vw,4.4rem)/1 var(--f-head);letter-spacing:-.04em;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
@@ -378,7 +378,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .meter{height:4px;border-radius:4px;background:var(--glass-2);overflow:hidden;margin-top:6px;max-width:220px}
 .meter i{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--accent-2),var(--accent));transform-origin:left;transform:scaleX(0);transition:transform 1.4s var(--ease)}
 .metric.in .meter i{transform:scaleX(var(--v,1))}
-@media(max-width:900px){.metrics .w{grid-template-columns:repeat(2,minmax(0,1fr))}.metric:nth-child(3){border-left:0;padding-left:0}.metric:nth-child(n+3){border-top:1px solid var(--rule)}}
+@media(max-width:900px){.metrics .w{grid-template-columns:repeat(2,minmax(0,1fr))}.metric:nth-child(3){border-left:0;padding-left:0;grid-column:span 2}.metric:nth-child(n+3){border-top:1px solid var(--rule)}}
 @media(max-width:560px){.metric{padding:22px 14px}.metric:nth-child(odd){padding-left:0}.metric p{font-size:.85rem}.meter{display:none}}
 @media(max-width:330px){.metrics .w{grid-template-columns:1fr}.metric{border-left:0!important;padding-left:0!important}.metric+.metric{border-top:1px solid var(--rule)}}
 
@@ -978,7 +978,6 @@ metrics = f"""
   <div class="w">
     <div class="metric"><span class="n" data-to="3" aria-label="3"><span class="v" aria-hidden="true">3</span></span><p {ti('m1')}>{tx('m1')}</p><div class="meter" aria-hidden="true"><i style="--v:.75"></i></div></div>
     <div class="metric"><span class="n" data-to="200" data-pre="+" aria-label="+200%"><span class="v" aria-hidden="true">+200</span><span class="u" aria-hidden="true">%</span></span><p {ti('m2')}>{tx('m2')}</p><div class="meter" aria-hidden="true"><i style="--v:1"></i></div></div>
-    <div class="metric"><span class="n" data-to="14" aria-label="14"><span class="v" aria-hidden="true">14</span></span><p {ti('m3')}>{tx('m3')}</p><div class="meter" aria-hidden="true"><i style="--v:.6"></i></div></div>
     <div class="metric"><span class="n" data-to="2026" data-from="2000"><span {ti('m4p')}>{tx('m4p')}</span><span class="v">2026</span></span><p {ti('m4')}>{tx('m4')}</p><div class="meter" aria-hidden="true"><i style="--v:.4"></i></div></div>
   </div>
 </div>"""

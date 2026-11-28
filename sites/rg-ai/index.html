@@ -157,7 +157,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
 /* números */
 .metrics{position:relative;border-block:1px solid var(--rule);background:linear-gradient(180deg,var(--bg),var(--bg-2))}
-.metrics .w{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.metrics .w{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
 .metric{padding:clamp(28px,4vw,44px) 24px;display:grid;gap:10px;align-content:start;border-left:1px solid var(--rule)}
 .metric:first-child{border-left:0;padding-left:0}
 .metric .n{font:300 clamp(1.9rem,1.1rem + 3.4vw,4.4rem)/1 var(--f-head);letter-spacing:-.04em;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
@@ -166,7 +166,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .meter{height:4px;border-radius:4px;background:var(--glass-2);overflow:hidden;margin-top:6px;max-width:220px}
 .meter i{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--accent-2),var(--accent));transform-origin:left;transform:scaleX(0);transition:transform 1.4s var(--ease)}
 .metric.in .meter i{transform:scaleX(var(--v,1))}
-@media(max-width:900px){.metrics .w{grid-template-columns:repeat(2,minmax(0,1fr))}.metric:nth-child(3){border-left:0;padding-left:0}.metric:nth-child(n+3){border-top:1px solid var(--rule)}}
+@media(max-width:900px){.metrics .w{grid-template-columns:repeat(2,minmax(0,1fr))}.metric:nth-child(3){border-left:0;padding-left:0;grid-column:span 2}.metric:nth-child(n+3){border-top:1px solid var(--rule)}}
 @media(max-width:560px){.metric{padding:22px 14px}.metric:nth-child(odd){padding-left:0}.metric p{font-size:.85rem}.meter{display:none}}
 @media(max-width:330px){.metrics .w{grid-template-columns:1fr}.metric{border-left:0!important;padding-left:0!important}.metric+.metric{border-top:1px solid var(--rule)}}
 
@@ -535,7 +535,6 @@ html,body{overflow-x:clip}
   <div class="w">
     <div class="metric"><span class="n" data-to="3" aria-label="3"><span class="v" aria-hidden="true">3</span></span><p data-i18n="m1">aplicações em produção</p><div class="meter" aria-hidden="true"><i style="--v:.75"></i></div></div>
     <div class="metric"><span class="n" data-to="200" data-pre="+" aria-label="+200%"><span class="v" aria-hidden="true">+200</span><span class="u" aria-hidden="true">%</span></span><p data-i18n="m2">de ganho de produtividade em prospecção e gestão de carteira</p><div class="meter" aria-hidden="true"><i style="--v:1"></i></div></div>
-    <div class="metric"><span class="n" data-to="14" aria-label="14"><span class="v" aria-hidden="true">14</span></span><p data-i18n="m3">telas reais apresentadas, com dados fictícios</p><div class="meter" aria-hidden="true"><i style="--v:.6"></i></div></div>
     <div class="metric"><span class="n" data-to="2026" data-from="2000"><span data-i18n="m4p">mar/</span><span class="v">2026</span></span><p data-i18n="m4">em produção e em uso diário desde</p><div class="meter" aria-hidden="true"><i style="--v:.4"></i></div></div>
   </div>
 </div>
@@ -564,7 +563,7 @@ html,body{overflow-x:clip}
             <li class="done"><span data-i18n="tl1">Requisito</span></li><li class="done"><span data-i18n="tl2">Protótipo</span></li>
             <li class="done"><span data-i18n="tl3">Produção</span></li>
           </ol>
-          <dl class="spec"><div><dt data-i18n="dt_prob">Problema</dt><dd data-i18n="ra_prob">O comitê decide se ajusta o limite ou encerra a relação com um cedente. Precisa ver cedo onde a carteira piora.</dd></div><div><dt data-i18n="dt_what">O que faz</dt><dd data-i18n="ra_what">Mostra o estado de cada cedente e os sinais que antecedem a piora: freada da originação, recompras e prorrogações. Compara a PDD do mês com indicadores do BCB e do IBGE.</dd></div><div><dt data-i18n="dt_how">Como</dt><dd data-i18n="ra_how">Validação fora do tempo, com critério de aprovação escrito antes de ver o resultado. Retreino diário que só publica modelos aprovados.</dd></div><div><dt data-i18n="dt_stat">Situação</dt><dd data-i18n="ra_stat">Em produção.</dd></div></dl>
+          <dl class="spec"><div><dt data-i18n="dt_prob">Problema</dt><dd data-i18n="ra_prob">O comitê decide se ajusta o limite ou encerra a relação com um cedente. Precisa ver cedo onde a carteira piora.</dd></div><div><dt data-i18n="dt_what">O que faz</dt><dd data-i18n="ra_what">Mostra o estado de cada cedente e os sinais que antecedem a piora: freada da originação, recompras e prorrogações. Compara a PDD do mês com indicadores do BCB e do IBGE.</dd></div><div><dt data-i18n="dt_how">Como</dt><dd data-i18n="ra_how">Validação fora do tempo, com critério de aprovação escrito antes de ver o resultado. Retreino diário que só publica modelos aprovados.</dd></div></dl>
         </div>
       </div>
       <div class="panel" role="tabpanel" id="pan-leadscout" aria-labelledby="tab-leadscout" hidden>
@@ -586,7 +585,7 @@ html,body{overflow-x:clip}
             <li class="done"><span data-i18n="tl1">Requisito</span></li><li class="done"><span data-i18n="tl2">Protótipo</span></li>
             <li class="done"><span data-i18n="tl3">Produção</span></li>
           </ol>
-          <dl class="spec"><div><dt data-i18n="dt_prob">Problema</dt><dd data-i18n="ls_prob">Prospectar exige pesquisar cada empresa. Pesquisa de IA sem checagem pode afirmar o que ninguém confirmou.</dd></div><div><dt data-i18n="dt_what">O que faz</dt><dd data-i18n="ls_what">Pesquisa cada lead com a API da Anthropic, dá uma nota e escreve um parecer com provas e fontes. Integra com o CRM: funil, agenda e distribuição de leads.</dd></div><div><dt data-i18n="dt_how">Como</dt><dd data-i18n="ls_how">Afirmação sem fonte verificável fica marcada como indeterminada, visível na tela.</dd></div><div><dt data-i18n="dt_stat">Situação</dt><dd data-i18n="ls_stat">Em produção, junto com o Carteira360.</dd></div></dl>
+          <dl class="spec"><div><dt data-i18n="dt_prob">Problema</dt><dd data-i18n="ls_prob">Prospectar exige pesquisar cada empresa. Pesquisa de IA sem checagem pode afirmar o que ninguém confirmou.</dd></div><div><dt data-i18n="dt_what">O que faz</dt><dd data-i18n="ls_what">Pesquisa cada lead com a API da Anthropic, dá uma nota e escreve um parecer com provas e fontes. Integra com o CRM: funil, agenda e distribuição de leads.</dd></div><div><dt data-i18n="dt_how">Como</dt><dd data-i18n="ls_how">Afirmação sem fonte verificável fica marcada como indeterminada, visível na tela.</dd></div></dl>
         </div>
       </div>
       <div class="panel" role="tabpanel" id="pan-carteira360" aria-labelledby="tab-carteira360" hidden>
@@ -608,7 +607,7 @@ html,body{overflow-x:clip}
             <li class="done"><span data-i18n="tl1">Requisito</span></li><li class="done"><span data-i18n="tl2">Protótipo</span></li>
             <li class="done"><span data-i18n="tl3">Produção</span></li>
           </ol>
-          <dl class="spec"><div><dt data-i18n="dt_prob">Problema</dt><dd data-i18n="c3_prob">Numa carteira grande, quem para de operar ou fica sem visita passa despercebido.</dd></div><div><dt data-i18n="dt_what">O que faz</dt><dd data-i18n="c3_what">Organiza agenda e rotas e avisa quando um cliente parou. O gestor vê a equipe toda; o gerente vê a própria carteira, no computador ou no celular.</dd></div><div><dt data-i18n="dt_how">Como</dt><dd data-i18n="c3_how">Regras ambíguas viraram lógica determinística: prazo de visita, o que conta como atraso, o que é cliente parado.</dd></div><div><dt data-i18n="dt_stat">Situação</dt><dd data-i18n="c3_stat">Em produção. Com o LeadScout, +200% de produtividade.</dd></div></dl>
+          <dl class="spec"><div><dt data-i18n="dt_prob">Problema</dt><dd data-i18n="c3_prob">Numa carteira grande, quem para de operar ou fica sem visita passa despercebido.</dd></div><div><dt data-i18n="dt_what">O que faz</dt><dd data-i18n="c3_what">Organiza agenda e rotas e avisa quando um cliente parou. O gestor vê a equipe toda; o gerente vê a própria carteira, no computador ou no celular.</dd></div><div><dt data-i18n="dt_how">Como</dt><dd data-i18n="c3_how">Regras ambíguas viraram lógica determinística: prazo de visita, o que conta como atraso, o que é cliente parado.</dd></div></dl>
         </div>
       </div>
       <div class="panel" role="tabpanel" id="pan-wonespace" aria-labelledby="tab-wonespace" hidden>
@@ -625,12 +624,12 @@ html,body{overflow-x:clip}
           <p class="ptag own"><i></i><span data-i18n="wn_tag">Produto próprio · em construção</span></p>
           <h3>Wonespace</h3>
           <p class="out" data-i18n="wn_out">Agência e médico trabalham no mesmo dado, em tempo real.</p>
-          <div class="badges"><span data-i18n="bd_wn1">Tempo real</span><span data-i18n="bd_wn2">Demonstração sob NDA</span></div>
+          <div class="badges"><span data-i18n="bd_wn1">Tempo real</span></div>
           <ol class="tline" aria-label="Etapas">
             <li class="done"><span data-i18n="tl1">Requisito</span></li><li class="done"><span data-i18n="tl2">Protótipo</span></li>
-            <li class="wip"><span data-i18n="tl3b">Em construção</span></li>
+            <li class="done"><span data-i18n="tl3">Produção</span></li>
           </ol>
-          <dl class="spec"><div><dt data-i18n="dt_for">Para quem</dt><dd data-i18n="wn_for">Agências que produzem conteúdo para a marca pessoal de médicos, e os próprios médicos.</dd></div><div><dt data-i18n="dt_what">O que faz</dt><dd data-i18n="wn_what">A agência acompanha produção e prazos. O médico aprova, responde e vê o que está pendente, no celular.</dd></div><div><dt data-i18n="dt_stat">Situação</dt><dd data-i18n="wn_stat">Em construção. Demonstração completa ao vivo, com acordo de confidencialidade.</dd></div></dl>
+          <dl class="spec"><div><dt data-i18n="dt_for">Para quem</dt><dd data-i18n="wn_for">Agências que produzem conteúdo para a marca pessoal de médicos, e os próprios médicos.</dd></div><div><dt data-i18n="dt_what">O que faz</dt><dd data-i18n="wn_what">A agência acompanha produção e prazos. O médico aprova, responde e vê o que está pendente, no celular.</dd></div></dl>
         </div>
       </div></div>
       <p class="hint" data-i18n="lb_hint">Clique na tela para ampliá-la</p>
