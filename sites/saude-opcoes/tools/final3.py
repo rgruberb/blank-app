@@ -211,7 +211,6 @@ def tabs_html():
               <img class="main" src="{IMG}{f0[0]}" width="1500" height="938" alt="{tx(f0[2])}" data-i18n-alt="{f0[2]}" loading="lazy">
             </button>
           </div>
-          <div class="thumbs" role="group" aria-label="{UI['pt']['screens']}">{thumbs}</div>
         </div>
         <div class="info">
           <p class="ptag{" own" if p["own"] else ""}"><i></i>{tt(p["p"]+"_tag")}</p>
@@ -222,8 +221,9 @@ def tabs_html():
             <li class="done"><span {ti("tl1")}>{tx("tl1")}</span></li><li class="done"><span {ti("tl2")}>{tx("tl2")}</span></li>
             <li class="done"><span {ti("tl3")}>{tx("tl3")}</span></li>
           </ol>
-          <dl class="spec">{rows}</dl>
+          <div class="thumbs" role="group" aria-label="{UI['pt']['screens']}">{thumbs}</div>
         </div>
+        <dl class="spec3">{rows}</dl>
       </div>'''
     return btns, panels
 
@@ -599,7 +599,7 @@ html,body{overflow-x:clip}
 .thumb .prog{position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--accent);transform-origin:left;transform:scaleX(0)}
 .panel.auto .thumb.on .prog{animation:prog 4.5s linear forwards}
 @keyframes prog{to{transform:scaleX(1)}}
-.panel.auto .viewer:hover .prog,.panel.auto .viewer:focus-within .prog,#projetos:not(.inview) .prog{animation-play-state:paused}
+.panel.auto .viewer:hover .prog,.panel.auto .viewer:focus-within .prog,.panel.auto .thumbs:hover .prog,.panel.auto .thumbs:focus-within .prog,#projetos:not(.inview) .prog{animation-play-state:paused}
 /* D: demonstração interativa */
 .demo-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:center}
 @media(max-width:960px){.demo-grid{grid-template-columns:1fr}}
@@ -693,6 +693,20 @@ html,body{overflow-x:clip}
 :root[data-theme="light"] .hz .floor{background-image:linear-gradient(rgba(14,122,92,.22) 1px,transparent 1px),linear-gradient(90deg,rgba(14,122,92,.22) 1px,transparent 1px)}
 :root[data-theme="light"] .hz .sun{background:radial-gradient(ellipse at 50% 100%,rgba(14,122,92,.14),transparent 62%)}
 :root.paused .hz .floor{animation-play-state:paused}
+
+.panel{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}
+@media(max-width:980px){.panel{grid-template-columns:1fr}}
+.panel .info{gap:16px}
+.panel .info .thumbs{margin-top:6px}
+.panel .info .thumb{width:132px}
+/* projetos: apresentação ao lado da imagem; Problema · O que faz · Como em três colunas embaixo */
+.panel{align-items:center}
+.panel .info{align-self:center}
+.spec3{grid-column:1/-1;margin:clamp(8px,1.5vw,16px) 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.5vw,32px);border-top:1px solid var(--rule);padding-top:clamp(20px,2.5vw,28px)}
+.spec3 div{display:grid;gap:10px;align-content:start}
+.spec3 dt{font:500 .72rem/1.3 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.spec3 dd{margin:0;font-size:.98rem;line-height:1.6;color:var(--ink-2);max-width:46ch}
+@media(max-width:900px){.spec3{grid-template-columns:1fr}}
 @media(prefers-reduced-transparency:reduce){.browser,.badge,.float,.tablist,.top.scrolled{backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--surface)}}
 """
 
