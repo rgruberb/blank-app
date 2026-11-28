@@ -77,14 +77,16 @@ T = {
  "c3_a4": ("Tela Hoje do gerente com pendências e ficha do cliente.", "Account manager's Today screen with tasks and client profile."),
  "c3_a5": ("Relatórios e alertas no celular.", "Reports and alerts on the phone."),
  # Wonespace
- "wn_tag": ("Produto próprio · em construção", "Our own product · in development"),
- "wn_out": ("Agência e médico trabalham no mesmo dado, em tempo real.", "Agency and doctor work on the same data, in real time."),
- "wn_for": ("Agências que produzem conteúdo para a marca pessoal de médicos, e os próprios médicos.", "Agencies producing personal-brand content for doctors, and the doctors themselves."),
- "wn_what": ("A agência acompanha produção e prazos. O médico aprova, responde e vê o que está pendente, no celular.", "The agency tracks production and deadlines. The doctor approves, replies and sees what's pending, on the phone."),
+ "wn_tag": ("Produto próprio · em produção", "Our own product · in production"),
+ "wn_out": ("A marca pessoal, do roteiro à publicação.", "Personal brands, from script to publication."),
+ "wn_prob": ("Agência e criador se falam por WhatsApp, e-mail e planilhas: aprovações se perdem, prazos atrasam e ninguém sabe ao certo o que está pendente.", "Agency and creator talk over WhatsApp, email and spreadsheets: approvals get lost, deadlines slip and nobody knows for sure what's pending."),
+ "wn_how": ("Dois apps sobre o mesmo dado, em tempo real: o que a agência envia aparece para o cliente, e cada resposta volta para o projeto certo.", "Two apps on the same data, in real time: what the agency sends shows up for the client, and every reply goes back to the right project."),
+ "wn_for": ("Agências que produzem conteúdo para marcas pessoais (influenciadores, criadores e profissionais liberais) e os próprios clientes.", "Agencies producing content for personal brands (influencers, creators and independent professionals) and the clients themselves."),
+ "wn_what": ("A agência acompanha produção e prazos. O cliente aprova, responde e vê o que está pendente, pelo celular.", "The agency tracks production and deadlines. The client approves, replies and sees what's pending, on the phone."),
  "wn_stat": ("Em construção. Demonstração completa ao vivo, com acordo de confidencialidade.", "In development. Full demo live, under a confidentiality agreement."),
- "wn_s1": ("Lado a lado", "Side by side"), "wn_s2": ("App do médico", "Doctor's app"),
- "wn_a1": ("Painel da agência e app do médico lado a lado.", "Agency dashboard and doctor's app side by side."),
- "wn_a2": ("App do médico no celular, tela Hoje.", "Doctor's app on the phone, Today screen."),
+ "wn_s1": ("Lado a lado", "Side by side"), "wn_s2": ("App do cliente", "Client app"),
+ "wn_a1": ("Painel da agência e app do cliente lado a lado.", "Agency dashboard and client app side by side."),
+ "wn_a2": ("App do cliente no celular, tela Hoje.", "Client app on the phone, Today screen."),
  # segmentos
  "seg_k": ("Segmentos", "Industries"), "seg_h": ("Segmentos de atuação", "Industries we serve"),
  "g1k": ("Especialidade", "Specialty"), "g1h": ("Crédito e finanças", "Credit and finance"),
@@ -190,7 +192,7 @@ PROJECTS = [
       shots=[("leadscout-1.webp","ls_s1","ls_a1"),("leadscout-2.webp","ls_s2","ls_a2"),("leadscout-3.webp","ls_s3","ls_a3")]),
  dict(id="carteira360", name="Carteira360", p="c3", own=False, rows=[("dt_prob","c3_prob"),("dt_what","c3_what"),("dt_how","c3_how")],
       shots=[("carteira360-3.webp","c3_s1","c3_a1"),("carteira360-4.webp","c3_s2","c3_a2"),("carteira360-5.webp","c3_s3","c3_a3"),("carteira360-1.webp","c3_s4","c3_a4"),("carteira360-m1.webp","c3_s5","c3_a5")]),
- dict(id="wonespace", name="Wonespace", p="wn", own=True, rows=[("dt_for","wn_for"),("dt_what","wn_what")],
+ dict(id="wonespace", name="Wonespace", p="wn", own=True, rows=[("dt_prob","wn_prob"),("dt_what","wn_what"),("dt_how","wn_how")],
       shots=[("wonespace-1.webp","wn_s1","wn_a1"),("wonespace-m1.webp","wn_s2","wn_a2")]),
 ]
 PHONE = {"carteira360-m1.webp", "wonespace-m1.webp"}
