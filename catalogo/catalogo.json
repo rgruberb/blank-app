@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T21:51:34Z",
+ "generated_at": "2026-11-30T22:54:53Z",
  "theme_skills": [
   "design-direction",
   "dashboard-ui",
@@ -16,11 +16,11 @@
    "code": "FIN",
    "name": "Financeiro",
    "skill": "segmento-financeiro",
-   "count": 60,
+   "count": 54,
    "counts": {
     "templates": 5,
     "components": 20,
-    "references": 35
+    "references": 29
    },
    "rules": {
     "priority": "1. Skill de app específico (se o projeto tiver uma) > 2. segmento (esta) > 3. plataforma (`website-ui`, `desktop-app-ui`, `mobile-app-ui`) > 4. tema (`design-direction`, `ui-motion`, `ux-patterns`, `dashboard-ui`) > 5. skills de terceiros (`ext-*`: só implementação, com os valores das skills acima). Esta skill decide cor, tom, números, o que não animar e o que a regulação exige; layout, alvos e breakpoints vêm da plataforma.",
@@ -48,11 +48,11 @@
    "code": "CRM",
    "name": "CRM",
    "skill": "segmento-crm",
-   "count": 48,
+   "count": 45,
    "counts": {
     "templates": 4,
     "components": 19,
-    "references": 25
+    "references": 22
    },
    "rules": {
     "priority": "1. Skill de app específico (se houver) > 2. segmento (esta) > 3. plataforma (`desktop-app-ui`, `mobile-app-ui`, `website-ui`) > 4. tema (`dashboard-ui`, `ux-patterns`, `ui-motion`, `design-direction`) > 5. skills de terceiros (`ext-*`: só implementação, com os valores acima). Esta skill decide cor, densidade, números do funil, o que não animar e o que a LGPD pede; shell, breakpoints e teclado vêm de `desktop-app-ui`. Densidade alta não reduz alvos: no mobile continuam 44pt/48dp com 8px entre…",
@@ -79,11 +79,11 @@
    "code": "PUB",
    "name": "Publicidade",
    "skill": "segmento-publicidade",
-   "count": 39,
+   "count": 33,
    "counts": {
     "templates": 5,
     "components": 13,
-    "references": 21
+    "references": 15
    },
    "rules": {
     "priority": "skill de app específico > segmento (esta) > plataforma > tema > terceiros (`ext-*`). Esta skill só sobrepõe o que diz explicitamente (paleta, densidade, formatos de anúncio, o que não animar, regulação); no resto valem plataforma e tema. Ex.: densidade alta numa tabela de campanhas mesmo no mobile de consulta, sem reduzir alvos (44pt/48dp e 8px entre alvos no mobile, piso 24px na web): o que encolhe é padding e texto secundário, não a área de toque.",
@@ -109,11 +109,11 @@
    "code": "MPE",
    "name": "Marca pessoal",
    "skill": "segmento-marca-pessoal",
-   "count": 41,
+   "count": 31,
    "counts": {
     "templates": 5,
     "components": 12,
-    "references": 24
+    "references": 14
    },
    "rules": {
     "priority": "skill de app específico (ex.: `marca-pessoal-app`) > segmento (esta) > plataforma > tema > terceiros (`ext-*`). Esta skill só sobrepõe o que diz explicitamente (paleta da pessoa, tom, densidade baixa, regulação); no resto valem plataforma e tema. Perfil de animação sugerido: Alto (`ui-motion/references/animation-profiles.md`): até 3 momentos por página em site, portfólio e link na bio (grupo Vitrine); no app de gestão (grupo Trabalho), o sugerido é Médio. São sugestões: o usuário pode escolher…",
@@ -139,11 +139,11 @@
    "code": "SAU",
    "name": "Saúde",
    "skill": "segmento-saude",
-   "count": 33,
+   "count": 31,
    "counts": {
     "templates": 4,
     "components": 13,
-    "references": 16
+    "references": 14
    },
    "rules": {
     "priority": "skill de app específico > segmento (esta) > plataforma > tema > skills de terceiros (`ext-*`). Esta skill só sobrepõe o que diz explicitamente; no resto valem plataforma e tema. Sobreposições explícitas: - Corpo 19px a partir de 641px (tablet e desktop) e 16px abaixo (celular) nas telas do paciente/público leigo, site ou app: sobrepõe o corpo 16 da escala geral (`ux-patterns` \"Alvos e tipografia\") porque o NHS usa parágrafo 19px em tela grande e 16px em tela pequena, e o tablet do NHS começa em…",
@@ -171,11 +171,11 @@
    "code": "JUR",
    "name": "Jurídico",
    "skill": "segmento-juridico",
-   "count": 33,
+   "count": 27,
    "counts": {
     "templates": 4,
     "components": 13,
-    "references": 16
+    "references": 10
    },
    "rules": {
     "priority": "skill de app específico > segmento (esta) > plataforma > tema > skills de terceiros (`ext-*`). Esta skill só sobrepõe o que diz explicitamente; no resto valem plataforma e tema. Sobreposições explícitas: - Corpo 19px em todas as larguras (celular incluído) na leitura longa (peça, contrato, consulta processual) e no template sóbrio institucional (`TPL-JUR-01`): sobrepõe o corpo 16 da escala geral porque o `govuk-body` do GOV.UK é 19px/25px em telas pequenas e grandes (a escala de tela grande…",
@@ -202,11 +202,11 @@
    "code": "GER",
    "name": "Geral",
    "skill": null,
-   "count": 82,
+   "count": 51,
    "counts": {
     "templates": 0,
     "components": 0,
-    "references": 82
+    "references": 51
    },
    "rules": {
     "tone": "Referências gerais das skills de tema e plataforma (design-direction, dashboard-ui, ui-motion, ux-patterns, mobile-app-ui, desktop-app-ui, website-ui). Valem para qualquer segmento, abaixo das regras do segmento."
@@ -292,12 +292,12 @@
     "REF-0155"
    ],
    "ref_related": [
-    "REF-0142",
-    "REF-0039",
     "REF-0067",
     "REF-0069",
     "REF-0154",
-    "REF-0025"
+    "REF-0044",
+    "REF-0152",
+    "REF-0153"
    ],
    "tags": [
     "#000000",
@@ -408,12 +408,12 @@
     "REF-0159"
    ],
    "ref_related": [
-    "REF-0025",
     "REF-0044",
     "REF-0154",
-    "REF-0142",
     "REF-0080",
-    "REF-0081"
+    "REF-0081",
+    "REF-0067",
+    "REF-0062"
    ],
    "tags": [
     "#000000",
@@ -516,12 +516,12 @@
     "REF-0162"
    ],
    "ref_related": [
-    "REF-0142",
-    "REF-0039",
     "REF-0067",
     "REF-0069",
     "REF-0154",
-    "REF-0155"
+    "REF-0155",
+    "REF-0156",
+    "REF-0157"
    ],
    "tags": [
     "#0E0F0C",
@@ -609,11 +609,11 @@
    ],
    "ref_related": [
     "REF-0154",
-    "REF-0142",
-    "REF-0025",
-    "REF-0039",
     "REF-0044",
-    "REF-0010"
+    "REF-0153",
+    "REF-0155",
+    "REF-0156",
+    "REF-0157"
    ],
    "tags": [
     "#000000",
@@ -718,9 +718,9 @@
     "REF-0067",
     "REF-0044",
     "REF-0154",
-    "REF-0121",
     "REF-0042",
-    "REF-0190"
+    "REF-0190",
+    "REF-0189"
    ],
    "tags": [
     "#00B38C",
@@ -817,10 +817,10 @@
    "ref_related": [
     "REF-0145",
     "REF-0149",
-    "REF-0138",
     "REF-0134",
-    "REF-0024",
-    "REF-0028"
+    "REF-0028",
+    "REF-0029",
+    "REF-0030"
    ],
    "tags": [
     "#08090A",
@@ -928,11 +928,11 @@
    ],
    "ref_related": [
     "REF-0149",
-    "REF-0138",
     "REF-0134",
     "REF-0091",
-    "REF-0024",
-    "REF-0028"
+    "REF-0028",
+    "REF-0029",
+    "REF-0030"
    ],
    "tags": [
     "#007D53",
@@ -1144,7 +1144,7 @@
     "REF-0030",
     "REF-0147",
     "REF-0139",
-    "REF-0138"
+    "REF-0134"
    ],
    "tags": [
     "#061C1D",
@@ -1237,16 +1237,15 @@
     "dashboard"
    ],
    "ref_codes": [
-    "REF-0173",
-    "REF-0142"
+    "REF-0173"
    ],
    "ref_related": [
-    "REF-0003",
     "REF-0174",
     "REF-0172",
-    "REF-0073",
     "REF-0058",
-    "REF-0021"
+    "REF-0021",
+    "REF-0042",
+    "REF-0068"
    ],
    "tags": [
     "#1A73E8",
@@ -1336,11 +1335,11 @@
    "ref_codes": [],
    "ref_related": [
     "REF-0174",
-    "REF-0142",
     "REF-0068",
-    "REF-0003",
     "REF-0172",
-    "REF-0072"
+    "REF-0072",
+    "REF-0171",
+    "REF-0133"
    ],
    "tags": [
     "#0064E0",
@@ -1426,8 +1425,7 @@
     "detalhe"
    ],
    "ref_codes": [
-    "REF-0172",
-    "REF-0185"
+    "REF-0172"
    ],
    "ref_related": [
     "REF-0070",
@@ -1521,12 +1519,12 @@
     "REF-0058"
    ],
    "ref_related": [
-    "REF-0003",
     "REF-0172",
     "REF-0174",
-    "REF-0073",
     "REF-0021",
-    "REF-0042"
+    "REF-0042",
+    "REF-0173",
+    "REF-0072"
    ],
    "tags": [
     "#131416",
@@ -1607,9 +1605,9 @@
     "REF-0072",
     "REF-0068",
     "REF-0070",
-    "REF-0073",
-    "REF-0076",
-    "REF-0025"
+    "REF-0042",
+    "REF-0172",
+    "REF-0173"
    ],
    "tags": [
     "PUB",
@@ -1695,10 +1693,10 @@
    "ref_related": [
     "REF-0169",
     "REF-0171",
-    "REF-0142",
-    "REF-0138",
     "REF-0130",
-    "REF-0133"
+    "REF-0133",
+    "REF-0134",
+    "REF-0092"
    ],
    "tags": [
     "#1E2330",
@@ -1790,8 +1788,8 @@
     "REF-0130",
     "REF-0131",
     "REF-0132",
-    "REF-0142",
-    "REF-0072"
+    "REF-0072",
+    "REF-0002"
    ],
    "tags": [
     "#0099FF",
@@ -1868,10 +1866,10 @@
    "ref_related": [
     "REF-0168",
     "REF-0081",
-    "REF-0135",
-    "REF-0033",
-    "REF-0142",
-    "REF-0046"
+    "REF-0092",
+    "REF-0170",
+    "REF-0072",
+    "REF-0002"
    ],
    "tags": [
     "MPE",
@@ -1949,17 +1947,15 @@
     "landing"
    ],
    "ref_codes": [
-    "REF-0184",
-    "REF-0183",
-    "REF-0138"
+    "REF-0184"
    ],
    "ref_related": [
     "REF-0170",
     "REF-0072",
     "REF-0002",
-    "REF-0010",
     "REF-0168",
-    "REF-0169"
+    "REF-0169",
+    "REF-0171"
    ],
    "tags": [
     "#222222",
@@ -2036,12 +2032,12 @@
     "REF-0132"
    ],
    "ref_related": [
-    "REF-0142",
-    "REF-0033",
-    "REF-0046",
     "REF-0170",
     "REF-0072",
-    "REF-0002"
+    "REF-0002",
+    "REF-0169",
+    "REF-0171",
+    "REF-0133"
    ],
    "tags": [
     "MPE",
@@ -2234,8 +2230,8 @@
     "REF-0123",
     "REF-0077",
     "REF-0035",
-    "REF-0010",
-    "REF-0180"
+    "REF-0180",
+    "REF-0179"
    ],
    "tags": [
     "#006A59",
@@ -2320,10 +2316,10 @@
    "ref_related": [
     "REF-0035",
     "REF-0180",
-    "REF-0127",
     "REF-0092",
     "REF-0087",
-    "REF-0077"
+    "REF-0077",
+    "REF-0177"
    ],
    "tags": [
     "#005EB8",
@@ -2507,12 +2503,12 @@
     "REF-0123"
    ],
    "ref_related": [
-    "REF-0016",
-    "REF-0025",
     "REF-0167",
     "REF-0107",
     "REF-0166",
-    "REF-0140"
+    "REF-0035",
+    "REF-0155",
+    "REF-0164"
    ],
    "tags": [
     "#0B0C0C",
@@ -2605,12 +2601,12 @@
     "REF-0167"
    ],
    "ref_related": [
-    "REF-0046",
-    "REF-0016",
-    "REF-0025",
     "REF-0165",
     "REF-0166",
-    "REF-0140"
+    "REF-0035",
+    "REF-0155",
+    "REF-0164",
+    "REF-0122"
    ],
    "tags": [
     "#007A5F",
@@ -2693,12 +2689,12 @@
    "screens": [],
    "ref_codes": [],
    "ref_related": [
-    "REF-0016",
-    "REF-0025",
     "REF-0166",
-    "REF-0140",
-    "REF-0017",
-    "REF-0035"
+    "REF-0035",
+    "REF-0155",
+    "REF-0164",
+    "REF-0165",
+    "REF-0167"
    ],
    "tags": [
     "#130032",
@@ -2791,10 +2787,10 @@
    "ref_related": [
     "REF-0125",
     "REF-0035",
-    "REF-0016",
-    "REF-0025",
-    "REF-0046",
-    "REF-0140"
+    "REF-0155",
+    "REF-0167",
+    "REF-0122",
+    "REF-0123"
    ],
    "tags": [
     "#000000",
@@ -2836,7 +2832,6 @@
    "date_added": "2026-11-27T22:19:19Z",
    "screens": [],
    "ref_codes": [
-    "REF-0142",
     "REF-0152",
     "REF-0139",
     "REF-0081"
@@ -2845,9 +2840,9 @@
     "REF-0067",
     "REF-0044",
     "REF-0154",
-    "REF-0121",
     "REF-0028",
-    "REF-0042"
+    "REF-0042",
+    "REF-0062"
    ],
    "tags": [
     "FIN",
@@ -2881,12 +2876,12 @@
    ],
    "ref_codes": [],
    "ref_related": [
-    "REF-0039",
     "REF-0088",
     "REF-0081",
     "REF-0069",
     "REF-0152",
-    "REF-0028"
+    "REF-0028",
+    "REF-0042"
    ],
    "tags": [
     "FIN",
@@ -2921,12 +2916,12 @@
    ],
    "ref_codes": [],
    "ref_related": [
-    "REF-0039",
     "REF-0040",
-    "REF-0025",
     "REF-0160",
     "REF-0107",
-    "REF-0182"
+    "REF-0182",
+    "REF-0044",
+    "REF-0067"
    ],
    "tags": [
     "FIN",
@@ -2963,12 +2958,12 @@
     "REF-0160"
    ],
    "ref_related": [
-    "REF-0039",
-    "REF-0025",
     "REF-0080",
-    "REF-0010",
     "REF-0156",
-    "REF-0161"
+    "REF-0161",
+    "REF-0162",
+    "REF-0182",
+    "REF-0107"
    ],
    "tags": [
     "FIN",
@@ -3001,12 +2996,12 @@
    "screens": [],
    "ref_codes": [],
    "ref_related": [
-    "REF-0039",
-    "REF-0025",
     "REF-0080",
-    "REF-0010",
     "REF-0156",
-    "REF-0160"
+    "REF-0160",
+    "REF-0161",
+    "REF-0162",
+    "REF-0182"
    ],
    "tags": [
     "FIN",
@@ -3039,12 +3034,12 @@
    "screens": [],
    "ref_codes": [],
    "ref_related": [
-    "REF-0039",
-    "REF-0025",
     "REF-0080",
-    "REF-0010",
     "REF-0156",
-    "REF-0160"
+    "REF-0160",
+    "REF-0161",
+    "REF-0162",
+    "REF-0182"
    ],
    "tags": [
     "FIN",
@@ -3077,16 +3072,14 @@
    "source_file": ".claude/skills/segmento-financeiro/references/componentes.md",
    "date_added": "2026-11-27T22:19:19Z",
    "screens": [],
-   "ref_codes": [
-    "REF-0126"
-   ],
+   "ref_codes": [],
    "ref_related": [
     "REF-0044",
     "REF-0081",
-    "REF-0025",
     "REF-0154",
-    "REF-0142",
-    "REF-0080"
+    "REF-0080",
+    "REF-0067",
+    "REF-0062"
    ],
    "tags": [
     "FIN",
@@ -3127,12 +3120,12 @@
     "REF-0160"
    ],
    "ref_related": [
-    "REF-0039",
     "REF-0069",
     "REF-0081",
     "REF-0028",
     "REF-0042",
-    "REF-0152"
+    "REF-0152",
+    "REF-0088"
    ],
    "tags": [
     "FIN",
@@ -3176,10 +3169,10 @@
    "ref_related": [
     "REF-0162",
     "REF-0080",
-    "REF-0010",
-    "REF-0039",
     "REF-0160",
-    "REF-0182"
+    "REF-0182",
+    "REF-0107",
+    "REF-0040"
    ],
    "tags": [
     "FIN",
@@ -3215,12 +3208,12 @@
     "REF-0155"
    ],
    "ref_related": [
-    "REF-0039",
-    "REF-0025",
     "REF-0080",
-    "REF-0010",
     "REF-0156",
-    "REF-0160"
+    "REF-0160",
+    "REF-0161",
+    "REF-0162",
+    "REF-0182"
    ],
    "tags": [
     "FIN",
@@ -3262,10 +3255,10 @@
    "ref_related": [
     "REF-0040",
     "REF-0107",
-    "REF-0025",
-    "REF-0039",
     "REF-0182",
-    "REF-0081"
+    "REF-0081",
+    "REF-0067",
+    "REF-0062"
    ],
    "tags": [
     "FIN",
@@ -3306,7 +3299,7 @@
     "REF-0081",
     "REF-0028",
     "REF-0042",
-    "REF-0121"
+    "REF-0080"
    ],
    "tags": [
     "FIN",
@@ -3345,10 +3338,10 @@
    "ref_related": [
     "REF-0160",
     "REF-0107",
-    "REF-0039",
     "REF-0040",
-    "REF-0025",
-    "REF-0182"
+    "REF-0182",
+    "REF-0081",
+    "REF-0067"
    ],
    "tags": [
     "FIN",
@@ -3426,11 +3419,11 @@
    ],
    "ref_related": [
     "REF-0067",
-    "REF-0121",
     "REF-0081",
     "REF-0028",
     "REF-0042",
-    "REF-0044"
+    "REF-0044",
+    "REF-0154"
    ],
    "tags": [
     "FIN",
@@ -3469,8 +3462,8 @@
     "REF-0028",
     "REF-0042",
     "REF-0067",
-    "REF-0121",
-    "REF-0069"
+    "REF-0069",
+    "REF-0044"
    ],
    "tags": [
     "FIN",
@@ -3510,9 +3503,9 @@
     "REF-0081",
     "REF-0028",
     "REF-0042",
-    "REF-0039",
     "REF-0067",
-    "REF-0121"
+    "REF-0069",
+    "REF-0044"
    ],
    "tags": [
     "FIN",
@@ -3550,9 +3543,9 @@
     "REF-0080",
     "REF-0190",
     "REF-0189",
-    "REF-0121",
     "REF-0081",
-    "REF-0067"
+    "REF-0067",
+    "REF-0062"
    ],
    "tags": [
     "FIN",
@@ -3580,7 +3573,7 @@
     "11_frieda_R5-07.jpg"
    ],
    "source_file": ".claude/skills/segmento-financeiro/references/componentes.md",
-   "date_added": "2026-11-27T22:19:19Z",
+   "date_added": "2026-11-30T21:51:42Z",
    "screens": [],
    "ref_codes": [
     "REF-0190"
@@ -3589,9 +3582,9 @@
     "REF-0040",
     "REF-0160",
     "REF-0107",
-    "REF-0025",
-    "REF-0039",
-    "REF-0182"
+    "REF-0182",
+    "REF-0081",
+    "REF-0067"
    ],
    "tags": [
     "FIN",
@@ -3620,7 +3613,7 @@
     "10C_FIN_dribbble-flexy_faturamento-seguro-tablet_1.jpg"
    ],
    "source_file": ".claude/skills/segmento-financeiro/references/componentes.md",
-   "date_added": "2026-11-27T22:19:19Z",
+   "date_added": "2026-11-30T21:51:42Z",
    "screens": [],
    "ref_codes": [
     "REF-0190",
@@ -3628,11 +3621,11 @@
    ],
    "ref_related": [
     "REF-0044",
-    "REF-0039",
     "REF-0040",
     "REF-0187",
     "REF-0189",
-    "REF-0121"
+    "REF-0080",
+    "REF-0081"
    ],
    "tags": [
     "FIN",
@@ -3941,12 +3934,12 @@
    ],
    "ref_codes": [],
    "ref_related": [
-    "REF-0024",
     "REF-0113",
     "REF-0035",
     "REF-0059",
     "REF-0145",
-    "REF-0149"
+    "REF-0149",
+    "REF-0134"
    ],
    "tags": [
     "CRM",
@@ -3987,12 +3980,12 @@
     "REF-0145"
    ],
    "ref_related": [
-    "REF-0024",
     "REF-0029",
     "REF-0057",
     "REF-0030",
     "REF-0035",
-    "REF-0113"
+    "REF-0113",
+    "REF-0148"
    ],
    "tags": [
     "CRM",
@@ -4030,12 +4023,12 @@
    ],
    "ref_codes": [],
    "ref_related": [
-    "REF-0024",
     "REF-0113",
     "REF-0145",
     "REF-0091",
     "REF-0035",
-    "REF-0146"
+    "REF-0146",
+    "REF-0150"
    ],
    "tags": [
     "CRM",
@@ -4161,12 +4154,12 @@
     "REF-0145"
    ],
    "ref_related": [
-    "REF-0024",
     "REF-0113",
     "REF-0188",
     "REF-0148",
     "REF-0151",
-    "REF-0030"
+    "REF-0030",
+    "REF-0149"
    ],
    "tags": [
     "CRM",
@@ -4205,11 +4198,11 @@
    ],
    "ref_related": [
     "REF-0149",
-    "REF-0024",
     "REF-0030",
     "REF-0035",
     "REF-0147",
-    "REF-0113"
+    "REF-0113",
+    "REF-0145"
    ],
    "tags": [
     "CRM",
@@ -4415,11 +4408,11 @@
    ],
    "ref_related": [
     "REF-0149",
-    "REF-0024",
     "REF-0030",
     "REF-0035",
     "REF-0147",
-    "REF-0113"
+    "REF-0113",
+    "REF-0145"
    ],
    "tags": [
     "CRM",
@@ -4493,11 +4486,11 @@
    "ref_codes": [],
    "ref_related": [
     "REF-0043",
-    "REF-0003",
     "REF-0174",
-    "REF-0142",
     "REF-0068",
-    "REF-0025"
+    "REF-0008",
+    "REF-0172",
+    "REF-0072"
    ],
    "tags": [
     "PUB",
@@ -4529,12 +4522,12 @@
    ],
    "ref_codes": [],
    "ref_related": [
-    "REF-0003",
     "REF-0058",
     "REF-0021",
     "REF-0042",
-    "REF-0025",
-    "REF-0173"
+    "REF-0173",
+    "REF-0174",
+    "REF-0176"
    ],
    "tags": [
     "PUB",
@@ -4571,12 +4564,12 @@
     "REF-0173"
    ],
    "ref_related": [
-    "REF-0003",
-    "REF-0025",
     "REF-0176",
-    "REF-0073",
     "REF-0043",
-    "REF-0174"
+    "REF-0174",
+    "REF-0175",
+    "REF-0068",
+    "REF-0008"
    ],
    "tags": [
     "PUB",
@@ -4614,7 +4607,7 @@
     "REF-0042",
     "REF-0173",
     "REF-0174",
-    "REF-0003"
+    "REF-0172"
    ],
    "tags": [
     "PUB",
@@ -4649,16 +4642,14 @@
    "screens": [
     "dashboard"
    ],
-   "ref_codes": [
-    "REF-0142"
-   ],
+   "ref_codes": [],
    "ref_related": [
     "REF-0021",
-    "REF-0003",
-    "REF-0073",
     "REF-0042",
     "REF-0173",
-    "REF-0058"
+    "REF-0058",
+    "REF-0174",
+    "REF-0172"
    ],
    "tags": [
     "PUB",
@@ -4694,11 +4685,11 @@
    "ref_codes": [],
    "ref_related": [
     "REF-0021",
-    "REF-0003",
     "REF-0174",
     "REF-0058",
     "REF-0042",
-    "REF-0173"
+    "REF-0173",
+    "REF-0008"
    ],
    "tags": [
     "PUB",
@@ -4735,8 +4726,8 @@
     "REF-0058",
     "REF-0021",
     "REF-0042",
-    "REF-0003",
-    "REF-0173"
+    "REF-0173",
+    "REF-0043"
    ],
    "tags": [
     "PUB",
@@ -4769,11 +4760,11 @@
    "ref_codes": [],
    "ref_related": [
     "REF-0068",
-    "REF-0003",
-    "REF-0025",
     "REF-0072",
     "REF-0175",
-    "REF-0176"
+    "REF-0176",
+    "REF-0070",
+    "REF-0174"
    ],
    "tags": [
     "PUB",
@@ -4807,11 +4798,11 @@
    "ref_codes": [],
    "ref_related": [
     "REF-0068",
-    "REF-0003",
-    "REF-0025",
     "REF-0072",
     "REF-0175",
-    "REF-0176"
+    "REF-0176",
+    "REF-0070",
+    "REF-0174"
    ],
    "tags": [
     "PUB",
@@ -4853,8 +4844,8 @@
     "REF-0058",
     "REF-0042",
     "REF-0173",
-    "REF-0003",
-    "REF-0073"
+    "REF-0172",
+    "REF-0068"
    ],
    "tags": [
     "PUB",
@@ -4891,11 +4882,11 @@
    ],
    "ref_related": [
     "REF-0021",
-    "REF-0003",
-    "REF-0073",
     "REF-0058",
     "REF-0042",
-    "REF-0173"
+    "REF-0173",
+    "REF-0174",
+    "REF-0172"
    ],
    "tags": [
     "PUB",
@@ -4931,12 +4922,12 @@
     "REF-0175"
    ],
    "ref_related": [
-    "REF-0003",
     "REF-0068",
     "REF-0172",
-    "REF-0073",
     "REF-0072",
-    "REF-0008"
+    "REF-0008",
+    "REF-0176",
+    "REF-0070"
    ],
    "tags": [
     "PUB",
@@ -4967,11 +4958,11 @@
    "ref_codes": [],
    "ref_related": [
     "REF-0021",
-    "REF-0073",
     "REF-0058",
     "REF-0042",
-    "REF-0003",
-    "REF-0173"
+    "REF-0173",
+    "REF-0172",
+    "REF-0174"
    ],
    "tags": [
     "PUB",
@@ -5048,9 +5039,9 @@
     "REF-0081",
     "REF-0132",
     "REF-0092",
-    "REF-0041",
     "REF-0131",
-    "REF-0002"
+    "REF-0002",
+    "REF-0168"
    ],
    "tags": [
     "MPE",
@@ -5085,12 +5076,12 @@
     "REF-0168"
    ],
    "ref_related": [
-    "REF-0129",
     "REF-0131",
     "REF-0092",
     "REF-0081",
-    "REF-0041",
-    "REF-0002"
+    "REF-0002",
+    "REF-0169",
+    "REF-0170"
    ],
    "tags": [
     "MPE",
@@ -5123,9 +5114,9 @@
     "REF-0002",
     "REF-0168",
     "REF-0092",
-    "REF-0010",
     "REF-0170",
-    "REF-0183"
+    "REF-0184",
+    "REF-0081"
    ],
    "tags": [
     "MPE",
@@ -5199,12 +5190,12 @@
    ],
    "ref_codes": [],
    "ref_related": [
-    "REF-0033",
-    "REF-0135",
     "REF-0081",
     "REF-0002",
     "REF-0168",
-    "REF-0142"
+    "REF-0170",
+    "REF-0072",
+    "REF-0130"
    ],
    "tags": [
     "MPE",
@@ -5237,12 +5228,12 @@
    ],
    "ref_codes": [],
    "ref_related": [
-    "REF-0010",
-    "REF-0033",
     "REF-0130",
-    "REF-0135",
     "REF-0170",
-    "REF-0072"
+    "REF-0072",
+    "REF-0002",
+    "REF-0134",
+    "REF-0092"
    ],
    "tags": [
     "MPE",
@@ -5276,8 +5267,8 @@
     "REF-0072",
     "REF-0002",
     "REF-0168",
-    "REF-0183",
-    "REF-0184"
+    "REF-0184",
+    "REF-0169"
    ],
    "tags": [
     "MPE",
@@ -5316,10 +5307,10 @@
    "ref_related": [
     "REF-0168",
     "REF-0081",
-    "REF-0129",
     "REF-0002",
     "REF-0092",
-    "REF-0041"
+    "REF-0131",
+    "REF-0083"
    ],
    "tags": [
     "MPE",
@@ -5356,8 +5347,8 @@
     "REF-0072",
     "REF-0002",
     "REF-0168",
-    "REF-0033",
-    "REF-0010"
+    "REF-0184",
+    "REF-0092"
    ],
    "tags": [
     "MPE",
@@ -5392,11 +5383,11 @@
    "ref_codes": [],
    "ref_related": [
     "REF-0002",
-    "REF-0010",
     "REF-0170",
-    "REF-0183",
     "REF-0184",
-    "REF-0072"
+    "REF-0072",
+    "REF-0092",
+    "REF-0081"
    ],
    "tags": [
     "MPE",
@@ -5436,11 +5427,11 @@
    ],
    "ref_related": [
     "REF-0168",
-    "REF-0010",
-    "REF-0129",
-    "REF-0033",
     "REF-0002",
-    "REF-0130"
+    "REF-0130",
+    "REF-0092",
+    "REF-0081",
+    "REF-0170"
    ],
    "tags": [
     "MPE",
@@ -5483,7 +5474,7 @@
     "REF-0092",
     "REF-0179",
     "REF-0055",
-    "REF-0010"
+    "REF-0177"
    ],
    "tags": [
     "SAU",
@@ -5652,10 +5643,10 @@
    "ref_related": [
     "REF-0077",
     "REF-0035",
-    "REF-0010",
     "REF-0177",
     "REF-0180",
-    "REF-0182"
+    "REF-0182",
+    "REF-0123"
    ],
    "tags": [
     "SAU",
@@ -5741,7 +5732,7 @@
     "REF-0079",
     "REF-0055",
     "REF-0092",
-    "REF-0127"
+    "REF-0087"
    ],
    "tags": [
     "SAU",
@@ -5777,9 +5768,9 @@
     "REF-0178",
     "REF-0077",
     "REF-0035",
-    "REF-0010",
     "REF-0177",
-    "REF-0180"
+    "REF-0180",
+    "REF-0182"
    ],
    "tags": [
     "SAU",
@@ -5821,7 +5812,7 @@
     "REF-0079",
     "REF-0055",
     "REF-0092",
-    "REF-0127"
+    "REF-0087"
    ],
    "tags": [
     "SAU",
@@ -5862,8 +5853,8 @@
     "REF-0035",
     "REF-0092",
     "REF-0179",
-    "REF-0010",
-    "REF-0177"
+    "REF-0177",
+    "REF-0178"
    ],
    "tags": [
     "SAU",
@@ -5908,7 +5899,7 @@
     "REF-0077",
     "REF-0179",
     "REF-0079",
-    "REF-0127"
+    "REF-0087"
    ],
    "tags": [
     "SAU",
@@ -5950,9 +5941,9 @@
     "REF-0179",
     "REF-0087",
     "REF-0077",
-    "REF-0127",
     "REF-0035",
-    "REF-0010"
+    "REF-0177",
+    "REF-0178"
    ],
    "tags": [
     "SAU",
@@ -5995,8 +5986,8 @@
     "REF-0035",
     "REF-0055",
     "REF-0092",
-    "REF-0127",
-    "REF-0087"
+    "REF-0087",
+    "REF-0177"
    ],
    "tags": [
     "SAU",
@@ -6035,12 +6026,12 @@
     "REF-0167"
    ],
    "ref_related": [
-    "REF-0016",
     "REF-0123",
     "REF-0107",
-    "REF-0025",
     "REF-0035",
-    "REF-0166"
+    "REF-0166",
+    "REF-0155",
+    "REF-0164"
    ],
    "tags": [
     "JUR",
@@ -6077,8 +6068,8 @@
     "REF-0166",
     "REF-0165",
     "REF-0125",
-    "REF-0016",
-    "REF-0025"
+    "REF-0155",
+    "REF-0164"
    ],
    "tags": [
     "JUR",
@@ -6118,9 +6109,9 @@
     "REF-0035",
     "REF-0166",
     "REF-0125",
-    "REF-0046",
-    "REF-0016",
-    "REF-0025"
+    "REF-0155",
+    "REF-0164",
+    "REF-0167"
    ],
    "tags": [
     "JUR",
@@ -6155,12 +6146,12 @@
    ],
    "ref_codes": [],
    "ref_related": [
-    "REF-0016",
-    "REF-0025",
     "REF-0035",
     "REF-0167",
     "REF-0123",
-    "REF-0107"
+    "REF-0107",
+    "REF-0166",
+    "REF-0164"
    ],
    "tags": [
     "JUR",
@@ -6194,12 +6185,12 @@
    "screens": [],
    "ref_codes": [],
    "ref_related": [
-    "REF-0016",
-    "REF-0025",
     "REF-0035",
-    "REF-0010",
     "REF-0164",
-    "REF-0167"
+    "REF-0167",
+    "REF-0123",
+    "REF-0107",
+    "REF-0165"
    ],
    "tags": [
     "JUR",
@@ -6232,12 +6223,12 @@
    "screens": [],
    "ref_codes": [],
    "ref_related": [
-    "REF-0016",
     "REF-0035",
-    "REF-0025",
     "REF-0107",
-    "REF-0010",
-    "REF-0164"
+    "REF-0164",
+    "REF-0167",
+    "REF-0123",
+    "REF-0165"
    ],
    "tags": [
     "JUR",
@@ -6274,10 +6265,10 @@
    "ref_related": [
     "REF-0035",
     "REF-0125",
-    "REF-0016",
-    "REF-0025",
-    "REF-0010",
-    "REF-0164"
+    "REF-0164",
+    "REF-0167",
+    "REF-0123",
+    "REF-0107"
    ],
    "tags": [
     "JUR",
@@ -6311,12 +6302,12 @@
    "screens": [],
    "ref_codes": [],
    "ref_related": [
-    "REF-0016",
-    "REF-0025",
     "REF-0035",
-    "REF-0010",
     "REF-0164",
-    "REF-0167"
+    "REF-0167",
+    "REF-0123",
+    "REF-0107",
+    "REF-0165"
    ],
    "tags": [
     "JUR",
@@ -6359,9 +6350,9 @@
     "REF-0035",
     "REF-0125",
     "REF-0166",
-    "REF-0010",
     "REF-0164",
-    "REF-0091"
+    "REF-0091",
+    "REF-0174"
    ],
    "tags": [
     "JUR",
@@ -6405,12 +6396,12 @@
     "REF-0166"
    ],
    "ref_related": [
-    "REF-0016",
-    "REF-0025",
     "REF-0035",
     "REF-0167",
     "REF-0123",
-    "REF-0125"
+    "REF-0125",
+    "REF-0107",
+    "REF-0164"
    ],
    "tags": [
     "JUR",
@@ -6449,12 +6440,12 @@
     "REF-0164"
    ],
    "ref_related": [
-    "REF-0016",
-    "REF-0025",
     "REF-0035",
-    "REF-0010",
     "REF-0167",
-    "REF-0123"
+    "REF-0123",
+    "REF-0107",
+    "REF-0165",
+    "REF-0166"
    ],
    "tags": [
     "JUR",
@@ -6493,12 +6484,12 @@
     "REF-0167"
    ],
    "ref_related": [
-    "REF-0016",
-    "REF-0025",
     "REF-0123",
     "REF-0107",
-    "REF-0017",
-    "REF-0035"
+    "REF-0035",
+    "REF-0165",
+    "REF-0166",
+    "REF-0155"
    ],
    "tags": [
     "JUR",
@@ -6532,12 +6523,12 @@
    "screens": [],
    "ref_codes": [],
    "ref_related": [
-    "REF-0016",
-    "REF-0025",
     "REF-0035",
-    "REF-0010",
     "REF-0164",
-    "REF-0167"
+    "REF-0167",
+    "REF-0123",
+    "REF-0107",
+    "REF-0165"
    ],
    "tags": [
     "JUR",
@@ -6737,91 +6728,6 @@
   },
   {
    "type": "reference",
-   "kind": "carrossel",
-   "id_post": "DfFBFpXDZLv",
-   "name": "pede para comentar \"9T36N\" para receber o link de cada uma das 42…",
-   "author": "@matheustilli",
-   "author_name": "",
-   "url": "https://www.instagram.com/p/DfFBFpXDZLv/",
-   "what": "Capa: estética \"papel técnico\", display condensada e acentos de cor",
-   "when": "",
-   "caption": "pede para comentar \"9T36N\" para receber o link de cada uma das 42 skills. Explica que o carrossel só traz os nomes das 42 skills de design para o Claude Code, e nome sem link não instala nada. O guia traz, para cada uma, o repositório, o caminho do SKILL.md, a licença e a data do último commit. Destaca que não são 42 instalações, e sim 18 repositórios, e que um deles traz 16 das 42. Hashtags: #claudecode #uiux #designdeproduto #inteligenciaartificial #github. - Slide a slide (fundo papel creme ~`#F3ECDF` com marcas de corte e mira nos cantos, display condensada preta (estilo Anton/Bebas)…",
-   "segment": "PUB",
-   "segments": [
-    "PUB"
-   ],
-   "platforms": [
-    "mobile",
-    "desktop"
-   ],
-   "skills": [],
-   "date_added": "2026-11-16T13:55:10Z",
-   "date_source": "git-doc",
-   "date_origin": null,
-   "duration": null,
-   "aliases": [
-    "DfFBFpXDZLv_1.jpg",
-    "DfFBFpXDZLv_2.jpg",
-    "DfFBFpXDZLv_3.jpg"
-   ],
-   "image": "referencias/prints/DfFBFpXDZLv_1.jpg",
-   "doc": "docs/achados/rodada-1.md",
-   "screens": [
-    "dashboard",
-    "formulário",
-    "motion",
-    "marca/cor"
-   ],
-   "code": "REF-0003",
-   "media": [
-    {
-     "src": "media/REF-0003/1.jpg",
-     "w": 480,
-     "h": 600,
-     "t": null
-    },
-    {
-     "src": "media/REF-0003/2.jpg",
-     "w": 420,
-     "h": 526,
-     "t": null
-    },
-    {
-     "src": "media/REF-0003/3.jpg",
-     "w": 300,
-     "h": 376,
-     "t": null
-    }
-   ],
-   "thumb": "media/REF-0003/1.jpg",
-   "thumb_w": 480,
-   "thumb_h": 600,
-   "loop": null,
-   "tags": [
-    "3D",
-    "@matheustilli",
-    "IA",
-    "PUB",
-    "botão",
-    "branding",
-    "carrossel",
-    "dark mode",
-    "dashboard",
-    "desktop",
-    "formulário",
-    "gráfico",
-    "marca/cor",
-    "micro-interação",
-    "mobile",
-    "motion",
-    "paleta",
-    "referência",
-    "tipografia"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
    "kind": "reel",
    "id_post": "DfIaULMIRC-",
    "name": "You don’t need more colors. You just need one that stands out",
@@ -6997,99 +6903,6 @@
     "glassmorphism",
     "marca/cor",
     "mobile",
-    "paleta",
-    "reel",
-    "referência",
-    "tipografia",
-    "website",
-    "website-ui"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "reel",
-   "id_post": "DfSIP2iBuFI",
-   "name": "The layers get you remembered",
-   "author": "@thedzianis",
-   "author_name": "Dzianis Kravchu",
-   "url": "https://www.instagram.com/reel/DfSIP2iBuFI/",
-   "what": "Mesma landing \"Relay\": wireframe cinza → escurece → preto + acid lime + serif itálico + mono → stream de luz + frosted glass → movimento; cards \"Acid Lime / Stream & Glass / Stream in Motion\" empilhando; frames finais com outras seções (\"Most of a process is *glue*.\")",
-   "when": "Explicar/implementar o empilhamento de camadas",
-   "caption": "The layers get you remembered. ⠀ ✍🏼 Comment «LAYERS» and I’ll send you the prompt behind this website ⠀ #webdesign #design #uidesign #agency #getlayersai",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "website"
-   ],
-   "skills": [
-    "design-direction",
-    "website-ui"
-   ],
-   "date_added": "2026-11-16T13:55:10Z",
-   "date_source": "git",
-   "date_origin": "2026-11-03T14:47:25Z",
-   "duration": 21.6,
-   "aliases": [
-    "DfSIP2iBuFI.jpg"
-   ],
-   "image": "referencias/reels/DfSIP2iBuFI/frame-1.jpg",
-   "doc": "",
-   "skill_images": [
-    ".claude/skills/design-direction/assets/visual-refs/DfSIP2iBuFI.jpg"
-   ],
-   "screens": [
-    "landing",
-    "motion",
-    "marca/cor"
-   ],
-   "code": "REF-0006",
-   "media": [
-    {
-     "src": "media/REF-0006/1.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 1.25
-    },
-    {
-     "src": "media/REF-0006/2.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 9.75
-    },
-    {
-     "src": "media/REF-0006/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 14.25
-    },
-    {
-     "src": "media/REF-0006/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 18.25
-    }
-   ],
-   "thumb": "media/REF-0006/thumb.webp",
-   "thumb_w": 640,
-   "thumb_h": 1138,
-   "loop": {
-    "src": "media/REF-0006/loop.webp",
-    "w": 540,
-    "h": 960,
-    "dur": 4.0
-   },
-   "tags": [
-    "@thedzianis",
-    "GER",
-    "IA",
-    "design-direction",
-    "glassmorphism",
-    "landing",
-    "marca/cor",
-    "motion",
     "paleta",
     "reel",
     "referência",
@@ -7379,201 +7192,6 @@
   {
    "type": "reference",
    "kind": "reel",
-   "id_post": "DfyFShTounu",
-   "name": "Which page looks safe? Same words, different layout",
-   "author": "@theglidestudio",
-   "author_name": "The Glide Studio",
-   "url": "https://www.instagram.com/reel/DfyFShTounu/",
-   "what": "Duas telas mobile dark \"Your invoices, handled.\" lado a lado (\"Same words. Only the layout changed.\"); versão insegura borrada; versão segura com grid de colunas sobreposto (\"Space. Alignment.\") e faixas de espaçamento (\"Calm.\"); \"Cared for…\"; logo glide com ponto azul",
-   "when": "Revisar/defender layout de confiança (fintech, B2B, onboarding); mostrar grid + escala de espaço",
-   "caption": "Which page looks safe? Same words, different layout. Space, alignment and a calm rhythm say you're careful. Trust is built before anyone reads a word. See the work, link in bio. #theglidestudio #uidesign #websitedesign #startups #webdesign",
-   "segment": "JUR",
-   "segments": [
-    "JUR",
-    "SAU",
-    "FIN",
-    "MPE"
-   ],
-   "platforms": [
-    "mobile",
-    "website"
-   ],
-   "skills": [
-    "design-direction",
-    "mobile-app-ui",
-    "segmento-juridico",
-    "segmento-saude",
-    "website-ui"
-   ],
-   "date_added": "2026-11-16T13:55:10Z",
-   "date_source": "git",
-   "date_origin": "2026-11-16T00:36:42Z",
-   "duration": 18.0,
-   "aliases": [
-    "DfyFShTounu.jpg"
-   ],
-   "image": "referencias/reels/DfyFShTounu/frame-1.jpg",
-   "doc": "",
-   "skill_images": [
-    ".claude/skills/design-direction/assets/visual-refs/DfyFShTounu.jpg"
-   ],
-   "screens": [
-    "landing",
-    "marca/cor"
-   ],
-   "code": "REF-0010",
-   "media": [
-    {
-     "src": "media/REF-0010/1.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 0.75
-    },
-    {
-     "src": "media/REF-0010/2.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 5.75
-    },
-    {
-     "src": "media/REF-0010/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 9.75
-    },
-    {
-     "src": "media/REF-0010/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 16.75
-    }
-   ],
-   "thumb": "media/REF-0010/1.jpg",
-   "thumb_w": 1080,
-   "thumb_h": 1920,
-   "loop": {
-    "src": "media/REF-0010/loop.webp",
-    "w": 540,
-    "h": 960,
-    "dur": 4.0
-   },
-   "tags": [
-    "@theglidestudio",
-    "FIN",
-    "JUR",
-    "MPE",
-    "SAU",
-    "branding",
-    "dark mode",
-    "design-direction",
-    "landing",
-    "marca/cor",
-    "mobile",
-    "mobile-app-ui",
-    "reel",
-    "referência",
-    "segmento-juridico",
-    "segmento-saude",
-    "website",
-    "website-ui"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "reel",
-   "id_post": "DUEjWRukT_2",
-   "name": "Blank vs skeleton, like otimista 142→143, barra linear vs psicológica",
-   "author": "@designmotionhq",
-   "author_name": "UX Patterns · Design + Motion",
-   "url": "https://www.instagram.com/reel/DUEjWRukT_2/",
-   "what": "Blank vs skeleton, like otimista 142→143, barra linear vs psicológica",
-   "when": "Justificar skeleton/otimista/progresso",
-   "caption": "Did you know ? #design #motiongraphic #motion",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "mobile",
-    "desktop"
-   ],
-   "skills": [
-    "desktop-app-ui",
-    "mobile-app-ui",
-    "ui-motion"
-   ],
-   "date_added": "2026-11-16T13:55:31Z",
-   "date_source": "git",
-   "date_origin": "2026-01-28T22:29:33Z",
-   "duration": 65.5,
-   "aliases": [
-    "DUEjWRukT_2.jpg"
-   ],
-   "image": "referencias/reels/DUEjWRukT_2/frame-1.jpg",
-   "doc": "",
-   "skill_images": [
-    ".claude/skills/ui-motion/assets/visual-refs/DUEjWRukT_2.jpg"
-   ],
-   "screens": [
-    "motion"
-   ],
-   "code": "REF-0011",
-   "media": [
-    {
-     "src": "media/REF-0011/1.jpg",
-     "w": 720,
-     "h": 1280,
-     "t": 4.25
-    },
-    {
-     "src": "media/REF-0011/2.jpg",
-     "w": 720,
-     "h": 1280,
-     "t": 25.25
-    },
-    {
-     "src": "media/REF-0011/3.jpg",
-     "w": 720,
-     "h": 1280,
-     "t": 45.75
-    },
-    {
-     "src": "media/REF-0011/4.jpg",
-     "w": 720,
-     "h": 1280,
-     "t": 61.25
-    }
-   ],
-   "thumb": "media/REF-0011/1.jpg",
-   "thumb_w": 720,
-   "thumb_h": 1280,
-   "loop": {
-    "src": "media/REF-0011/loop.webp",
-    "w": 540,
-    "h": 960,
-    "dur": 4.0
-   },
-   "tags": [
-    "@designmotionhq",
-    "GER",
-    "desktop",
-    "desktop-app-ui",
-    "gamificação",
-    "gráfico",
-    "loader",
-    "mobile",
-    "mobile-app-ui",
-    "motion",
-    "reel",
-    "referência",
-    "ui-motion"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "reel",
    "id_post": "DXRpZTTMr9a",
    "name": "Toasts make you app feel reactive",
    "author": "@designmotionhq",
@@ -7664,99 +7282,6 @@
   {
    "type": "reference",
    "kind": "reel",
-   "id_post": "DZ2Dp5wt0pJ",
-   "name": "Drag and drop UX tips",
-   "author": "@designmotionhq",
-   "author_name": "UX Patterns · Design + Motion",
-   "url": "https://www.instagram.com/reel/DZ2Dp5wt0pJ/",
-   "what": "Drop zone com borda/glow/\"Release to upload\", progresso honesto, retry de 90%, fila de arquivos",
-   "when": "Fluxo de upload / drag-and-drop",
-   "caption": "Drag and drop UX tips #motiondesign #design #uidesign",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "mobile",
-    "desktop"
-   ],
-   "skills": [
-    "desktop-app-ui",
-    "mobile-app-ui",
-    "ui-motion"
-   ],
-   "date_added": "2026-11-16T13:55:31Z",
-   "date_source": "git",
-   "date_origin": "2026-06-21T10:30:08Z",
-   "duration": 52.0,
-   "aliases": [
-    "DZ2Dp5wt0pJ.jpg"
-   ],
-   "image": "referencias/reels/DZ2Dp5wt0pJ/frame-1.jpg",
-   "doc": "",
-   "skill_images": [
-    ".claude/skills/ui-motion/assets/visual-refs/DZ2Dp5wt0pJ.jpg"
-   ],
-   "screens": [
-    "lista/tabela",
-    "motion"
-   ],
-   "code": "REF-0013",
-   "media": [
-    {
-     "src": "media/REF-0013/1.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 9.75
-    },
-    {
-     "src": "media/REF-0013/2.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 22.25
-    },
-    {
-     "src": "media/REF-0013/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 30.25
-    },
-    {
-     "src": "media/REF-0013/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 43.25
-    }
-   ],
-   "thumb": "media/REF-0013/1.jpg",
-   "thumb_w": 1080,
-   "thumb_h": 1920,
-   "loop": {
-    "src": "media/REF-0013/loop.webp",
-    "w": 540,
-    "h": 960,
-    "dur": 4.0
-   },
-   "tags": [
-    "@designmotionhq",
-    "GER",
-    "desktop",
-    "desktop-app-ui",
-    "drag-and-drop",
-    "gamificação",
-    "lista/tabela",
-    "mobile",
-    "mobile-app-ui",
-    "motion",
-    "reel",
-    "referência",
-    "ui-motion"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "reel",
    "id_post": "DbfG6fuPE9y",
    "name": "The active tab doesn't slide — the bar melts around it",
    "author": "@_code_and_chill_",
@@ -7831,577 +7356,6 @@
     "referência",
     "tab bar",
     "ui-motion"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "reel",
-   "id_post": "Dc-4jNbtyJg",
-   "name": "5 fixes to AI slop in dashboards",
-   "author": "@designmotionhq",
-   "author_name": "UX Patterns · Design + Motion",
-   "url": "https://www.instagram.com/reel/Dc-4jNbtyJg/",
-   "what": "Dashboard \"AI-made\" com 5 tells e a versão corrigida",
-   "when": "Ao revisar um dashboard gerado por IA",
-   "caption": "5 fixes to AI slop in dashboards. Claude code Plugin in BIO for auto fix it ! #design #uiux #frontend #motion",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "desktop"
-   ],
-   "skills": [
-    "desktop-app-ui",
-    "ux-patterns"
-   ],
-   "date_added": "2026-11-16T13:55:31Z",
-   "date_source": "git",
-   "date_origin": "2026-09-08T10:20:01Z",
-   "duration": 81.8,
-   "aliases": [
-    "Dc-4jNbtyJg.jpg"
-   ],
-   "image": "referencias/reels/Dc-4jNbtyJg/frame-1.jpg",
-   "doc": "",
-   "skill_images": [
-    ".claude/skills/ux-patterns/assets/visual-refs/Dc-4jNbtyJg.jpg"
-   ],
-   "screens": [
-    "dashboard",
-    "motion",
-    "marca/cor"
-   ],
-   "code": "REF-0015",
-   "media": [
-    {
-     "src": "media/REF-0015/1.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 3.75
-    },
-    {
-     "src": "media/REF-0015/2.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 35.75
-    },
-    {
-     "src": "media/REF-0015/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 49.25
-    },
-    {
-     "src": "media/REF-0015/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 67.75
-    }
-   ],
-   "thumb": "media/REF-0015/thumb.webp",
-   "thumb_w": 640,
-   "thumb_h": 1138,
-   "loop": {
-    "src": "media/REF-0015/loop.webp",
-    "w": 540,
-    "h": 960,
-    "dur": 4.0
-   },
-   "tags": [
-    "@designmotionhq",
-    "GER",
-    "IA",
-    "botão",
-    "dashboard",
-    "desktop",
-    "desktop-app-ui",
-    "gráfico",
-    "marca/cor",
-    "motion",
-    "paleta",
-    "reel",
-    "referência",
-    "ux-patterns"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "reel",
-   "id_post": "Dd25eCoBJGr",
-   "name": "Six UX laws, shown not told",
-   "author": "@motion_ui_interface",
-   "author_name": "Motion Ui Interface",
-   "url": "https://www.instagram.com/reel/Dd25eCoBJGr/",
-   "what": "Leis parte 1: Fitts, Hick, Chunking, Doherty, Proximity (formulário 8/24), Von Restorff",
-   "when": "Para mostrar o layout de um formulário com espaçamento de label ou uma tabela de preços com 1 destaque",
-   "caption": "Six UX laws, shown not told. Most interfaces feel slow or confusing for reasons psychology named decades ago. Here are the six laws behind that, each proven side by side. 01 Fitts's law — make the main action big, and close. 0.66s vs 0.28s 02 Hick's law — show the few that matter, hide the rest 03 Chunking — memory holds about four chunks, not seven 04 Doherty threshold — respond within 400ms, even for slow work 05 Proximity — keep labels closest to their own field 06 Von Restorff — one standout, never three Which one does your app break right now? 👇 Save this for your next design review.…",
-   "segment": "JUR",
-   "segments": [
-    "JUR"
-   ],
-   "platforms": [
-    "mobile",
-    "desktop",
-    "website"
-   ],
-   "skills": [
-    "desktop-app-ui",
-    "mobile-app-ui",
-    "ux-patterns",
-    "website-ui"
-   ],
-   "date_added": "2026-11-16T13:55:31Z",
-   "date_source": "git",
-   "date_origin": "2026-09-29T04:33:35Z",
-   "duration": 78.4,
-   "aliases": [
-    "Dd25eCoBJGr.jpg"
-   ],
-   "image": "referencias/reels/Dd25eCoBJGr/frame-1.jpg",
-   "doc": "",
-   "skill_images": [
-    ".claude/skills/ux-patterns/assets/visual-refs/Dd25eCoBJGr.jpg"
-   ],
-   "screens": [
-    "formulário"
-   ],
-   "code": "REF-0016",
-   "media": [
-    {
-     "src": "media/REF-0016/1.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 13.75
-    },
-    {
-     "src": "media/REF-0016/2.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 25.25
-    },
-    {
-     "src": "media/REF-0016/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 49.75
-    },
-    {
-     "src": "media/REF-0016/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 72.25
-    }
-   ],
-   "thumb": "media/REF-0016/thumb.webp",
-   "thumb_w": 640,
-   "thumb_h": 1138,
-   "loop": {
-    "src": "media/REF-0016/loop.webp",
-    "w": 540,
-    "h": 960,
-    "dur": 4.0
-   },
-   "tags": [
-    "@motion_ui_interface",
-    "JUR",
-    "botão",
-    "desktop",
-    "desktop-app-ui",
-    "formulário",
-    "leis de UX",
-    "mobile",
-    "mobile-app-ui",
-    "reel",
-    "referência",
-    "ux-patterns",
-    "website",
-    "website-ui"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "reel",
-   "id_post": "Dd4UtBDBsIS",
-   "name": "Six more laws. Every screen",
-   "author": "@motion_ui_interface",
-   "author_name": "Motion Ui Interface",
-   "url": "https://www.instagram.com/reel/Dd4UtBDBsIS/",
-   "what": "Parte 2: cartão de carimbos 19% vs 34%, telefone tolerante, endereço 31 vs 16 teclas, chevrons em settings, curva serial position (tab bar), peak-end",
-   "when": "Ao desenhar progresso, inputs tolerantes, autofill de endereço ou tela final",
-   "caption": "Six more laws. Every screen. Most UX advice is opinion. These six are laws you can test on a real screen, so here's each one proven side by side, with the numbers. 01 Goal gradient — never start progress at zero (19% vs 34% finished) 02 Postel's law — accept any format, then clean it up 03 Tesler's law — let the system carry the work (31 keys → 16) 04 Similarity — make what taps look tappable 05 Serial position — put key actions first or last 06 Peak-end rule — design the last screen on purpose Which one is your app breaking right now? 👇 Save this for your next design review. #uidesign…",
-   "segment": "JUR",
-   "segments": [
-    "JUR"
-   ],
-   "platforms": [
-    "mobile",
-    "website"
-   ],
-   "skills": [
-    "mobile-app-ui",
-    "ux-patterns",
-    "website-ui"
-   ],
-   "date_added": "2026-11-16T13:55:31Z",
-   "date_source": "git",
-   "date_origin": "2026-09-29T17:44:57Z",
-   "duration": 85.1,
-   "aliases": [
-    "Dd4UtBDBsIS.jpg"
-   ],
-   "image": "referencias/reels/Dd4UtBDBsIS/frame-1.jpg",
-   "doc": "",
-   "skill_images": [
-    ".claude/skills/ux-patterns/assets/visual-refs/Dd4UtBDBsIS.jpg"
-   ],
-   "screens": [
-    "motion"
-   ],
-   "code": "REF-0017",
-   "media": [
-    {
-     "src": "media/REF-0017/1.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 15.75
-    },
-    {
-     "src": "media/REF-0017/2.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 27.75
-    },
-    {
-     "src": "media/REF-0017/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 53.25
-    },
-    {
-     "src": "media/REF-0017/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 78.25
-    }
-   ],
-   "thumb": "media/REF-0017/thumb.webp",
-   "thumb_w": 640,
-   "thumb_h": 1138,
-   "loop": {
-    "src": "media/REF-0017/loop.webp",
-    "w": 540,
-    "h": 960,
-    "dur": 4.0
-   },
-   "tags": [
-    "@motion_ui_interface",
-    "JUR",
-    "gamificação",
-    "leis de UX",
-    "micro-interação",
-    "mobile",
-    "mobile-app-ui",
-    "motion",
-    "reel",
-    "referência",
-    "tab bar",
-    "ux-patterns",
-    "website",
-    "website-ui"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "reel",
-   "id_post": "DdRneVWhBSY",
-   "name": "You flipped one toggle. It signed 24 colleagues out",
-   "author": "@motion_ui_interface",
-   "author_name": "Motion Ui Interface",
-   "url": "https://www.instagram.com/reel/DdRneVWhBSY/",
-   "what": "6 erros de settings: save sem sinal, escopo por linha, busca + seções, consequência, reset, quando vale",
-   "when": "Ao redesenhar uma página de configurações",
-   "caption": "You flipped one toggle. It signed 24 colleagues out. Six settings failures hiding in every product — and the fix for each: 01 · Confirm the save — a visible saved state, or an explicit save with dirty rows 02 · Show the scope — personal, workspace or everyone, stated on every row 03 · Search and group — a filter, real sections, a link straight to each row 04 · Say the consequence — one line under the label, in the user's own terms 05 · Mark and reset — flag what's non-default, reset any row in one tap 06 · State when it applies — now, next sign-in, or after restart Number 2 is the expensive…",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "mobile",
-    "desktop"
-   ],
-   "skills": [
-    "desktop-app-ui",
-    "mobile-app-ui",
-    "ux-patterns"
-   ],
-   "date_added": "2026-11-16T13:55:31Z",
-   "date_source": "git",
-   "date_origin": "2026-09-14T16:58:08Z",
-   "duration": 43.3,
-   "aliases": [
-    "DdRneVWhBSY.jpg"
-   ],
-   "image": "referencias/reels/DdRneVWhBSY/frame-1.jpg",
-   "doc": "",
-   "skill_images": [
-    ".claude/skills/ux-patterns/assets/visual-refs/DdRneVWhBSY.jpg"
-   ],
-   "screens": [
-    "formulário",
-    "motion"
-   ],
-   "code": "REF-0018",
-   "media": [
-    {
-     "src": "media/REF-0018/1.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 8.25
-    },
-    {
-     "src": "media/REF-0018/2.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 16.75
-    },
-    {
-     "src": "media/REF-0018/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 28.75
-    },
-    {
-     "src": "media/REF-0018/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 40.25
-    }
-   ],
-   "thumb": "media/REF-0018/1.jpg",
-   "thumb_w": 1080,
-   "thumb_h": 1920,
-   "loop": {
-    "src": "media/REF-0018/loop.webp",
-    "w": 540,
-    "h": 960,
-    "dur": 4.0
-   },
-   "tags": [
-    "@motion_ui_interface",
-    "GER",
-    "botão",
-    "desktop",
-    "desktop-app-ui",
-    "formulário",
-    "micro-interação",
-    "mobile",
-    "mobile-app-ui",
-    "motion",
-    "reel",
-    "referência",
-    "ux-patterns"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "reel",
-   "id_post": "DdtzWoMhLtW",
-   "name": "You scrolled 400 rows. You tapped one listing",
-   "author": "@motion_ui_interface",
-   "author_name": "Motion Ui Interface",
-   "url": "https://www.instagram.com/reel/DdtzWoMhLtW/",
-   "what": "6 erros de paginação: total contado, espaço reservado, load more, estado na URL, fim, back",
-   "when": "Ao implementar lista paginada ou infinite scroll",
-   "caption": "You scrolled 400 rows. You tapped one listing. You hit back. Row one. 6 pagination mistakes 👇 01 — Show the total. \"Page 3 of 48 · 1,187 results\" tells them where they are. Three dots and a chevron tells them nothing. 02 — Reserve the space. Two rows loading in above shove everything down 68px, and the tap lands on the wrong listing. 03 — A footer has to be reachable. Infinite scroll buries contact, terms and support under a list that never ends. 04 — Put the page in the URL. ?page=3&sort=price survives a refresh and can be shared. Component state can't. 05 — Say when it's over. \"End of…",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "mobile",
-    "desktop",
-    "website"
-   ],
-   "skills": [
-    "desktop-app-ui",
-    "mobile-app-ui",
-    "ux-patterns",
-    "website-ui"
-   ],
-   "date_added": "2026-11-16T13:55:31Z",
-   "date_source": "git",
-   "date_origin": "2026-09-25T15:40:39Z",
-   "duration": 46.7,
-   "aliases": [
-    "DdtzWoMhLtW.jpg"
-   ],
-   "image": "referencias/reels/DdtzWoMhLtW/frame-1.jpg",
-   "doc": "",
-   "skill_images": [
-    ".claude/skills/ux-patterns/assets/visual-refs/DdtzWoMhLtW.jpg"
-   ],
-   "screens": [
-    "motion"
-   ],
-   "code": "REF-0019",
-   "media": [
-    {
-     "src": "media/REF-0019/1.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 9.25
-    },
-    {
-     "src": "media/REF-0019/2.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 16.25
-    },
-    {
-     "src": "media/REF-0019/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 28.25
-    },
-    {
-     "src": "media/REF-0019/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 43.75
-    }
-   ],
-   "thumb": "media/REF-0019/1.jpg",
-   "thumb_w": 1080,
-   "thumb_h": 1920,
-   "loop": {
-    "src": "media/REF-0019/loop.webp",
-    "w": 540,
-    "h": 960,
-    "dur": 4.0
-   },
-   "tags": [
-    "@motion_ui_interface",
-    "GER",
-    "desktop",
-    "desktop-app-ui",
-    "loader",
-    "micro-interação",
-    "mobile",
-    "mobile-app-ui",
-    "motion",
-    "reel",
-    "referência",
-    "ux-patterns",
-    "website",
-    "website-ui"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "reel",
-   "id_post": "Ddy5RJOha1U",
-   "name": "Same button. Six decisions",
-   "author": "@motion_ui_interface",
-   "author_name": "Motion Ui Interface",
-   "url": "https://www.instagram.com/reel/Ddy5RJOha1U/",
-   "what": "Botão em 6 upgrades: 48px, 24px de padding, label 17px, contraste, profundidade, motion",
-   "when": "Ao estilizar um botão primário \"premium\" e precisar ver as medidas anotadas",
-   "caption": "Same button. Six decisions. Most primary buttons look cheap for the same six reasons, and none of them is the colour. Here are the six upgrades, with the numbers. 01 Size — 48px tall, 24px side padding. Under 44 and thumbs miss it. 02 Label — 17px, semibold, sentence case. A verb plus an object. 03 Contrast — label ≥ 4.5:1, edge ≥ 3:1. A flat grey fill sits at 1.6:1 and vanishes. 04 Depth — light from above: lit edge, recessed track, shadow falls down. 05 Detail — radius = height ÷ 2, one icon, 10px from the label. 06 Motion — feedback in 100ms, done in 300. Hover, press, spinner, check.…",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "mobile",
-    "desktop",
-    "website"
-   ],
-   "skills": [
-    "desktop-app-ui",
-    "mobile-app-ui",
-    "ux-patterns",
-    "website-ui"
-   ],
-   "date_added": "2026-11-16T13:55:31Z",
-   "date_source": "git",
-   "date_origin": "2026-09-27T15:08:37Z",
-   "duration": 130.9,
-   "aliases": [
-    "Ddy5RJOha1U.jpg"
-   ],
-   "image": "referencias/reels/Ddy5RJOha1U/frame-1.jpg",
-   "doc": "",
-   "skill_images": [
-    ".claude/skills/ux-patterns/assets/visual-refs/Ddy5RJOha1U.jpg"
-   ],
-   "screens": [
-    "lista/tabela",
-    "detalhe",
-    "motion",
-    "marca/cor"
-   ],
-   "code": "REF-0020",
-   "media": [
-    {
-     "src": "media/REF-0020/1.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 23.25
-    },
-    {
-     "src": "media/REF-0020/2.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 59.75
-    },
-    {
-     "src": "media/REF-0020/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 83.25
-    },
-    {
-     "src": "media/REF-0020/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 102.25
-    }
-   ],
-   "thumb": "media/REF-0020/1.jpg",
-   "thumb_w": 1080,
-   "thumb_h": 1920,
-   "loop": {
-    "src": "media/REF-0020/loop.webp",
-    "w": 540,
-    "h": 960,
-    "dur": 4.0
-   },
-   "tags": [
-    "@motion_ui_interface",
-    "GER",
-    "botão",
-    "desktop",
-    "desktop-app-ui",
-    "detalhe",
-    "lista/tabela",
-    "marca/cor",
-    "micro-interação",
-    "mobile",
-    "mobile-app-ui",
-    "motion",
-    "paleta",
-    "reel",
-    "referência",
-    "ux-patterns",
-    "website",
-    "website-ui"
    ],
    "cited_by": []
   },
@@ -8674,199 +7628,6 @@
   {
    "type": "reference",
    "kind": "reel",
-   "id_post": "DeUr5-AhdvQ",
-   "name": "Same results. Six decisions",
-   "author": "@motion_ui_interface",
-   "author_name": "Motion Ui Interface",
-   "url": "https://www.instagram.com/reel/DeUr5-AhdvQ/",
-   "what": "Command palette \"inv\": input 44→68px, 3 grupos, letras destacadas, 1º selecionado, atalhos no footer",
-   "when": "Ao construir uma busca ou palette ⌘K",
-   "caption": "Same results. Six decisions. Most ⌘K palettes are just a search box over a flat list, and they feel slow even when they aren't. Here are the six decisions that make one feel instant. 01 Hierarchy — Make the input the loudest thing on screen (44 → 68px). 02 Grouping — Group results by what they do: actions, pages, recent. 03 Match — Highlight the letters people typed. 04 Focus — Lift the panel. Select the first result. 05 Shortcuts — Show the shortcut where people click (⌘N on the row). 06 Motion — Open in 150ms. Filter on every key. Which one is your palette missing? 👇 Save this for your next…",
-   "segment": "CRM",
-   "segments": [
-    "CRM"
-   ],
-   "platforms": [
-    "mobile",
-    "desktop"
-   ],
-   "skills": [
-    "desktop-app-ui",
-    "segmento-crm",
-    "ux-patterns"
-   ],
-   "date_added": "2026-11-16T13:55:31Z",
-   "date_source": "git",
-   "date_origin": "2026-10-10T18:06:00Z",
-   "duration": 101.1,
-   "aliases": [
-    "DeUr5-AhdvQ.jpg"
-   ],
-   "image": "referencias/reels/DeUr5-AhdvQ/frame-1.jpg",
-   "doc": "",
-   "skill_images": [
-    ".claude/skills/ux-patterns/assets/visual-refs/DeUr5-AhdvQ.jpg"
-   ],
-   "screens": [
-    "formulário",
-    "motion",
-    "marca/cor"
-   ],
-   "code": "REF-0024",
-   "media": [
-    {
-     "src": "media/REF-0024/1.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 17.25
-    },
-    {
-     "src": "media/REF-0024/2.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 32.75
-    },
-    {
-     "src": "media/REF-0024/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 60.75
-    },
-    {
-     "src": "media/REF-0024/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 91.75
-    }
-   ],
-   "thumb": "media/REF-0024/1.jpg",
-   "thumb_w": 1080,
-   "thumb_h": 1920,
-   "loop": {
-    "src": "media/REF-0024/loop.webp",
-    "w": 540,
-    "h": 960,
-    "dur": 4.0
-   },
-   "tags": [
-    "@motion_ui_interface",
-    "CRM",
-    "desktop",
-    "desktop-app-ui",
-    "formulário",
-    "marca/cor",
-    "mobile",
-    "motion",
-    "paleta",
-    "reel",
-    "referência",
-    "segmento-crm",
-    "ux-patterns",
-    "⌘K"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "reel",
-   "id_post": "Del7XTgsuwI",
-   "name": "Six laws. Six side-by-side proofs",
-   "author": "@motion_ui_interface",
-   "author_name": "Motion Ui Interface",
-   "url": "https://www.instagram.com/reel/Del7XTgsuwI/",
-   "what": "Leis parte 4: dialog \"Delete 3 photos?\" com backdrop 17.4:1 → 2.5:1, checkout em grupos",
-   "when": "Para carrossel, modal com backdrop, avisos, stepper de checkout ou excesso de opções",
-   "caption": "Six laws. Six side-by-side proofs. Most screens break UX laws nobody named for them. Here are six more, each tested on a real screen with the numbers on display. 01 Closure — let the next card peek (0% vs 32% visible) 02 Figure-ground — dim what's behind the focus (17.4:1 → 2.5:1) 03 Banner blindness — don't make important things look like ads 04 Parkinson's law — fill in what you already know (30 keys → 7) 05 Connectedness — connect the steps of a flow 06 Choice overload — show fewer options up front (3% vs 30% bought) Which one is your app breaking right now? 👇 Save this for your next…",
-   "segment": "FIN",
-   "segments": [
-    "FIN",
-    "PUB",
-    "JUR"
-   ],
-   "platforms": [
-    "mobile",
-    "desktop",
-    "website"
-   ],
-   "skills": [
-    "desktop-app-ui",
-    "mobile-app-ui",
-    "ux-patterns",
-    "website-ui"
-   ],
-   "date_added": "2026-11-16T13:55:31Z",
-   "date_source": "git",
-   "date_origin": "2026-10-17T10:48:25Z",
-   "duration": 96.9,
-   "aliases": [
-    "Del7XTgsuwI.jpg"
-   ],
-   "image": "referencias/reels/Del7XTgsuwI/frame-1.jpg",
-   "doc": "",
-   "skill_images": [
-    ".claude/skills/ux-patterns/assets/visual-refs/Del7XTgsuwI.jpg"
-   ],
-   "screens": [
-    "formulário"
-   ],
-   "code": "REF-0025",
-   "media": [
-    {
-     "src": "media/REF-0025/1.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 15.75
-    },
-    {
-     "src": "media/REF-0025/2.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 31.75
-    },
-    {
-     "src": "media/REF-0025/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 60.25
-    },
-    {
-     "src": "media/REF-0025/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 90.75
-    }
-   ],
-   "thumb": "media/REF-0025/1.jpg",
-   "thumb_w": 1080,
-   "thumb_h": 1920,
-   "loop": {
-    "src": "media/REF-0025/loop.webp",
-    "w": 540,
-    "h": 960,
-    "dur": 4.0
-   },
-   "tags": [
-    "@motion_ui_interface",
-    "FIN",
-    "JUR",
-    "PUB",
-    "desktop",
-    "desktop-app-ui",
-    "formulário",
-    "leis de UX",
-    "mobile",
-    "mobile-app-ui",
-    "reel",
-    "referência",
-    "ux-patterns",
-    "website",
-    "website-ui"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "reel",
    "id_post": "Deoi1WhP83h",
    "name": "Team project management dashboard 💧",
    "author": "@_code_and_chill_",
@@ -8961,94 +7722,6 @@
     "referência",
     "toast",
     "website"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "reel",
-   "id_post": "DerGbJAhUTm",
-   "name": "Same chat. Same messages. Six decisions",
-   "author": "@motion_ui_interface",
-   "author_name": "Motion Ui Interface",
-   "url": "https://www.instagram.com/reel/DerGbJAhUTm/",
-   "what": "Thread de chat (Maya Chen): lados, 4/18px, accent nas suas bolhas, 1 divisor de horário, \"Read\" na última, typing",
-   "when": "Ao desenhar uma thread de chat",
-   "caption": "Same chat. Same messages. Six decisions. Most chat screens show every message the same way: same side, same gap, same grey, a timestamp on each one. Here are the 6 decisions that make a thread easy to read. 01 Alignment — Put your own messages on one side. 02 Grouping — Tight within a sender, loose between (4px vs 18px). 03 Colour — Give your own messages the accent, text at 8.3:1. 04 Timestamps — Stamp the gap, not every message. 05 Status — Show Read under your last message, not every bubble. 06 Motion — Show typing. Slide new messages in (240ms). Which one is your chat app missing? 👇 Save…",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "mobile"
-   ],
-   "skills": [
-    "mobile-app-ui",
-    "ux-patterns"
-   ],
-   "date_added": "2026-11-16T13:55:31Z",
-   "date_source": "git",
-   "date_origin": "2026-10-19T11:01:00Z",
-   "duration": 100.5,
-   "aliases": [
-    "DerGbJAhUTm.jpg"
-   ],
-   "image": "referencias/reels/DerGbJAhUTm/frame-1.jpg",
-   "doc": "",
-   "skill_images": [
-    ".claude/skills/ux-patterns/assets/visual-refs/DerGbJAhUTm.jpg"
-   ],
-   "screens": [
-    "motion",
-    "marca/cor"
-   ],
-   "code": "REF-0027",
-   "media": [
-    {
-     "src": "media/REF-0027/1.jpg",
-     "w": 360,
-     "h": 640,
-     "t": 15.75
-    },
-    {
-     "src": "media/REF-0027/2.jpg",
-     "w": 360,
-     "h": 640,
-     "t": 35.75
-    },
-    {
-     "src": "media/REF-0027/3.jpg",
-     "w": 360,
-     "h": 640,
-     "t": 64.75
-    },
-    {
-     "src": "media/REF-0027/4.jpg",
-     "w": 360,
-     "h": 640,
-     "t": 92.25
-    }
-   ],
-   "thumb": "media/REF-0027/1.jpg",
-   "thumb_w": 360,
-   "thumb_h": 640,
-   "loop": {
-    "src": "media/REF-0027/loop.webp",
-    "w": 360,
-    "h": 640,
-    "dur": 4.0
-   },
-   "tags": [
-    "@motion_ui_interface",
-    "GER",
-    "marca/cor",
-    "mobile",
-    "mobile-app-ui",
-    "motion",
-    "paleta",
-    "reel",
-    "referência",
-    "ux-patterns"
    ],
    "cited_by": []
   },
@@ -9499,101 +8172,6 @@
     "reel",
     "referência",
     "ui-motion"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "reel",
-   "id_post": "DfPJo9UBJ7D",
-   "name": "Your app sounds generated before anyone reads a word",
-   "author": "@designmotionhq",
-   "author_name": "UX Patterns · Design + Motion",
-   "url": "https://www.instagram.com/reel/DfPJo9UBJ7D/",
-   "what": "Tipografia: system-ui genérico vs fonte do produto, 1 família 40/24/18/14",
-   "when": "Ao escolher e carregar a fonte de um app gerado",
-   "caption": "Your app sounds generated before anyone reads a word. Same defaults for your app: UX Engine, link in bio. #uidesign #uxdesign #frontend #saas #claudecode motiondesign",
-   "segment": "MPE",
-   "segments": [
-    "MPE"
-   ],
-   "platforms": [
-    "mobile",
-    "desktop",
-    "website"
-   ],
-   "skills": [
-    "desktop-app-ui",
-    "ux-patterns",
-    "website-ui"
-   ],
-   "date_added": "2026-11-16T13:55:31Z",
-   "date_source": "git",
-   "date_origin": "2026-11-02T11:00:08Z",
-   "duration": 53.6,
-   "aliases": [
-    "DfPJo9UBJ7D.jpg"
-   ],
-   "image": "referencias/reels/DfPJo9UBJ7D/frame-1.jpg",
-   "doc": "",
-   "skill_images": [
-    ".claude/skills/ux-patterns/assets/visual-refs/DfPJo9UBJ7D.jpg"
-   ],
-   "screens": [
-    "motion",
-    "marca/cor"
-   ],
-   "code": "REF-0033",
-   "media": [
-    {
-     "src": "media/REF-0033/1.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 3.25
-    },
-    {
-     "src": "media/REF-0033/2.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 22.75
-    },
-    {
-     "src": "media/REF-0033/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 29.25
-    },
-    {
-     "src": "media/REF-0033/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 42.75
-    }
-   ],
-   "thumb": "media/REF-0033/thumb.webp",
-   "thumb_w": 640,
-   "thumb_h": 1138,
-   "loop": {
-    "src": "media/REF-0033/loop.webp",
-    "w": 540,
-    "h": 960,
-    "dur": 4.0
-   },
-   "tags": [
-    "@designmotionhq",
-    "IA",
-    "MPE",
-    "desktop",
-    "desktop-app-ui",
-    "marca/cor",
-    "mobile",
-    "motion",
-    "reel",
-    "referência",
-    "tipografia",
-    "ux-patterns",
-    "website",
-    "website-ui"
    ],
    "cited_by": []
   },
@@ -10059,99 +8637,6 @@
   {
    "type": "reference",
    "kind": "reel",
-   "id_post": "Dfby7sPgMPU",
-   "name": "App lento perde usuário",
-   "author": "@gustagoat.ai",
-   "author_name": "Gusta | IA para empresas",
-   "url": "https://www.instagram.com/reel/Dfby7sPgMPU/",
-   "what": "Cards neon numerados X/31 com tag (API, REDE, FRONTEND, BANCO DE DADOS, BACKEND, MEDIÇÃO): duplicadas, CDN, Brotli, timeout, lazy, índices, SSR, virtualização, cache, RUM; barra de \"lento\" a \"voando\"",
-   "when": "Raramente: a lista completa já está em `perceived-performance.md`",
-   "caption": "App lento perde usuário. E quase sempre não é falta de servidor, é decisão técnica. 31 coisas pra pedir pro Claude deixar teu app de vibe coding rápido: skeleton, imagens em WebP/AVIF, debounce, paginação, CDN, fila, N+1, cache, índices, streaming da IA e mais. Comenta GOAT que eu te mando o kit completo: checklist das 31, prompt de auditoria e prompt de correção. Salva pra usar no próximo app.",
-   "segment": "FIN",
-   "segments": [
-    "FIN"
-   ],
-   "platforms": [
-    "mobile",
-    "website"
-   ],
-   "skills": [
-    "ux-patterns",
-    "website-ui"
-   ],
-   "date_added": "2026-11-16T13:55:31Z",
-   "date_source": "git",
-   "date_origin": "2026-11-07T08:53:02Z",
-   "duration": 78.1,
-   "aliases": [
-    "Dfby7sPgMPU.jpg"
-   ],
-   "image": "referencias/reels/Dfby7sPgMPU/frame-1.jpg",
-   "doc": "",
-   "skill_images": [
-    ".claude/skills/ux-patterns/assets/visual-refs/Dfby7sPgMPU.jpg"
-   ],
-   "screens": [
-    "lista/tabela",
-    "formulário",
-    "motion"
-   ],
-   "code": "REF-0039",
-   "media": [
-    {
-     "src": "media/REF-0039/1.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 3.25
-    },
-    {
-     "src": "media/REF-0039/2.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 19.75
-    },
-    {
-     "src": "media/REF-0039/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 33.25
-    },
-    {
-     "src": "media/REF-0039/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 69.75
-    }
-   ],
-   "thumb": "media/REF-0039/thumb.webp",
-   "thumb_w": 640,
-   "thumb_h": 1138,
-   "loop": {
-    "src": "media/REF-0039/loop.webp",
-    "w": 540,
-    "h": 960,
-    "dur": 4.0
-   },
-   "tags": [
-    "@gustagoat.ai",
-    "FIN",
-    "IA",
-    "formulário",
-    "lista/tabela",
-    "loader",
-    "mobile",
-    "motion",
-    "reel",
-    "referência",
-    "ux-patterns",
-    "website",
-    "website-ui"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "reel",
    "id_post": "DfcwOHLh76I",
    "name": "Six small motions that make an app feel finished",
    "author": "@motion_ui_interface",
@@ -10235,102 +8720,6 @@
     "reel",
     "referência",
     "ui-motion"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "reel",
-   "id_post": "DfemaTCBncA",
-   "name": "Six rules every button should follow",
-   "author": "@designmotionhq",
-   "author_name": "UX Patterns · Design + Motion",
-   "url": "https://www.instagram.com/reel/DfemaTCBncA/",
-   "what": "Botão \"Create workspace\": alvo 44 vs 32 visual, 1 primário, loading com largura fixa, focus ring via Tab, disabled com motivo",
-   "when": "Para revisar estados (loading, focus, disabled) de botões",
-   "caption": "Six rules every button should follow. Most break all six. Save this ☝️ UX Engine, link in bio. #uidesign #uxdesign #motiondesign #frontend",
-   "segment": "MPE",
-   "segments": [
-    "MPE"
-   ],
-   "platforms": [
-    "mobile",
-    "desktop",
-    "website"
-   ],
-   "skills": [
-    "desktop-app-ui",
-    "mobile-app-ui",
-    "ux-patterns",
-    "website-ui"
-   ],
-   "date_added": "2026-11-16T13:55:31Z",
-   "date_source": "git",
-   "date_origin": "2026-11-08T11:00:07Z",
-   "duration": 55.4,
-   "aliases": [
-    "DfemaTCBncA.jpg"
-   ],
-   "image": "referencias/reels/DfemaTCBncA/frame-1.jpg",
-   "doc": "",
-   "skill_images": [
-    ".claude/skills/ux-patterns/assets/visual-refs/DfemaTCBncA.jpg"
-   ],
-   "screens": [
-    "motion"
-   ],
-   "code": "REF-0041",
-   "media": [
-    {
-     "src": "media/REF-0041/1.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 2.75
-    },
-    {
-     "src": "media/REF-0041/2.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 25.25
-    },
-    {
-     "src": "media/REF-0041/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 38.75
-    },
-    {
-     "src": "media/REF-0041/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 48.75
-    }
-   ],
-   "thumb": "media/REF-0041/1.jpg",
-   "thumb_w": 1080,
-   "thumb_h": 1920,
-   "loop": {
-    "src": "media/REF-0041/loop.webp",
-    "w": 540,
-    "h": 960,
-    "dur": 4.0
-   },
-   "tags": [
-    "@designmotionhq",
-    "MPE",
-    "botão",
-    "desktop",
-    "desktop-app-ui",
-    "loader",
-    "micro-interação",
-    "mobile",
-    "mobile-app-ui",
-    "motion",
-    "reel",
-    "referência",
-    "ux-patterns",
-    "website",
-    "website-ui"
    ],
    "cited_by": []
   },
@@ -10701,103 +9090,6 @@
   {
    "type": "reference",
    "kind": "reel",
-   "id_post": "DfreUkyBNQg",
-   "name": "Find the crop tool. Found it yet?",
-   "author": "@designmotionhq",
-   "author_name": "UX Patterns · Design + Motion",
-   "url": "https://www.instagram.com/reel/DfreUkyBNQg/",
-   "what": "Toolbar 12 ícones → 4 tools com label + More agrupado",
-   "when": "Ao enxugar uma toolbar ou barra de ícones",
-   "caption": "Find the crop tool. Found it yet? That pause is Hick’s law: the more equal choices you show, the longer people take to pick one. Six fixes for a crowded toolbar: 1. Keep the 3 to 5 tools people use every day 2. Give one action the accent 3. Put a word under every icon 4. Move rare tools behind More 5. Group what is left by job 6. Give experts shortcuts Save this for your next toolbar. UX Engine finds every crowded screen in your app: type /ux-audit in Claude Code. Link in bio. #uidesign #uxdesign #frontend #saas #claudecode motiondesign",
-   "segment": "MPE",
-   "segments": [
-    "MPE",
-    "JUR"
-   ],
-   "platforms": [
-    "mobile",
-    "desktop"
-   ],
-   "skills": [
-    "desktop-app-ui",
-    "mobile-app-ui",
-    "ux-patterns"
-   ],
-   "date_added": "2026-11-16T13:55:31Z",
-   "date_source": "git",
-   "date_origin": "2026-11-13T11:00:11Z",
-   "duration": 71.5,
-   "aliases": [
-    "DfreUkyBNQg.jpg"
-   ],
-   "image": "referencias/reels/DfreUkyBNQg/frame-1.jpg",
-   "doc": "",
-   "skill_images": [
-    ".claude/skills/ux-patterns/assets/visual-refs/DfreUkyBNQg.jpg"
-   ],
-   "screens": [
-    "motion",
-    "marca/cor"
-   ],
-   "code": "REF-0046",
-   "media": [
-    {
-     "src": "media/REF-0046/1.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 12.75
-    },
-    {
-     "src": "media/REF-0046/2.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 32.25
-    },
-    {
-     "src": "media/REF-0046/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 58.25
-    },
-    {
-     "src": "media/REF-0046/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 70.25
-    }
-   ],
-   "thumb": "media/REF-0046/1.jpg",
-   "thumb_w": 1080,
-   "thumb_h": 1920,
-   "loop": {
-    "src": "media/REF-0046/loop.webp",
-    "w": 540,
-    "h": 960,
-    "dur": 4.0
-   },
-   "tags": [
-    "@designmotionhq",
-    "IA",
-    "JUR",
-    "MPE",
-    "desktop",
-    "desktop-app-ui",
-    "leis de UX",
-    "marca/cor",
-    "micro-interação",
-    "mobile",
-    "mobile-app-ui",
-    "motion",
-    "paleta",
-    "reel",
-    "referência",
-    "ux-patterns"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "reel",
    "id_post": "DfrqAX9v59S",
    "name": "Smart home control dashboard 🏠",
    "author": "@_code_and_chill_",
@@ -10977,101 +9269,6 @@
   {
    "type": "reference",
    "kind": "reel",
-   "id_post": "Dfvja0XCyIi",
-   "name": "This animation is one second too long",
-   "author": "@theglidestudio",
-   "author_name": "The Glide Studio",
-   "url": "https://www.instagram.com/reel/Dfvja0XCyIi/",
-   "what": "Cronômetro \"1.0 s too long\"; site \"Example\" abrindo menu fullscreen com régua 0–3 s: too slow 2,4 s, too fast 0,0 s; tabela \"Press 0.16 s · Reveal 0.7 s · Scene 1.2 s\" com barras; comparação final 2,4 / 0,1 / 0,7 s",
-   "when": "Decidir durações (press/reveal/cena)",
-   "caption": "This animation is one second too long. Too slow, and you wait for the site to finish showing off. Too fast, and you never see where things came from. Our rule: a press takes a blink, a reveal under a second. Good motion is over just as you notice it. Save this for your next build. #theglidestudio #motiondesign #webdesign #uiux #mograph",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "desktop",
-    "website"
-   ],
-   "skills": [
-    "mobile-app-ui",
-    "ui-motion",
-    "website-ui"
-   ],
-   "date_added": "2026-11-16T13:55:31Z",
-   "date_source": "git",
-   "date_origin": "2026-11-15T01:02:24Z",
-   "duration": 31.0,
-   "aliases": [
-    "Dfvja0XCyIi.jpg"
-   ],
-   "image": "referencias/reels/Dfvja0XCyIi/frame-1.jpg",
-   "doc": "",
-   "skill_images": [
-    ".claude/skills/ui-motion/assets/visual-refs/Dfvja0XCyIi.jpg"
-   ],
-   "screens": [
-    "landing",
-    "lista/tabela",
-    "motion"
-   ],
-   "code": "REF-0049",
-   "media": [
-    {
-     "src": "media/REF-0049/1.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 5.25
-    },
-    {
-     "src": "media/REF-0049/2.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 14.25
-    },
-    {
-     "src": "media/REF-0049/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 20.75
-    },
-    {
-     "src": "media/REF-0049/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 24.75
-    }
-   ],
-   "thumb": "media/REF-0049/1.jpg",
-   "thumb_w": 1080,
-   "thumb_h": 1920,
-   "loop": {
-    "src": "media/REF-0049/loop.webp",
-    "w": 540,
-    "h": 960,
-    "dur": 4.0
-   },
-   "tags": [
-    "@theglidestudio",
-    "GER",
-    "desktop",
-    "gráfico",
-    "landing",
-    "lista/tabela",
-    "micro-interação",
-    "mobile-app-ui",
-    "motion",
-    "reel",
-    "referência",
-    "ui-motion",
-    "website",
-    "website-ui"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "reel",
    "id_post": "DfwavjimeIa",
    "name": "Pull to refresh and 7 more ways to update a page in your app UI 👇 01…",
    "author": "@ale.uiux",
@@ -11158,155 +9355,6 @@
     "reel",
     "referência",
     "ui-motion"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "reel",
-   "id_post": "DfwhC1riuuO",
-   "name": "You tap a card. Where did the page go?",
-   "author": "@theglidestudio",
-   "author_name": "The Glide Studio",
-   "url": "https://www.instagram.com/reel/DfwhC1riuuO/",
-   "what": "\"Tap. Cut.\" vs \"Don't cut. Carry.\": card vira a página, back volta, menu nasce do botão (demo em site de loja)",
-   "when": "Shared element / transição card→página / menus",
-   "caption": "You tap a card. Where did the page go? A hard cut makes people find their place again. Motion carries them instead: the card becomes the page, and back goes back. Nothing just appears. Everything came from somewhere. Send this to your designer. #theglidestudio #webdesign #uxdesign #uiux #motiondesign",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "website",
-    "mobile"
-   ],
-   "skills": [
-    "mobile-app-ui",
-    "ui-motion",
-    "website-ui"
-   ],
-   "date_added": "2026-11-16T13:55:31Z",
-   "date_source": "git",
-   "date_origin": "2026-11-15T10:00:57Z",
-   "duration": 29.5,
-   "aliases": [
-    "DfwhC1riuuO.jpg"
-   ],
-   "image": "referencias/reels/DfwhC1riuuO/frame-1.jpg",
-   "doc": "",
-   "skill_images": [
-    ".claude/skills/ui-motion/assets/visual-refs/DfwhC1riuuO.jpg"
-   ],
-   "screens": [
-    "landing",
-    "motion"
-   ],
-   "code": "REF-0051",
-   "media": [
-    {
-     "src": "media/REF-0051/1.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 2.25
-    },
-    {
-     "src": "media/REF-0051/2.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 10.25
-    },
-    {
-     "src": "media/REF-0051/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 17.75
-    },
-    {
-     "src": "media/REF-0051/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 23.75
-    }
-   ],
-   "thumb": "media/REF-0051/1.jpg",
-   "thumb_w": 1080,
-   "thumb_h": 1920,
-   "loop": {
-    "src": "media/REF-0051/loop.webp",
-    "w": 540,
-    "h": 960,
-    "dur": 4.0
-   },
-   "tags": [
-    "@theglidestudio",
-    "GER",
-    "botão",
-    "landing",
-    "micro-interação",
-    "mobile",
-    "mobile-app-ui",
-    "motion",
-    "reel",
-    "referência",
-    "ui-motion",
-    "website",
-    "website-ui"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "galeria",
-   "id_post": "ref_dribbble_dashboard-ui_2",
-   "name": "dribbble · dashboard ui",
-   "author": "",
-   "author_name": "",
-   "url": "",
-   "what": "",
-   "when": "",
-   "caption": "",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "desktop"
-   ],
-   "skills": [
-    "desktop-app-ui"
-   ],
-   "date_added": "2026-11-16T13:55:31Z",
-   "date_source": "git-doc",
-   "date_origin": null,
-   "duration": null,
-   "aliases": [
-    "ref_dribbble_dashboard-ui_2.jpg"
-   ],
-   "image": "referencias/prints/ref_dribbble_dashboard-ui_2.jpg",
-   "doc": "",
-   "screens": [
-    "dashboard"
-   ],
-   "code": "REF-0052",
-   "media": [
-    {
-     "src": "media/REF-0052/1.jpg",
-     "w": 960,
-     "h": 428,
-     "t": null
-    }
-   ],
-   "thumb": "media/REF-0052/1.jpg",
-   "thumb_w": 960,
-   "thumb_h": 428,
-   "loop": null,
-   "tags": [
-    "GER",
-    "dashboard",
-    "desktop",
-    "desktop-app-ui",
-    "galeria",
-    "referência"
    ],
    "cited_by": []
   },
@@ -12965,172 +11013,6 @@
   {
    "type": "reference",
    "kind": "carrossel",
-   "id_post": "De_FtT3k-tT",
-   "name": "Bom design não é adivinhação, é sistema",
-   "author": "@gg.designhub",
-   "author_name": "",
-   "url": "https://www.instagram.com/p/De_FtT3k-tT/",
-   "what": "Proporção 60/30/10 com placas 3D",
-   "when": "Explicar 60/30/10 ao usuário",
-   "caption": "\"Bom design não é adivinhação, é sistema.\" Diz que 5 \"cheat codes\" (espaçamento, proporção de cor, tipografia, sombras e legibilidade) ajudam a decidir com mais consistência. Pede para salvar antes do próximo sprint e se apresenta: Guhan Gnanakrishnan, fundador e diretor criativo do estúdio GG Design Hub. Hashtags: #GGDesignHub #GuhanGnanakrishnan #GraphicDesignTips #BrandIdentity #designfundamentals. - Slide a slide (fundo branco/cinza-claro ~`#F4F4F5`, grotesk bold preta no título com a segunda linha em cinza ~`#6B6B6B`, render 3D à direita e caixa \"Takeaway\" cinza no rodapé): 1. Capa: \"6…",
-   "segment": "PUB",
-   "segments": [
-    "PUB"
-   ],
-   "platforms": [
-    "website",
-    "desktop"
-   ],
-   "skills": [
-    "design-direction",
-    "desktop-app-ui",
-    "segmento-publicidade",
-    "ux-patterns",
-    "website-ui"
-   ],
-   "date_added": "2026-11-18T15:13:04Z",
-   "date_source": "git",
-   "date_origin": null,
-   "duration": null,
-   "aliases": [
-    "De_FtT3k-tT_1.jpg",
-    "De_FtT3k-tT_2.jpg",
-    "De_FtT3k-tT_3.jpg"
-   ],
-   "image": "referencias/prints/De_FtT3k-tT_1.jpg",
-   "doc": "docs/achados/rodada-1.md",
-   "skill_images": [
-    ".claude/skills/design-direction/assets/visual-refs/De_FtT3k-tT_1.jpg",
-    ".claude/skills/design-direction/assets/visual-refs/De_FtT3k-tT_3.jpg",
-    ".claude/skills/ux-patterns/assets/visual-refs/De_FtT3k-tT_2.jpg"
-   ],
-   "screens": [
-    "dashboard",
-    "marca/cor"
-   ],
-   "code": "REF-0073",
-   "media": [
-    {
-     "src": "media/REF-0073/1.jpg",
-     "w": 540,
-     "h": 676,
-     "t": null
-    },
-    {
-     "src": "media/REF-0073/2.jpg",
-     "w": 360,
-     "h": 450,
-     "t": null
-    },
-    {
-     "src": "media/REF-0073/3.jpg",
-     "w": 450,
-     "h": 564,
-     "t": null
-    }
-   ],
-   "thumb": "media/REF-0073/1.jpg",
-   "thumb_w": 540,
-   "thumb_h": 676,
-   "loop": null,
-   "tags": [
-    "3D",
-    "@gg.designhub",
-    "PUB",
-    "botão",
-    "branding",
-    "carrossel",
-    "dark mode",
-    "dashboard",
-    "design-direction",
-    "desktop",
-    "desktop-app-ui",
-    "gráfico",
-    "marca/cor",
-    "paleta",
-    "referência",
-    "segmento-publicidade",
-    "tipografia",
-    "ux-patterns",
-    "website",
-    "website-ui"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "carrossel",
-   "id_post": "DescJ2zTeSf",
-   "name": "Font Pairing 😀\" (é a legenda inteira)",
-   "author": "@gfx.om",
-   "author_name": "",
-   "url": "https://www.instagram.com/p/DescJ2zTeSf/",
-   "what": "Infográfico completo dos 12 pares de fontes",
-   "when": "Escolher par tipográfico vendo as fontes",
-   "caption": "\"Font Pairing 😀\" (é a legenda inteira).",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "website"
-   ],
-   "skills": [
-    "design-direction",
-    "website-ui"
-   ],
-   "date_added": "2026-11-18T15:13:04Z",
-   "date_source": "git",
-   "date_origin": null,
-   "duration": null,
-   "aliases": [
-    "DescJ2zTeSf_1.jpg",
-    "DescJ2zTeSf_2.jpg"
-   ],
-   "image": "referencias/prints/DescJ2zTeSf_1.jpg",
-   "doc": "docs/achados/rodada-1.md",
-   "skill_images": [
-    ".claude/skills/design-direction/assets/visual-refs/DescJ2zTeSf_1.jpg"
-   ],
-   "screens": [
-    "marca/cor"
-   ],
-   "code": "REF-0074",
-   "media": [
-    {
-     "src": "media/REF-0074/1.jpg",
-     "w": 480,
-     "h": 600,
-     "t": null
-    },
-    {
-     "src": "media/REF-0074/2.jpg",
-     "w": 600,
-     "h": 220,
-     "t": null
-    }
-   ],
-   "thumb": "media/REF-0074/1.jpg",
-   "thumb_w": 480,
-   "thumb_h": 600,
-   "loop": null,
-   "tags": [
-    "@gfx.om",
-    "GER",
-    "carrossel",
-    "design-direction",
-    "gráfico",
-    "marca/cor",
-    "referência",
-    "tipografia",
-    "website",
-    "website-ui"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "carrossel",
    "id_post": "DfEmKLLFEDi",
    "name": "anuncia 9 paletas premium para projetos de UI e lista uma por linha…",
    "author": "@uiuxaadi",
@@ -13211,88 +11093,6 @@
     "paleta",
     "referência",
     "website"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "carrossel",
-   "id_post": "DfRucYFjrac",
-   "name": "Type that looks designed is mostly four numbers",
-   "author": "@designmotionhq",
-   "author_name": "",
-   "url": "https://www.instagram.com/p/DfRucYFjrac/",
-   "what": "Escala tipográfica 1,25 a partir de 16 px (12,8 → 48,83 px) vs tamanhos ad hoc",
-   "when": "Para mostrar a escala 1,25 com degrau de label abaixo da base",
-   "caption": "Type that looks designed is mostly four numbers. / Four rules that make text look set, not typed: / 1. One ratio, every size: 1.25 from a 16 px base / 2. Line height shrinks as size grows: 1.5 for body, 1.1 for big headings / 3. Track by role: -0.02em on big headings, 0 on body, +0.05em on small caps labels / 4. Cap the line: 50ch is about 70 characters in our font / Send this to whoever owns your type scale. / #uidesign #uxdesign #css #typography #frontend webdev designsystem saas",
-   "segment": "PUB",
-   "segments": [
-    "PUB"
-   ],
-   "platforms": [
-    "desktop",
-    "website"
-   ],
-   "skills": [
-    "ux-patterns",
-    "website-ui"
-   ],
-   "date_added": "2026-11-18T15:13:04Z",
-   "date_source": "git",
-   "date_origin": null,
-   "duration": null,
-   "aliases": [
-    "DfRucYFjrac_1.jpg",
-    "DfRucYFjrac_2.jpg",
-    "DfRucYFjrac_3.jpg"
-   ],
-   "image": "referencias/prints/DfRucYFjrac_1.jpg",
-   "doc": "docs/achados/rodada-2.md",
-   "skill_images": [
-    ".claude/skills/ux-patterns/assets/visual-refs/DfRucYFjrac_1.jpg",
-    ".claude/skills/ux-patterns/assets/visual-refs/DfRucYFjrac_2.jpg",
-    ".claude/skills/ux-patterns/assets/visual-refs/DfRucYFjrac_3.jpg"
-   ],
-   "screens": [
-    "marca/cor"
-   ],
-   "code": "REF-0076",
-   "media": [
-    {
-     "src": "media/REF-0076/1.jpg",
-     "w": 420,
-     "h": 526,
-     "t": null
-    },
-    {
-     "src": "media/REF-0076/2.jpg",
-     "w": 420,
-     "h": 526,
-     "t": null
-    },
-    {
-     "src": "media/REF-0076/3.jpg",
-     "w": 420,
-     "h": 526,
-     "t": null
-    }
-   ],
-   "thumb": "media/REF-0076/1.jpg",
-   "thumb_w": 420,
-   "thumb_h": 526,
-   "loop": null,
-   "tags": [
-    "@designmotionhq",
-    "PUB",
-    "carrossel",
-    "desktop",
-    "gráfico",
-    "marca/cor",
-    "referência",
-    "tipografia",
-    "ux-patterns",
-    "website",
-    "website-ui"
    ],
    "cited_by": []
   },
@@ -13724,89 +11524,6 @@
     "TPL-FIN-05",
     "CMP-FIN-01"
    ]
-  },
-  {
-   "type": "reference",
-   "kind": "carrossel",
-   "id_post": "Dff1uulGoxb",
-   "name": "CTA \"comente WEBSITE\" para receber o fluxo completo",
-   "author": "@mobileeditingclub",
-   "author_name": "Mobile Editing Club",
-   "url": "https://www.instagram.com/p/Dff1uulGoxb/",
-   "what": "Capa: tipografia pesada sobre retrato + etiquetas tipo cursor",
-   "when": "Layout de carrossel educativo de motion por tipo de efeito",
-   "caption": "CTA \"comente WEBSITE\" para receber o fluxo completo. A ideia é usar o Claude para dar movimento a um site, de uma revelação de título até uma galeria que muda conforme o visitante explora. Lista cinco formas:",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "website"
-   ],
-   "skills": [
-    "ui-motion",
-    "website-ui"
-   ],
-   "date_added": "2026-11-18T15:13:04Z",
-   "date_source": "git",
-   "date_origin": "2026-11-08",
-   "duration": null,
-   "aliases": [
-    "Dff1uulGoxb_1.jpg",
-    "Dff1uulGoxb_2.jpg",
-    "Dff1uulGoxb_3.jpg"
-   ],
-   "image": "referencias/prints/Dff1uulGoxb_1.jpg",
-   "doc": "docs/achados/rodada-1.md",
-   "skill_images": [
-    ".claude/skills/ui-motion/assets/visual-refs/Dff1uulGoxb_2.jpg"
-   ],
-   "screens": [
-    "landing",
-    "lista/tabela",
-    "marca/cor"
-   ],
-   "code": "REF-0082",
-   "media": [
-    {
-     "src": "media/REF-0082/1.jpg",
-     "w": 339,
-     "h": 450,
-     "t": null
-    },
-    {
-     "src": "media/REF-0082/2.jpg",
-     "w": 339,
-     "h": 450,
-     "t": null
-    },
-    {
-     "src": "media/REF-0082/3.jpg",
-     "w": 396,
-     "h": 526,
-     "t": null
-    }
-   ],
-   "thumb": "media/REF-0082/1.jpg",
-   "thumb_w": 339,
-   "thumb_h": 450,
-   "loop": null,
-   "tags": [
-    "@mobileeditingclub",
-    "GER",
-    "IA",
-    "botão",
-    "carrossel",
-    "landing",
-    "lista/tabela",
-    "marca/cor",
-    "referência",
-    "tipografia",
-    "ui-motion",
-    "website",
-    "website-ui"
-   ],
-   "cited_by": []
   },
   {
    "type": "reference",
@@ -14610,518 +12327,6 @@
   },
   {
    "type": "reference",
-   "kind": "galeria",
-   "id_post": "9F_facebook-figma-uiux_1",
-   "name": "facebook figma uiux",
-   "author": "",
-   "author_name": "",
-   "url": "",
-   "what": "",
-   "when": "",
-   "caption": "",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "website"
-   ],
-   "skills": [],
-   "date_added": "2026-11-23T12:51:44Z",
-   "date_source": "upload",
-   "date_origin": null,
-   "duration": null,
-   "aliases": [
-    "9F_facebook-figma-uiux_1.jpg"
-   ],
-   "image": "referencias/prints/9F_facebook-figma-uiux_1.jpg",
-   "doc": "",
-   "screens": [],
-   "code": "REF-0093",
-   "media": [
-    {
-     "src": "media/REF-0093/1.jpg",
-     "w": 883,
-     "h": 488,
-     "t": null
-    }
-   ],
-   "thumb": "media/REF-0093/1.jpg",
-   "thumb_w": 883,
-   "thumb_h": 488,
-   "loop": null,
-   "tags": [
-    "GER",
-    "galeria",
-    "referência",
-    "website"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "galeria",
-   "id_post": "9F_ionic-forum_1",
-   "name": "ionic forum",
-   "author": "",
-   "author_name": "",
-   "url": "",
-   "what": "",
-   "when": "",
-   "caption": "",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "website"
-   ],
-   "skills": [],
-   "date_added": "2026-11-23T12:51:44Z",
-   "date_source": "upload",
-   "date_origin": null,
-   "duration": null,
-   "aliases": [
-    "9F_ionic-forum_1.jpg"
-   ],
-   "image": "referencias/prints/9F_ionic-forum_1.jpg",
-   "doc": "",
-   "screens": [],
-   "code": "REF-0094",
-   "media": [
-    {
-     "src": "media/REF-0094/1.jpg",
-     "w": 883,
-     "h": 488,
-     "t": null
-    }
-   ],
-   "thumb": "media/REF-0094/1.jpg",
-   "thumb_w": 883,
-   "thumb_h": 488,
-   "loop": null,
-   "tags": [
-    "GER",
-    "galeria",
-    "referência",
-    "website"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "galeria",
-   "id_post": "9F_smashing-magazine_1",
-   "name": "smashing magazine",
-   "author": "",
-   "author_name": "",
-   "url": "",
-   "what": "",
-   "when": "",
-   "caption": "",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "website"
-   ],
-   "skills": [],
-   "date_added": "2026-11-23T12:51:44Z",
-   "date_source": "upload",
-   "date_origin": null,
-   "duration": null,
-   "aliases": [
-    "9F_smashing-magazine_1.jpg"
-   ],
-   "image": "referencias/prints/9F_smashing-magazine_1.jpg",
-   "doc": "",
-   "screens": [],
-   "code": "REF-0095",
-   "media": [
-    {
-     "src": "media/REF-0095/1.jpg",
-     "w": 883,
-     "h": 488,
-     "t": null
-    }
-   ],
-   "thumb": "media/REF-0095/1.jpg",
-   "thumb_w": 883,
-   "thumb_h": 488,
-   "loop": null,
-   "tags": [
-    "GER",
-    "galeria",
-    "referência",
-    "website"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "galeria",
-   "id_post": "9F_youtube-figma_1",
-   "name": "youtube figma",
-   "author": "",
-   "author_name": "",
-   "url": "",
-   "what": "",
-   "when": "",
-   "caption": "",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "website"
-   ],
-   "skills": [],
-   "date_added": "2026-11-23T12:51:44Z",
-   "date_source": "upload",
-   "date_origin": null,
-   "duration": null,
-   "aliases": [
-    "9F_youtube-figma_1.jpg"
-   ],
-   "image": "referencias/prints/9F_youtube-figma_1.jpg",
-   "doc": "",
-   "screens": [],
-   "code": "REF-0096",
-   "media": [
-    {
-     "src": "media/REF-0096/1.jpg",
-     "w": 702,
-     "h": 488,
-     "t": null
-    }
-   ],
-   "thumb": "media/REF-0096/1.jpg",
-   "thumb_w": 702,
-   "thumb_h": 488,
-   "loop": null,
-   "tags": [
-    "GER",
-    "galeria",
-    "referência",
-    "website"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "galeria",
-   "id_post": "9F_youtube-nngroup_1",
-   "name": "youtube nngroup",
-   "author": "",
-   "author_name": "",
-   "url": "",
-   "what": "",
-   "when": "",
-   "caption": "",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "website"
-   ],
-   "skills": [],
-   "date_added": "2026-11-23T12:51:44Z",
-   "date_source": "upload",
-   "date_origin": null,
-   "duration": null,
-   "aliases": [
-    "9F_youtube-nngroup_1.jpg"
-   ],
-   "image": "referencias/prints/9F_youtube-nngroup_1.jpg",
-   "doc": "",
-   "screens": [],
-   "code": "REF-0097",
-   "media": [
-    {
-     "src": "media/REF-0097/1.jpg",
-     "w": 702,
-     "h": 488,
-     "t": null
-    }
-   ],
-   "thumb": "media/REF-0097/1.jpg",
-   "thumb_w": 702,
-   "thumb_h": 488,
-   "loop": null,
-   "tags": [
-    "GER",
-    "galeria",
-    "referência",
-    "website"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "galeria",
-   "id_post": "ref_dribbble_ui-ux-design_1",
-   "name": "dribbble · ui ux design",
-   "author": "",
-   "author_name": "",
-   "url": "",
-   "what": "",
-   "when": "",
-   "caption": "",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "website"
-   ],
-   "skills": [
-    "mobile-app-ui"
-   ],
-   "date_added": "2026-11-23T12:51:44Z",
-   "date_source": "upload",
-   "date_origin": null,
-   "duration": null,
-   "aliases": [
-    "ref_dribbble_ui-ux-design_1.jpg"
-   ],
-   "image": "referencias/prints/ref_dribbble_ui-ux-design_1.jpg",
-   "doc": "",
-   "screens": [],
-   "code": "REF-0098",
-   "media": [
-    {
-     "src": "media/REF-0098/1.jpg",
-     "w": 960,
-     "h": 428,
-     "t": null
-    }
-   ],
-   "thumb": "media/REF-0098/1.jpg",
-   "thumb_w": 960,
-   "thumb_h": 428,
-   "loop": null,
-   "tags": [
-    "GER",
-    "galeria",
-    "mobile-app-ui",
-    "referência",
-    "website"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "galeria",
-   "id_post": "ref_landbook_home_1",
-   "name": "landbook · home",
-   "author": "",
-   "author_name": "",
-   "url": "",
-   "what": "",
-   "when": "",
-   "caption": "",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "website"
-   ],
-   "skills": [
-    "website-ui"
-   ],
-   "date_added": "2026-11-23T12:51:44Z",
-   "date_source": "upload",
-   "date_origin": null,
-   "duration": null,
-   "aliases": [
-    "ref_landbook_home_1.jpg"
-   ],
-   "image": "referencias/prints/ref_landbook_home_1.jpg",
-   "doc": "",
-   "screens": [],
-   "code": "REF-0099",
-   "media": [
-    {
-     "src": "media/REF-0099/1.jpg",
-     "w": 960,
-     "h": 428,
-     "t": null
-    }
-   ],
-   "thumb": "media/REF-0099/1.jpg",
-   "thumb_w": 960,
-   "thumb_h": 428,
-   "loop": null,
-   "tags": [
-    "GER",
-    "galeria",
-    "referência",
-    "website",
-    "website-ui"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "galeria",
-   "id_post": "ref_siteinspire_home_1",
-   "name": "siteinspire · home",
-   "author": "",
-   "author_name": "",
-   "url": "",
-   "what": "",
-   "when": "",
-   "caption": "",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "website"
-   ],
-   "skills": [
-    "website-ui"
-   ],
-   "date_added": "2026-11-23T12:51:44Z",
-   "date_source": "upload",
-   "date_origin": null,
-   "duration": null,
-   "aliases": [
-    "ref_siteinspire_home_1.jpg"
-   ],
-   "image": "referencias/prints/ref_siteinspire_home_1.jpg",
-   "doc": "",
-   "screens": [],
-   "code": "REF-0100",
-   "media": [
-    {
-     "src": "media/REF-0100/1.jpg",
-     "w": 960,
-     "h": 428,
-     "t": null
-    }
-   ],
-   "thumb": "media/REF-0100/1.jpg",
-   "thumb_w": 960,
-   "thumb_h": 428,
-   "loop": null,
-   "tags": [
-    "GER",
-    "galeria",
-    "referência",
-    "website",
-    "website-ui"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "galeria",
-   "id_post": "tool_motion-react_1",
-   "name": "motion react",
-   "author": "",
-   "author_name": "",
-   "url": "",
-   "what": "",
-   "when": "",
-   "caption": "",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "website"
-   ],
-   "skills": [],
-   "date_added": "2026-11-23T12:51:44Z",
-   "date_source": "upload",
-   "date_origin": null,
-   "duration": null,
-   "aliases": [
-    "tool_motion-react_1.jpg"
-   ],
-   "image": "referencias/prints/tool_motion-react_1.jpg",
-   "doc": "",
-   "screens": [
-    "motion"
-   ],
-   "code": "REF-0101",
-   "media": [
-    {
-     "src": "media/REF-0101/1.jpg",
-     "w": 960,
-     "h": 428,
-     "t": null
-    }
-   ],
-   "thumb": "media/REF-0101/1.jpg",
-   "thumb_w": 960,
-   "thumb_h": 428,
-   "loop": null,
-   "tags": [
-    "GER",
-    "galeria",
-    "motion",
-    "referência",
-    "website"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "galeria",
-   "id_post": "tool_shadcn-components_1",
-   "name": "shadcn components",
-   "author": "",
-   "author_name": "",
-   "url": "",
-   "what": "",
-   "when": "",
-   "caption": "",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "website"
-   ],
-   "skills": [],
-   "date_added": "2026-11-23T12:51:44Z",
-   "date_source": "upload",
-   "date_origin": null,
-   "duration": null,
-   "aliases": [
-    "tool_shadcn-components_1.jpg"
-   ],
-   "image": "referencias/prints/tool_shadcn-components_1.jpg",
-   "doc": "",
-   "screens": [],
-   "code": "REF-0102",
-   "media": [
-    {
-     "src": "media/REF-0102/1.jpg",
-     "w": 960,
-     "h": 428,
-     "t": null
-    }
-   ],
-   "thumb": "media/REF-0102/1.jpg",
-   "thumb_w": 960,
-   "thumb_h": 428,
-   "loop": null,
-   "tags": [
-    "GER",
-    "galeria",
-    "referência",
-    "website"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
    "kind": "print",
    "id_post": "9A_apple-sheet-detents_1",
    "name": "apple sheet detents",
@@ -15521,63 +12726,6 @@
     "gráfico",
     "lista/tabela",
     "referência"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "galeria",
-   "id_post": "9D_figma-ios27-kit_1",
-   "name": "figma ios27 kit",
-   "author": "figma.com",
-   "author_name": "",
-   "url": "https://www.figma.com/community/file/1651309003795292092/ios-and-ipados-27",
-   "what": "Kit oficial da Apple iOS 27, página \"Layout Guides\": safe areas e margens no iPhone, inclusive com sheet aberta",
-   "when": "",
-   "caption": "",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "mobile",
-    "website"
-   ],
-   "skills": [
-    "mobile-app-ui"
-   ],
-   "date_added": "2026-11-23T12:54:07Z",
-   "date_source": "git-doc",
-   "date_origin": null,
-   "duration": null,
-   "aliases": [
-    "9D_figma-ios27-kit_1.jpg"
-   ],
-   "image": "referencias/prints/9D_figma-ios27-kit_1.jpg",
-   "doc": "",
-   "screens": [],
-   "code": "REF-0110",
-   "media": [
-    {
-     "src": "media/REF-0110/1.jpg",
-     "w": 943,
-     "h": 530,
-     "t": null
-    }
-   ],
-   "thumb": "media/REF-0110/1.jpg",
-   "thumb_w": 943,
-   "thumb_h": 530,
-   "loop": null,
-   "tags": [
-    "GER",
-    "bottom sheet",
-    "figma.com",
-    "galeria",
-    "mobile",
-    "mobile-app-ui",
-    "referência",
-    "website"
    ],
    "cited_by": []
   },
@@ -15987,61 +13135,6 @@
   },
   {
    "type": "reference",
-   "kind": "print",
-   "id_post": "9D_shadcn-drawer_2",
-   "name": "shadcn drawer",
-   "author": "ui.shadcn.com",
-   "author_name": "",
-   "url": "https://ui.shadcn.com/docs/components/drawer",
-   "what": "Drawer de baixo com swipe handle e snap points (versão \"peek\"); padrão de bottom sheet",
-   "when": "",
-   "caption": "",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "website"
-   ],
-   "skills": [
-    "mobile-app-ui"
-   ],
-   "date_added": "2026-11-23T12:54:07Z",
-   "date_source": "git-doc",
-   "date_origin": null,
-   "duration": null,
-   "aliases": [
-    "9D_shadcn-drawer_2.jpg"
-   ],
-   "image": "referencias/prints/9D_shadcn-drawer_2.jpg",
-   "doc": "",
-   "screens": [],
-   "code": "REF-0118",
-   "media": [
-    {
-     "src": "media/REF-0118/1.jpg",
-     "w": 960,
-     "h": 428,
-     "t": null
-    }
-   ],
-   "thumb": "media/REF-0118/1.jpg",
-   "thumb_w": 960,
-   "thumb_h": 428,
-   "loop": null,
-   "tags": [
-    "GER",
-    "bottom sheet",
-    "mobile-app-ui",
-    "print",
-    "referência",
-    "ui.shadcn.com",
-    "website"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
    "kind": "galeria",
    "id_post": "9D_supabase-library-blocks_1",
    "name": "supabase library blocks",
@@ -16099,140 +13192,6 @@
     "login",
     "referência",
     "supabase.com"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "print",
-   "id_post": "9A_carbon-easing-curves_1",
-   "name": "carbon easing curves",
-   "author": "Carbon Design System (IBM, oficial)",
-   "author_name": "",
-   "url": "https://www.carbondesignsystem.com/building-blocks/foundations/motion/overview",
-   "what": "Curvas distância × tempo de productive e expressive, com os dois círculos de demonstração",
-   "when": "Comparar a sensação productive × expressive ao escolher easing (`official-motion-guidelines.md` §3)",
-   "caption": "",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "website"
-   ],
-   "skills": [
-    "desktop-app-ui",
-    "ui-motion"
-   ],
-   "date_added": "2026-11-23T12:54:37Z",
-   "date_source": "git",
-   "date_origin": null,
-   "duration": null,
-   "aliases": [
-    "9A_carbon-easing-curves_1.jpg"
-   ],
-   "image": "referencias/prints/9A_carbon-easing-curves_1.jpg",
-   "doc": "",
-   "skill_images": [
-    ".claude/skills/ui-motion/assets/visual-refs/9A_carbon-easing-curves_1.jpg"
-   ],
-   "screens": [
-    "motion"
-   ],
-   "code": "REF-0120",
-   "media": [
-    {
-     "src": "media/REF-0120/1.jpg",
-     "w": 960,
-     "h": 428,
-     "t": null
-    }
-   ],
-   "thumb": "media/REF-0120/1.jpg",
-   "thumb_w": 960,
-   "thumb_h": 428,
-   "loop": null,
-   "tags": [
-    "Carbon Design System (IBM, oficial)",
-    "GER",
-    "desktop-app-ui",
-    "micro-interação",
-    "motion",
-    "print",
-    "referência",
-    "ui-motion",
-    "website"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "print",
-   "id_post": "9B_dashboards_linha-e-barras_1",
-   "name": "dashboards · linha e barras",
-   "author": "NN/g (artigo)",
-   "author_name": "",
-   "url": "https://www.nngroup.com/articles/dashboards-preattentive/",
-   "what": "Gráfico de linha + barras de uso: o formato recomendado para dashboards",
-   "when": "Defender barras/linhas contra gauge/donut (`layout-patterns.md` §11). Obs.: as barras usam 4 cores sem rótulo de texto, o que o próprio critério pede para evitar",
-   "caption": "",
-   "segment": "CRM",
-   "segments": [
-    "CRM",
-    "FIN"
-   ],
-   "platforms": [
-    "desktop"
-   ],
-   "skills": [
-    "dashboard-ui",
-    "desktop-app-ui",
-    "segmento-crm",
-    "segmento-financeiro",
-    "ux-patterns"
-   ],
-   "date_added": "2026-11-23T12:54:37Z",
-   "date_source": "git",
-   "date_origin": null,
-   "duration": null,
-   "aliases": [
-    "9B_dashboards_linha-e-barras_1.jpg"
-   ],
-   "image": "referencias/prints/9B_dashboards_linha-e-barras_1.jpg",
-   "doc": "",
-   "skill_images": [
-    ".claude/skills/dashboard-ui/assets/visual-refs/9B_dashboards_linha-e-barras_1.jpg"
-   ],
-   "screens": [
-    "dashboard"
-   ],
-   "code": "REF-0121",
-   "media": [
-    {
-     "src": "media/REF-0121/1.jpg",
-     "w": 960,
-     "h": 428,
-     "t": null
-    }
-   ],
-   "thumb": "media/REF-0121/1.jpg",
-   "thumb_w": 960,
-   "thumb_h": 428,
-   "loop": null,
-   "tags": [
-    "CRM",
-    "FIN",
-    "NN/g (artigo)",
-    "dashboard",
-    "dashboard-ui",
-    "desktop",
-    "desktop-app-ui",
-    "gráfico",
-    "print",
-    "referência",
-    "segmento-crm",
-    "segmento-financeiro",
-    "ux-patterns"
    ],
    "cited_by": []
   },
@@ -16515,134 +13474,6 @@
   {
    "type": "reference",
    "kind": "print",
-   "id_post": "9B_tabs_google-finance-in-page_1",
-   "name": "tabs · google finance in page",
-   "author": "NN/g (`tabs-used-right`)",
-   "author_name": "",
-   "url": "https://www.nngroup.com/articles/tabs-used-right/",
-   "what": "Dois níveis de tabs internas (mercado e período) com gráfico. Referência para a tela de Resultados",
-   "when": "Tabs internas com filtro de período (§2)",
-   "caption": "",
-   "segment": "FIN",
-   "segments": [
-    "FIN"
-   ],
-   "platforms": [
-    "website"
-   ],
-   "skills": [
-    "desktop-app-ui",
-    "segmento-financeiro",
-    "ux-patterns"
-   ],
-   "date_added": "2026-11-23T12:54:37Z",
-   "date_source": "git",
-   "date_origin": null,
-   "duration": null,
-   "aliases": [
-    "9B_tabs_google-finance-in-page_1.jpg"
-   ],
-   "image": "referencias/prints/9B_tabs_google-finance-in-page_1.jpg",
-   "doc": "",
-   "skill_images": [
-    ".claude/skills/ux-patterns/assets/visual-refs/9B_tabs_google-finance-in-page_1.jpg"
-   ],
-   "screens": [],
-   "code": "REF-0126",
-   "media": [
-    {
-     "src": "media/REF-0126/1.jpg",
-     "w": 960,
-     "h": 428,
-     "t": null
-    }
-   ],
-   "thumb": "media/REF-0126/1.jpg",
-   "thumb_w": 960,
-   "thumb_h": 428,
-   "loop": null,
-   "tags": [
-    "FIN",
-    "NN/g (`tabs-used-right`)",
-    "desktop-app-ui",
-    "gráfico",
-    "print",
-    "referência",
-    "segmento-financeiro",
-    "ux-patterns",
-    "website"
-   ],
-   "cited_by": [
-    "CMP-FIN-07"
-   ]
-  },
-  {
-   "type": "reference",
-   "kind": "print",
-   "id_post": "9B_touch-targets_target-app_1",
-   "name": "touch targets · target app",
-   "author": "NN/g (`touch-target-size`)",
-   "author_name": "",
-   "url": "https://www.nngroup.com/articles/touch-target-size/",
-   "what": "Home com botões primários grandes (~2 cm) e tab bar de 5 itens com rótulo",
-   "when": "Alvo grande para ação primária e tab bar de 5 (§2–3)",
-   "caption": "",
-   "segment": "SAU",
-   "segments": [
-    "SAU"
-   ],
-   "platforms": [
-    "mobile",
-    "website"
-   ],
-   "skills": [
-    "mobile-app-ui",
-    "segmento-saude",
-    "ux-patterns"
-   ],
-   "date_added": "2026-11-23T12:54:37Z",
-   "date_source": "git",
-   "date_origin": null,
-   "duration": null,
-   "aliases": [
-    "9B_touch-targets_target-app_1.jpg"
-   ],
-   "image": "referencias/prints/9B_touch-targets_target-app_1.jpg",
-   "doc": "",
-   "skill_images": [
-    ".claude/skills/ux-patterns/assets/visual-refs/9B_touch-targets_target-app_1.jpg"
-   ],
-   "screens": [],
-   "code": "REF-0127",
-   "media": [
-    {
-     "src": "media/REF-0127/1.jpg",
-     "w": 960,
-     "h": 428,
-     "t": null
-    }
-   ],
-   "thumb": "media/REF-0127/1.jpg",
-   "thumb_w": 960,
-   "thumb_h": 428,
-   "loop": null,
-   "tags": [
-    "NN/g (`touch-target-size`)",
-    "SAU",
-    "mobile",
-    "mobile-app-ui",
-    "print",
-    "referência",
-    "segmento-saude",
-    "tab bar",
-    "ux-patterns",
-    "website"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "print",
    "id_post": "9D_motion-examples-swipe_1",
    "name": "motion examples swipe",
    "author": "motion.dev (Motion for React, oficial)",
@@ -16700,70 +13531,6 @@
     "referência",
     "ui-motion",
     "website"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "print",
-   "id_post": "9C_coolors_contrast-checker_1",
-   "name": "coolors · contrast checker",
-   "author": "Coolors",
-   "author_name": "",
-   "url": "https://coolors.co/contrast-checker/112a46-acc8e5",
-   "what": "ferramenta de contraste: campos de cor, razão 8.42, nota por tamanho de texto",
-   "when": "Mostrar como validar contraste dos tokens",
-   "caption": "",
-   "segment": "MPE",
-   "segments": [
-    "MPE"
-   ],
-   "platforms": [
-    "website"
-   ],
-   "skills": [
-    "design-direction",
-    "segmento-marca-pessoal",
-    "website-ui"
-   ],
-   "date_added": "2026-11-23T12:58:14Z",
-   "date_source": "git",
-   "date_origin": null,
-   "duration": null,
-   "aliases": [
-    "9C_coolors_contrast-checker_1.jpg"
-   ],
-   "image": "referencias/prints/9C_coolors_contrast-checker_1.jpg",
-   "doc": "",
-   "skill_images": [
-    ".claude/skills/design-direction/assets/visual-refs/9C_coolors_contrast-checker_1.jpg"
-   ],
-   "screens": [
-    "formulário"
-   ],
-   "code": "REF-0129",
-   "media": [
-    {
-     "src": "media/REF-0129/1.jpg",
-     "w": 960,
-     "h": 428,
-     "t": null
-    }
-   ],
-   "thumb": "media/REF-0129/1.jpg",
-   "thumb_w": 960,
-   "thumb_h": 428,
-   "loop": null,
-   "tags": [
-    "Coolors",
-    "MPE",
-    "design-direction",
-    "formulário",
-    "print",
-    "referência",
-    "segmento-marca-pessoal",
-    "website",
-    "website-ui"
    ],
    "cited_by": []
   },
@@ -17118,273 +13885,6 @@
   {
    "type": "reference",
    "kind": "print",
-   "id_post": "9C_typewolf_google-fonts_1",
-   "name": "typewolf · google fonts",
-   "author": "Typewolf",
-   "author_name": "",
-   "url": "https://www.typewolf.com/google-fonts",
-   "what": "lista \"40 Best Google Fonts\" (open source, uso comercial) e nota de fontes boas para texto corrido",
-   "when": "Escolher fonte open source com vários pesos",
-   "caption": "",
-   "segment": "MPE",
-   "segments": [
-    "MPE"
-   ],
-   "platforms": [
-    "website"
-   ],
-   "skills": [
-    "design-direction",
-    "segmento-marca-pessoal",
-    "website-ui"
-   ],
-   "date_added": "2026-11-23T12:58:14Z",
-   "date_source": "git",
-   "date_origin": null,
-   "duration": null,
-   "aliases": [
-    "9C_typewolf_google-fonts_1.jpg"
-   ],
-   "image": "referencias/prints/9C_typewolf_google-fonts_1.jpg",
-   "doc": "",
-   "skill_images": [
-    ".claude/skills/design-direction/assets/visual-refs/9C_typewolf_google-fonts_1.jpg"
-   ],
-   "screens": [
-    "lista/tabela",
-    "marca/cor"
-   ],
-   "code": "REF-0135",
-   "media": [
-    {
-     "src": "media/REF-0135/1.jpg",
-     "w": 960,
-     "h": 428,
-     "t": null
-    }
-   ],
-   "thumb": "media/REF-0135/1.jpg",
-   "thumb_w": 960,
-   "thumb_h": 428,
-   "loop": null,
-   "tags": [
-    "MPE",
-    "Typewolf",
-    "design-direction",
-    "lista/tabela",
-    "marca/cor",
-    "print",
-    "referência",
-    "segmento-marca-pessoal",
-    "tipografia",
-    "website",
-    "website-ui"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "galeria",
-   "id_post": "ref_dribbble_dashboard-ui_1",
-   "name": "dribbble · dashboard ui",
-   "author": "Dribbble (galeria da tag)",
-   "author_name": "",
-   "url": "https://dribbble.com/tags/dashboard-ui",
-   "what": "Grade de shots: \"Overview Panel\" claro (RonDesignLab) num monitor, painel escuro com grafo e 45% (George Railean), stats de atleta (Nixtio); banner de cookies cobre um canto",
-   "when": "Mostrar tendência visual de dashboards; não usar como regra (`domain-examples.md` §30a)",
-   "caption": "",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "desktop"
-   ],
-   "skills": [
-    "dashboard-ui",
-    "desktop-app-ui"
-   ],
-   "date_added": "2026-11-23T12:58:14Z",
-   "date_source": "git",
-   "date_origin": null,
-   "duration": null,
-   "aliases": [
-    "ref_dribbble_dashboard-ui_1.jpg"
-   ],
-   "image": "referencias/prints/ref_dribbble_dashboard-ui_1.jpg",
-   "doc": "",
-   "skill_images": [
-    ".claude/skills/dashboard-ui/assets/visual-refs/ref_dribbble_dashboard-ui_1.jpg"
-   ],
-   "screens": [
-    "dashboard"
-   ],
-   "code": "REF-0136",
-   "media": [
-    {
-     "src": "media/REF-0136/1.jpg",
-     "w": 960,
-     "h": 428,
-     "t": null
-    }
-   ],
-   "thumb": "media/REF-0136/1.jpg",
-   "thumb_w": 960,
-   "thumb_h": 428,
-   "loop": null,
-   "tags": [
-    "Dribbble (galeria da tag)",
-    "GER",
-    "dark mode",
-    "dashboard",
-    "dashboard-ui",
-    "desktop",
-    "desktop-app-ui",
-    "galeria",
-    "referência"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "print",
-   "id_post": "DgFUOPxtOJK",
-   "name": "The ABC of UI — 42 microinterações",
-   "author": "@anside_design",
-   "author_name": "Design. Web. Video production",
-   "url": "https://www.instagram.com/reel/DgFUOPxtOJK/",
-   "what": "grade 6×7 \"The ABC of UI\" com 42 microinterações",
-   "when": "Inventário de micro-interações (`micro-interactions.md` §15)",
-   "caption": "\"The ABC of UI ✦ 42 micro-interactions that make an interface feel alive: toggles, buttons, loaders, docs and more.\" Detalhes bem feitos passam despercebidos, mas a falta deles deixa o produto \"flat\". 461 comentários, vários pedindo o pacote (\"Want\").",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "mobile",
-    "website"
-   ],
-   "skills": [
-    "ui-motion"
-   ],
-   "date_added": "2026-11-23T21:14:00Z",
-   "date_source": "whatsapp",
-   "date_origin": "2026-11-23",
-   "duration": null,
-   "aliases": [
-    "10A_DgFUOPxtOJK_1.jpg",
-    "DgFUOPxtOJK_1.jpg"
-   ],
-   "image": "referencias/prints/10A_DgFUOPxtOJK_1.jpg",
-   "doc": "docs/achados/rodada-10A.md",
-   "skill_images": [
-    ".claude/skills/ui-motion/assets/visual-refs/DgFUOPxtOJK_1.jpg"
-   ],
-   "screens": [
-    "detalhe",
-    "motion"
-   ],
-   "code": "REF-0137",
-   "media": [
-    {
-     "src": "media/REF-0137/1.jpg",
-     "w": 1200,
-     "h": 706,
-     "t": null
-    }
-   ],
-   "thumb": "media/REF-0137/1.jpg",
-   "thumb_w": 1200,
-   "thumb_h": 706,
-   "loop": null,
-   "tags": [
-    "@anside_design",
-    "GER",
-    "botão",
-    "detalhe",
-    "loader",
-    "micro-interação",
-    "mobile",
-    "motion",
-    "print",
-    "referência",
-    "ui-motion",
-    "website"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "print",
-   "id_post": "DgEyy8nRybB",
-   "name": "Scroll que segue o visitante (Follow, don't lead)",
-   "author": "@theglidestudio",
-   "author_name": "The Glide Studio",
-   "url": "https://www.instagram.com/reel/DgEyy8nRybB/",
-   "what": "\"Follow, don't lead.\" LEADS × FOLLOWS",
-   "when": "motion de portfólio/landing ligado ao scroll do visitante, sem sequestrar (`TPL-MPE-04`)",
-   "caption": "Your page fights the person scrolling it.\" Na versão calma, o polegar dita o ritmo; parou de rolar, o movimento para. \"Motion should follow the visitor.",
-   "segment": "MPE",
-   "segments": [
-    "MPE",
-    "CRM"
-   ],
-   "platforms": [
-    "mobile",
-    "website"
-   ],
-   "skills": [
-    "segmento-marca-pessoal",
-    "ui-motion"
-   ],
-   "date_added": "2026-11-23T23:32:00Z",
-   "date_source": "whatsapp",
-   "date_origin": "2026-11-23",
-   "duration": null,
-   "aliases": [
-    "10A_DgEyy8nRybB_1.jpg",
-    "DgEyy8nRybB_1.jpg"
-   ],
-   "image": "referencias/prints/10A_DgEyy8nRybB_1.jpg",
-   "doc": "docs/achados/rodada-10A.md",
-   "skill_images": [
-    ".claude/skills/segmento-marca-pessoal/assets/visual-refs/10A_DgEyy8nRybB_1.jpg"
-   ],
-   "screens": [
-    "motion"
-   ],
-   "code": "REF-0138",
-   "media": [
-    {
-     "src": "media/REF-0138/1.jpg",
-     "w": 1200,
-     "h": 662,
-     "t": null
-    }
-   ],
-   "thumb": "media/REF-0138/1.jpg",
-   "thumb_w": 1200,
-   "thumb_h": 662,
-   "loop": null,
-   "tags": [
-    "@theglidestudio",
-    "CRM",
-    "MPE",
-    "mobile",
-    "motion",
-    "print",
-    "referência",
-    "segmento-marca-pessoal",
-    "ui-motion",
-    "website"
-   ],
-   "cited_by": [
-    "TPL-MPE-04"
-   ]
-  },
-  {
-   "type": "reference",
-   "kind": "print",
    "id_post": "DfkL5N_H4GK",
    "name": "App mobile de analytics de vendas — Sales Insights",
    "author": "@uimunna",
@@ -17448,304 +13948,6 @@
    "cited_by": [
     "CMP-FIN-01"
    ]
-  },
-  {
-   "type": "reference",
-   "kind": "print",
-   "id_post": "1e6gnFwAJ5",
-   "name": "6 leis de UX com prova lado a lado — Lei 06: excesso de escolha",
-   "author": "Motion Ui Interface",
-   "author_name": "",
-   "url": "https://www.facebook.com/reel/1672868617603233",
-   "what": "\"LAW 06 — CHOICE OVERLOAD\": 24 opções × 6 opções",
-   "when": "",
-   "caption": "\"Six laws. Six side-by-side proofs.… See more\" (cortada). A URL do share redireciona para facebook.com/reel/1672868617603233. Reações: 1,8 mil, 177 compartilhamentos.",
-   "segment": "JUR",
-   "segments": [
-    "JUR"
-   ],
-   "platforms": [
-    "mobile",
-    "website"
-   ],
-   "skills": [],
-   "date_added": "2026-11-24T22:52:00Z",
-   "date_source": "whatsapp",
-   "date_origin": null,
-   "duration": null,
-   "aliases": [
-    "10A_1e6gnFwAJ5_1.jpg"
-   ],
-   "image": "referencias/prints/10A_1e6gnFwAJ5_1.jpg",
-   "doc": "docs/achados/rodada-10A.md",
-   "screens": [
-    "motion"
-   ],
-   "code": "REF-0140",
-   "media": [
-    {
-     "src": "media/REF-0140/1.jpg",
-     "w": 1200,
-     "h": 662,
-     "t": null
-    }
-   ],
-   "thumb": "media/REF-0140/1.jpg",
-   "thumb_w": 1200,
-   "thumb_h": 662,
-   "loop": null,
-   "tags": [
-    "JUR",
-    "Motion Ui Interface",
-    "leis de UX",
-    "mobile",
-    "motion",
-    "print",
-    "referência",
-    "website"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "print",
-   "id_post": "1A19QTSisE",
-   "name": "Seis apps, um segredo cada",
-   "author": "Motion Ui Interface",
-   "author_name": "",
-   "url": "https://www.facebook.com/share/1A19QTSisE/",
-   "what": "página do autor com post \"Six apps, one secret each.\"",
-   "when": "",
-   "caption": "o link abre a página \"Motion Ui Interface\" (9,5 mil seguidores), cujo post mais recente é de 23/11 11:00: \"Six apps hide a clever trick from you…. See more\". Não é possível afirmar que seja o post do share (não verificado).",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "mobile"
-   ],
-   "skills": [],
-   "date_added": "2026-11-24T22:54:00Z",
-   "date_source": "whatsapp",
-   "date_origin": null,
-   "duration": null,
-   "aliases": [
-    "10A_1A19QTSisE_1.jpg"
-   ],
-   "image": "referencias/prints/10A_1A19QTSisE_1.jpg",
-   "doc": "docs/achados/rodada-10A.md",
-   "screens": [
-    "motion"
-   ],
-   "code": "REF-0141",
-   "media": [
-    {
-     "src": "media/REF-0141/1.jpg",
-     "w": 684,
-     "h": 662,
-     "t": null
-    }
-   ],
-   "thumb": "media/REF-0141/1.jpg",
-   "thumb_w": 684,
-   "thumb_h": 662,
-   "loop": null,
-   "tags": [
-    "GER",
-    "Motion Ui Interface",
-    "mobile",
-    "motion",
-    "print",
-    "referência"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "print",
-   "id_post": "Deq_kvJBI3g",
-   "name": "5 correções de layout para celular de 375 px (UX Engine 2",
-   "author": "@designmotionhq",
-   "author_name": "UX Patterns · Design + Motion",
-   "url": "https://www.instagram.com/reel/Deq_kvJBI3g/",
-   "what": "\"FIX 2 · BIG NUMBERS\": €5.3M quebrado × em uma linha",
-   "when": "Número grande que quebra no celular (`layout-patterns.md` §2)",
-   "caption": "\"Your app fits the laptop. On a 375px phone, five things break.\" UX Engine 2.3 traz essas correções por padrão (link na bio). #claudecode.",
-   "segment": "FIN",
-   "segments": [
-    "FIN",
-    "PUB",
-    "MPE"
-   ],
-   "platforms": [
-    "mobile",
-    "website"
-   ],
-   "skills": [
-    "dashboard-ui",
-    "segmento-financeiro",
-    "segmento-publicidade",
-    "ux-patterns"
-   ],
-   "date_added": "2026-11-25T00:34:00Z",
-   "date_source": "whatsapp",
-   "date_origin": "2026-10-19",
-   "duration": null,
-   "aliases": [
-    "10A_Deq_kvJBI3g_1.jpg",
-    "Deq_kvJBI3g_1.jpg"
-   ],
-   "image": "referencias/prints/10A_Deq_kvJBI3g_1.jpg",
-   "doc": "docs/achados/rodada-10A.md",
-   "skill_images": [
-    ".claude/skills/dashboard-ui/assets/visual-refs/Deq_kvJBI3g_1.jpg"
-   ],
-   "screens": [],
-   "code": "REF-0142",
-   "media": [
-    {
-     "src": "media/REF-0142/1.jpg",
-     "w": 1200,
-     "h": 662,
-     "t": null
-    }
-   ],
-   "thumb": "media/REF-0142/1.jpg",
-   "thumb_w": 1200,
-   "thumb_h": 662,
-   "loop": null,
-   "tags": [
-    "@designmotionhq",
-    "FIN",
-    "IA",
-    "MPE",
-    "PUB",
-    "dashboard-ui",
-    "mobile",
-    "print",
-    "referência",
-    "segmento-financeiro",
-    "segmento-publicidade",
-    "ux-patterns",
-    "website"
-   ],
-   "cited_by": [
-    "TPL-PUB-01",
-    "CMP-FIN-01",
-    "CMP-PUB-05"
-   ]
-  },
-  {
-   "type": "reference",
-   "kind": "print",
-   "id_post": "DgDhbRvIG-T",
-   "name": "8 repositórios de skills e ferramentas de IA (carrossel editorial bege…",
-   "author": "@gut1n",
-   "author_name": "Pedro Augusto",
-   "url": "https://www.instagram.com/p/DgDhbRvIG-T/",
-   "what": "capa \"8 REPOSITÓRIOS DO GITHUB QUE ESTÃO BOMBANDO\"",
-   "when": "",
-   "caption": "\"Comente 'L54'\" para o guia. 8 repositórios \"bombando\". 127 comentários (quase todos \"L54\").",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "mobile",
-    "desktop",
-    "website"
-   ],
-   "skills": [],
-   "date_added": "2026-11-27T04:17:00Z",
-   "date_source": "whatsapp",
-   "date_origin": "2026-11-22",
-   "duration": null,
-   "aliases": [
-    "10A_DgDhbRvIG-T_1.jpg"
-   ],
-   "image": "referencias/prints/10A_DgDhbRvIG-T_1.jpg",
-   "doc": "docs/achados/rodada-10A.md",
-   "screens": [],
-   "code": "REF-0143",
-   "media": [
-    {
-     "src": "media/REF-0143/1.jpg",
-     "w": 1200,
-     "h": 706,
-     "t": null
-    }
-   ],
-   "thumb": "media/REF-0143/1.jpg",
-   "thumb_w": 1200,
-   "thumb_h": 706,
-   "loop": null,
-   "tags": [
-    "@gut1n",
-    "GER",
-    "IA",
-    "desktop",
-    "mobile",
-    "print",
-    "referência",
-    "website"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "print",
-   "id_post": "Df4SUQYHWZA",
-   "name": "8 repositórios do GitHub como base para apps com Claude Code",
-   "author": "@gut1n",
-   "author_name": "Pedro Augusto",
-   "url": "https://www.instagram.com/p/Df4SUQYHWZA/",
-   "what": "capa \"O GITHUB ESCONDE 8 FERRAMENTAS INSANAS PRO CLAUDE CODE\"",
-   "when": "",
-   "caption": "\"Comente 'K18'\" para receber o guia completo. Em vez de pedir ao Claude Code para criar tudo do zero, dar uma base do GitHub. Cita next-forge, skills do Expo, Instant, Nhost, Puck, assistant-ui, React Native Reusables e Lago. 100 comentários (quase todos \"K18\").",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "mobile",
-    "desktop",
-    "website"
-   ],
-   "skills": [],
-   "date_added": "2026-11-27T04:25:00Z",
-   "date_source": "whatsapp",
-   "date_origin": "2026-11-18",
-   "duration": null,
-   "aliases": [
-    "10A_Df4SUQYHWZA_1.jpg"
-   ],
-   "image": "referencias/prints/10A_Df4SUQYHWZA_1.jpg",
-   "doc": "docs/achados/rodada-10A.md",
-   "screens": [],
-   "code": "REF-0144",
-   "media": [
-    {
-     "src": "media/REF-0144/1.jpg",
-     "w": 1200,
-     "h": 706,
-     "t": null
-    }
-   ],
-   "thumb": "media/REF-0144/1.jpg",
-   "thumb_w": 1200,
-   "thumb_h": 706,
-   "loop": null,
-   "tags": [
-    "@gut1n",
-    "GER",
-    "IA",
-    "desktop",
-    "mobile",
-    "print",
-    "referência",
-    "website"
-   ],
-   "cited_by": []
   },
   {
    "type": "reference",
@@ -20206,73 +16408,6 @@
   {
    "type": "reference",
    "kind": "galeria",
-   "id_post": "9C_landing_land-book_1",
-   "name": "Galeria Land-book com filtros",
-   "author": "Land-book",
-   "author_name": "",
-   "url": "https://land-book.com",
-   "what": "abas (Websites, Sections, Mobile, Motion) e filtros por tipo de página; banner de cookies cobre parte",
-   "when": "fonte de benchmark: filtrar \"Portfolio\" e \"Case Study\"; extrair estrutura (`website-ui/references/benchmark-sources.md`)",
-   "caption": "",
-   "segment": "MPE",
-   "segments": [
-    "MPE"
-   ],
-   "platforms": [
-    "website"
-   ],
-   "skills": [
-    "segmento-marca-pessoal",
-    "website-ui"
-   ],
-   "date_added": "2026-11-27T22:19:19Z",
-   "date_source": "git",
-   "date_origin": null,
-   "duration": null,
-   "aliases": [
-    "9C_landing_land-book_1.jpg"
-   ],
-   "image": "referencias/prints/9C_landing_land-book_1.jpg",
-   "doc": "",
-   "skill_images": [
-    ".claude/skills/segmento-marca-pessoal/assets/visual-refs/9C_landing_land-book_1.jpg"
-   ],
-   "screens": [
-    "landing",
-    "motion"
-   ],
-   "code": "REF-0183",
-   "media": [
-    {
-     "src": "media/REF-0183/1.jpg",
-     "w": 960,
-     "h": 428,
-     "t": null
-    }
-   ],
-   "thumb": "media/REF-0183/1.jpg",
-   "thumb_w": 960,
-   "thumb_h": 428,
-   "loop": null,
-   "tags": [
-    "Land-book",
-    "MPE",
-    "galeria",
-    "landing",
-    "mobile",
-    "motion",
-    "referência",
-    "segmento-marca-pessoal",
-    "website",
-    "website-ui"
-   ],
-   "cited_by": [
-    "TPL-MPE-04"
-   ]
-  },
-  {
-   "type": "reference",
-   "kind": "galeria",
    "id_post": "9C_portfolio_awwwards-daniel-neath_1",
    "name": "Portfólio de product design premiado",
    "author": "Awwwards / Daniel Neath",
@@ -20332,74 +16467,6 @@
    ],
    "cited_by": [
     "TPL-MPE-04"
-   ]
-  },
-  {
-   "type": "reference",
-   "kind": "galeria",
-   "id_post": "9C_portfolio_siteinspire_1",
-   "name": "Galeria SiteInspire com categorias",
-   "author": "SiteInspire",
-   "author_name": "",
-   "url": "https://www.siteinspire.com/websites",
-   "what": "galeria e filtros por categoria (Portfolio, Typographic, Minimal etc.)",
-   "when": "fonte de benchmark de site de agência; extrair estrutura, não visual (`TPL-PUB-03`)",
-   "caption": "",
-   "segment": "PUB",
-   "segments": [
-    "PUB",
-    "MPE"
-   ],
-   "platforms": [
-    "website"
-   ],
-   "skills": [
-    "segmento-publicidade",
-    "website-ui"
-   ],
-   "date_added": "2026-11-27T22:19:19Z",
-   "date_source": "git",
-   "date_origin": null,
-   "duration": null,
-   "aliases": [
-    "9C_portfolio_siteinspire_1.jpg"
-   ],
-   "image": "referencias/prints/9C_portfolio_siteinspire_1.jpg",
-   "doc": "",
-   "skill_images": [
-    ".claude/skills/segmento-publicidade/assets/visual-refs/9C_portfolio_siteinspire_1.jpg"
-   ],
-   "screens": [
-    "marca/cor"
-   ],
-   "code": "REF-0185",
-   "media": [
-    {
-     "src": "media/REF-0185/1.jpg",
-     "w": 960,
-     "h": 428,
-     "t": null
-    }
-   ],
-   "thumb": "media/REF-0185/1.jpg",
-   "thumb_w": 960,
-   "thumb_h": 428,
-   "loop": null,
-   "tags": [
-    "MPE",
-    "PUB",
-    "SiteInspire",
-    "galeria",
-    "gráfico",
-    "marca/cor",
-    "referência",
-    "segmento-publicidade",
-    "tipografia",
-    "website",
-    "website-ui"
-   ],
-   "cited_by": [
-    "TPL-PUB-03"
    ]
   },
   {
@@ -20899,6 +16966,3488 @@
     "CMP-FIN-19",
     "CMP-FIN-20"
    ]
+  }
+ ],
+ "palettes": [
+  {
+   "name": "Charcoal Black + Royal Blue + Tangerine Orange",
+   "kind": "2+1",
+   "colors": [
+    {
+     "role": "base 1",
+     "name": "Charcoal Black",
+     "hex": "#24222D"
+    },
+    {
+     "role": "base 2",
+     "name": "Royal Blue",
+     "hex": "#1657F9"
+    },
+    {
+     "role": "acento",
+     "name": "Tangerine Orange",
+     "hex": "#F17E07"
+    }
+   ],
+   "note": "\"completely different vibe\"",
+   "brand_only": false,
+   "source": "DfIaULMIRC",
+   "source_ids": [
+    "DfIaULMIRC-"
+   ],
+   "tokens": {
+    "bg": "#24222D",
+    "surface": "#312F3A",
+    "text": "#FFFFFF",
+    "muted": "#ACABAF",
+    "border": "#47454F",
+    "dark": true,
+    "action": "#F17E07",
+    "on_action": "#111111",
+    "action_text": "#F17E07",
+    "secondary": "#1657F9"
+   },
+   "contrast": {
+    "text": 15.7,
+    "muted": 6.9,
+    "action": 5.8,
+    "on_action": 6.9
+   },
+   "adjusted": false,
+   "code": "PAL-001",
+   "type": "palette",
+   "mode": "escuro",
+   "hexes": [
+    "#24222D",
+    "#1657F9",
+    "#F17E07"
+   ],
+   "tags": [
+    "#1657F9",
+    "#24222D",
+    "#F17E07",
+    "2+1",
+    "Charcoal Black",
+    "Royal Blue",
+    "Tangerine Orange",
+    "escuro",
+    "paleta"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0004"
+   ]
+  },
+  {
+   "name": "Marshmallow White + Galactic Violet + Bubblegum Pink",
+   "kind": "2+1",
+   "colors": [
+    {
+     "role": "base 1",
+     "name": "Marshmallow White",
+     "hex": "#EDEDEF"
+    },
+    {
+     "role": "base 2",
+     "name": "Galactic Violet",
+     "hex": "#5630F7"
+    },
+    {
+     "role": "acento",
+     "name": "Bubblegum Pink",
+     "hex": "#F353CF"
+    }
+   ],
+   "note": "\"pretty basic\" → \"looks premium\"",
+   "brand_only": true,
+   "source": "DfIaULMIRC",
+   "source_ids": [
+    "DfIaULMIRC-"
+   ],
+   "tokens": {
+    "bg": "#EDEDEF",
+    "surface": "#E5E5E7",
+    "text": "#111111",
+    "muted": "#656565",
+    "border": "#CACACB",
+    "dark": false,
+    "action": "#F353CF",
+    "on_action": "#111111",
+    "action_text": "#AA3A91",
+    "secondary": "#5630F7"
+   },
+   "contrast": {
+    "text": 16.2,
+    "muted": 5.0,
+    "action": 2.6,
+    "on_action": 6.2
+   },
+   "adjusted": true,
+   "code": "PAL-002",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#EDEDEF",
+    "#5630F7",
+    "#F353CF"
+   ],
+   "tags": [
+    "#5630F7",
+    "#EDEDEF",
+    "#F353CF",
+    "2+1",
+    "Bubblegum Pink",
+    "Galactic Violet",
+    "Marshmallow White",
+    "claro",
+    "paleta"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0004"
+   ]
+  },
+  {
+   "name": "Aqua Jade + Midnight Abyss + Baby Pink",
+   "kind": "2+1",
+   "colors": [
+    {
+     "role": "base 1",
+     "name": "Aqua Jade",
+     "hex": "#82FFEE"
+    },
+    {
+     "role": "base 2",
+     "name": "Midnight Abyss",
+     "hex": "#171C44"
+    },
+    {
+     "role": "acento",
+     "name": "Baby Pink",
+     "hex": "#F66ACB"
+    }
+   ],
+   "note": "\"already a great combo\" → \"impossible to ignore\"",
+   "brand_only": false,
+   "source": "DfIaULMIRC",
+   "source_ids": [
+    "DfIaULMIRC-"
+   ],
+   "tokens": {
+    "bg": "#82FFEE",
+    "surface": "#7DF6E6",
+    "text": "#111111",
+    "muted": "#3C6B65",
+    "border": "#70D9CB",
+    "dark": false,
+    "action": "#F66ACB",
+    "on_action": "#111111",
+    "action_text": "#A04584",
+    "secondary": "#171C44"
+   },
+   "contrast": {
+    "text": 15.7,
+    "muted": 5.0,
+    "action": 2.2,
+    "on_action": 7.1
+   },
+   "adjusted": true,
+   "code": "PAL-003",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#82FFEE",
+    "#171C44",
+    "#F66ACB"
+   ],
+   "tags": [
+    "#171C44",
+    "#82FFEE",
+    "#F66ACB",
+    "2+1",
+    "Aqua Jade",
+    "Baby Pink",
+    "Midnight Abyss",
+    "claro",
+    "paleta"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0004"
+   ]
+  },
+  {
+   "name": "Mandarin Orange + Forest Green + Crest Yellow",
+   "kind": "2+1",
+   "colors": [
+    {
+     "role": "base 1",
+     "name": "Mandarin Orange",
+     "hex": "#F0450D"
+    },
+    {
+     "role": "base 2",
+     "name": "Forest Green",
+     "hex": "#076849"
+    },
+    {
+     "role": "acento",
+     "name": "Crest Yellow",
+     "hex": "#E0FC5A"
+    }
+   ],
+   "note": "\"now you know exactly where to click\"",
+   "brand_only": false,
+   "source": "DfKxflroHj3",
+   "source_ids": [
+    "DfKxflroHj3"
+   ],
+   "tokens": {
+    "bg": "#076849",
+    "surface": "#167154",
+    "text": "#FFFFFF",
+    "muted": "#C2DAD2",
+    "border": "#2F8066",
+    "dark": true,
+    "action": "#E0FC5A",
+    "on_action": "#111111",
+    "action_text": "#E0FC5A",
+    "secondary": "#F0450D"
+   },
+   "contrast": {
+    "text": 6.8,
+    "muted": 4.6,
+    "action": 5.9,
+    "on_action": 16.4
+   },
+   "adjusted": true,
+   "code": "PAL-004",
+   "type": "palette",
+   "mode": "escuro",
+   "hexes": [
+    "#F0450D",
+    "#076849",
+    "#E0FC5A"
+   ],
+   "tags": [
+    "#076849",
+    "#E0FC5A",
+    "#F0450D",
+    "2+1",
+    "Crest Yellow",
+    "Forest Green",
+    "Mandarin Orange",
+    "escuro",
+    "paleta"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0005"
+   ]
+  },
+  {
+   "name": "Onyx Black + Electric Indigo + Tropical Mint",
+   "kind": "2+1",
+   "colors": [
+    {
+     "role": "base 1",
+     "name": "Onyx Black",
+     "hex": "#02000B"
+    },
+    {
+     "role": "base 2",
+     "name": "Electric Indigo",
+     "hex": "#621CF6"
+    },
+    {
+     "role": "acento",
+     "name": "Tropical Mint",
+     "hex": "#91FFBF"
+    }
+   ],
+   "note": "\"a bit forgettable\" → \"you'd recognize it anywhere\"",
+   "brand_only": true,
+   "source": "DfKxflroHj3",
+   "source_ids": [
+    "DfKxflroHj3"
+   ],
+   "tokens": {
+    "bg": "#02000B",
+    "surface": "#110F1A",
+    "text": "#FFFFFF",
+    "muted": "#9F9EA2",
+    "border": "#2A2932",
+    "dark": true,
+    "action": "#91FFBF",
+    "on_action": "#111111",
+    "action_text": "#91FFBF",
+    "secondary": "#621CF6"
+   },
+   "contrast": {
+    "text": 20.8,
+    "muted": 7.8,
+    "action": 17.1,
+    "on_action": 15.5
+   },
+   "adjusted": false,
+   "code": "PAL-005",
+   "type": "palette",
+   "mode": "escuro",
+   "hexes": [
+    "#02000B",
+    "#621CF6",
+    "#91FFBF"
+   ],
+   "tags": [
+    "#02000B",
+    "#621CF6",
+    "#91FFBF",
+    "2+1",
+    "Electric Indigo",
+    "Onyx Black",
+    "Tropical Mint",
+    "escuro",
+    "paleta"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0005"
+   ]
+  },
+  {
+   "name": "Seal Blue + Navy Blue + Crimson Pink",
+   "kind": "2+1",
+   "colors": [
+    {
+     "role": "base 1",
+     "name": "Seal Blue",
+     "hex": "#DDF1FA"
+    },
+    {
+     "role": "base 2",
+     "name": "Navy Blue",
+     "hex": "#092C54"
+    },
+    {
+     "role": "acento",
+     "name": "Crimson Pink",
+     "hex": "#F15A87"
+    }
+   ],
+   "note": "\"the whole page comes together\"",
+   "brand_only": false,
+   "source": "DfKxflroHj3",
+   "source_ids": [
+    "DfKxflroHj3"
+   ],
+   "tokens": {
+    "bg": "#DDF1FA",
+    "surface": "#D5E9F1",
+    "text": "#111111",
+    "muted": "#5F666A",
+    "border": "#BCCDD5",
+    "dark": false,
+    "action": "#F15A87",
+    "on_action": "#111111",
+    "action_text": "#B54465",
+    "secondary": "#092C54"
+   },
+   "contrast": {
+    "text": 16.2,
+    "muted": 5.0,
+    "action": 2.8,
+    "on_action": 5.9
+   },
+   "adjusted": true,
+   "code": "PAL-006",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#DDF1FA",
+    "#092C54",
+    "#F15A87"
+   ],
+   "tags": [
+    "#092C54",
+    "#DDF1FA",
+    "#F15A87",
+    "2+1",
+    "Crimson Pink",
+    "Navy Blue",
+    "Seal Blue",
+    "claro",
+    "paleta"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0005"
+   ]
+  },
+  {
+   "name": "Obsidian Black + Ice Grey + Racing Red",
+   "kind": "2+1",
+   "colors": [
+    {
+     "role": "base 1",
+     "name": "Obsidian Black",
+     "hex": "#12121A"
+    },
+    {
+     "role": "base 2",
+     "name": "Ice Grey",
+     "hex": "#E0E5E9"
+    },
+    {
+     "role": "acento",
+     "name": "Racing Red",
+     "hex": "#DF0A40"
+    }
+   ],
+   "note": "\"clean but cold\" → \"the whole brand has energy\"",
+   "brand_only": false,
+   "source": "Dfa860wIQn4",
+   "source_ids": [
+    "Dfa860wIQn4"
+   ],
+   "tokens": {
+    "bg": "#E0E5E9",
+    "surface": "#D8DDE1",
+    "text": "#111111",
+    "muted": "#606263",
+    "border": "#BFC3C6",
+    "dark": false,
+    "action": "#DF0A40",
+    "on_action": "#FFFFFF",
+    "action_text": "#C9093A",
+    "secondary": "#12121A"
+   },
+   "contrast": {
+    "text": 14.9,
+    "muted": 4.8,
+    "action": 3.9,
+    "on_action": 4.9
+   },
+   "adjusted": true,
+   "code": "PAL-007",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#12121A",
+    "#E0E5E9",
+    "#DF0A40"
+   ],
+   "tags": [
+    "#12121A",
+    "#DF0A40",
+    "#E0E5E9",
+    "2+1",
+    "Ice Grey",
+    "Obsidian Black",
+    "Racing Red",
+    "claro",
+    "paleta"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0008"
+   ]
+  },
+  {
+   "name": "Deep Charcoal + Electric Violet + Acid Lime",
+   "kind": "2+1",
+   "colors": [
+    {
+     "role": "base 1",
+     "name": "Deep Charcoal",
+     "hex": "#1C171E"
+    },
+    {
+     "role": "base 2",
+     "name": "Electric Violet",
+     "hex": "#7226F8"
+    },
+    {
+     "role": "acento",
+     "name": "Acid Lime",
+     "hex": "#BDFF07"
+    }
+   ],
+   "note": "\"now try scrolling past it\"",
+   "brand_only": true,
+   "source": "Dfa860wIQn4",
+   "source_ids": [
+    "Dfa860wIQn4"
+   ],
+   "tokens": {
+    "bg": "#1C171E",
+    "surface": "#2A252C",
+    "text": "#FFFFFF",
+    "muted": "#A9A7AA",
+    "border": "#403C42",
+    "dark": true,
+    "action": "#BDFF07",
+    "on_action": "#111111",
+    "action_text": "#BDFF07",
+    "secondary": "#7226F8"
+   },
+   "contrast": {
+    "text": 17.6,
+    "muted": 7.4,
+    "action": 14.7,
+    "on_action": 15.7
+   },
+   "adjusted": false,
+   "code": "PAL-008",
+   "type": "palette",
+   "mode": "escuro",
+   "hexes": [
+    "#1C171E",
+    "#7226F8",
+    "#BDFF07"
+   ],
+   "tags": [
+    "#1C171E",
+    "#7226F8",
+    "#BDFF07",
+    "2+1",
+    "Acid Lime",
+    "Deep Charcoal",
+    "Electric Violet",
+    "escuro",
+    "paleta"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0008"
+   ]
+  },
+  {
+   "name": "Raspberry Pink + Pale Pink + Butter Yellow",
+   "kind": "2+1",
+   "colors": [
+    {
+     "role": "base 1",
+     "name": "Raspberry Pink",
+     "hex": "#B10050"
+    },
+    {
+     "role": "base 2",
+     "name": "Pale Pink",
+     "hex": "#FBCAE0"
+    },
+    {
+     "role": "acento",
+     "name": "Butter Yellow",
+     "hex": "#F7E86B"
+    }
+   ],
+   "note": "\"soft and playful\" → packaging chama atenção",
+   "brand_only": false,
+   "source": "Dfa860wIQn4",
+   "source_ids": [
+    "Dfa860wIQn4"
+   ],
+   "tokens": {
+    "bg": "#FBCAE0",
+    "surface": "#F2C3D8",
+    "text": "#111111",
+    "muted": "#6A5760",
+    "border": "#D6ACBF",
+    "dark": false,
+    "action": "#F7E86B",
+    "on_action": "#111111",
+    "action_text": "#111111",
+    "secondary": "#B10050"
+   },
+   "contrast": {
+    "text": 13.2,
+    "muted": 4.7,
+    "action": 1.1,
+    "on_action": 15.0
+   },
+   "adjusted": false,
+   "code": "PAL-009",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#B10050",
+    "#FBCAE0",
+    "#F7E86B"
+   ],
+   "tags": [
+    "#B10050",
+    "#F7E86B",
+    "#FBCAE0",
+    "2+1",
+    "Butter Yellow",
+    "Pale Pink",
+    "Raspberry Pink",
+    "claro",
+    "paleta"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0008"
+   ]
+  },
+  {
+   "name": "Cream + Ink Black + Burnt Orange",
+   "kind": "2+1",
+   "colors": [
+    {
+     "role": "base 1",
+     "name": "Cream",
+     "hex": "#F4EEE0"
+    },
+    {
+     "role": "base 2",
+     "name": "Ink Black",
+     "hex": "#10120F"
+    },
+    {
+     "role": "acento",
+     "name": "Burnt Orange",
+     "hex": "#CD481D"
+    }
+   ],
+   "note": "\"fine\" → \"now it's a Y Combinator startup\"",
+   "brand_only": false,
+   "source": "Dfc-Q-0yy0W",
+   "source_ids": [
+    "Dfc-Q-0yy0W"
+   ],
+   "tokens": {
+    "bg": "#F4EEE0",
+    "surface": "#EBE6D8",
+    "text": "#111111",
+    "muted": "#676560",
+    "border": "#D0CBBF",
+    "dark": false,
+    "action": "#CD481D",
+    "on_action": "#FFFFFF",
+    "action_text": "#B8411A",
+    "secondary": "#10120F"
+   },
+   "contrast": {
+    "text": 16.3,
+    "muted": 5.0,
+    "action": 4.0,
+    "on_action": 4.6
+   },
+   "adjusted": true,
+   "code": "PAL-010",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#F4EEE0",
+    "#10120F",
+    "#CD481D"
+   ],
+   "tags": [
+    "#10120F",
+    "#CD481D",
+    "#F4EEE0",
+    "2+1",
+    "Burnt Orange",
+    "Cream",
+    "Ink Black",
+    "claro",
+    "paleta"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0009"
+   ]
+  },
+  {
+   "name": "Navy + White + Hot Pink",
+   "kind": "2+1",
+   "colors": [
+    {
+     "role": "base 1",
+     "name": "Navy",
+     "hex": "#0D1838"
+    },
+    {
+     "role": "base 2",
+     "name": "White",
+     "hex": "#FFFFFD"
+    },
+    {
+     "role": "acento",
+     "name": "Hot Pink",
+     "hex": "#EF2289"
+    }
+   ],
+   "note": "\"corporate\" → \"now people screenshot it\"",
+   "brand_only": false,
+   "source": "Dfc-Q-0yy0W",
+   "source_ids": [
+    "Dfc-Q-0yy0W"
+   ],
+   "tokens": {
+    "bg": "#FFFFFD",
+    "surface": "#F6F6F4",
+    "text": "#111111",
+    "muted": "#6B6B6B",
+    "border": "#D9D9D7",
+    "dark": false,
+    "action": "#EF2289",
+    "on_action": "#111111",
+    "action_text": "#D71F7B",
+    "secondary": "#0D1838"
+   },
+   "contrast": {
+    "text": 18.9,
+    "muted": 5.3,
+    "action": 4.0,
+    "on_action": 4.7
+   },
+   "adjusted": true,
+   "code": "PAL-011",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#0D1838",
+    "#FFFFFD",
+    "#EF2289"
+   ],
+   "tags": [
+    "#0D1838",
+    "#EF2289",
+    "#FFFFFD",
+    "2+1",
+    "Hot Pink",
+    "Navy",
+    "White",
+    "claro",
+    "paleta"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0009"
+   ]
+  },
+  {
+   "name": "Charcoal + Sand + Electric Blue",
+   "kind": "2+1",
+   "colors": [
+    {
+     "role": "base 1",
+     "name": "Charcoal",
+     "hex": "#1E1F1A"
+    },
+    {
+     "role": "base 2",
+     "name": "Sand",
+     "hex": "#D1CAB0"
+    },
+    {
+     "role": "acento",
+     "name": "Electric Blue",
+     "hex": "#3564F2"
+    }
+   ],
+   "note": "\"calm\" → \"now it's Series A\"",
+   "brand_only": false,
+   "source": "Dfc-Q-0yy0W",
+   "source_ids": [
+    "Dfc-Q-0yy0W"
+   ],
+   "tokens": {
+    "bg": "#D1CAB0",
+    "surface": "#CAC3AA",
+    "text": "#111111",
+    "muted": "#565349",
+    "border": "#B2AC97",
+    "dark": false,
+    "action": "#3564F2",
+    "on_action": "#FFFFFF",
+    "action_text": "#284BB5",
+    "secondary": "#1E1F1A"
+   },
+   "contrast": {
+    "text": 11.5,
+    "muted": 4.7,
+    "action": 3.0,
+    "on_action": 4.9
+   },
+   "adjusted": true,
+   "code": "PAL-012",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#1E1F1A",
+    "#D1CAB0",
+    "#3564F2"
+   ],
+   "tags": [
+    "#1E1F1A",
+    "#3564F2",
+    "#D1CAB0",
+    "2+1",
+    "Charcoal",
+    "Electric Blue",
+    "Sand",
+    "claro",
+    "paleta"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0009"
+   ]
+  },
+  {
+   "name": "Midnight Black + Electric Blue + Neon Green",
+   "kind": "2+1",
+   "colors": [
+    {
+     "role": "base 1",
+     "name": "Midnight Black",
+     "hex": "#060606"
+    },
+    {
+     "role": "base 2",
+     "name": "Electric Blue",
+     "hex": "#1236D2"
+    },
+    {
+     "role": "acento",
+     "name": "Neon Green",
+     "hex": "#63F24B"
+    }
+   ],
+   "note": "\"clean\" → \"you can't look away\"",
+   "brand_only": false,
+   "source": "DfVlIwHISSv",
+   "source_ids": [
+    "DfVlIwHISSv"
+   ],
+   "tokens": {
+    "bg": "#060606",
+    "surface": "#151515",
+    "text": "#FFFFFF",
+    "muted": "#A0A0A0",
+    "border": "#2E2E2E",
+    "dark": true,
+    "action": "#63F24B",
+    "on_action": "#111111",
+    "action_text": "#63F24B",
+    "secondary": "#1236D2"
+   },
+   "contrast": {
+    "text": 20.3,
+    "muted": 7.7,
+    "action": 13.8,
+    "on_action": 12.9
+   },
+   "adjusted": false,
+   "code": "PAL-013",
+   "type": "palette",
+   "mode": "escuro",
+   "hexes": [
+    "#060606",
+    "#1236D2",
+    "#63F24B"
+   ],
+   "tags": [
+    "#060606",
+    "#1236D2",
+    "#63F24B",
+    "2+1",
+    "Electric Blue",
+    "Midnight Black",
+    "Neon Green",
+    "escuro",
+    "paleta"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0007"
+   ]
+  },
+  {
+   "name": "Deep Purple + Soft Teal + Aurora Light",
+   "kind": "2+1",
+   "colors": [
+    {
+     "role": "base 1",
+     "name": "Deep Purple",
+     "hex": "#572DB7"
+    },
+    {
+     "role": "base 2",
+     "name": "Soft Teal",
+     "hex": "#42CA98"
+    },
+    {
+     "role": "acento",
+     "name": "Aurora Light",
+     "hex": "#66ACC5"
+    }
+   ],
+   "note": "\"cool\" → \"now it's a movie\"",
+   "brand_only": true,
+   "source": "DfVlIwHISSv",
+   "source_ids": [
+    "DfVlIwHISSv"
+   ],
+   "tokens": {
+    "bg": "#42CA98",
+    "surface": "#40C393",
+    "text": "#111111",
+    "muted": "#204E3D",
+    "border": "#3AAC82",
+    "dark": false,
+    "action": "#66ACC5",
+    "on_action": "#111111",
+    "action_text": "#111111",
+    "secondary": "#572DB7"
+   },
+   "contrast": {
+    "text": 9.1,
+    "muted": 4.6,
+    "action": 1.2,
+    "on_action": 7.4
+   },
+   "adjusted": true,
+   "code": "PAL-014",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#572DB7",
+    "#42CA98",
+    "#66ACC5"
+   ],
+   "tags": [
+    "#42CA98",
+    "#572DB7",
+    "#66ACC5",
+    "2+1",
+    "Aurora Light",
+    "Deep Purple",
+    "Soft Teal",
+    "claro",
+    "paleta"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0007"
+   ]
+  },
+  {
+   "name": "Sky Blue + Grass Green + Sunset Peach",
+   "kind": "2+1",
+   "colors": [
+    {
+     "role": "base 1",
+     "name": "Sky Blue",
+     "hex": "#3D5DCA"
+    },
+    {
+     "role": "base 2",
+     "name": "Grass Green",
+     "hex": "#2C6835"
+    },
+    {
+     "role": "acento",
+     "name": "Sunset Peach",
+     "hex": "#DC9F8D"
+    }
+   ],
+   "note": "\"now it's a memory\"",
+   "brand_only": false,
+   "source": "DfVlIwHISSv",
+   "source_ids": [
+    "DfVlIwHISSv"
+   ],
+   "tokens": {
+    "bg": "#2C6835",
+    "surface": "#397141",
+    "text": "#FFFFFF",
+    "muted": "#CBDACD",
+    "border": "#4E8055",
+    "dark": true,
+    "action": "#DC9F8D",
+    "on_action": "#111111",
+    "action_text": "#EECFC6",
+    "secondary": "#3D5DCA"
+   },
+   "contrast": {
+    "text": 6.7,
+    "muted": 4.6,
+    "action": 3.0,
+    "on_action": 8.4
+   },
+   "adjusted": true,
+   "code": "PAL-015",
+   "type": "palette",
+   "mode": "escuro",
+   "hexes": [
+    "#3D5DCA",
+    "#2C6835",
+    "#DC9F8D"
+   ],
+   "tags": [
+    "#2C6835",
+    "#3D5DCA",
+    "#DC9F8D",
+    "2+1",
+    "Grass Green",
+    "Sky Blue",
+    "Sunset Peach",
+    "escuro",
+    "paleta"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0007"
+   ]
+  },
+  {
+   "name": "Midnight Navy + Soft Blue + Coral Orange",
+   "kind": "2+1",
+   "colors": [
+    {
+     "role": "base 1",
+     "name": "Midnight Navy",
+     "hex": "#0B2A4A"
+    },
+    {
+     "role": "base 2",
+     "name": "Soft Blue",
+     "hex": "#BDE0F3"
+    },
+    {
+     "role": "acento",
+     "name": "Coral Orange",
+     "hex": "#FF6B5E"
+    }
+   ],
+   "note": "marca de tênis \"Repalo\"",
+   "brand_only": false,
+   "source": "DfmovsHjtmH (@pierredelcourr via @dailywebdesign)",
+   "source_ids": [
+    "DfmovsHjtmH"
+   ],
+   "tokens": {
+    "bg": "#BDE0F3",
+    "surface": "#B6D8EA",
+    "text": "#111111",
+    "muted": "#526067",
+    "border": "#A1BFCF",
+    "dark": false,
+    "action": "#FF6B5E",
+    "on_action": "#111111",
+    "action_text": "#994038",
+    "secondary": "#0B2A4A"
+   },
+   "contrast": {
+    "text": 13.6,
+    "muted": 4.7,
+    "action": 2.0,
+    "on_action": 6.8
+   },
+   "adjusted": true,
+   "code": "PAL-016",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#0B2A4A",
+    "#BDE0F3",
+    "#FF6B5E"
+   ],
+   "tags": [
+    "#0B2A4A",
+    "#BDE0F3",
+    "#FF6B5E",
+    "2+1",
+    "Coral Orange",
+    "Midnight Navy",
+    "Soft Blue",
+    "claro",
+    "paleta"
+   ],
+   "segment": "GER",
+   "ref_codes": []
+  },
+  {
+   "name": "Deep Burgundy + Pale Pink/creme + Mustard",
+   "kind": "2+1",
+   "colors": [
+    {
+     "role": "base 1",
+     "name": "Deep Burgundy",
+     "hex": "#7A1F2B"
+    },
+    {
+     "role": "base 2",
+     "name": "Pale Pink/creme",
+     "hex": "#F7E8D8"
+    },
+    {
+     "role": "acento",
+     "name": "Mustard",
+     "hex": "#F2B01E"
+    }
+   ],
+   "note": "restaurante \"Woofers\"",
+   "brand_only": false,
+   "source": "DfmovsHjtmH",
+   "source_ids": [
+    "DfmovsHjtmH"
+   ],
+   "tokens": {
+    "bg": "#F7E8D8",
+    "surface": "#EEE0D0",
+    "text": "#111111",
+    "muted": "#68635D",
+    "border": "#D2C6B8",
+    "dark": false,
+    "action": "#F2B01E",
+    "on_action": "#111111",
+    "action_text": "#111111",
+    "secondary": "#7A1F2B"
+   },
+   "contrast": {
+    "text": 15.7,
+    "muted": 5.0,
+    "action": 1.6,
+    "on_action": 9.9
+   },
+   "adjusted": false,
+   "code": "PAL-017",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#7A1F2B",
+    "#F7E8D8",
+    "#F2B01E"
+   ],
+   "tags": [
+    "#7A1F2B",
+    "#F2B01E",
+    "#F7E8D8",
+    "2+1",
+    "Deep Burgundy",
+    "Mustard",
+    "Pale Pink/creme",
+    "claro",
+    "paleta"
+   ],
+   "segment": "GER",
+   "ref_codes": []
+  },
+  {
+   "name": "Neon Black + Powder Blue + Poppy Red",
+   "kind": "2+1",
+   "colors": [
+    {
+     "role": "base 1",
+     "name": "Neon Black",
+     "hex": "#111111"
+    },
+    {
+     "role": "base 2",
+     "name": "Powder Blue",
+     "hex": "#B5D8F0"
+    },
+    {
+     "role": "acento",
+     "name": "Poppy Red",
+     "hex": "#E5262D"
+    }
+   ],
+   "note": "marca com Helvetica",
+   "brand_only": false,
+   "source": "DfmovsHjtmH",
+   "source_ids": [
+    "DfmovsHjtmH"
+   ],
+   "tokens": {
+    "bg": "#B5D8F0",
+    "surface": "#AFD0E8",
+    "text": "#111111",
+    "muted": "#4F5D66",
+    "border": "#9BB8CC",
+    "dark": false,
+    "action": "#E5262D",
+    "on_action": "#FFFFFF",
+    "action_text": "#AC1C22",
+    "secondary": "#111111"
+   },
+   "contrast": {
+    "text": 12.6,
+    "muted": 4.5,
+    "action": 3.0,
+    "on_action": 4.5
+   },
+   "adjusted": true,
+   "code": "PAL-018",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#111111",
+    "#B5D8F0",
+    "#E5262D"
+   ],
+   "tags": [
+    "#111111",
+    "#B5D8F0",
+    "#E5262D",
+    "2+1",
+    "Neon Black",
+    "Poppy Red",
+    "Powder Blue",
+    "claro",
+    "paleta"
+   ],
+   "segment": "GER",
+   "ref_codes": []
+  },
+  {
+   "name": "Mocha Earth",
+   "kind": "rampa",
+   "colors": [
+    {
+     "role": "rampa 1",
+     "name": "",
+     "hex": "#1A120E"
+    },
+    {
+     "role": "rampa 2",
+     "name": "",
+     "hex": "#3A2418"
+    },
+    {
+     "role": "rampa 3",
+     "name": "",
+     "hex": "#6B4A2E"
+    },
+    {
+     "role": "rampa 4",
+     "name": "",
+     "hex": "#A88462"
+    },
+    {
+     "role": "rampa 5",
+     "name": "",
+     "hex": "#D5C4AE"
+    }
+   ],
+   "note": "Rampa tonal: fundo, superfície, borda, texto secundário e texto. Sem acento: escolha um de matiz oposto.",
+   "brand_only": false,
+   "source": "@uiuxaadi",
+   "source_ids": [
+    "DfEmKLLFEDi",
+    "DfUnwyQGCTA"
+   ],
+   "tokens": {
+    "bg": "#1A120E",
+    "surface": "#3A2418",
+    "text": "#D5C4AE",
+    "muted": "#A88462",
+    "border": "#6B4A2E",
+    "dark": true
+   },
+   "contrast": {
+    "text": 10.9,
+    "muted": 5.4
+   },
+   "adjusted": false,
+   "code": "PAL-019",
+   "type": "palette",
+   "mode": "escuro",
+   "hexes": [
+    "#1A120E",
+    "#3A2418",
+    "#6B4A2E",
+    "#A88462",
+    "#D5C4AE"
+   ],
+   "tags": [
+    "#1A120E",
+    "#3A2418",
+    "#6B4A2E",
+    "#A88462",
+    "#D5C4AE",
+    "escuro",
+    "paleta",
+    "rampa"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0075",
+    "REF-0078"
+   ]
+  },
+  {
+   "name": "Purple Haze",
+   "kind": "rampa",
+   "colors": [
+    {
+     "role": "rampa 1",
+     "name": "",
+     "hex": "#0E0B1D"
+    },
+    {
+     "role": "rampa 2",
+     "name": "",
+     "hex": "#2A1E4D"
+    },
+    {
+     "role": "rampa 3",
+     "name": "",
+     "hex": "#5A3B8C"
+    },
+    {
+     "role": "rampa 4",
+     "name": "",
+     "hex": "#8B7CC7"
+    },
+    {
+     "role": "rampa 5",
+     "name": "",
+     "hex": "#C9C2E3"
+    }
+   ],
+   "note": "Rampa tonal: fundo, superfície, borda, texto secundário e texto. Sem acento: escolha um de matiz oposto.",
+   "brand_only": true,
+   "source": "@uiuxaadi",
+   "source_ids": [
+    "DfEmKLLFEDi",
+    "DfUnwyQGCTA"
+   ],
+   "tokens": {
+    "bg": "#0E0B1D",
+    "surface": "#2A1E4D",
+    "text": "#C9C2E3",
+    "muted": "#8B7CC7",
+    "border": "#5A3B8C",
+    "dark": true
+   },
+   "contrast": {
+    "text": 11.4,
+    "muted": 5.4
+   },
+   "adjusted": false,
+   "code": "PAL-020",
+   "type": "palette",
+   "mode": "escuro",
+   "hexes": [
+    "#0E0B1D",
+    "#2A1E4D",
+    "#5A3B8C",
+    "#8B7CC7",
+    "#C9C2E3"
+   ],
+   "tags": [
+    "#0E0B1D",
+    "#2A1E4D",
+    "#5A3B8C",
+    "#8B7CC7",
+    "#C9C2E3",
+    "escuro",
+    "paleta",
+    "rampa"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0075",
+    "REF-0078"
+   ]
+  },
+  {
+   "name": "Forest Glow",
+   "kind": "rampa",
+   "colors": [
+    {
+     "role": "rampa 1",
+     "name": "",
+     "hex": "#0F1F17"
+    },
+    {
+     "role": "rampa 2",
+     "name": "",
+     "hex": "#1E3A2E"
+    },
+    {
+     "role": "rampa 3",
+     "name": "",
+     "hex": "#3E5A3F"
+    },
+    {
+     "role": "rampa 4",
+     "name": "",
+     "hex": "#6B7F67"
+    },
+    {
+     "role": "rampa 5",
+     "name": "",
+     "hex": "#C7CBB8"
+    }
+   ],
+   "note": "Rampa tonal: fundo, superfície, borda, texto secundário e texto. Sem acento: escolha um de matiz oposto.",
+   "brand_only": false,
+   "source": "@uiuxaadi",
+   "source_ids": [
+    "DfEmKLLFEDi",
+    "DfUnwyQGCTA"
+   ],
+   "tokens": {
+    "bg": "#0F1F17",
+    "surface": "#1E3A2E",
+    "text": "#C7CBB8",
+    "muted": "#7A8C76",
+    "border": "#3E5A3F",
+    "dark": true
+   },
+   "contrast": {
+    "text": 10.3,
+    "muted": 4.8
+   },
+   "adjusted": true,
+   "code": "PAL-021",
+   "type": "palette",
+   "mode": "escuro",
+   "hexes": [
+    "#0F1F17",
+    "#1E3A2E",
+    "#3E5A3F",
+    "#6B7F67",
+    "#C7CBB8"
+   ],
+   "tags": [
+    "#0F1F17",
+    "#1E3A2E",
+    "#3E5A3F",
+    "#6B7F67",
+    "#C7CBB8",
+    "escuro",
+    "paleta",
+    "rampa"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0075",
+    "REF-0078"
+   ]
+  },
+  {
+   "name": "Arctic Blue",
+   "kind": "rampa",
+   "colors": [
+    {
+     "role": "rampa 1",
+     "name": "",
+     "hex": "#0B132B"
+    },
+    {
+     "role": "rampa 2",
+     "name": "",
+     "hex": "#1C2541"
+    },
+    {
+     "role": "rampa 3",
+     "name": "",
+     "hex": "#3A506B"
+    },
+    {
+     "role": "rampa 4",
+     "name": "",
+     "hex": "#5BC0DE"
+    },
+    {
+     "role": "rampa 5",
+     "name": "",
+     "hex": "#F4D6B0"
+    },
+    {
+     "role": "acento",
+     "name": "",
+     "hex": "#D97706"
+    }
+   ],
+   "note": "Rampa tonal: fundo, superfície, borda, texto secundário e texto.",
+   "brand_only": false,
+   "source": "@uiuxaadi",
+   "source_ids": [
+    "DfEmKLLFEDi",
+    "DfUnwyQGCTA"
+   ],
+   "tokens": {
+    "bg": "#0B132B",
+    "surface": "#1C2541",
+    "text": "#F4D6B0",
+    "muted": "#5BC0DE",
+    "border": "#3A506B",
+    "dark": true,
+    "action": "#D97706",
+    "on_action": "#111111",
+    "action_text": "#D97706"
+   },
+   "contrast": {
+    "text": 13.2,
+    "muted": 8.8,
+    "action": 5.8,
+    "on_action": 5.9
+   },
+   "adjusted": false,
+   "code": "PAL-022",
+   "type": "palette",
+   "mode": "escuro",
+   "hexes": [
+    "#0B132B",
+    "#1C2541",
+    "#3A506B",
+    "#5BC0DE",
+    "#F4D6B0",
+    "#D97706"
+   ],
+   "tags": [
+    "#0B132B",
+    "#1C2541",
+    "#3A506B",
+    "#5BC0DE",
+    "#D97706",
+    "#F4D6B0",
+    "escuro",
+    "paleta",
+    "rampa"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0075",
+    "REF-0078"
+   ]
+  },
+  {
+   "name": "Neon Pop",
+   "kind": "rampa",
+   "colors": [
+    {
+     "role": "rampa 1",
+     "name": "",
+     "hex": "#121212"
+    },
+    {
+     "role": "rampa 2",
+     "name": "",
+     "hex": "#1F2937"
+    },
+    {
+     "role": "rampa 3",
+     "name": "",
+     "hex": "#334155"
+    },
+    {
+     "role": "rampa 4",
+     "name": "",
+     "hex": "#64748B"
+    },
+    {
+     "role": "rampa 5",
+     "name": "",
+     "hex": "#F1F5F9"
+    },
+    {
+     "role": "acento",
+     "name": "",
+     "hex": "#EC4899"
+    }
+   ],
+   "note": "Rampa tonal: fundo, superfície, borda, texto secundário e texto.",
+   "brand_only": false,
+   "source": "@uiuxaadi",
+   "source_ids": [
+    "DfEmKLLFEDi",
+    "DfUnwyQGCTA"
+   ],
+   "tokens": {
+    "bg": "#121212",
+    "surface": "#1F2937",
+    "text": "#F1F5F9",
+    "muted": "#748297",
+    "border": "#334155",
+    "dark": true,
+    "action": "#EC4899",
+    "on_action": "#111111",
+    "action_text": "#EC4899"
+   },
+   "contrast": {
+    "text": 17.1,
+    "muted": 4.8,
+    "action": 5.3,
+    "on_action": 5.4
+   },
+   "adjusted": true,
+   "code": "PAL-023",
+   "type": "palette",
+   "mode": "escuro",
+   "hexes": [
+    "#121212",
+    "#1F2937",
+    "#334155",
+    "#64748B",
+    "#F1F5F9",
+    "#EC4899"
+   ],
+   "tags": [
+    "#121212",
+    "#1F2937",
+    "#334155",
+    "#64748B",
+    "#EC4899",
+    "#F1F5F9",
+    "escuro",
+    "paleta",
+    "rampa"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0075",
+    "REF-0078"
+   ]
+  },
+  {
+   "name": "Ocean Teal",
+   "kind": "rampa",
+   "colors": [
+    {
+     "role": "rampa 1",
+     "name": "",
+     "hex": "#0A0F14"
+    },
+    {
+     "role": "rampa 2",
+     "name": "",
+     "hex": "#0F3D3E"
+    },
+    {
+     "role": "rampa 3",
+     "name": "",
+     "hex": "#2E6F73"
+    },
+    {
+     "role": "rampa 4",
+     "name": "",
+     "hex": "#7FB3B8"
+    },
+    {
+     "role": "rampa 5",
+     "name": "",
+     "hex": "#EADCC8"
+    },
+    {
+     "role": "acento",
+     "name": "",
+     "hex": "#C6601F"
+    }
+   ],
+   "note": "Rampa tonal: fundo, superfície, borda, texto secundário e texto.",
+   "brand_only": false,
+   "source": "@uiuxaadi",
+   "source_ids": [
+    "DfEmKLLFEDi",
+    "DfUnwyQGCTA"
+   ],
+   "tokens": {
+    "bg": "#0A0F14",
+    "surface": "#0F3D3E",
+    "text": "#EADCC8",
+    "muted": "#7FB3B8",
+    "border": "#2E6F73",
+    "dark": true,
+    "action": "#C6601F",
+    "on_action": "#111111",
+    "action_text": "#C6601F"
+   },
+   "contrast": {
+    "text": 14.3,
+    "muted": 8.3,
+    "action": 4.7,
+    "on_action": 4.6
+   },
+   "adjusted": false,
+   "code": "PAL-024",
+   "type": "palette",
+   "mode": "escuro",
+   "hexes": [
+    "#0A0F14",
+    "#0F3D3E",
+    "#2E6F73",
+    "#7FB3B8",
+    "#EADCC8",
+    "#C6601F"
+   ],
+   "tags": [
+    "#0A0F14",
+    "#0F3D3E",
+    "#2E6F73",
+    "#7FB3B8",
+    "#C6601F",
+    "#EADCC8",
+    "escuro",
+    "paleta",
+    "rampa"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0075",
+    "REF-0078"
+   ]
+  },
+  {
+   "name": "Rose Blush",
+   "kind": "rampa",
+   "colors": [
+    {
+     "role": "rampa 1",
+     "name": "",
+     "hex": "#1A0F2E"
+    },
+    {
+     "role": "rampa 2",
+     "name": "",
+     "hex": "#3B1B4F"
+    },
+    {
+     "role": "rampa 3",
+     "name": "",
+     "hex": "#7A2E6F"
+    },
+    {
+     "role": "rampa 4",
+     "name": "",
+     "hex": "#D6598F"
+    },
+    {
+     "role": "rampa 5",
+     "name": "",
+     "hex": "#F4D7D4"
+    },
+    {
+     "role": "acento",
+     "name": "",
+     "hex": "#FF6B6B"
+    }
+   ],
+   "note": "Rampa tonal: fundo, superfície, borda, texto secundário e texto.",
+   "brand_only": true,
+   "source": "@uiuxaadi",
+   "source_ids": [
+    "DfEmKLLFEDi",
+    "DfUnwyQGCTA"
+   ],
+   "tokens": {
+    "bg": "#1A0F2E",
+    "surface": "#3B1B4F",
+    "text": "#F4D7D4",
+    "muted": "#D6598F",
+    "border": "#7A2E6F",
+    "dark": true,
+    "action": "#FF6B6B",
+    "on_action": "#111111",
+    "action_text": "#FF6B6B"
+   },
+   "contrast": {
+    "text": 13.5,
+    "muted": 4.9,
+    "action": 6.6,
+    "on_action": 6.8
+   },
+   "adjusted": false,
+   "code": "PAL-025",
+   "type": "palette",
+   "mode": "escuro",
+   "hexes": [
+    "#1A0F2E",
+    "#3B1B4F",
+    "#7A2E6F",
+    "#D6598F",
+    "#F4D7D4",
+    "#FF6B6B"
+   ],
+   "tags": [
+    "#1A0F2E",
+    "#3B1B4F",
+    "#7A2E6F",
+    "#D6598F",
+    "#F4D7D4",
+    "#FF6B6B",
+    "escuro",
+    "paleta",
+    "rampa"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0075",
+    "REF-0078"
+   ]
+  },
+  {
+   "name": "Sunset Fusion",
+   "kind": "rampa",
+   "colors": [
+    {
+     "role": "rampa 1",
+     "name": "",
+     "hex": "#1A1A1F"
+    },
+    {
+     "role": "rampa 2",
+     "name": "",
+     "hex": "#2D2B55"
+    },
+    {
+     "role": "rampa 3",
+     "name": "",
+     "hex": "#6A5ACD"
+    },
+    {
+     "role": "rampa 4",
+     "name": "",
+     "hex": "#A678B9"
+    },
+    {
+     "role": "rampa 5",
+     "name": "",
+     "hex": "#F0D9B5"
+    },
+    {
+     "role": "acento",
+     "name": "",
+     "hex": "#F4A62A"
+    }
+   ],
+   "note": "Rampa tonal: fundo, superfície, borda, texto secundário e texto.",
+   "brand_only": true,
+   "source": "@uiuxaadi",
+   "source_ids": [
+    "DfEmKLLFEDi",
+    "DfUnwyQGCTA"
+   ],
+   "tokens": {
+    "bg": "#1A1A1F",
+    "surface": "#2D2B55",
+    "text": "#F0D9B5",
+    "muted": "#A678B9",
+    "border": "#6A5ACD",
+    "dark": true,
+    "action": "#F4A62A",
+    "on_action": "#111111",
+    "action_text": "#F4A62A"
+   },
+   "contrast": {
+    "text": 12.6,
+    "muted": 5.0,
+    "action": 8.5,
+    "on_action": 9.3
+   },
+   "adjusted": false,
+   "code": "PAL-026",
+   "type": "palette",
+   "mode": "escuro",
+   "hexes": [
+    "#1A1A1F",
+    "#2D2B55",
+    "#6A5ACD",
+    "#A678B9",
+    "#F0D9B5",
+    "#F4A62A"
+   ],
+   "tags": [
+    "#1A1A1F",
+    "#2D2B55",
+    "#6A5ACD",
+    "#A678B9",
+    "#F0D9B5",
+    "#F4A62A",
+    "escuro",
+    "paleta",
+    "rampa"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0075",
+    "REF-0078"
+   ]
+  },
+  {
+   "name": "Olive Luxe",
+   "kind": "rampa",
+   "colors": [
+    {
+     "role": "rampa 1",
+     "name": "",
+     "hex": "#0B0F0D"
+    },
+    {
+     "role": "rampa 2",
+     "name": "",
+     "hex": "#1F2A1F"
+    },
+    {
+     "role": "rampa 3",
+     "name": "",
+     "hex": "#3E5A3F"
+    },
+    {
+     "role": "rampa 4",
+     "name": "",
+     "hex": "#8CA98C"
+    },
+    {
+     "role": "rampa 5",
+     "name": "",
+     "hex": "#D9C7A3"
+    }
+   ],
+   "note": "Rampa tonal: fundo, superfície, borda, texto secundário e texto. Sem acento: escolha um de matiz oposto.",
+   "brand_only": false,
+   "source": "@uiuxaadi",
+   "source_ids": [
+    "DfEmKLLFEDi",
+    "DfUnwyQGCTA"
+   ],
+   "tokens": {
+    "bg": "#0B0F0D",
+    "surface": "#1F2A1F",
+    "text": "#D9C7A3",
+    "muted": "#8CA98C",
+    "border": "#3E5A3F",
+    "dark": true
+   },
+   "contrast": {
+    "text": 11.6,
+    "muted": 7.5
+   },
+   "adjusted": false,
+   "code": "PAL-027",
+   "type": "palette",
+   "mode": "escuro",
+   "hexes": [
+    "#0B0F0D",
+    "#1F2A1F",
+    "#3E5A3F",
+    "#8CA98C",
+    "#D9C7A3"
+   ],
+   "tags": [
+    "#0B0F0D",
+    "#1F2A1F",
+    "#3E5A3F",
+    "#8CA98C",
+    "#D9C7A3",
+    "escuro",
+    "paleta",
+    "rampa"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0075",
+    "REF-0078"
+   ]
+  },
+  {
+   "name": "Monochrome",
+   "kind": "rampa",
+   "colors": [
+    {
+     "role": "rampa 1",
+     "name": "",
+     "hex": "#0B0B0B"
+    },
+    {
+     "role": "rampa 2",
+     "name": "",
+     "hex": "#1A1A1A"
+    },
+    {
+     "role": "rampa 3",
+     "name": "",
+     "hex": "#333333"
+    },
+    {
+     "role": "rampa 4",
+     "name": "",
+     "hex": "#6B6B6B"
+    },
+    {
+     "role": "rampa 5",
+     "name": "",
+     "hex": "#D9D9D9"
+    },
+    {
+     "role": "rampa 6",
+     "name": "",
+     "hex": "#FFFFFF"
+    }
+   ],
+   "note": "Rampa tonal: fundo, superfície, borda, texto secundário e texto. Sem acento: escolha um de matiz oposto.",
+   "brand_only": false,
+   "source": "@uiuxaadi",
+   "source_ids": [
+    "DfEmKLLFEDi",
+    "DfUnwyQGCTA"
+   ],
+   "tokens": {
+    "bg": "#0B0B0B",
+    "surface": "#1A1A1A",
+    "text": "#FFFFFF",
+    "muted": "#D9D9D9",
+    "border": "#333333",
+    "dark": true
+   },
+   "contrast": {
+    "text": 19.7,
+    "muted": 13.9
+   },
+   "adjusted": false,
+   "code": "PAL-028",
+   "type": "palette",
+   "mode": "escuro",
+   "hexes": [
+    "#0B0B0B",
+    "#1A1A1A",
+    "#333333",
+    "#6B6B6B",
+    "#D9D9D9",
+    "#FFFFFF"
+   ],
+   "tags": [
+    "#0B0B0B",
+    "#1A1A1A",
+    "#333333",
+    "#6B6B6B",
+    "#D9D9D9",
+    "#FFFFFF",
+    "escuro",
+    "paleta",
+    "rampa"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0075",
+    "REF-0078"
+   ]
+  },
+  {
+   "name": "Violet",
+   "kind": "rampa",
+   "colors": [
+    {
+     "role": "rampa 1",
+     "name": "",
+     "hex": "#0B0720"
+    },
+    {
+     "role": "rampa 2",
+     "name": "",
+     "hex": "#25134D"
+    },
+    {
+     "role": "rampa 3",
+     "name": "",
+     "hex": "#6A2FC8"
+    },
+    {
+     "role": "rampa 4",
+     "name": "",
+     "hex": "#9D71E8"
+    },
+    {
+     "role": "rampa 5",
+     "name": "",
+     "hex": "#D1B8FF"
+    },
+    {
+     "role": "rampa 6",
+     "name": "",
+     "hex": "#F2E9FF"
+    }
+   ],
+   "note": "Rampa tonal: fundo, superfície, borda, texto secundário e texto. Sem acento: escolha um de matiz oposto.",
+   "brand_only": true,
+   "source": "@uiuxaadi",
+   "source_ids": [
+    "DfEmKLLFEDi",
+    "DfUnwyQGCTA"
+   ],
+   "tokens": {
+    "bg": "#0B0720",
+    "surface": "#25134D",
+    "text": "#F2E9FF",
+    "muted": "#D1B8FF",
+    "border": "#6A2FC8",
+    "dark": true
+   },
+   "contrast": {
+    "text": 16.8,
+    "muted": 11.3
+   },
+   "adjusted": false,
+   "code": "PAL-029",
+   "type": "palette",
+   "mode": "escuro",
+   "hexes": [
+    "#0B0720",
+    "#25134D",
+    "#6A2FC8",
+    "#9D71E8",
+    "#D1B8FF",
+    "#F2E9FF"
+   ],
+   "tags": [
+    "#0B0720",
+    "#25134D",
+    "#6A2FC8",
+    "#9D71E8",
+    "#D1B8FF",
+    "#F2E9FF",
+    "escuro",
+    "paleta",
+    "rampa"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0075",
+    "REF-0078"
+   ]
+  },
+  {
+   "name": "Aqua",
+   "kind": "rampa",
+   "colors": [
+    {
+     "role": "rampa 1",
+     "name": "",
+     "hex": "#05161A"
+    },
+    {
+     "role": "rampa 2",
+     "name": "",
+     "hex": "#072E33"
+    },
+    {
+     "role": "rampa 3",
+     "name": "",
+     "hex": "#0C7075"
+    },
+    {
+     "role": "rampa 4",
+     "name": "",
+     "hex": "#0F969C"
+    },
+    {
+     "role": "rampa 5",
+     "name": "",
+     "hex": "#6DA5C0"
+    },
+    {
+     "role": "rampa 6",
+     "name": "",
+     "hex": "#294D61"
+    }
+   ],
+   "note": "Rampa tonal: fundo, superfície, borda, texto secundário e texto. Sem acento: escolha um de matiz oposto.",
+   "brand_only": false,
+   "source": "@uiuxaadi",
+   "source_ids": [
+    "DfEmKLLFEDi",
+    "DfUnwyQGCTA"
+   ],
+   "tokens": {
+    "bg": "#05161A",
+    "surface": "#072E33",
+    "text": "#6DA5C0",
+    "muted": "#0F969C",
+    "border": "#294D61",
+    "dark": true
+   },
+   "contrast": {
+    "text": 6.9,
+    "muted": 5.2
+   },
+   "adjusted": false,
+   "code": "PAL-030",
+   "type": "palette",
+   "mode": "escuro",
+   "hexes": [
+    "#05161A",
+    "#072E33",
+    "#0C7075",
+    "#0F969C",
+    "#6DA5C0",
+    "#294D61"
+   ],
+   "tags": [
+    "#05161A",
+    "#072E33",
+    "#0C7075",
+    "#0F969C",
+    "#294D61",
+    "#6DA5C0",
+    "escuro",
+    "paleta",
+    "rampa"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0075",
+    "REF-0078"
+   ]
+  },
+  {
+   "name": "Forest",
+   "kind": "rampa",
+   "colors": [
+    {
+     "role": "rampa 1",
+     "name": "",
+     "hex": "#051F20"
+    },
+    {
+     "role": "rampa 2",
+     "name": "",
+     "hex": "#0B2B26"
+    },
+    {
+     "role": "rampa 3",
+     "name": "",
+     "hex": "#163832"
+    },
+    {
+     "role": "rampa 4",
+     "name": "",
+     "hex": "#235347"
+    },
+    {
+     "role": "rampa 5",
+     "name": "",
+     "hex": "#8EB69B"
+    },
+    {
+     "role": "rampa 6",
+     "name": "",
+     "hex": "#DAF1DE"
+    }
+   ],
+   "note": "Rampa tonal: fundo, superfície, borda, texto secundário e texto. Sem acento: escolha um de matiz oposto.",
+   "brand_only": false,
+   "source": "@uiuxaadi",
+   "source_ids": [
+    "DfEmKLLFEDi",
+    "DfUnwyQGCTA"
+   ],
+   "tokens": {
+    "bg": "#051F20",
+    "surface": "#0B2B26",
+    "text": "#DAF1DE",
+    "muted": "#8EB69B",
+    "border": "#163832",
+    "dark": true
+   },
+   "contrast": {
+    "text": 14.4,
+    "muted": 7.6
+   },
+   "adjusted": false,
+   "code": "PAL-031",
+   "type": "palette",
+   "mode": "escuro",
+   "hexes": [
+    "#051F20",
+    "#0B2B26",
+    "#163832",
+    "#235347",
+    "#8EB69B",
+    "#DAF1DE"
+   ],
+   "tags": [
+    "#051F20",
+    "#0B2B26",
+    "#163832",
+    "#235347",
+    "#8EB69B",
+    "#DAF1DE",
+    "escuro",
+    "paleta",
+    "rampa"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0075",
+    "REF-0078"
+   ]
+  },
+  {
+   "name": "Slate",
+   "kind": "rampa",
+   "colors": [
+    {
+     "role": "rampa 1",
+     "name": "",
+     "hex": "#06141B"
+    },
+    {
+     "role": "rampa 2",
+     "name": "",
+     "hex": "#11212D"
+    },
+    {
+     "role": "rampa 3",
+     "name": "",
+     "hex": "#253745"
+    },
+    {
+     "role": "rampa 4",
+     "name": "",
+     "hex": "#4A5C6A"
+    },
+    {
+     "role": "rampa 5",
+     "name": "",
+     "hex": "#9BA8AB"
+    },
+    {
+     "role": "rampa 6",
+     "name": "",
+     "hex": "#CCD0CF"
+    }
+   ],
+   "note": "Rampa tonal: fundo, superfície, borda, texto secundário e texto. Sem acento: escolha um de matiz oposto.",
+   "brand_only": false,
+   "source": "@uiuxaadi",
+   "source_ids": [
+    "DfEmKLLFEDi",
+    "DfUnwyQGCTA"
+   ],
+   "tokens": {
+    "bg": "#06141B",
+    "surface": "#11212D",
+    "text": "#CCD0CF",
+    "muted": "#9BA8AB",
+    "border": "#253745",
+    "dark": true
+   },
+   "contrast": {
+    "text": 12.0,
+    "muted": 7.6
+   },
+   "adjusted": false,
+   "code": "PAL-032",
+   "type": "palette",
+   "mode": "escuro",
+   "hexes": [
+    "#06141B",
+    "#11212D",
+    "#253745",
+    "#4A5C6A",
+    "#9BA8AB",
+    "#CCD0CF"
+   ],
+   "tags": [
+    "#06141B",
+    "#11212D",
+    "#253745",
+    "#4A5C6A",
+    "#9BA8AB",
+    "#CCD0CF",
+    "escuro",
+    "paleta",
+    "rampa"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0075",
+    "REF-0078"
+   ]
+  },
+  {
+   "name": "Serenity",
+   "kind": "rampa",
+   "colors": [
+    {
+     "role": "rampa 1",
+     "name": "",
+     "hex": "#F7CBCA"
+    },
+    {
+     "role": "rampa 2",
+     "name": "",
+     "hex": "#DDD3D3"
+    },
+    {
+     "role": "rampa 3",
+     "name": "",
+     "hex": "#F1F7F7"
+    },
+    {
+     "role": "rampa 4",
+     "name": "",
+     "hex": "#D5E5E5"
+    },
+    {
+     "role": "rampa 5",
+     "name": "",
+     "hex": "#BDD7D8"
+    },
+    {
+     "role": "rampa 6",
+     "name": "",
+     "hex": "#5D6B6B"
+    }
+   ],
+   "note": "Rampa tonal: fundo, superfície, borda, texto secundário e texto. Sem acento: escolha um de matiz oposto.",
+   "brand_only": false,
+   "source": "@uiuxaadi",
+   "source_ids": [
+    "DfEmKLLFEDi",
+    "DfUnwyQGCTA"
+   ],
+   "tokens": {
+    "bg": "#F1F7F7",
+    "surface": "#D5E5E5",
+    "text": "#5D6B6B",
+    "muted": "#5E6C6C",
+    "border": "#F7CBCA",
+    "dark": false
+   },
+   "contrast": {
+    "text": 5.1,
+    "muted": 5.1
+   },
+   "adjusted": true,
+   "code": "PAL-033",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#F7CBCA",
+    "#DDD3D3",
+    "#F1F7F7",
+    "#D5E5E5",
+    "#BDD7D8",
+    "#5D6B6B"
+   ],
+   "tags": [
+    "#5D6B6B",
+    "#BDD7D8",
+    "#D5E5E5",
+    "#DDD3D3",
+    "#F1F7F7",
+    "#F7CBCA",
+    "claro",
+    "paleta",
+    "rampa"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0075",
+    "REF-0078"
+   ]
+  },
+  {
+   "name": "Pitchlark (vendas com IA)",
+   "kind": "produto",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#EFF0F6"
+    },
+    {
+     "role": "superfície",
+     "name": "",
+     "hex": "#FDFFFF"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#050509"
+    },
+    {
+     "role": "texto 2",
+     "name": "",
+     "hex": "#5A5A60"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#F45A3A"
+    },
+    {
+     "role": "apoio",
+     "name": "",
+     "hex": "#7A63CA"
+    },
+    {
+     "role": "apoio",
+     "name": "",
+     "hex": "#24212B"
+    }
+   ],
+   "note": "Medida em produto.",
+   "brand_only": false,
+   "source": "R1 `11_pitchlark_R1-07`",
+   "source_ids": [
+    "11_pitchlark_R1-07"
+   ],
+   "tokens": {
+    "bg": "#EFF0F6",
+    "surface": "#FDFFFF",
+    "text": "#050509",
+    "muted": "#5A5A60",
+    "border": "#CACAD0",
+    "dark": false,
+    "action": "#F45A3A",
+    "on_action": "#111111",
+    "action_text": "#B7442C",
+    "accent2": "#7A63CA"
+   },
+   "contrast": {
+    "text": 17.9,
+    "muted": 6.0,
+    "action": 2.9,
+    "on_action": 5.7
+   },
+   "adjusted": true,
+   "code": "PAL-034",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#EFF0F6",
+    "#FDFFFF",
+    "#050509",
+    "#5A5A60",
+    "#F45A3A",
+    "#7A63CA",
+    "#24212B"
+   ],
+   "tags": [
+    "#050509",
+    "#24212B",
+    "#5A5A60",
+    "#7A63CA",
+    "#EFF0F6",
+    "#F45A3A",
+    "#FDFFFF",
+    "claro",
+    "paleta",
+    "produto"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0188"
+   ]
+  },
+  {
+   "name": "Crextio (RH)",
+   "kind": "produto",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#F1EEE4"
+    },
+    {
+     "role": "superfície",
+     "name": "",
+     "hex": "#F6F6F4"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#0E0C0C"
+    },
+    {
+     "role": "texto 2",
+     "name": "",
+     "hex": "#727270"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#2A2A29"
+    },
+    {
+     "role": "apoio",
+     "name": "",
+     "hex": "#FFD869"
+    }
+   ],
+   "note": "Medida em produto.",
+   "brand_only": false,
+   "source": "R2 `11_crextio_R2-03`",
+   "source_ids": [
+    "11_crextio_R2-03"
+   ],
+   "tokens": {
+    "bg": "#F1EEE4",
+    "surface": "#F6F6F4",
+    "text": "#0E0C0C",
+    "muted": "#6C6C6A",
+    "border": "#CDCAC1",
+    "dark": false,
+    "action": "#2A2A29",
+    "on_action": "#FFFFFF",
+    "action_text": "#2A2A29",
+    "accent2": "#FFD869"
+   },
+   "contrast": {
+    "text": 16.8,
+    "muted": 4.5,
+    "action": 12.4,
+    "on_action": 14.4
+   },
+   "adjusted": true,
+   "code": "PAL-035",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#F1EEE4",
+    "#F6F6F4",
+    "#0E0C0C",
+    "#727270",
+    "#2A2A29",
+    "#FFD869"
+   ],
+   "tags": [
+    "#0E0C0C",
+    "#2A2A29",
+    "#727270",
+    "#F1EEE4",
+    "#F6F6F4",
+    "#FFD869",
+    "claro",
+    "paleta",
+    "produto"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0186"
+   ]
+  },
+  {
+   "name": "Ventus (finanças pessoais)",
+   "kind": "produto",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#0E100A"
+    },
+    {
+     "role": "superfície",
+     "name": "",
+     "hex": "#151515"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#FEFEFE"
+    },
+    {
+     "role": "texto 2",
+     "name": "",
+     "hex": "#959595"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#DEF170"
+    },
+    {
+     "role": "apoio",
+     "name": "",
+     "hex": "#FFE07A"
+    }
+   ],
+   "note": "Medida em produto.",
+   "brand_only": false,
+   "source": "R3 `11_ventus_R3-06`",
+   "source_ids": [
+    "11_ventus_R3-06"
+   ],
+   "tokens": {
+    "bg": "#0E100A",
+    "surface": "#151515",
+    "text": "#FEFEFE",
+    "muted": "#959595",
+    "border": "#343631",
+    "dark": true,
+    "action": "#DEF170",
+    "on_action": "#111111",
+    "action_text": "#DEF170",
+    "accent2": "#FFE07A"
+   },
+   "contrast": {
+    "text": 19.0,
+    "muted": 6.4,
+    "action": 15.4,
+    "on_action": 15.2
+   },
+   "adjusted": false,
+   "code": "PAL-036",
+   "type": "palette",
+   "mode": "escuro",
+   "hexes": [
+    "#0E100A",
+    "#151515",
+    "#FEFEFE",
+    "#959595",
+    "#DEF170",
+    "#FFE07A"
+   ],
+   "tags": [
+    "#0E100A",
+    "#151515",
+    "#959595",
+    "#DEF170",
+    "#FEFEFE",
+    "#FFE07A",
+    "escuro",
+    "paleta",
+    "produto"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0189"
+   ]
+  },
+  {
+   "name": "Invelo (faturas)",
+   "kind": "produto",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#E8EAEC"
+    },
+    {
+     "role": "superfície",
+     "name": "",
+     "hex": "#F6F8F8"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#0E121D"
+    },
+    {
+     "role": "texto 2",
+     "name": "",
+     "hex": "#717378"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#EB6329"
+    },
+    {
+     "role": "apoio",
+     "name": "",
+     "hex": "#131A23"
+    },
+    {
+     "role": "apoio",
+     "name": "",
+     "hex": "#24A467"
+    }
+   ],
+   "note": "Medida em produto.",
+   "brand_only": false,
+   "source": "R4 `11_invelo_R4-03`",
+   "source_ids": [
+    "11_invelo_R4-03"
+   ],
+   "tokens": {
+    "bg": "#E8EAEC",
+    "surface": "#F6F8F8",
+    "text": "#0E121D",
+    "muted": "#66686C",
+    "border": "#C5C7CB",
+    "dark": false,
+    "action": "#EB6329",
+    "on_action": "#111111",
+    "action_text": "#B04A1F",
+    "accent2": "#131A23"
+   },
+   "contrast": {
+    "text": 15.5,
+    "muted": 4.6,
+    "action": 2.7,
+    "on_action": 5.7
+   },
+   "adjusted": true,
+   "code": "PAL-037",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#E8EAEC",
+    "#F6F8F8",
+    "#0E121D",
+    "#717378",
+    "#EB6329",
+    "#131A23",
+    "#24A467"
+   ],
+   "tags": [
+    "#0E121D",
+    "#131A23",
+    "#24A467",
+    "#717378",
+    "#E8EAEC",
+    "#EB6329",
+    "#F6F8F8",
+    "claro",
+    "paleta",
+    "produto"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0187"
+   ]
+  },
+  {
+   "name": "Frieda (dashboard financeiro)",
+   "kind": "produto",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#09090B"
+    },
+    {
+     "role": "superfície",
+     "name": "",
+     "hex": "#1D1D1D"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#FBFBFD"
+    },
+    {
+     "role": "texto 2",
+     "name": "",
+     "hex": "#888888"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#04CACB"
+    },
+    {
+     "role": "apoio",
+     "name": "",
+     "hex": "#FF7B82"
+    },
+    {
+     "role": "apoio",
+     "name": "",
+     "hex": "#FEC955"
+    }
+   ],
+   "note": "Medida em produto.",
+   "brand_only": false,
+   "source": "R5 `11_frieda_R5-05`",
+   "source_ids": [
+    "11_frieda_R5-05"
+   ],
+   "tokens": {
+    "bg": "#09090B",
+    "surface": "#1D1D1D",
+    "text": "#FBFBFD",
+    "muted": "#888888",
+    "border": "#303032",
+    "dark": true,
+    "action": "#04CACB",
+    "on_action": "#111111",
+    "action_text": "#04CACB",
+    "accent2": "#FF7B82"
+   },
+   "contrast": {
+    "text": 19.3,
+    "muted": 5.6,
+    "action": 9.8,
+    "on_action": 9.3
+   },
+   "adjusted": false,
+   "code": "PAL-038",
+   "type": "palette",
+   "mode": "escuro",
+   "hexes": [
+    "#09090B",
+    "#1D1D1D",
+    "#FBFBFD",
+    "#888888",
+    "#04CACB",
+    "#FF7B82",
+    "#FEC955"
+   ],
+   "tags": [
+    "#04CACB",
+    "#09090B",
+    "#1D1D1D",
+    "#888888",
+    "#FBFBFD",
+    "#FEC955",
+    "#FF7B82",
+    "escuro",
+    "paleta",
+    "produto"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0190"
+   ]
+  },
+  {
+   "name": "Source (marca, Ramotion)",
+   "kind": "produto",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#0D0F0E"
+    },
+    {
+     "role": "superfície",
+     "name": "",
+     "hex": "#1A1D1C"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#FFFFFF"
+    },
+    {
+     "role": "texto 2",
+     "name": "",
+     "hex": "#A3A8A5"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#06B250"
+    },
+    {
+     "role": "apoio",
+     "name": "",
+     "hex": "#F7A21B"
+    },
+    {
+     "role": "apoio",
+     "name": "",
+     "hex": "#16B4F2"
+    }
+   ],
+   "note": "Medida em produto.",
+   "brand_only": false,
+   "source": "rodada 3, @ramotion",
+   "source_ids": [],
+   "tokens": {
+    "bg": "#0D0F0E",
+    "surface": "#1A1D1C",
+    "text": "#FFFFFF",
+    "muted": "#A3A8A5",
+    "border": "#343535",
+    "dark": true,
+    "action": "#06B250",
+    "on_action": "#111111",
+    "action_text": "#06B250",
+    "accent2": "#F7A21B"
+   },
+   "contrast": {
+    "text": 19.2,
+    "muted": 8.0,
+    "action": 6.9,
+    "on_action": 6.7
+   },
+   "adjusted": false,
+   "code": "PAL-039",
+   "type": "palette",
+   "mode": "escuro",
+   "hexes": [
+    "#0D0F0E",
+    "#1A1D1C",
+    "#FFFFFF",
+    "#A3A8A5",
+    "#06B250",
+    "#F7A21B",
+    "#16B4F2"
+   ],
+   "tags": [
+    "#06B250",
+    "#0D0F0E",
+    "#16B4F2",
+    "#1A1D1C",
+    "#A3A8A5",
+    "#F7A21B",
+    "#FFFFFF",
+    "escuro",
+    "paleta",
+    "produto"
+   ],
+   "segment": "GER",
+   "ref_codes": []
+  },
+  {
+   "name": "Borea AI (marca, Ramotion)",
+   "kind": "produto",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#111216"
+    },
+    {
+     "role": "superfície",
+     "name": "",
+     "hex": "#1C1E24"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#FFFFFF"
+    },
+    {
+     "role": "texto 2",
+     "name": "",
+     "hex": "#A4A7B0"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#3D5BF5"
+    },
+    {
+     "role": "apoio",
+     "name": "",
+     "hex": "#F26B3A"
+    }
+   ],
+   "note": "Medida em produto.",
+   "brand_only": false,
+   "source": "rodada 3, @ramotion",
+   "source_ids": [],
+   "tokens": {
+    "bg": "#111216",
+    "surface": "#1C1E24",
+    "text": "#FFFFFF",
+    "muted": "#A4A7B0",
+    "border": "#37383B",
+    "dark": true,
+    "action": "#3D5BF5",
+    "on_action": "#FFFFFF",
+    "action_text": "#5A74F6",
+    "accent2": "#F26B3A"
+   },
+   "contrast": {
+    "text": 18.7,
+    "muted": 7.8,
+    "action": 3.6,
+    "on_action": 5.2
+   },
+   "adjusted": true,
+   "code": "PAL-040",
+   "type": "palette",
+   "mode": "escuro",
+   "hexes": [
+    "#111216",
+    "#1C1E24",
+    "#FFFFFF",
+    "#A4A7B0",
+    "#3D5BF5",
+    "#F26B3A"
+   ],
+   "tags": [
+    "#111216",
+    "#1C1E24",
+    "#3D5BF5",
+    "#A4A7B0",
+    "#F26B3A",
+    "#FFFFFF",
+    "escuro",
+    "paleta",
+    "produto"
+   ],
+   "segment": "GER",
+   "ref_codes": []
+  }
+ ],
+ "hidden_references": [
+  {
+   "code": "REF-0003",
+   "id_post": "DfFBFpXDZLv",
+   "name": "pede para comentar \"9T36N\" para receber o link de cada uma das 42…",
+   "classe": "descartada",
+   "motivo": "sem design: divulgação de pacote de skills (capa e lista)"
+  },
+  {
+   "code": "REF-0006",
+   "id_post": "DfSIP2iBuFI",
+   "name": "The layers get you remembered",
+   "classe": "regra",
+   "motivo": "camadas identidade → profundidade → movimento (design-direction)"
+  },
+  {
+   "code": "REF-0010",
+   "id_post": "DfyFShTounu",
+   "name": "Which page looks safe? Same words, different layout",
+   "classe": "regra",
+   "motivo": "layout que transmite confiança (design-direction)"
+  },
+  {
+   "code": "REF-0011",
+   "id_post": "DUEjWRukT_2",
+   "name": "Blank vs skeleton, like otimista 142→143, barra linear vs psicológica",
+   "classe": "regra",
+   "motivo": "tela em branco × skeleton (ux-patterns, performance percebida)"
+  },
+  {
+   "code": "REF-0013",
+   "id_post": "DZ2Dp5wt0pJ",
+   "name": "Drag and drop UX tips",
+   "classe": "regra",
+   "motivo": "dicas de drag-and-drop (ui-motion §10)"
+  },
+  {
+   "code": "REF-0015",
+   "id_post": "Dc-4jNbtyJg",
+   "name": "5 fixes to AI slop in dashboards",
+   "classe": "regra",
+   "motivo": "correções de 'AI slop' em dashboard (ux-patterns)"
+  },
+  {
+   "code": "REF-0016",
+   "id_post": "Dd25eCoBJGr",
+   "name": "Six UX laws, shown not told",
+   "classe": "regra",
+   "motivo": "leis de UX (ux-patterns)"
+  },
+  {
+   "code": "REF-0017",
+   "id_post": "Dd4UtBDBsIS",
+   "name": "Six more laws. Every screen",
+   "classe": "regra",
+   "motivo": "leis de UX (ux-patterns)"
+  },
+  {
+   "code": "REF-0018",
+   "id_post": "DdRneVWhBSY",
+   "name": "You flipped one toggle. It signed 24 colleagues out",
+   "classe": "regra",
+   "motivo": "settings e toggles (ux-patterns)"
+  },
+  {
+   "code": "REF-0019",
+   "id_post": "DdtzWoMhLtW",
+   "name": "You scrolled 400 rows. You tapped one listing",
+   "classe": "regra",
+   "motivo": "menus e affordance (ux-patterns)"
+  },
+  {
+   "code": "REF-0020",
+   "id_post": "Ddy5RJOha1U",
+   "name": "Same button. Six decisions",
+   "classe": "regra",
+   "motivo": "botão primário (ux-patterns)"
+  },
+  {
+   "code": "REF-0024",
+   "id_post": "DeUr5-AhdvQ",
+   "name": "Same results. Six decisions",
+   "classe": "regra",
+   "motivo": "decisões de busca/input (ux-patterns)"
+  },
+  {
+   "code": "REF-0025",
+   "id_post": "Del7XTgsuwI",
+   "name": "Six laws. Six side-by-side proofs",
+   "classe": "regra",
+   "motivo": "leis de UX (ux-patterns)"
+  },
+  {
+   "code": "REF-0027",
+   "id_post": "DerGbJAhUTm",
+   "name": "Same chat. Same messages. Six decisions",
+   "classe": "regra",
+   "motivo": "decisões de chat (ux-patterns)"
+  },
+  {
+   "code": "REF-0033",
+   "id_post": "DfPJo9UBJ7D",
+   "name": "Your app sounds generated before anyone reads a word",
+   "classe": "regra",
+   "motivo": "app com cara de IA (ux-patterns)"
+  },
+  {
+   "code": "REF-0039",
+   "id_post": "Dfby7sPgMPU",
+   "name": "App lento perde usuário",
+   "classe": "regra",
+   "motivo": "app lento perde usuário (ux-patterns, performance)"
+  },
+  {
+   "code": "REF-0041",
+   "id_post": "DfemaTCBncA",
+   "name": "Six rules every button should follow",
+   "classe": "regra",
+   "motivo": "regras do botão (ux-patterns)"
+  },
+  {
+   "code": "REF-0046",
+   "id_post": "DfreUkyBNQg",
+   "name": "Find the crop tool. Found it yet?",
+   "classe": "regra",
+   "motivo": "lei de Hick (ux-patterns)"
+  },
+  {
+   "code": "REF-0049",
+   "id_post": "Dfvja0XCyIi",
+   "name": "This animation is one second too long",
+   "classe": "regra",
+   "motivo": "duração de animação (ui-motion)"
+  },
+  {
+   "code": "REF-0051",
+   "id_post": "DfwhC1riuuO",
+   "name": "You tap a card. Where did the page go?",
+   "classe": "regra",
+   "motivo": "card → página sem perder contexto (ui-motion)"
+  },
+  {
+   "code": "REF-0052",
+   "id_post": "ref_dribbble_dashboard-ui_2",
+   "name": "dribbble · dashboard ui",
+   "classe": "descartada",
+   "motivo": "página de galeria (Dribbble); o link fica nas skills"
+  },
+  {
+   "code": "REF-0073",
+   "id_post": "De_FtT3k-tT",
+   "name": "Bom design não é adivinhação, é sistema",
+   "classe": "regra",
+   "motivo": "proporção 60/30/10 (design-direction)"
+  },
+  {
+   "code": "REF-0074",
+   "id_post": "DescJ2zTeSf",
+   "name": "Font Pairing 😀\" (é a legenda inteira)",
+   "classe": "regra",
+   "motivo": "pares tipográficos (design-direction)"
+  },
+  {
+   "code": "REF-0076",
+   "id_post": "DfRucYFjrac",
+   "name": "Type that looks designed is mostly four numbers",
+   "classe": "regra",
+   "motivo": "escala tipográfica (ux-patterns)"
+  },
+  {
+   "code": "REF-0082",
+   "id_post": "Dff1uulGoxb",
+   "name": "CTA \"comente WEBSITE\" para receber o fluxo completo",
+   "classe": "regra",
+   "motivo": "fluxo para animar site com o Claude (ui-motion §6)"
+  },
+  {
+   "code": "REF-0093",
+   "id_post": "9F_facebook-figma-uiux_1",
+   "name": "facebook figma uiux",
+   "classe": "descartada",
+   "motivo": "página de grupo do Facebook, sem design"
+  },
+  {
+   "code": "REF-0094",
+   "id_post": "9F_ionic-forum_1",
+   "name": "ionic forum",
+   "classe": "descartada",
+   "motivo": "fórum do Ionic, sem design"
+  },
+  {
+   "code": "REF-0095",
+   "id_post": "9F_smashing-magazine_1",
+   "name": "smashing magazine",
+   "classe": "descartada",
+   "motivo": "página de revista, sem design de referência"
+  },
+  {
+   "code": "REF-0096",
+   "id_post": "9F_youtube-figma_1",
+   "name": "youtube figma",
+   "classe": "descartada",
+   "motivo": "canal do YouTube, sem design"
+  },
+  {
+   "code": "REF-0097",
+   "id_post": "9F_youtube-nngroup_1",
+   "name": "youtube nngroup",
+   "classe": "descartada",
+   "motivo": "canal do YouTube, sem design"
+  },
+  {
+   "code": "REF-0098",
+   "id_post": "ref_dribbble_ui-ux-design_1",
+   "name": "dribbble · ui ux design",
+   "classe": "descartada",
+   "motivo": "página de galeria (Dribbble)"
+  },
+  {
+   "code": "REF-0099",
+   "id_post": "ref_landbook_home_1",
+   "name": "landbook · home",
+   "classe": "descartada",
+   "motivo": "página de galeria (Land-book)"
+  },
+  {
+   "code": "REF-0100",
+   "id_post": "ref_siteinspire_home_1",
+   "name": "siteinspire · home",
+   "classe": "descartada",
+   "motivo": "página de galeria (SiteInspire)"
+  },
+  {
+   "code": "REF-0101",
+   "id_post": "tool_motion-react_1",
+   "name": "motion react",
+   "classe": "descartada",
+   "motivo": "página de documentação, sem design"
+  },
+  {
+   "code": "REF-0102",
+   "id_post": "tool_shadcn-components_1",
+   "name": "shadcn components",
+   "classe": "descartada",
+   "motivo": "lista de componentes em documentação, sem design"
+  },
+  {
+   "code": "REF-0110",
+   "id_post": "9D_figma-ios27-kit_1",
+   "name": "figma ios27 kit",
+   "classe": "regra",
+   "motivo": "safe areas e margens (mobile-app-ui)"
+  },
+  {
+   "code": "REF-0118",
+   "id_post": "9D_shadcn-drawer_2",
+   "name": "shadcn drawer",
+   "classe": "descartada",
+   "motivo": "documentação com o painel vazio (o REF-0117 mostra o mesmo componente)"
+  },
+  {
+   "code": "REF-0120",
+   "id_post": "9A_carbon-easing-curves_1",
+   "name": "carbon easing curves",
+   "classe": "regra",
+   "motivo": "curvas de easing (ui-motion)"
+  },
+  {
+   "code": "REF-0121",
+   "id_post": "9B_dashboards_linha-e-barras_1",
+   "name": "dashboards · linha e barras",
+   "classe": "regra",
+   "motivo": "escolha de gráfico NN/g (dashboard-ui §11)"
+  },
+  {
+   "code": "REF-0126",
+   "id_post": "9B_tabs_google-finance-in-page_1",
+   "name": "tabs · google finance in page",
+   "classe": "regra",
+   "motivo": "abas NN/g (ux-patterns)"
+  },
+  {
+   "code": "REF-0127",
+   "id_post": "9B_touch-targets_target-app_1",
+   "name": "touch targets · target app",
+   "classe": "regra",
+   "motivo": "alvos de toque NN/g (ux-patterns)"
+  },
+  {
+   "code": "REF-0129",
+   "id_post": "9C_coolors_contrast-checker_1",
+   "name": "coolors · contrast checker",
+   "classe": "regra",
+   "motivo": "checagem de contraste (design-direction)"
+  },
+  {
+   "code": "REF-0135",
+   "id_post": "9C_typewolf_google-fonts_1",
+   "name": "typewolf · google fonts",
+   "classe": "descartada",
+   "motivo": "lista de fontes (Typewolf), sem design"
+  },
+  {
+   "code": "REF-0136",
+   "id_post": "ref_dribbble_dashboard-ui_1",
+   "name": "dribbble · dashboard ui",
+   "classe": "descartada",
+   "motivo": "página de galeria (Dribbble, repetida)"
+  },
+  {
+   "code": "REF-0137",
+   "id_post": "DgFUOPxtOJK",
+   "name": "The ABC of UI — 42 microinterações",
+   "classe": "regra",
+   "motivo": "inventário de 42 micro-interações (ui-motion §15)"
+  },
+  {
+   "code": "REF-0138",
+   "id_post": "DgEyy8nRybB",
+   "name": "Scroll que segue o visitante (Follow, don't lead)",
+   "classe": "regra",
+   "motivo": "scroll que segue o visitante (ui-motion)"
+  },
+  {
+   "code": "REF-0140",
+   "id_post": "1e6gnFwAJ5",
+   "name": "6 leis de UX com prova lado a lado — Lei 06: excesso de escolha",
+   "classe": "descartada",
+   "motivo": "cortada: reel escurecido dentro do Facebook, ilegível"
+  },
+  {
+   "code": "REF-0141",
+   "id_post": "1A19QTSisE",
+   "name": "Seis apps, um segredo cada",
+   "classe": "descartada",
+   "motivo": "cortada: página do Facebook com o post pequeno"
+  },
+  {
+   "code": "REF-0142",
+   "id_post": "Deq_kvJBI3g",
+   "name": "5 correções de layout para celular de 375 px (UX Engine 2",
+   "classe": "regra",
+   "motivo": "correções de layout mobile (ux-patterns)"
+  },
+  {
+   "code": "REF-0143",
+   "id_post": "DgDhbRvIG-T",
+   "name": "8 repositórios de skills e ferramentas de IA (carrossel editorial bege…",
+   "classe": "descartada",
+   "motivo": "sem design: divulgação de repositórios"
+  },
+  {
+   "code": "REF-0144",
+   "id_post": "Df4SUQYHWZA",
+   "name": "8 repositórios do GitHub como base para apps com Claude Code",
+   "classe": "descartada",
+   "motivo": "sem design: divulgação de repositórios"
+  },
+  {
+   "code": "REF-0183",
+   "id_post": "9C_landing_land-book_1",
+   "name": "Galeria Land-book com filtros",
+   "classe": "descartada",
+   "motivo": "página de galeria (Land-book, repetida)"
+  },
+  {
+   "code": "REF-0185",
+   "id_post": "9C_portfolio_siteinspire_1",
+   "name": "Galeria SiteInspire com categorias",
+   "classe": "descartada",
+   "motivo": "página de galeria (SiteInspire, repetida)"
   }
  ]
 }

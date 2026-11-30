@@ -1070,6 +1070,121 @@ def norm_words(t):
 
 
 # ---------------------------------------------------------------- main
+
+# ------------------------------------------------------------------ paletas
+PALETTE_DOC = os.path.join(SKILLS, "design-direction", "references", "color-palettes.md")
+CURADORIA = os.path.join(ROOT, "referencias", "curadoria.json")
+PAL_HEX = re.compile(r"#[0-9A-Fa-f]{6}")
+
+
+def _named_hex(cell):
+    """'Charcoal Black `#24222D`' -> ('Charcoal Black', '#24222D')."""
+    m = PAL_HEX.search(cell or "")
+    if not m:
+        return None, None
+    name = clean(re.sub(r"\*\*.*?\*\*|`[^`]*`|\(.*?\)|—.*$|~", "", cell)).strip(" -·")
+    return name, m.group(0).upper()
+
+
+def palette_tokens(bg, text_c, muted_c, surface, border, action, secondary=None, accent2=None):
+    is_dark = lum(bg) < 0.18
+    text, adj1 = ensure(text_c or ("#FFFFFF" if is_dark else "#111111"), bg)
+    muted, adj2 = ensure(muted_c or mix(text, bg, 0.38), bg)
+    surface = surface or mix(bg, "#FFFFFF" if is_dark else "#000000", 0.06 if is_dark else 0.035)
+    border = border or mix(bg, text, 0.16)
+    tok = {"bg": bg, "surface": surface, "text": text, "muted": muted, "border": border, "dark": is_dark}
+    con = {"text": round(contrast(text, bg), 1), "muted": round(contrast(muted, bg), 1)}
+    adj = adj1 or adj2
+    if action:
+        on = "#FFFFFF" if contrast("#FFFFFF", action) >= contrast("#111111", action) else "#111111"
+        on, _ = ensure(on, action)
+        at, adj3 = ensure(action, bg) if contrast(action, bg) >= 2 else (text, False)
+        tok.update({"action": action, "on_action": on, "action_text": at})
+        con.update({"action": round(contrast(action, bg), 1), "on_action": round(contrast(on, action), 1)})
+        adj = adj or adj3
+    if secondary:
+        tok["secondary"] = secondary
+    if accent2:
+        tok["accent2"] = accent2
+    return tok, con, adj
+
+
+def parse_palettes():
+    text = read(PALETTE_DOC)
+    out = []
+    sections = re.split(r"^## ", text, flags=re.M)
+    for sec in sections:
+        title = sec.split("\n", 1)[0]
+        for header, rows in tables(sec):
+            h = " ".join(header)
+            if header[:3] == ["base 1", "base 2", "acento"]:
+                for cells in rows:
+                    (n1, h1), (n2, h2), (na, ha) = (_named_hex(c) for c in cells[:3])
+                    if not (h1 and h2 and ha):
+                        continue
+                    # fundo = a base mais extrema (muito clara ou muito escura); a outra é a secundária (≈ 30%)
+                    ext = lambda x: abs(lum(x) - 0.2)
+                    bg, sec_ = (h1, h2) if ext(h1) >= ext(h2) else (h2, h1)
+                    tok, con, adj = palette_tokens(bg, None, None, None, None, ha, secondary=sec_)
+                    src = clean(cells[4]) if len(cells) > 4 else ""
+                    ids = re.findall(r"(?<![A-Za-z0-9_\-])(D[A-Za-z0-9_\-]{9,10})(?![A-Za-z0-9_\-])", cells[4] if len(cells) > 4 else "")
+                    out.append({"name": "%s + %s + %s" % (n1, n2, na), "kind": "2+1",
+                                "colors": [{"role": "base 1", "name": n1, "hex": h1}, {"role": "base 2", "name": n2, "hex": h2},
+                                           {"role": "acento", "name": na, "hex": ha}],
+                                "note": clean(cells[3]) if len(cells) > 3 else "", "brand_only": "só com marca" in " ".join(cells[:3]),
+                                "source": src, "source_ids": ids, "tokens": tok, "contrast": con, "adjusted": adj})
+            elif header[:2] == ["paleta (nome inferido pela cor, os slides não nomeiam)", "rampa (escuro → claro)"]:
+                ids = re.findall(r"`(D[A-Za-z0-9_\-]{9,10})`", title)
+                for cells in rows:
+                    name = clean(re.sub(r"\*\*.*?\*\*|\(.*?\)", "", cells[0]))
+                    ramp = [x.upper() for x in PAL_HEX.findall(cells[1])]
+                    last = PAL_HEX.search(cells[2] or "")
+                    accent = last.group(0).upper() if last and "acento" in cells[2] else None
+                    if len(ramp) < 4:
+                        continue
+                    light = "clara" in cells[0]
+                    order = sorted(ramp, key=lum, reverse=light)   # fundo primeiro
+                    bg, surface, border = order[0], order[1], order[2]
+                    tok, con, adj = palette_tokens(bg, order[-1], order[-2], surface, border, accent)
+                    cols = [{"role": "rampa %d" % (i + 1), "name": "", "hex": x} for i, x in enumerate(ramp)]
+                    if accent:
+                        cols.append({"role": "acento", "name": "", "hex": accent})
+                    out.append({"name": name, "kind": "rampa", "colors": cols,
+                                "note": "Rampa tonal: fundo, superfície, borda, texto secundário e texto." + ("" if accent else " Sem acento: escolha um de matiz oposto."),
+                                "brand_only": "só com marca" in cells[0], "source": "@uiuxaadi", "source_ids": ids,
+                                "tokens": tok, "contrast": con, "adjusted": adj})
+            elif header[:3] == ["paleta", "modo", "fundo"]:
+                for cells in rows:
+                    g = lambda i: (PAL_HEX.findall(cells[i]) or [None])
+                    bg, sf, tx, t2, ac = g(2)[0], g(3)[0], g(4)[0], g(5)[0], g(6)[0]
+                    sup = [x.upper() for x in PAL_HEX.findall(cells[7])]
+                    tok, con, adj = palette_tokens(bg.upper(), tx, t2, sf, None, ac.upper(), accent2=sup[0] if sup else None)
+                    names = ["fundo", "superfície", "texto", "texto 2", "ação"]
+                    cols = [{"role": n, "name": "", "hex": x.upper()} for n, x in zip(names, [bg, sf, tx, t2, ac])]
+                    cols += [{"role": "apoio", "name": "", "hex": x} for x in sup]
+                    src = clean(cells[8])
+                    out.append({"name": clean(cells[0]), "kind": "produto", "colors": cols,
+                                "note": "Medida em produto.", "brand_only": False,
+                                "source": src, "source_ids": re.findall(r"`([^`]+)`", cells[8]),
+                                "tokens": tok, "contrast": con, "adjusted": adj})
+    for i, pl in enumerate(out, 1):
+        pl["code"] = "PAL-%03d" % i
+        pl["type"] = "palette"
+        pl["mode"] = "escuro" if pl["tokens"]["dark"] else "claro"
+        pl["hexes"] = [c["hex"] for c in pl["colors"]]
+        pl["tags"] = sorted(set(["paleta", pl["kind"], pl["mode"]] + pl["hexes"] + [c["name"] for c in pl["colors"] if c["name"]]))
+        pl["segment"] = "GER"
+    return out
+
+
+def load_curadoria():
+    try:
+        with open(CURADORIA, encoding="utf-8") as f:
+            return json.load(f).get("itens", {})
+    except (OSError, ValueError):
+        return {}
+
+
 def main():
     make_thumbs = "--no-thumbs" not in sys.argv
     templates = parse_templates()
@@ -1082,7 +1197,13 @@ def main():
     references.sort(key=lambda r: (r["date_added"] is None, r["date_added"] or "", r["id_post"]))
     for i, r in enumerate(references, 1):
         r["code"] = "REF-%04d" % i
+    # curadoria: cortadas/sem design e regras saem do catálogo (os códigos das demais não mudam)
+    cur = load_curadoria()
+    hidden = [{"code": r["code"], "id_post": r["id_post"], "name": r["name"], "classe": cur[r["id_post"]]["classe"],
+               "motivo": cur[r["id_post"]]["motivo"]} for r in references if r["id_post"] in cur]
+    references = [r for r in references if r["id_post"] not in cur]
     build_media(references, make_thumbs)
+    palettes = parse_palettes()
 
     ref_by_file = {}
     for r in references:
@@ -1097,6 +1218,8 @@ def main():
             if c and c not in out:
                 out.append(c)
         return out
+    for pl in palettes:
+        pl["ref_codes"] = resolve(pl["source_ids"])
     for t in templates:
         t["ref_codes"] = resolve(t["images"])
     for c in components:
@@ -1146,6 +1269,8 @@ def main():
         "templates": templates,
         "components": components,
         "references": references,
+        "palettes": palettes,
+        "hidden_references": hidden,
     }
     os.makedirs(OUT_DIR, exist_ok=True)
     out = os.path.join(OUT_DIR, "catalogo.json")
@@ -1160,6 +1285,7 @@ def main():
             size += os.path.getsize(os.path.join(dp, f))
     from collections import Counter
     nodate = sum(1 for r in references if not r["date_added"])
+    print("paletas:     %d  (ocultas do catálogo: %d)" % (len(palettes), len(hidden)))
     print("templates:   %d" % len(templates))
     print("componentes: %d" % len(components))
     print("referências: %d (sem data: %d) por tipo: %s" % (len(references), nodate, dict(Counter(r["kind"] for r in references))))

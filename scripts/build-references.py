@@ -855,6 +855,15 @@ def main():
             "doc": os.path.relpath(sec["doc"], ROOT) if sec.get("doc") else "",
         })
     records.sort(key=lambda r: (r["data_envio"] is None, utc(r["data_envio"]) or "", r["id_post"]))
+    # curadoria (referencias/curadoria.json): marca o que saiu do catálogo e por quê
+    try:
+        with open(os.path.join(OUT, "curadoria.json"), encoding="utf-8") as f:
+            cur = json.load(f).get("itens", {})
+    except (OSError, ValueError):
+        cur = {}
+    for r in records:
+        if r["id_post"] in cur:
+            r["curadoria"] = {"classe": cur[r["id_post"]]["classe"], "motivo": cur[r["id_post"]]["motivo"]}
     idx = {
         "gerado_em": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "fontes": {"scratch": "<scratchpad da sessão>", "pastas": [VID_DIR] + META_DIRS + PRINT_DIRS,

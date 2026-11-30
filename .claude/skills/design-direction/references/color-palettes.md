@@ -114,6 +114,24 @@ Blush, Sunset Fusion), ele é o "+1". Rampas monocromáticas (Violet, Aqua, Fore
 acento de fora** com matiz oposto, conforme a regra 2 da skill. Padrão que se repete: base fria (azul/teal/violeta) +
 acento quente (laranja/âmbar/coral), o mesmo do catálogo acima.
 
+## Paletas medidas em produtos (rodada 11 e @ramotion)
+
+Papéis lidos do pixel nos reels da rodada 11 (`docs/achados/rodada-11.md`; tolerância ≈ ±4 por canal) e dos cases da
+Ramotion (rodada 3). Servem como paleta pronta no Catálogo de Design (aba Paletas); confira o contraste antes de usar:
+o texto secundário de alguns produtos fica abaixo de 4,5:1 e o catálogo ajusta.
+
+| Paleta | Modo | Fundo | Superfície | Texto | Texto 2 | Ação | Apoio | Fonte |
+|---|---|---|---|---|---|---|---|---|
+| Pitchlark (vendas com IA) | claro | `#EFF0F6` | `#FDFFFF` | `#050509` | `#5A5A60` | `#F45A3A` | `#7A63CA` `#24212B` | R1 `11_pitchlark_R1-07` |
+| Crextio (RH) | claro | `#F1EEE4` | `#F6F6F4` | `#0E0C0C` | `#727270` | `#2A2A29` | `#FFD869` | R2 `11_crextio_R2-03` |
+| Ventus (finanças pessoais) | escuro | `#0E100A` | `#151515` | `#FEFEFE` | `#959595` | `#DEF170` | `#FFE07A` | R3 `11_ventus_R3-06` |
+| Invelo (faturas) | claro | `#E8EAEC` | `#F6F8F8` | `#0E121D` | `#717378` | `#EB6329` | `#131A23` `#24A467` | R4 `11_invelo_R4-03` |
+| Frieda (dashboard financeiro) | escuro | `#09090B` | `#1D1D1D` | `#FBFBFD` | `#888888` | `#04CACB` | `#FF7B82` `#FEC955` | R5 `11_frieda_R5-05` |
+| Source (marca, Ramotion) | escuro | `#0D0F0E` | `#1A1D1C` | `#FFFFFF` | `#A3A8A5` | `#06B250` | `#F7A21B` `#16B4F2` | rodada 3, @ramotion |
+| Borea AI (marca, Ramotion) | escuro | `#111216` | `#1C1E24` | `#FFFFFF` | `#A4A7B0` | `#3D5BF5` | `#F26B3A` | rodada 3, @ramotion |
+
+Superfície e Texto 2 da Source e da Borea AI são complemento (a fonte só traz marca, preto e apoio).
+
 ## Como aplicar no código (complemento)
 
 - Defina tokens: `--base-1`, `--base-2`, `--accent` (+ derivados de texto/borda/hover). Não crie um quarto token de marca.

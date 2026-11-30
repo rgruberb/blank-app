@@ -216,6 +216,18 @@ main { min-width: 0; }
 .kit-sel-l { font-size: 13px; font-weight: 600; display: flex; gap: 6px; align-items: baseline; flex-wrap: wrap; }
 .kit-sel-l small { font-weight: 400; color: var(--ink-2); font-size: 12px; }
 .kit-sel { width: 100%; min-height: 36px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); color: inherit; padding: 6px 10px; font: inherit; font-size: 13.5px; }
+.card.pal .pal-strip { display: flex; height: 64px; }
+.pal-sw { flex: 1; border: 0; padding: 0; min-width: 0; cursor: copy; }
+.pal-sw:focus-visible { outline-offset: -3px; }
+.pal-demo { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 14px; border-bottom: 1px solid; }
+.pal-demo span { display: flex; align-items: baseline; gap: 8px; padding: 8px 12px; border: 1px solid; border-radius: 10px; }
+.pal-demo b { font: 700 18px/1 var(--font-text); }
+.pal-demo i { font-style: normal; font-size: 12px; }
+.pal-demo em { font-style: normal; font: 600 12.5px/1 var(--font-text); padding: 9px 14px; border-radius: 999px; }
+.pal-demo em.none { border: 1px dashed; }
+.pal-cs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.pal-c { font: 500 11.5px/1 var(--font-mono); padding: 5px 8px; border-radius: 999px; background: var(--tile); border: 1px solid var(--line-2); }
+.pal-c.bad, .pal-c.warnc { background: var(--warn-bg); color: var(--warn-ink); border-color: transparent; }
 .mlevel { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
 .mlevel-l { font-size: 13px; font-weight: 600; min-width: 140px; }
 .mlevel-h { color: var(--ink-2); font-size: 12.5px; flex-basis: 100%; }
@@ -661,6 +673,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
       <button class="tab" role="tab" id="tab-templates" data-tab="templates" aria-controls="grid">Templates<span class="tc" id="tc-templates"></span></button>
       <button class="tab" role="tab" id="tab-components" data-tab="components" aria-controls="grid">Componentes<span class="tc" id="tc-components"></span></button>
       <button class="tab" role="tab" id="tab-references" data-tab="references" aria-controls="grid">Referências<span class="tc" id="tc-references"></span></button>
+      <button class="tab" role="tab" id="tab-palettes" data-tab="palettes" aria-controls="grid">Paletas<span class="tc" id="tc-palettes"></span></button>
     </div>
     <div class="toolbar">
       <button class="btn sm filters-btn" id="filtersBtn" type="button" aria-controls="side">Filtros</button>
@@ -693,6 +706,10 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
     <div class="kit-sec">
       <h2>Template (1)</h2>
       <div id="kitTpl"></div>
+    </div>
+    <div class="kit-sec">
+      <h2>Paleta (1)</h2>
+      <div id="kitPal"></div>
     </div>
     <div class="kit-sec">
       <h2>Componentes</h2>
@@ -840,7 +857,8 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
   var TAB_INFO = {
     templates: ["Templates", "Direções visuais por segmento. As prévias são mockups desenhados a partir dos tokens de cada template."],
     components: ["Componentes", "Peças avulsas com regras de UI/UX. Misture com um template ou use sozinhas."],
-    references: ["Referências", "O que você enviou: reels (loop e frames), carrosséis, prints e galerias, com autor, data de envio e link do post. Clique para abrir em tela cheia."]
+    references: ["Referências", "O que você enviou: reels (loop e frames), carrosséis, prints e galerias, com autor, data de envio e link do post. Clique para abrir em tela cheia."],
+    palettes: ["Paletas", "Combinações de cor das skills e das referências, com papel de cada cor e contraste conferido. No kit, a paleta substitui só as cores do template."]
   };
   var KINDS = [["reel", "Reels"], ["carrossel", "Carrosséis"], ["print", "Prints"], ["galeria", "Galerias"], ["skill", "Imagens das skills"]];
   var KIND_ONE = { reel: "Reel", carrossel: "Carrossel", print: "Print", galeria: "Galeria", skill: "Skill" };
@@ -856,14 +874,14 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
   };
 
   var D = null, ALL = {}, segRules = {}, segTpl = {}, LIST = [], INSP = [], inspShown = false;
-  var S = { tab: "templates", seg: "", screen: "", cat: "", kind: "", plats: ["mobile", "desktop", "website"], sort: "recent", q: "", motion: "", motionV: "", motionT: "", kit: { tpl: null, cmps: [], refs: [] } };
+  var S = { tab: "templates", seg: "", screen: "", cat: "", kind: "", plats: ["mobile", "desktop", "website"], sort: "recent", q: "", motion: "", motionV: "", motionT: "", kit: { tpl: null, pal: null, cmps: [], refs: [] } };
   var drawerReturn = null, drawerPv = null;
 
   function $(id) { return document.getElementById(id); }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function md(s) { return esc(s).replace(/`([^`]+)`/g, "<code>$1</code>"); }
   function norm(s) { return String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
-  function load() { try { var v = JSON.parse(localStorage.getItem(LS_KEY) || "null"); if (v && typeof v === "object") { ["tab", "seg", "screen", "cat", "kind", "sort", "motion", "motionV", "motionT"].forEach(function (k) { if (typeof v[k] === "string") S[k] = v[k]; }); if (S.motion && !S.motionV && !S.motionT) { S.motionV = S.motionT = S.motion; } S.motion = ""; if (Array.isArray(v.plats) && v.plats.length) S.plats = v.plats; if (v.kit && typeof v.kit === "object") S.kit = { tpl: v.kit.tpl || null, cmps: v.kit.cmps || [], refs: v.kit.refs || [] }; } } catch (e) { } }
+  function load() { try { var v = JSON.parse(localStorage.getItem(LS_KEY) || "null"); if (v && typeof v === "object") { ["tab", "seg", "screen", "cat", "kind", "sort", "motion", "motionV", "motionT"].forEach(function (k) { if (typeof v[k] === "string") S[k] = v[k]; }); if (S.motion && !S.motionV && !S.motionT) { S.motionV = S.motionT = S.motion; } S.motion = ""; if (Array.isArray(v.plats) && v.plats.length) S.plats = v.plats; if (v.kit && typeof v.kit === "object") S.kit = { tpl: v.kit.tpl || null, pal: v.kit.pal || null, cmps: v.kit.cmps || [], refs: v.kit.refs || [] }; } } catch (e) { } }
   function save() { try { localStorage.setItem(LS_KEY, JSON.stringify({ tab: S.tab, seg: S.seg, screen: S.screen, cat: S.cat, kind: S.kind, plats: S.plats, sort: S.sort, motionV: S.motionV, motionT: S.motionT, kit: S.kit })); } catch (e) { } }
   var toastT = null;
   function toast(msg) { var t = $("toast"); t.textContent = msg; t.hidden = false; clearTimeout(toastT); toastT = setTimeout(function () { t.hidden = true; }, 2200); }
@@ -943,10 +961,12 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
 
   /* ---------- busca e filtros ---------- */
   function buildIndex() {
-    ["templates", "components", "references"].forEach(function (k) {
+    D.palettes = D.palettes || [];
+    ["templates", "components", "references", "palettes"].forEach(function (k) {
       D[k].forEach(function (it) {
         var parts = [it.code, it.name, it.segment, segName(it.segment), (it.segments || []).join(" "), (it.platforms || []).join(" "), it.category, it.author, it.author_name, (it.tags || []).join(" "), it.when, it.description, it.what, it.caption, it.id_post, KIND_ONE[it.kind], (it.aliases || []).join(" ")];
-        if (it.tokens) parts.push(it.tokens.palette.join(" "), it.tokens.fonts);
+        if (it.type === "palette") parts.push((it.hexes || []).join(" "), it.kind, it.mode, it.note, it.source, (it.colors || []).map(function (c) { return c.name + " " + c.role; }).join(" "));
+        else if (it.tokens) parts.push(it.tokens.palette.join(" "), it.tokens.fonts);
         it._s = norm(parts.join(" "));
         ALL[it.code] = it;
       });
@@ -960,6 +980,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
   }
   function passFilters(it, kind, opts) {
     opts = opts || {};
+    if (kind === "palettes") return match(it, S.q);
     if (!opts.noSeg && S.seg) { if (kind === "references" ? (it.segments || []).indexOf(S.seg) < 0 : it.segment !== S.seg) return false; }
     if (S.screen && (it.screens || []).indexOf(S.screen) < 0) return false;
     if (kind === "components" && S.cat && it.category !== S.cat) return false;
@@ -977,7 +998,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
   }
 
   /* ---------- render ---------- */
-  function inKit(code) { return S.kit.tpl === code || S.kit.cmps.indexOf(code) >= 0 || S.kit.refs.indexOf(code) >= 0; }
+  function inKit(code) { return S.kit.tpl === code || S.kit.pal === code || S.kit.cmps.indexOf(code) >= 0 || S.kit.refs.indexOf(code) >= 0; }
   function addBtn(it) {
     var on = inKit(it.code);
     return '<button class="add" type="button" id="add-' + esc(it.code) + '" data-add="' + esc(it.code) + '" aria-pressed="' + on + '" aria-label="' + (on ? "Remover do kit: " : "Adicionar ao kit: ") + esc(it.code + " " + it.name) + '">' +
@@ -997,6 +1018,25 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
       var r = ALL[c];
       return '<button class="t-ref" type="button" data-lb="' + c + '" data-ctx="' + esc(it.code) + '" aria-label="Ver ' + esc(c + " " + r.name + " " + (r.author || "")) + '">' + thumbImg(r) + (r.kind === "reel" ? '<span class="badge reel"></span>' : "") + '</button>';
     }).join("") + '</div></div>';
+  }
+  function cardPal(p) {
+    var sw = p.colors.map(function (c) { return '<button class="pal-sw" type="button" data-copy="' + c.hex + '" style="background:' + c.hex + '" aria-label="Copiar ' + c.hex + (c.name ? " " + esc(c.name) : "") + ' (' + esc(c.role) + ')" title="' + c.hex + ' · ' + esc(c.role) + '"></button>'; }).join("");
+    var tk = p.tokens, cn = p.contrast;
+    var demo = '<div class="pal-demo" style="background:' + tk.bg + ';color:' + tk.text + ';border-color:' + tk.border + '"><span style="background:' + tk.surface + ';border-color:' + tk.border + '"><b>Aa</b><i style="color:' + tk.muted + '">texto 2</i></span>' + (tk.action ? '<em style="background:' + tk.action + ';color:' + tk.on_action + '">Ação</em>' : '<em class="none" style="border-color:' + tk.border + ';color:' + tk.muted + '">sem acento</em>') + '</div>';
+    var badges = '<span class="pal-c' + (cn.text >= 4.5 ? "" : " bad") + '">texto ' + cn.text + ':1</span>' + (cn.action != null ? '<span class="pal-c' + (cn.on_action >= 4.5 ? "" : " bad") + '">botão ' + cn.on_action + ':1</span>' : "");
+    return '<article class="card pal' + (inKit(p.code) ? " inkit" : "") + '"><div class="pal-strip">' + sw + '</div>' + demo +
+      '<div class="card-b"><div class="card-meta"><span class="code">' + p.code + '</span><span>' + esc(p.kind) + ' · ' + esc(p.mode) + '</span>' + addBtn(p) + '</div><h3><button type="button" data-open="' + p.code + '">' + esc(p.name) + '</button></h3>' +
+      '<div class="sub">' + esc(p.colors.map(function (c) { return c.hex; }).join(" · ")) + '</div><div class="pal-cs">' + badges + (p.brand_only ? '<span class="pal-c warnc">só com marca</span>' : "") + (p.adjusted ? '<span class="pal-c">contraste ajustado</span>' : "") + '</div>' + refStrip(p) + '</div></article>';
+  }
+  function palCss(p) {
+    var t = p.tokens, L = [":root {", "  /* " + p.code + " · " + p.name + " (" + p.kind + ", " + p.mode + ") */"];
+    L.push("  --color-bg: " + t.bg + ";", "  --color-surface: " + t.surface + ";", "  --color-text: " + t.text + ";", "  --color-text-muted: " + t.muted + ";", "  --color-border: " + t.border + ";");
+    if (t.action) L.push("  --color-action: " + t.action + ";", "  --color-on-action: " + t.on_action + ";", "  --color-action-text: " + t.action_text + ";");
+    if (t.secondary) L.push("  --color-secondary: " + t.secondary + "; /* a outra base, ≈ 30% */");
+    if (t.accent2) L.push("  --color-accent-2: " + t.accent2 + ";");
+    p.colors.forEach(function (c, i) { L.push("  --color-palette-" + (i + 1) + ": " + c.hex + "; /* " + c.role + (c.name ? " · " + c.name : "") + " */"); });
+    L.push("}");
+    return L.join("\n");
   }
   function cardCmp(c) {
     var t = segTpl[c.segment];
@@ -1042,7 +1082,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
   }
   function render() {
     if (!D) return;
-    ["templates", "components", "references"].forEach(function (k) {
+    ["templates", "components", "references", "palettes"].forEach(function (k) {
       var n = D[k].filter(function (it) { return passFilters(it, k); }).length;
       $("tc-" + k).textContent = n;
       var tb = $("tab-" + k); tb.setAttribute("aria-selected", S.tab === k); tb.tabIndex = S.tab === k ? 0 : -1;
@@ -1060,7 +1100,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
         (S.tab !== "references" ? '<button class="btn" type="button" data-act="tab-references">Ver referências</button>' : "") + '</div></div>';
     } else {
       if (S.tab === "references") g.innerHTML = masonry(list);
-      else g.innerHTML = list.map(S.tab === "templates" ? cardTpl : cardCmp).join("");
+      else g.innerHTML = list.map(S.tab === "templates" ? cardTpl : S.tab === "palettes" ? cardPal : cardCmp).join("");
     }
     // filtros
     $("segList").innerHTML = '<button class="segbtn" type="button" id="seg-all" data-seg="" aria-pressed="' + (!S.seg) + '"><span class="sc">—</span>Todos<span class="ct">' + D[S.tab].filter(function (it) { return passFilters(it, S.tab, { noSeg: true }); }).length + '</span></button>' +
@@ -1117,12 +1157,14 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
     var k = S.kit;
     k.cmps = k.cmps.filter(function (c) { return ALL[c]; }); k.refs = k.refs.filter(function (c) { return ALL[c]; });
     if (k.tpl && !ALL[k.tpl]) k.tpl = null;
-    var n = (k.tpl ? 1 : 0) + k.cmps.length + k.refs.length;
+    if (k.pal && !ALL[k.pal]) k.pal = null;
+    var n = (k.tpl ? 1 : 0) + (k.pal ? 1 : 0) + k.cmps.length + k.refs.length;
     $("kitCount").textContent = n;
     $("kitBtn").setAttribute("aria-label", "Kit, " + n + " itens");
     $("kitSummary").textContent = n ? n + (n === 1 ? " item" : " itens") : "vazio";
     $("kitBarN").textContent = n + (n === 1 ? " item" : " itens") + " · ver kit";
     $("kitTpl").innerHTML = k.tpl ? kitRow(k.tpl) : '<div class="kit-empty">Escolha 1 template na aba Templates (opcional).</div>';
+    $("kitPal").innerHTML = k.pal ? kitRow(k.pal) : '<div class="kit-empty">Opcional: 1 paleta da aba Paletas. Ela troca só as cores do template.</div>';
     $("kitCmp").innerHTML = k.cmps.length ? k.cmps.map(kitRow).join("") : '<div class="kit-empty">Nenhum componente. Use o botão + nos cards.</div>';
     $("kitRef").innerHTML = k.refs.length ? k.refs.map(kitRow).join("") : '<div class="kit-empty">Sem referências.</div>';
     renderMotionCtl();
@@ -1145,6 +1187,9 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
     if (it.type === "template") {
       if (k.tpl === code) { k.tpl = null; msg = code + " saiu do kit"; }
       else { msg = k.tpl ? "Template trocado: " + code + " no lugar de " + k.tpl : code + " no kit"; k.tpl = code; }
+    } else if (it.type === "palette") {
+      if (k.pal === code) { k.pal = null; msg = code + " saiu do kit"; }
+      else { msg = k.pal ? "Paleta trocada: " + code + " no lugar de " + k.pal : code + " no kit"; k.pal = code; }
     } else {
       var arr = it.type === "component" ? k.cmps : k.refs;
       var i = arr.indexOf(code);
@@ -1200,7 +1245,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
     if (it.type === "reference") { openLB(code, LIST.indexOf(code) >= 0 ? LIST : [code]); return; }
     if (!keep && $("drawer").hidden) drawerReturn = document.activeElement;
     var dr = $("drawer"); dr.dataset.code = code;
-    $("drMeta").innerHTML = '<span class="code' + (inKit(code) ? " marked" : "") + '">' + code + '</span><span>' + esc(it.type === "reference" ? it.segments.join(" · ") : segName(it.segment)) + '</span>' + (inKit(code) ? '<span>· no kit</span>' : "");
+    $("drMeta").innerHTML = '<span class="code' + (inKit(code) ? " marked" : "") + '">' + code + '</span><span>' + esc(it.type === "reference" ? it.segments.join(" · ") : it.type === "palette" ? "Paleta · " + it.kind : segName(it.segment)) + '</span>' + (inKit(code) ? '<span>· no kit</span>' : "");
     $("drTitle").textContent = it.name;
     var b = "";
     if (it.type === "template") {
@@ -1214,6 +1259,17 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
       b += '<div class="dsec"><h3>Tokens</h3><dl class="kv"><dt>Fontes</dt><dd>' + md(it.tokens.fonts) + '</dd><dt>Escala</dt><dd>' + md(it.tokens.scale) + '</dd><dt>Raio / sombra</dt><dd>' + md(it.tokens.radius_shadow) + '</dd><dt>Densidade</dt><dd>' + md(it.tokens.density) + '</dd><dt>Motion</dt><dd>' + md(it.tokens.motion) + '</dd><dt>Quando usar</dt><dd>' + md(it.when) + '</dd><dt>Fontes medidas</dt><dd>' + md(it.sources) + '</dd>' + (it.rules_excerpt ? '<dt>Atenção</dt><dd>' + md(it.rules_excerpt) + '</dd>' : "") + '</dl>' +
         '<p style="margin:10px 0 0"><button class="btn sm" type="button" data-copycss="' + code + '">Copiar tokens CSS</button></p></div>';
       b += '<div class="dsec"><h3>Regras do segmento ' + esc(it.segment) + '</h3>' + listRules(it.segment) + '</div>';
+      b += refGallery(it);
+    } else if (it.type === "palette") {
+      var tk = it.tokens, cn = it.contrast;
+      b += '<div class="dsec"><div class="pal-strip" style="display:flex;height:84px;border-radius:14px;overflow:hidden">' + it.colors.map(function (c) { return '<span style="flex:1;background:' + c.hex + '"></span>'; }).join("") + '</div></div>';
+      b += '<div class="dsec"><h3>Cores (clique para copiar)</h3><div class="toks">' + it.colors.map(function (c) { return '<button class="tok" type="button" data-copy="' + c.hex + '"><i style="background:' + c.hex + '"></i><span>' + c.hex + '</span><small>' + esc(c.role + (c.name ? " · " + c.name : "")) + '</small></button>'; }).join("") + '</div></div>';
+      b += '<div class="dsec"><h3>Papéis na interface</h3><dl class="kv"><dt>Fundo</dt><dd>' + tk.bg + '</dd><dt>Superfície</dt><dd>' + tk.surface + '</dd><dt>Texto</dt><dd>' + tk.text + ' · ' + cn.text + ':1</dd><dt>Texto 2</dt><dd>' + tk.muted + ' · ' + cn.muted + ':1</dd>' +
+        (tk.action ? '<dt>Ação</dt><dd>' + tk.action + ' · texto do botão ' + tk.on_action + ' (' + cn.on_action + ':1) · contra o fundo ' + cn.action + ':1</dd>' : '<dt>Ação</dt><dd>sem acento: escolha um de matiz oposto</dd>') +
+        (tk.secondary ? '<dt>Secundária</dt><dd>' + tk.secondary + ' (a outra base, ≈ 30%)</dd>' : "") + (tk.accent2 ? '<dt>Apoio</dt><dd>' + tk.accent2 + '</dd>' : "") +
+        '<dt>Tipo</dt><dd>' + esc(it.kind) + ' · ' + esc(it.mode) + '</dd>' + (it.note ? '<dt>Nota</dt><dd>' + md(it.note) + '</dd>' : "") + (it.source ? '<dt>Fonte</dt><dd>' + md(it.source) + '</dd>' : "") + '</dl>' +
+        (it.adjusted ? '<p style="color:var(--ink-2);font-size:12.5px;margin:8px 0 0">Algum texto foi escurecido ou clareado para chegar a 4,5:1.</p>' : "") + (it.brand_only ? '<p style="color:var(--ink-2);font-size:12.5px;margin:8px 0 0">Violeta/lilás: só com marca ou escolha explícita (regra da skill design-direction).</p>' : "") +
+        '<p style="margin:10px 0 0"><button class="btn sm" type="button" data-copypal="' + code + '">Copiar tokens CSS</button></p></div>';
       b += refGallery(it);
     } else if (it.type === "component") {
       b += '<div class="dsec"><div class="pvbig">' + cmpPreview(it) + '</div><p style="color:var(--ink-2);font-size:12.5px;margin:8px 0 0">Esquema da categoria “' + esc(it.category) + '” nas cores do ' + esc((segTpl[it.segment] || {}).code || "tema neutro") + '.</p></div>';
@@ -1375,7 +1431,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
     L.push("# CLAUDE.md — direção de design", "");
     L.push("Gerado pelo Catálogo de Design em " + new Date().toLocaleDateString("pt-BR") + ". Os códigos TPL-/CMP-/REF- existem nas skills de `.claude/skills/` e em `catalogo/catalogo.json`.", "");
     L.push("## Objetivo");
-    L.push("Construir a interface de um produto do segmento **" + segName(seg) + " (" + seg + ")** para " + plats.map(function (p) { return PLAT_NAMES[p]; }).join(", ") + (tpl ? ", na direção visual **" + tpl.code + " · " + tpl.name + "**" : "") + (cmps.length ? ", com os componentes " + cmps.map(function (c) { return c.code; }).join(", ") : "") + ".", "");
+    L.push("Construir a interface de um produto do segmento **" + segName(seg) + " (" + seg + ")** para " + plats.map(function (p) { return PLAT_NAMES[p]; }).join(", ") + (tpl ? ", na direção visual **" + tpl.code + " · " + tpl.name + "**" : "") + (S.kit.pal && ALL[S.kit.pal] ? ", com as cores da paleta **" + S.kit.pal + " · " + ALL[S.kit.pal].name + "**" : "") + (cmps.length ? ", com os componentes " + cmps.map(function (c) { return c.code; }).join(", ") : "") + ".", "");
     L.push("## Skills a abrir (nesta ordem)");
     var n = 1;
     if (skill) L.push(n++ + ". `" + skill + "` — abrir PRIMEIRO: `.claude/skills/" + skill + "/SKILL.md` e, dele, `references/templates.md`, `references/componentes.md`, `references/regulacao.md`.");
@@ -1396,6 +1452,19 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
       L.push("", "Tokens (papéis derivados da paleta do template; contraste do texto conferido em 4,5:1" + (tpl.preview.adjusted ? ", com ajuste" : "") + "; hex com `aproximado` não foi medido):", "", "```css", tokensCss(tpl), "```", "");
     } else {
       L.push("## Template", "Nenhum template escolhido: use a paleta da marca do cliente e as regras de paleta do segmento abaixo.", "");
+    }
+    var pal = S.kit.pal ? ALL[S.kit.pal] : null;
+    if (pal) {
+      var pt = pal.tokens, pc = pal.contrast;
+      L.push("## Paleta " + pal.code + " · " + pal.name);
+      L.push(tpl ? "**Esta paleta substitui as cores do template " + tpl.code + ".** Fontes, escala, raio, sombra, densidade e motion continuam do template; use os tokens de cor abaixo no lugar dos `--color-*` dele." : "Use estes tokens de cor; o resto (fontes, raio, densidade) vem das regras do segmento e da plataforma.");
+      L.push("- Tipo: " + pal.kind + " · modo " + pal.mode + (pal.note ? " · " + pal.note : ""));
+      L.push("- Cores: " + pal.colors.map(function (c) { return c.hex + " (" + c.role + (c.name ? ", " + c.name : "") + ")"; }).join(", "));
+      L.push("- Contraste conferido: texto " + pc.text + ":1, texto secundário " + pc.muted + ":1" + (pc.on_action != null ? ", texto do botão " + pc.on_action + ":1, ação contra o fundo " + pc.action + ":1" : ", sem acento (escolha um de matiz oposto ao das bases)") + (pal.adjusted ? " (algum texto foi ajustado para 4,5:1)" : "") + ".");
+      if (pc.action != null && pc.action < 3) L.push("- A cor de ação tem menos de 3:1 contra o fundo: use-a em botão preenchido (com `--color-on-action`), nunca como texto ou ícone solto sobre o fundo; para link use `--color-action-text`.");
+      if (pal.brand_only) L.push("- Violeta/lilás: só use se a marca pedir (regra da `design-direction`).");
+      L.push("- Proporção 60/30/10: fundo e superfície ≈ 60%, secundária ≈ 30%, acento ≤ 10% (`design-direction`).");
+      L.push("", "```css", palCss(pal), "```", "");
     }
     L.push("## Regras do segmento " + seg);
     [["Tom", rules.tone], ["Paleta", rules.palette], ["Tipografia", rules.typography], ["Densidade", rules.density], ["Motion", rules.motion], ["Nunca animar", rules.never_animate], ["Dados e números", rules.data], ["Confiança", rules.trust], ["Regulação (resumo)", rules.regulation], ["Acessibilidade", rules.accessibility]].forEach(function (x) { if (x[1]) L.push("- **" + x[0] + ":** " + x[1]); });
@@ -1446,7 +1515,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
     return L.join("\n");
   }
   function openPrompt() {
-    var n = (S.kit.tpl ? 1 : 0) + S.kit.cmps.length + S.kit.refs.length;
+    var n = (S.kit.tpl ? 1 : 0) + (S.kit.pal ? 1 : 0) + S.kit.cmps.length + S.kit.refs.length;
     if (!n) { toast("O kit está vazio. Adicione um template ou componente."); return; }
     drawerReturn = document.activeElement;
     $("mlevelRow").hidden = false; renderMotionCtl();
@@ -1461,7 +1530,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
   function renderResults() {
     var q = $("q").value.trim(), box = $("results");
     if (!q || !D) { box.hidden = true; $("q").setAttribute("aria-expanded", "false"); return; }
-    var groups = [["templates", "Templates"], ["components", "Componentes"], ["references", "Referências"]], h = "", total = 0;
+    var groups = [["templates", "Templates"], ["components", "Componentes"], ["references", "Referências"], ["palettes", "Paletas"]], h = "", total = 0;
     groups.forEach(function (g) {
       var hits = D[g[0]].filter(function (it) { return match(it, q); });
       total += hits.length;
@@ -1499,6 +1568,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
     }
     if (d.dpv) { drawerPv = d.dpv; openDrawer($("drawer").dataset.code, true); return; }
     if (d.copy) { var hx = d.copy; copyText(hx, function () { toast(hx + " copiado"); }, function () { toast("Copie manualmente: " + hx); }); return; }
+    if (d.copypal) { var pcss = palCss(ALL[d.copypal]); copyText(pcss, function () { toast("Tokens CSS da paleta copiados"); }, function () { toast("Cópia bloqueada pelo navegador"); }); return; }
     if (d.copycss) { var css = tokensCss(ALL[d.copycss]); copyText(css, function () { toast("Tokens CSS copiados"); }, function () { $("promptText").value = css; $("mdTitle").textContent = "Tokens CSS"; $("mlevelRow").hidden = true; $("modal").hidden = false; $("scrim").hidden = false; $("promptText").select(); $("copyMsg").textContent = "Cópia automática bloqueada: texto selecionado, use Ctrl+C."; }); return; }
     if (d.showall) { applyQuery(d.showall); return; }
     if (d.act === "clearq") { $("q").value = ""; S.q = ""; render(); return; }
@@ -1523,7 +1593,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
   });
   document.querySelector(".tabs").addEventListener("keydown", function (e) {
     if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
-    var tabs = ["templates", "components", "references"], i = tabs.indexOf(S.tab);
+    var tabs = ["templates", "components", "references", "palettes"], i = tabs.indexOf(S.tab);
     S.tab = tabs[(i + (e.key === "ArrowRight" ? 1 : 2)) % 3]; save(); render(); $("tab-" + S.tab).focus();
   });
   document.addEventListener("keydown", function (e) {
@@ -1560,7 +1630,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
   $("kitMotionT").addEventListener("change", function () { setMotion("t", this.value); });
   $("genPrompt").addEventListener("click", function () { $("mdTitle").textContent = "CLAUDE.md do kit"; openPrompt(); });
   $("kitBarGen").addEventListener("click", function () { $("mdTitle").textContent = "CLAUDE.md do kit"; openPrompt(); });
-  $("kitClear").addEventListener("click", function () { S.kit = { tpl: null, cmps: [], refs: [] }; save(); render(); toast("Kit esvaziado"); });
+  $("kitClear").addEventListener("click", function () { S.kit = { tpl: null, pal: null, cmps: [], refs: [] }; save(); render(); toast("Kit esvaziado"); });
   $("copyPrompt").addEventListener("click", function () {
     var ta = $("promptText");
     copyText(ta.value, function () { $("copyMsg").textContent = "Copiado para a área de transferência."; }, function () { ta.focus(); ta.select(); $("copyMsg").textContent = "Cópia automática bloqueada: o texto está selecionado, use Ctrl+C (⌘C)."; });

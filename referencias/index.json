@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-30T21:51:01Z",
+ "gerado_em": "2026-11-30T22:54:26Z",
  "fontes": {
   "scratch": "<scratchpad da sessão>",
   "pastas": [
@@ -246,7 +246,11 @@
     "imagem": "prints/DfFBFpXDZLv_1.jpg"
    },
    "fonte": "achados2/prints-jpg/rodada-1",
-   "doc": "docs/achados/rodada-1.md"
+   "doc": "docs/achados/rodada-1.md",
+   "curadoria": {
+    "classe": "descartada",
+    "motivo": "sem design: divulgação de pacote de skills (capa e lista)"
+   }
   },
   {
    "id_post": "DfIaULMIRC-",
@@ -472,7 +476,11 @@
    "fonte": "ig/vid_hd",
    "origem_video": "ig/vid_hd/DfSIP2iBuFI.mp4",
    "video_w": 1080,
-   "video_h": 1920
+   "video_h": 1920,
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "camadas identidade → profundidade → movimento (design-direction)"
+   }
   },
   {
    "id_post": "DfVlIwHISSv",
@@ -779,7 +787,11 @@
    "fonte": "ig/vid_hd",
    "origem_video": "ig/vid_hd/DfyFShTounu.mp4",
    "video_w": 1080,
-   "video_h": 1920
+   "video_h": 1920,
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "layout que transmite confiança (design-direction)"
+   }
   },
   {
    "id_post": "DUEjWRukT_2",
@@ -853,7 +865,11 @@
    "fonte": "ig/vid_hd",
    "origem_video": "ig/vid_hd/DUEjWRukT_2.mp4",
    "video_w": 720,
-   "video_h": 1280
+   "video_h": 1280,
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "tela em branco × skeleton (ux-patterns, performance percebida)"
+   }
   },
   {
    "id_post": "DXRpZTTMr9a",
@@ -1001,7 +1017,11 @@
    "fonte": "ig/vid_hd",
    "origem_video": "ig/vid_hd/DZ2Dp5wt0pJ.mp4",
    "video_w": 1440,
-   "video_h": 2560
+   "video_h": 2560,
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "dicas de drag-and-drop (ui-motion §10)"
+   }
   },
   {
    "id_post": "DbfG6fuPE9y",
@@ -1141,7 +1161,11 @@
    "fonte": "ig/vid_hd",
    "origem_video": "ig/vid_hd/Dc-4jNbtyJg.mp4",
    "video_w": 1080,
-   "video_h": 1920
+   "video_h": 1920,
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "correções de 'AI slop' em dashboard (ux-patterns)"
+   }
   },
   {
    "id_post": "Dd25eCoBJGr",
@@ -1216,7 +1240,11 @@
    "fonte": "ig/vid_hd",
    "origem_video": "ig/vid_hd/Dd25eCoBJGr.mp4",
    "video_w": 1080,
-   "video_h": 1920
+   "video_h": 1920,
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "leis de UX (ux-patterns)"
+   }
   },
   {
    "id_post": "Dd4UtBDBsIS",
@@ -1291,7 +1319,11 @@
    "fonte": "ig/vid_hd",
    "origem_video": "ig/vid_hd/Dd4UtBDBsIS.mp4",
    "video_w": 1080,
-   "video_h": 1920
+   "video_h": 1920,
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "leis de UX (ux-patterns)"
+   }
   },
   {
    "id_post": "DdRneVWhBSY",
@@ -1364,7 +1396,11 @@
    "fonte": "ig/vid_hd",
    "origem_video": "ig/vid_hd/DdRneVWhBSY.mp4",
    "video_w": 1080,
-   "video_h": 1920
+   "video_h": 1920,
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "settings e toggles (ux-patterns)"
+   }
   },
   {
    "id_post": "DdtzWoMhLtW",
@@ -1438,7 +1474,11 @@
    "fonte": "ig/vid_hd",
    "origem_video": "ig/vid_hd/DdtzWoMhLtW.mp4",
    "video_w": 1080,
-   "video_h": 1920
+   "video_h": 1920,
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "menus e affordance (ux-patterns)"
+   }
   },
   {
    "id_post": "Ddy5RJOha1U",
@@ -1515,7 +1555,11 @@
    "fonte": "ig/vid_hd",
    "origem_video": "ig/vid_hd/Ddy5RJOha1U.mp4",
    "video_w": 1080,
-   "video_h": 1920
+   "video_h": 1920,
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "botão primário (ux-patterns)"
+   }
   },
   {
    "id_post": "De12lc1vUmr",
@@ -1803,7 +1847,11 @@
    "fonte": "ig/vid_hd",
    "origem_video": "ig/vid_hd/DeUr5-AhdvQ.mp4",
    "video_w": 1080,
-   "video_h": 1920
+   "video_h": 1920,
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "decisões de busca/input (ux-patterns)"
+   }
   },
   {
    "id_post": "Del7XTgsuwI",
@@ -1879,7 +1927,11 @@
    "fonte": "ig/vid_hd",
    "origem_video": "ig/vid_hd/Del7XTgsuwI.mp4",
    "video_w": 1080,
-   "video_h": 1920
+   "video_h": 1920,
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "leis de UX (ux-patterns)"
+   }
   },
   {
    "id_post": "Deoi1WhP83h",
@@ -2031,7 +2083,11 @@
    "fonte": "ig/vid",
    "origem_video": "ig/vid/DerGbJAhUTm.mp4",
    "video_w": 360,
-   "video_h": 640
+   "video_h": 640,
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "decisões de chat (ux-patterns)"
+   }
   },
   {
    "id_post": "DfCWtPgPcfP",
@@ -2464,7 +2520,11 @@
    "fonte": "ig/vid_hd",
    "origem_video": "ig/vid_hd/DfPJo9UBJ7D.mp4",
    "video_w": 1080,
-   "video_h": 1920
+   "video_h": 1920,
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "app com cara de IA (ux-patterns)"
+   }
   },
   {
    "id_post": "DfTr-mwhZT3",
@@ -2913,7 +2973,11 @@
    "fonte": "ig/vid_hd",
    "origem_video": "ig/vid_hd/Dfby7sPgMPU.mp4",
    "video_w": 1080,
-   "video_h": 1920
+   "video_h": 1920,
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "app lento perde usuário (ux-patterns, performance)"
+   }
   },
   {
    "id_post": "DfcwOHLh76I",
@@ -3062,7 +3126,11 @@
    "fonte": "ig/vid_hd",
    "origem_video": "ig/vid_hd/DfemaTCBncA.mp4",
    "video_w": 1080,
-   "video_h": 1920
+   "video_h": 1920,
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "regras do botão (ux-patterns)"
+   }
   },
   {
    "id_post": "DffBnb2vlUn",
@@ -3433,7 +3501,11 @@
    "fonte": "ig/vid_hd",
    "origem_video": "ig/vid_hd/DfreUkyBNQg.mp4",
    "video_w": 1080,
-   "video_h": 1920
+   "video_h": 1920,
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "lei de Hick (ux-patterns)"
+   }
   },
   {
    "id_post": "DfrqAX9v59S",
@@ -3653,7 +3725,11 @@
    "fonte": "ig/vid_hd",
    "origem_video": "ig/vid_hd/Dfvja0XCyIi.mp4",
    "video_w": 1080,
-   "video_h": 1920
+   "video_h": 1920,
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "duração de animação (ui-motion)"
+   }
   },
   {
    "id_post": "DfwavjimeIa",
@@ -3802,7 +3878,11 @@
    "fonte": "ig/vid_hd",
    "origem_video": "ig/vid_hd/DfwhC1riuuO.mp4",
    "video_w": 1080,
-   "video_h": 1920
+   "video_h": 1920,
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "card → página sem perder contexto (ui-motion)"
+   }
   },
   {
    "id_post": "ref_dribbble_dashboard-ui_2",
@@ -3840,7 +3920,11 @@
     "imagem": "prints/ref_dribbble_dashboard-ui_2.jpg"
    },
    "fonte": "nova/jpg9",
-   "doc": ""
+   "doc": "",
+   "curadoria": {
+    "classe": "descartada",
+    "motivo": "página de galeria (Dribbble); o link fica nas skills"
+   }
   },
   {
    "id_post": "1CTThcky5H",
@@ -5042,7 +5126,11 @@
     "imagem": "prints/De_FtT3k-tT_1.jpg"
    },
    "fonte": "achados2/prints-jpg/rodada-1",
-   "doc": "docs/achados/rodada-1.md"
+   "doc": "docs/achados/rodada-1.md",
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "proporção 60/30/10 (design-direction)"
+   }
   },
   {
    "id_post": "DescJ2zTeSf",
@@ -5088,7 +5176,11 @@
     "imagem": "prints/DescJ2zTeSf_1.jpg"
    },
    "fonte": "achados2/prints-jpg/rodada-1",
-   "doc": "docs/achados/rodada-1.md"
+   "doc": "docs/achados/rodada-1.md",
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "pares tipográficos (design-direction)"
+   }
   },
   {
    "id_post": "DfEmKLLFEDi",
@@ -5193,7 +5285,11 @@
     "imagem": "prints/DfRucYFjrac_1.jpg"
    },
    "fonte": "achados2/prints-jpg/rodada-2",
-   "doc": "docs/achados/rodada-2.md"
+   "doc": "docs/achados/rodada-2.md",
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "escala tipográfica (ux-patterns)"
+   }
   },
   {
    "id_post": "DfUWa0jAed7",
@@ -5514,7 +5610,11 @@
     "imagem": "prints/Dff1uulGoxb_1.jpg"
    },
    "fonte": "achados2/prints-jpg/rodada-1",
-   "doc": "docs/achados/rodada-1.md"
+   "doc": "docs/achados/rodada-1.md",
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "fluxo para animar site com o Claude (ui-motion §6)"
+   }
   },
   {
    "id_post": "DfkBGDyDgqS",
@@ -6048,7 +6148,11 @@
     "imagem": "prints/9F_facebook-figma-uiux_1.jpg"
    },
    "fonte": "nova/jpg9",
-   "doc": ""
+   "doc": "",
+   "curadoria": {
+    "classe": "descartada",
+    "motivo": "página de grupo do Facebook, sem design"
+   }
   },
   {
    "id_post": "9F_ionic-forum_1",
@@ -6082,7 +6186,11 @@
     "imagem": "prints/9F_ionic-forum_1.jpg"
    },
    "fonte": "nova/jpg9",
-   "doc": ""
+   "doc": "",
+   "curadoria": {
+    "classe": "descartada",
+    "motivo": "fórum do Ionic, sem design"
+   }
   },
   {
    "id_post": "9F_smashing-magazine_1",
@@ -6116,7 +6224,11 @@
     "imagem": "prints/9F_smashing-magazine_1.jpg"
    },
    "fonte": "nova/jpg9",
-   "doc": ""
+   "doc": "",
+   "curadoria": {
+    "classe": "descartada",
+    "motivo": "página de revista, sem design de referência"
+   }
   },
   {
    "id_post": "9F_youtube-figma_1",
@@ -6150,7 +6262,11 @@
     "imagem": "prints/9F_youtube-figma_1.jpg"
    },
    "fonte": "nova/jpg9",
-   "doc": ""
+   "doc": "",
+   "curadoria": {
+    "classe": "descartada",
+    "motivo": "canal do YouTube, sem design"
+   }
   },
   {
    "id_post": "9F_youtube-nngroup_1",
@@ -6184,7 +6300,11 @@
     "imagem": "prints/9F_youtube-nngroup_1.jpg"
    },
    "fonte": "nova/jpg9",
-   "doc": ""
+   "doc": "",
+   "curadoria": {
+    "classe": "descartada",
+    "motivo": "canal do YouTube, sem design"
+   }
   },
   {
    "id_post": "ref_dribbble_ui-ux-design_1",
@@ -6220,7 +6340,11 @@
     "imagem": "prints/ref_dribbble_ui-ux-design_1.jpg"
    },
    "fonte": "nova/jpg9",
-   "doc": ""
+   "doc": "",
+   "curadoria": {
+    "classe": "descartada",
+    "motivo": "página de galeria (Dribbble)"
+   }
   },
   {
    "id_post": "ref_landbook_home_1",
@@ -6256,7 +6380,11 @@
     "imagem": "prints/ref_landbook_home_1.jpg"
    },
    "fonte": "nova/jpg9",
-   "doc": ""
+   "doc": "",
+   "curadoria": {
+    "classe": "descartada",
+    "motivo": "página de galeria (Land-book)"
+   }
   },
   {
    "id_post": "ref_siteinspire_home_1",
@@ -6292,7 +6420,11 @@
     "imagem": "prints/ref_siteinspire_home_1.jpg"
    },
    "fonte": "nova/jpg9",
-   "doc": ""
+   "doc": "",
+   "curadoria": {
+    "classe": "descartada",
+    "motivo": "página de galeria (SiteInspire)"
+   }
   },
   {
    "id_post": "tool_motion-react_1",
@@ -6328,7 +6460,11 @@
     "imagem": "prints/tool_motion-react_1.jpg"
    },
    "fonte": "nova/jpg9",
-   "doc": ""
+   "doc": "",
+   "curadoria": {
+    "classe": "descartada",
+    "motivo": "página de documentação, sem design"
+   }
   },
   {
    "id_post": "tool_shadcn-components_1",
@@ -6362,7 +6498,11 @@
     "imagem": "prints/tool_shadcn-components_1.jpg"
    },
    "fonte": "nova/jpg9",
-   "doc": ""
+   "doc": "",
+   "curadoria": {
+    "classe": "descartada",
+    "motivo": "lista de componentes em documentação, sem design"
+   }
   },
   {
    "id_post": "9A_apple-sheet-detents_1",
@@ -6677,7 +6817,11 @@
     "imagem": "prints/9D_figma-ios27-kit_1.jpg"
    },
    "fonte": "nova/jpg9",
-   "doc": ""
+   "doc": "",
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "safe areas e margens (mobile-app-ui)"
+   }
   },
   {
    "id_post": "9D_figma-obra-shadcn-kit_1",
@@ -6992,7 +7136,11 @@
     "imagem": "prints/9D_shadcn-drawer_2.jpg"
    },
    "fonte": "nova/jpg9",
-   "doc": ""
+   "doc": "",
+   "curadoria": {
+    "classe": "descartada",
+    "motivo": "documentação com o painel vazio (o REF-0117 mostra o mesmo componente)"
+   }
   },
   {
    "id_post": "9D_supabase-library-blocks_1",
@@ -7073,7 +7221,11 @@
     "imagem": "prints/9A_carbon-easing-curves_1.jpg"
    },
    "fonte": "nova/jpg9",
-   "doc": ""
+   "doc": "",
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "curvas de easing (ui-motion)"
+   }
   },
   {
    "id_post": "9B_dashboards_linha-e-barras_1",
@@ -7117,7 +7269,11 @@
     "imagem": "prints/9B_dashboards_linha-e-barras_1.jpg"
    },
    "fonte": "nova/jpg9",
-   "doc": ""
+   "doc": "",
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "escolha de gráfico NN/g (dashboard-ui §11)"
+   }
   },
   {
    "id_post": "9B_empty-states_datadog_1",
@@ -7323,7 +7479,11 @@
     "imagem": "prints/9B_tabs_google-finance-in-page_1.jpg"
    },
    "fonte": "nova/jpg9",
-   "doc": ""
+   "doc": "",
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "abas NN/g (ux-patterns)"
+   }
   },
   {
    "id_post": "9B_touch-targets_target-app_1",
@@ -7365,7 +7525,11 @@
     "imagem": "prints/9B_touch-targets_target-app_1.jpg"
    },
    "fonte": "nova/jpg9",
-   "doc": ""
+   "doc": "",
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "alvos de toque NN/g (ux-patterns)"
+   }
   },
   {
    "id_post": "9D_motion-examples-swipe_1",
@@ -7445,7 +7609,11 @@
     "imagem": "prints/9C_coolors_contrast-checker_1.jpg"
    },
    "fonte": "nova/jpg9",
-   "doc": ""
+   "doc": "",
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "checagem de contraste (design-direction)"
+   }
   },
   {
    "id_post": "9C_perfil-criador_nomey_1",
@@ -7695,7 +7863,11 @@
     "imagem": "prints/9C_typewolf_google-fonts_1.jpg"
    },
    "fonte": "nova/jpg9",
-   "doc": ""
+   "doc": "",
+   "curadoria": {
+    "classe": "descartada",
+    "motivo": "lista de fontes (Typewolf), sem design"
+   }
   },
   {
    "id_post": "ref_dribbble_dashboard-ui_1",
@@ -7735,7 +7907,11 @@
     "imagem": "prints/ref_dribbble_dashboard-ui_1.jpg"
    },
    "fonte": "nova/jpg9",
-   "doc": ""
+   "doc": "",
+   "curadoria": {
+    "classe": "descartada",
+    "motivo": "página de galeria (Dribbble, repetida)"
+   }
   },
   {
    "id_post": "DgFUOPxtOJK",
@@ -7778,7 +7954,11 @@
     "imagem": "prints/10A_DgFUOPxtOJK_1.jpg"
    },
    "fonte": "r10/jpg",
-   "doc": "docs/achados/rodada-10A.md"
+   "doc": "docs/achados/rodada-10A.md",
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "inventário de 42 micro-interações (ui-motion §15)"
+   }
   },
   {
    "id_post": "DgEyy8nRybB",
@@ -7819,7 +7999,11 @@
     "imagem": "prints/10A_DgEyy8nRybB_1.jpg"
    },
    "fonte": "r10/jpg",
-   "doc": "docs/achados/rodada-10A.md"
+   "doc": "docs/achados/rodada-10A.md",
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "scroll que segue o visitante (ui-motion)"
+   }
   },
   {
    "id_post": "DfkL5N_H4GK",
@@ -7898,7 +8082,11 @@
     "imagem": "prints/10A_1e6gnFwAJ5_1.jpg"
    },
    "fonte": "r10/jpg",
-   "doc": "docs/achados/rodada-10A.md"
+   "doc": "docs/achados/rodada-10A.md",
+   "curadoria": {
+    "classe": "descartada",
+    "motivo": "cortada: reel escurecido dentro do Facebook, ilegível"
+   }
   },
   {
    "id_post": "1A19QTSisE",
@@ -7934,7 +8122,11 @@
     "imagem": "prints/10A_1A19QTSisE_1.jpg"
    },
    "fonte": "r10/jpg",
-   "doc": "docs/achados/rodada-10A.md"
+   "doc": "docs/achados/rodada-10A.md",
+   "curadoria": {
+    "classe": "descartada",
+    "motivo": "cortada: página do Facebook com o post pequeno"
+   }
   },
   {
    "id_post": "Deq_kvJBI3g",
@@ -7979,7 +8171,11 @@
     "imagem": "prints/10A_Deq_kvJBI3g_1.jpg"
    },
    "fonte": "r10/jpg",
-   "doc": "docs/achados/rodada-10A.md"
+   "doc": "docs/achados/rodada-10A.md",
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "correções de layout mobile (ux-patterns)"
+   }
   },
   {
    "id_post": "DgDhbRvIG-T",
@@ -8017,7 +8213,11 @@
     "imagem": "prints/10A_DgDhbRvIG-T_1.jpg"
    },
    "fonte": "r10/jpg",
-   "doc": "docs/achados/rodada-10A.md"
+   "doc": "docs/achados/rodada-10A.md",
+   "curadoria": {
+    "classe": "descartada",
+    "motivo": "sem design: divulgação de repositórios"
+   }
   },
   {
    "id_post": "Df4SUQYHWZA",
@@ -8055,7 +8255,11 @@
     "imagem": "prints/10A_Df4SUQYHWZA_1.jpg"
    },
    "fonte": "r10/jpg",
-   "doc": "docs/achados/rodada-10A.md"
+   "doc": "docs/achados/rodada-10A.md",
+   "curadoria": {
+    "classe": "descartada",
+    "motivo": "sem design: divulgação de repositórios"
+   }
   },
   {
    "id_post": "10C_CRM_attio_home-workspace-ia_1",
@@ -9584,7 +9788,11 @@
     "imagem": "prints/9C_landing_land-book_1.jpg"
    },
    "fonte": "nova/jpg9",
-   "doc": ""
+   "doc": "",
+   "curadoria": {
+    "classe": "descartada",
+    "motivo": "página de galeria (Land-book, repetida)"
+   }
   },
   {
    "id_post": "9C_portfolio_awwwards-daniel-neath_1",
@@ -9664,7 +9872,11 @@
     "imagem": "prints/9C_portfolio_siteinspire_1.jpg"
    },
    "fonte": "nova/jpg9",
-   "doc": ""
+   "doc": "",
+   "curadoria": {
+    "classe": "descartada",
+    "motivo": "página de galeria (SiteInspire, repetida)"
+   }
   },
   {
    "id_post": "11_crextio",
