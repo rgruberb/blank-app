@@ -1,6 +1,6 @@
 # Componentes FIN
 
-Origem: 10B §14 (CMP-FIN-01 a 08) e galeria 10C/C2–C4/10A (CMP-FIN-09 a 14). Nomes entre crases (`trust-strip`)
+Origem: 10B §14 (CMP-FIN-01 a 08) e galeria 10C/C2–C4/10A (CMP-FIN-09 a 14) e rodada 11 (CMP-FIN-15 a 18). Nomes entre crases (`trust-strip`)
 são os nomes sugeridos nas fichas da galeria. **(inferência)** = regra desta skill, não da fonte.
 Regras transversais: valor com `tabular-nums`; R$ com 2 casas; variação com sinal + cor; contraste 4,5:1 no texto e
 3:1 em ícones/bordas (`ux-patterns`); alvo 44pt/48dp no mobile, 24px mínimo na web.
@@ -118,6 +118,39 @@ Regras transversais: valor com `tabular-nums`; R$ com 2 casas; variação com si
   dado verificável (inferência).
 - **Plataformas:** website. **Referências:** `10C_FIN_wise_precos-transparentes_1.jpg` (`service-price-card`);
   `website-ui/references/website-patterns.md` §4.
+
+## CMP-FIN-15 — Envelhecimento de recebíveis (aging)
+- **Anatomia:** rótulo em caixa-alta ("EM ABERTO") → valor total grande → **barra empilhada** por faixa de atraso (a
+  vencer, 1–30, 31–60, 60+ dias) → legenda com valor de cada faixa.
+- **Estados:** sem atraso (1 faixa só), faixa selecionada filtra a lista abaixo.
+- **Regras:** cada faixa tem rótulo e valor em texto, não só cor; a faixa mais atrasada usa a cor de erro do projeto;
+  a barra não cresce animada ao entrar na tela (§4 do `SKILL.md`; inferência).
+- **Plataformas:** desktop. **Referências:** `11_invelo_R4-10.jpg` (Invoices: OUTSTANDING + barra), `11_invelo_R4-18.jpg`.
+
+## CMP-FIN-16 — Fatura com etapas (master-detail)
+- **Anatomia:** lista de faturas (≈ 1/3: número, cliente, valor, prazo/atraso) → folha da fatura (≈ 2/3): **etapas
+  Rascunho → Enviada → Vista → Paga**, cobrado de, projeto, emissão e vencimento, itens com quantidade, subtotal,
+  impostos, **total a pagar**, instrução de pagamento → ações (copiar link, mais, **Enviar fatura**).
+- **Estados:** rascunho, enviada, vista, paga, **em atraso** (texto "27 dias de atraso" + cor de erro), lembrete
+  enviado (toast "Lembrete enviado · Desfazer").
+- **Regras:** total com `tabular-nums` e moeda; a etapa atual em texto além do marcador; editar sem sair da lista.
+- **Plataformas:** desktop. **Referências:** `11_invelo_R4-12.jpg`; layout em `desktop-app-ui` §1 (master-detail).
+
+## CMP-FIN-17 — Extrato pesquisável com contagem
+- **Anatomia:** abas Todos / Entradas / Saídas → filtro + busca → tabela (data, descrição, categoria, status, valor à
+  direita) → rodapé **"Mostrando 1–2 de 2"**.
+- **Estados:** buscando (a lista filtra a cada tecla), sem resultado (frase + limpar busca), carregando.
+- **Regras:** cabeçalho em caixa-alta pequena; valores `tabular-nums` com sinal; entrada nova aparece no topo com
+  cross-fade ≤ 200 ms, sem contagem de números (inferência). Detalhe de linha em `CMP-FIN-02`.
+- **Plataformas:** desktop. **Referências:** `11_ventus_R3-05.jpg` (Transactions com busca).
+
+## CMP-FIN-18 — Cartão de aprovação
+- **Anatomia:** chip de tipo (reembolso, despesa, baixa) → id + data → título → **valor** → nota em caixa cinza →
+  quem pediu + cliente → **Rejeitar** (secundário com contorno) / **Aprovar** (primário).
+- **Estados:** aguardando, saindo (após decidir), decidido (vai para a aba "Decididos").
+- **Regras:** acima dos cards, chips de filtro com contagem que **desce na hora** ao decidir; o card sai e os
+  vizinhos se reacomodam (≈ 500 ms, `ui-motion` §19); decisão com desfazer (inferência).
+- **Plataformas:** desktop. **Referências:** `11_invelo_R4-05.jpg` (Approvals em masonry de 3 colunas).
 
 ---
 

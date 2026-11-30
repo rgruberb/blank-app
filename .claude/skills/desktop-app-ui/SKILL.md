@@ -46,6 +46,18 @@ Se o projeto é de um setor, abra primeiro a skill `segmento-*` correspondente.
   - *Rail de ícones* **56–64px** + top nav em pílulas (varejo `De12lc1vUmr`, SaaS `DffBnb2vlUn`).
   - *Sidebar larga* **220–260px**: logo + workspace, busca com `⌘K`, grupos em caps pequenas, ícone 16–18px + label +
     badge, usuário no rodapé (saúde `DfV39ohhwAC`, Vaulto `DfcdrhgFFMR_1`).
+  - *Top bar sem sidebar* (rodada 11): uma **cápsula de pílulas com rótulo** (Crextio, 8 áreas,
+    `11_crextio_R2-03`) ou uma **cápsula de ícones em que só o ativo expande e mostra o rótulo** (Invelo,
+    `11_invelo_R4-03`). Só serve quando as áreas são **planas (sem subníveis) e cabem numa linha a 1280px**: até ~8
+    com rótulo, até ~6 só com ícone. Na cápsula de ícones, cada ícone precisa de tooltip e `aria-label`, porque o
+    rótulo some **(complemento)**. Com subníveis, contadores por área ou "visões salvas", use a sidebar larga
+    (Pitchlark, `11_pitchlark_R1-03`).
+- **Tela de trabalho em 3 colunas** (rodada 11, Pitchlark Inbox `11_pitchlark_R1-06`): **lista ≈ 25% | detalhe ≈ 40%
+  | contexto ≈ 25%**. A linha selecionada leva fundo tingido + barra de 2–3px à esquerda (2 indicadores, §4). Abaixo de
+  1440px, o contexto vira painel lateral recolhível (breakpoints abaixo). **Master-detail** (Invelo `11_invelo_R4-12`)
+  é a versão de 2 colunas: lista ≈ 1/3 e o documento editável ≈ 2/3, sem sair da lista.
+- **Modal só para decisão curta** (escolher 1 de N, confirmar 1 ação, 1 campo): ≈ 440–480px, 2 botões (cancelar +
+  ação). Tudo o que dá para fazer na tela fica na tela (Pitchlark, Crextio, Ventus).
 - **Colapso**: sidebar larga ↔ rail com tooltip em cada ícone e badges preservados (`DfMH6YTTcwx`). Lembre a escolha
   do usuário entre sessões **(complemento)**.
 - Topbar: título da página + subtítulo de contexto à esquerda; filtros, período e **um** CTA à direita; busca/comando

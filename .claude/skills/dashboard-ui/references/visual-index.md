@@ -110,6 +110,19 @@ Avaliados e **não copiados**: `ref_dribbble_dashboard-ui_2` (quase igual ao _1)
 @code.xr, @_code_and_chill_, @ui.iliasmiah000 e @designmotionhq (miniaturas 441×244 do Instagram, UI ilegível; posts
 descritos em `domain-examples.md` §30b).
 
+## Prints da rodada 11 (`11_<app>_<print>.jpg`, 30/11/2026)
+
+Frames de reel (app gravado em ≈ 1440 px). Relatório completo em `docs/achados/rodada-11.md`; os 61 frames estão em
+`referencias/prints/`. Pitchlark, Ventus e Invelo estão nos visual-index de `segmento-crm` e `segmento-financeiro`.
+
+| arquivo | autor | URL | o que mostra | quando abrir |
+|---|---|---|---|---|
+| `11_crextio_R2-03.jpg` | @buildindex.dev (Crextio, RH) | reel (sem ID registrado) | top bar só com cápsula de 8 pílulas (sem sidebar); grade de 4 colunas; barras-pílula de métrica; checklist de onboarding como único bloco escuro; fundo creme em degradê | Navegação em top bar para app com áreas planas (`desktop-app-ui` §1); um bloco escuro por tela |
+| `11_crextio_R2-05.jpg` | @buildindex.dev (Crextio) | reel | diretório 8/4: busca, chips de time, lista e painel do membro; tela termina em ≈ 55% da altura | Lista → ficha sem trocar de página |
+| `11_crextio_R2-06.jpg` | @buildindex.dev (Crextio) | reel | modal de mover candidato: chips de estágio, Cancel / Move to Interview, fundo desfocado | Modal curto de 2 botões (`desktop-app-ui` §1) |
+| `11_crextio_R2-08.jpg` | @buildindex.dev (Crextio) | reel | prancha: marcar tarefa → anel de pulso ≈ 450 ms, 2/8→3/8, 18%→32% | Feedback de progresso em checklist (`ui-motion` §19); gamificação leve (`domain-examples.md`) |
+| `11_invelo_R4-09.jpg` | @_code_and_chill_ (Invelo) | reel | calendário mensal 8/4 com agenda do dia; dia selecionado com contorno; chips de legenda com contagem | Calendário + agenda lateral; estado vazio "A clear day" está em R4-08 |
+
 ## Perfis avaliados
 
 Contas lidas nas rodadas 3A/3B/3C avaliadas como fonte para **dashboards e telas de app** (leitura de 18/11/2026).

@@ -23,6 +23,22 @@ Pessoas e nomes que aparecem nos mockups são fictícios das páginas de marketi
 | `10A_DfkL5N_H4GK_1.jpg` |  | App mobile de analytics de vendas — Sales Insights | app mobile | @uimunna (com @tamal215529) | https://www.instagram.com/p/DfkL5N_H4GK/?img_index=1 | chips de filtro; cards de métrica com gradiente pêssego ($90,744; +5%; $124,500; 1.284); tab bar flutuante escura | cards de métrica de receita com gradiente suave e tab bar flutuante, paleta própria | post de 10/11 (ano não exibido) |
 | `10A_Deq_kvJBI3g_1.jpg` |  | "Big numbers: one line, capped size" | app mobile, website | @designmotionhq | https://www.instagram.com/reel/Deq_kvJBI3g/ | antes: €5.3M quebra em 48px; depois: uma linha; CSS `.kpi-value { white-space: nowrap; font-variant-numeric: tabular-nums; font-size: 30px }` | aplicar a regra a todo KPI monetário no celular | post de 19/10 (ano não exibido) |
 
+## Imagens da rodada 11 (30/11/2026, frames de reel; app gravado em ≈ 1440 px)
+Relatório completo, com paleta medida e tempos de animação, em `docs/achados/rodada-11.md`. Ventus (@buildindex.dev) e
+Invelo (@_code_and_chill_) são demos; nomes e valores são fictícios.
+
+| arquivo | código REF sugerido | nome | plataforma | produto/autor | URL | o que observar | como adaptar sem copiar | data |
+|---|---|---|---|---|---|---|---|---|
+| `11_ventus_R3-02.jpg` |  | Painel escuro de fluxo de caixa | app desktop | Ventus (@buildindex.dev) | reel (sem ID registrado) | rail de ícones circulares + cápsula de pílulas no topo; 3 KPIs; barras com 1 período em destaque e tooltip; 1 acento lime | 1 série em destaque e o resto em cinza; acento próprio, sem neon (`TPL-FIN-05`) | 30/11/2026 |
+| `11_ventus_R3-05.jpg` |  | Extrato pesquisável | app desktop | Ventus (@buildindex.dev) | reel | abas All/Income/Expenses, filtro, busca "Studio North", cabeçalho em caixa-alta, valores à direita, "Showing 1–2 of 2" | `CMP-FIN-17` | 30/11/2026 |
+| `11_ventus_R3-06.jpg` |  | Análise: linha dupla, donut, ranking por categoria | app desktop | Ventus (@buildindex.dev) | reel | 3 KPIs; tendência 8/4 com donut; ranking com barra pontilhada, % e valor | ranking por categoria com % e valor em texto; títulos serifados só se a marca pedir | 30/11/2026 |
+| `11_ventus_R3-08.jpg` |  | Valor contando na troca de tela (contra-exemplo) | app desktop | Ventus (@buildindex.dev) | reel | prancha 2,0–2,4 s: saldo sobe de $21.315 a $24.850 em ≈ 600 ms durante o cross-fade | **não** copiar a contagem: valor direto ou cross-fade ≤ 200 ms (§4 do `SKILL.md`) | 30/11/2026 |
+| `11_invelo_R4-03.jpg` |  | Visão de recebíveis com top bar em cápsula | app desktop | Invelo (@_code_and_chill_) | reel | cápsula escura de ícones em que só o ativo expande com rótulo; gráfico hero com o número total e 2 séries; anel de saúde 81/100 | top bar em cápsula quando há ≤ 6 áreas planas (`desktop-app-ui` §1); sem nota gamificada | 30/11/2026 |
+| `11_invelo_R4-05.jpg` |  | Aprovações em cards (masonry) | app desktop | Invelo (@_code_and_chill_) | reel | abas Waiting/Decided; 3 KPIs; chips de filtro com contagem; cards com tipo, valor, nota e Reject/Approve | `CMP-FIN-18` | 30/11/2026 |
+| `11_invelo_R4-10.jpg` |  | Total em aberto por faixa de atraso | app desktop | Invelo (@_code_and_chill_) | reel | "OUTSTANDING" + barra empilhada por faixa de atraso com legenda em valor; 3 KPIs com ícone em quadrado tingido (vermelho = atraso) | `CMP-FIN-15` | 30/11/2026 |
+| `11_invelo_R4-12.jpg` |  | Fatura com etapas e toast com desfazer | app desktop | Invelo (@_code_and_chill_) | reel | lista escura + folha clara; etapas Draft→Sent→Viewed→Paid; itens, IVA, total; "Send invoice"; toast "Reminder sent · Undo" | `CMP-FIN-16` | 30/11/2026 |
+| `11_invelo_R4-18.jpg` |  | Entrada de Invoices: barra crescendo e valores contando (contra-exemplo) | app desktop | Invelo (@_code_and_chill_) | reel | prancha 12,6–14,8 s: total conta por ≈ 1,5 s; pílula do filtro desliza para "Drafts" em ≈ 250 ms | copiar só a pílula do filtro; **não** a contagem (§4 do `SKILL.md`) | 30/11/2026 |
+
 ## Imagens em outras skills
 Caminhos relativos a esta pasta `references/`. Descrição completa no `visual-index.md` da skill dona.
 | arquivo | skill | o que serve ao FIN |

@@ -16,6 +16,17 @@ projeto adotar um esquema de códigos de referência. Nomes de pessoas nos mocku
 | `10C_CRM_dribbble-ronas-it_bizlink-tarefas-mobile_1.jpg` |  | Tarefas e métricas em app mobile | app mobile (conceito) | Ronas IT (Dribbble) | https://dribbble.com/shots/25898757-CRM-Mobile-App-UI-Design | onboarding escuro com medidor 94%; abas de status; cartão de tarefa com prazo, prioridade, avatares e progresso; tab bar flutuante em pílula; métricas do dia | tab bar flutuante e cartões de tarefa com progresso, paleta própria (`CMP-CRM-14`) | datas "2025" na arte |
 | `10A_DgAT3fVBJ8B_1.jpg` |  | Admin de usuários com avatares-bolha | app desktop/web app | @divan_raj | https://www.instagram.com/reel/DgAT3fVBJ8B/ | card hero claro "2.184 · +8,2% vs Oct · 77% of 2.847 seats" sobre fundo escuro; bolhas por plano; tabela User/Plan/Company/Status/Usage 30d; Table/Cards | contador com fração e comparação; alternância de visão; status com texto (`CMP-CRM-15`, `-06`) | frame do reel (data não registrada) |
 
+## Imagens da rodada 11 (30/11/2026, frames de reel; app gravado em ≈ 1440 px)
+Relatório completo, com paleta medida e tempos de animação, em `docs/achados/rodada-11.md`. Os 61 frames estão em
+`referencias/prints/`. Pitchlark é um demo de @buildindex.dev; os nomes no app são fictícios.
+
+| arquivo | código REF sugerido | nome | plataforma | produto/autor | URL | o que observar | como adaptar sem copiar | data |
+|---|---|---|---|---|---|---|---|---|
+| `11_pitchlark_R1-03.jpg` |  | Console de vendas: sidebar com contadores | app desktop | Pitchlark (@buildindex.dev) | reel (sem ID registrado) | sidebar ≈ 245px em card com seções em caixa-alta (CONSOLE, SAVED VIEWS, TODAY) e contador por item; ativo = pílula escura; 1 KPI laranja como único bloco de cor cheia | sidebar com visões salvas e contadores (`CMP-CRM-01`); 1 bloco de cor por tela, com a cor do projeto | 30/11/2026 |
+| `11_pitchlark_R1-06.jpg` |  | Caixa de respostas em 3 colunas | app desktop | Pitchlark (@buildindex.dev) | reel | lista ≈ 25% / conversa ≈ 40% / contexto ≈ 25%; chip de intenção "Meeting request 94%"; evidências da IA com barra de confiança; toast "Meeting booked · Undo" | `CMP-CRM-17`, sem o painel escuro com brilho | 30/11/2026 |
+| `11_pitchlark_R1-07.jpg` |  | Reuniões: calendário, funil, heatmap, ranking | app desktop | Pitchlark (@buildindex.dev) | reel | topo 7/5 (semana + donut do pipeline); base 4/4/4 (heatmap pessoa × etapa, ranking com abas, entregabilidade); evento novo contornado | heatmap pessoa × etapa para cadência; ranking `CMP-CRM-18`; horário marcado `CMP-CRM-19` | 30/11/2026 |
+| `11_pitchlark_R1-11.jpg` |  | Ranking reordenando ao trocar o critério | app desktop | Pitchlark (@buildindex.dev) | reel | prancha de quadros 7,10–7,60 s: pílula da aba desliza, linhas trocam de posição em ≈ 280 ms, barras mudam de largura | reordenar só após o clique, FLIP ≤ 280 ms, números trocam direto (`CMP-CRM-18`) | 30/11/2026 |
+
 ## Imagens em outras skills
 Caminhos relativos a esta pasta `references/`. Descrição completa no `visual-index.md` da skill dona.
 | arquivo | skill | o que serve ao CRM |

@@ -12,6 +12,7 @@ FONTES (dados de terceiros; lidos como dado, nunca executados). Caminhos relativ
   jpg-new/rodada-5, rodada-6, rodada-7                         (exclui 4 carrosséis quant)
   nova/jpg9                                                    (9A–9F, ref_, tool_; exclui miniaturas < 600 px)
   r10/jpg                                                      (10A e 10C)
+  r11/jpg                                                      (rodada 11: 11_<app>_<print>.jpg, 1 referência por app)
 E na repo:
   docs/achados/rodada-*.md, docs/sources.md, .claude/skills/*/references/visual-index.md
   .claude/skills/*/assets/visual-refs/*.jpg (só para casar ID → skill/segmento e data do git)
@@ -75,12 +76,17 @@ PRINT_DIRS = [
     "jpg-new/rodada-7",
     "nova/jpg9",
     "r10/jpg",
+    "r11/jpg",
 ]
 CHATS = ["4bf5eb8d-chat.md", "e288bbd7-chat.txt", "d7ab0dd1-chat.md"]
 # Último recurso para a data de envio: quando o zip da rodada chegou (mtime do upload).
 FOLDER_UPLOAD = {"nova/jpg9": "7d77a0e8-Nova_rodada.zip", "r10/jpg": "dd00b13e-prints-10A.zip",
                  "jpg-new/rodada-7": "e1577a6a-prints-rodada-7.zip", "jpg-new/rodada-5": "2444c8ed-imagens-rodadas-5-e-6.zip",
-                 "jpg-new/rodada-6": "2444c8ed-imagens-rodadas-5-e-6.zip"}
+                 "jpg-new/rodada-6": "2444c8ed-imagens-rodadas-5-e-6.zip",
+                 "r11/jpg": "3e636834-prints.zip"}
+
+# Capa de referências com vários frames (a 1ª imagem é a que aparece no catálogo).
+COVER = {"11_pitchlark_R1-07", "11_crextio_R2-03", "11_ventus_R3-06", "11_invelo_R4-03"}
 
 # Investimento/quant e fora do tema: nunca entram.
 EXCLUDE_IDS = {
@@ -728,7 +734,8 @@ def main():
     for src, fname in prints:
         stem = fname.rsplit(".", 1)[0]
         pid = print_post_id(fname)
-        key = pid or stem
+        m11 = re.match(r"^(11_[a-z0-9-]+)_", stem)   # rodada 11: todos os frames de um app viram 1 referência
+        key = pid or (m11.group(1) if m11 else stem)
         if key not in groups:
             groups[key] = {"pid": pid, "files": []}
             order.append(key)
@@ -739,7 +746,7 @@ def main():
         pid = g["pid"]
         if only and key not in only:
             continue
-        files = sorted(g["files"], key=lambda x: x[1])
+        files = sorted(g["files"], key=lambda x: (x[2] not in COVER, x[1]))   # capa primeiro
         imgs = [build_print(src, fname, force) for src, fname, _ in files]
         stems = [s for _, _, s in files]
         if pid and pid in reel_ids:
@@ -792,6 +799,9 @@ def main():
         seg_txt = " ".join([name, what, legend, " ".join(row_get(d, "segmento") for d in rows), stems[0],
                             bullet(body, "Segmento")])
         segs = []
+        explicit = [row_get(d, "segmento").strip() for d in rows]
+        explicit = sorted({s for s in explicit if re.fullmatch(r"[A-Z]{3}", s) and s != "GER"})
+        segs += explicit
         m10 = re.match(r"^10C_([A-Z]{3})_", stems[0])
         if m10:
             segs.append(m10.group(1))
@@ -799,9 +809,10 @@ def main():
             for c in sorted(seg_cite.get(s, ())):
                 if c not in segs:
                     segs.append(c)
-        for c in infer_segments(seg_txt):
+        for c in ([] if key.startswith("11_") else infer_segments(seg_txt)):
             if c not in segs:
                 segs.append(c)
+        segs = list(dict.fromkeys(segs))
         plat_txt = " ".join([bullet(body, "Plataforma"), " ".join(row_get(d, "plataforma") for d in rows)])
         plats = infer_platforms(plat_txt) or infer_platforms(" ".join([name, what, legend]))
         galeria = bool(re.match(r"^(ref_|tool_|9C_landing|9C_portfolio|9D_figma|9D_supabase|9D_shadcn-blocks|9F_)",
@@ -810,6 +821,8 @@ def main():
         if pid and not fb and sent.get(pid, (0, ""))[1] == "post" and len(imgs) == 1:
             tipo = "print"
         ds, dsrc = send_date(pid, stems)
+        if key.startswith("11_"):
+            ds, dsrc = None, None   # rodada 11: a data é a do upload do zip (os docs que citam os arquivos são mais antigos)
         if not ds:
             z = os.path.join(UPLOADS, FOLDER_UPLOAD.get(os.path.relpath(os.path.dirname(files[0][0]), SCRATCH), "-"))
             if os.path.exists(z):
@@ -828,7 +841,7 @@ def main():
             skills |= skill_cite.get(s, set()) | set(skill_imgs.get(s, []))
         text = " ".join([name, what, legend])
         records.append({
-            "id_post": pid or stems[0], "tipo": tipo, "autor": author, "autor_nome": meta.get("uploader") or "",
+            "id_post": pid or (key if key.startswith("11_") else stems[0]), "tipo": tipo, "autor": author, "autor_nome": meta.get("uploader") or "",
             "nome": unquote(name), "legenda": unquote(clean(legend, 160)), "legenda_completa": unquote(clean(legend, 1200)),
             "url": url, "data_envio": ds, "data_envio_fonte": dsrc, "data_origem": origin,
             "segmentos": segs or ["GER"], "plataformas": plats or ["website"],
