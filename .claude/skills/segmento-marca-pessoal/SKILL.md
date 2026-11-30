@@ -26,7 +26,8 @@ pesquisa 9C e `docs/pesquisa-marca-pessoal/sintese.md` (só o que é geral). "(i
 skill de app específico (ex.: `marca-pessoal-app`) > **segmento (esta)** > plataforma > tema > terceiros (`ext-*`).
 Esta skill só sobrepõe o que diz explicitamente (paleta da pessoa, tom, densidade baixa, regulação); no resto valem
 plataforma e tema. **Perfil de animação sugerido: Alto** (`ui-motion/references/animation-profiles.md`): até 3 momentos por página em site,
-portfólio e link na bio; no app de gestão, o teto é Médio. A tolerância de *estilo* (hover e microinterações com
+portfólio e link na bio (grupo Vitrine); no app de gestão (grupo Trabalho), o sugerido é Médio. São sugestões: o
+usuário pode escolher qualquer nível para cada grupo. A tolerância de *estilo* (hover e microinterações com
 personalidade, easing mais expressivo) vale em qualquer perfil.
 
 ## Tom e personalidade
