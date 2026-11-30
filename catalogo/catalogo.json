@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T00:28:19Z",
+ "generated_at": "2026-11-30T19:41:16Z",
  "theme_skills": [
   "design-direction",
   "dashboard-ui",
@@ -16,11 +16,11 @@
    "code": "FIN",
    "name": "Financeiro",
    "skill": "segmento-financeiro",
-   "count": 51,
+   "count": 57,
    "counts": {
     "templates": 5,
-    "components": 14,
-    "references": 32
+    "components": 18,
+    "references": 34
    },
    "rules": {
     "priority": "1. Skill de app específico (se o projeto tiver uma) > 2. segmento (esta) > 3. plataforma (`website-ui`, `desktop-app-ui`, `mobile-app-ui`) > 4. tema (`design-direction`, `ui-motion`, `ux-patterns`, `dashboard-ui`) > 5. skills de terceiros (`ext-*`: só implementação, com os valores das skills acima). Esta skill decide cor, tom, números, o que não animar e o que a regulação exige; layout, alvos e breakpoints vêm da plataforma.",
@@ -28,8 +28,8 @@
     "palette": "1. Paleta — fundo branco/quase branco, texto quase preto, UMA cor de marca para ação. Medidos (10B): - Evite (inferência): verde/vermelho puros como único sinal de ganho/perda; cor de marca saturada como fundo de área cheia de números; CTA vermelho igual à cor de alerta. Marca verde? Diferencie do verde semântico (`../dashboard-ui/references/layout-patterns.md` §8). - Hex são de páginas de marketing; o produto logado pode diferir (não medido).",
     "typography": "2. Tipografia e números. Sans neutra/geométrica, com display próprio para títulos e neutra para texto (Inter em Wise, Revolut e Inter; famílias próprias em Nubank, Stripe `sohne-var`, Itaú). Pares sugeridos em `design-direction/references/typography-pairing.md`. - `font-variant-numeric: tabular-nums` em todo valor em coluna ou que muda; KPI em uma linha (`white-space: nowrap`) e ≤ ~30px no celular (`10A_Deq_kvJBI3g_1.jpg`: \"€5.3M\" quebrava em 48px). Uso de tabular nos produtos medidos: não verificado. - Corpo mínimo 16px no mobile (inferência). Valores alinhados à direita em tabela (`desktop-app-ui` regra 4).",
     "density": "3. Densidade. Média-baixa no varejo (uma ação por tela: Nubank, Wise, Revolut); média-alta em painel de negócio (Stripe Dashboard: listas, filtros, detalhe de objeto). Stripe Apps limita personalização de cor para manter contraste (docs ✅).",
-    "motion": "4. Motion. Aceitável: transição curta de estado, confirmação de sucesso, carregamento de saldo (tokens em `ui-motion`). Nunca animar (inferência): valor monetário contando na tela de confirmação, botão de confirmar que se move, aviso de custo/risco. Contador ao vivo só em marketing e rotulado (Ramp, `10C_FIN_ramp_…`). Durações nos produtos: não verificado.",
-    "never_animate": "valor monetário contando na tela de confirmação, botão de confirmar que se move, aviso de custo/risco. Contador ao vivo só em marketing e rotulado (Ramp, `10C_FIN_ramp_…`). Durações nos produtos: não verificado.",
+    "motion": "4. Motion. Aceitável: transição curta de estado, confirmação de sucesso, carregamento de saldo (tokens em `ui-motion`). Nunca animar (inferência): valor monetário contando na tela de confirmação, botão de confirmar que se move, aviso de custo/risco. Evite também valor monetário contando ao entrar na tela (saldo, total em aberto, KPI): os demos da rodada 11 levam de 0,6 a 1,5 s para mostrar o número final (`11_ventus_R3-08`, `11_invelo_R4-18`). Troque o valor direto ou com cross-fade ≤ 200 ms (`ui-motion` `micro-interactions.md` §19). Contador ao vivo só em marketing e rotulado (Ramp, `10C_FIN_ramp_…`). Durações…",
+    "never_animate": "valor monetário contando na tela de confirmação, botão de confirmar que se move, aviso de custo/risco. Evite também valor monetário contando ao entrar na tela (saldo, total em aberto, KPI): os demos da rodada 11 levam de 0,6 a 1,5 s para mostrar o número final (`11_ventus_R3-08`, `11_invelo_R4-18`). Troque o valor…",
     "data": "5. Dados, números e precisão. - R$ com separador brasileiro e sempre 2 casas; moeda estrangeira com código explícito (USD, EUR) e, se houver conversão, original e convertida lado a lado (Stripe Invoicing `€29,99 | $31,88`). - Crédito: taxa % a.m. e % a.a. + CET % a.a. antes do botão principal. - Rentabilidade: data da cota, período (mín. 12 meses para avaliar, exemplo Sicredi), \"líquida de taxas, não de impostos\" quando for o caso e \"rentabilidade passada não representa garantia de rentabilidade futura\". - Toda variação com sinal (+/−) além da cor; todo número com data/fonte; \"taxa variável\" sempre rotulada…",
     "trust": "6. Confiança. Bloco de segurança visível (Nubank \"Segurança é prioridade\", \"Me roubaram\"); faixa de 3 provas — volume, regulador com link, suporte 24/7 (Wise); selos só se verificáveis e de direito do produto (Monzo: prêmio + proteção de depósito); número de clientes (Nubank \"130 milhões\"). FGC \"onde couber\" é inferência.",
     "regulation": "7. Regulação (resumo; detalhe em `references/regulacao.md` — não é aconselhamento jurídico). CET em % a.a. na oferta/contratação de crédito (Res. CMN 4.881/2020; a 3.517/2007 está revogada); LGPD arts. 6º, 8º, 9º e 18 (finalidade, consentimento destacado, informação ostensiva, tela de direitos do titular); fundos: Res. CVM 175 (seção de material de divulgação, texto não lido); Anbima e CDC art. 54-B: não verificados.",
@@ -48,11 +48,11 @@
    "code": "CRM",
    "name": "CRM",
    "skill": "segmento-crm",
-   "count": 44,
+   "count": 48,
    "counts": {
     "templates": 4,
-    "components": 16,
-    "references": 24
+    "components": 19,
+    "references": 25
    },
    "rules": {
     "priority": "1. Skill de app específico (se houver) > 2. segmento (esta) > 3. plataforma (`desktop-app-ui`, `mobile-app-ui`, `website-ui`) > 4. tema (`dashboard-ui`, `ux-patterns`, `ui-motion`, `design-direction`) > 5. skills de terceiros (`ext-*`: só implementação, com os valores acima). Esta skill decide cor, densidade, números do funil, o que não animar e o que a LGPD pede; shell, breakpoints e teclado vêm de `desktop-app-ui`. Densidade alta não reduz alvos: no mobile continuam 44pt/48dp com 8px entre…",
@@ -202,11 +202,11 @@
    "code": "GER",
    "name": "Geral",
    "skill": null,
-   "count": 81,
+   "count": 82,
    "counts": {
     "templates": 0,
     "components": 0,
-    "references": 81
+    "references": 82
    },
    "rules": {
     "tone": "Referências gerais das skills de tema e plataforma (design-direction, dashboard-ui, ui-motion, ux-patterns, mobile-app-ui, desktop-app-ui, website-ui). Valem para qualquer segmento, abaixo das regras do segmento."
@@ -720,7 +720,7 @@
     "REF-0154",
     "REF-0121",
     "REF-0042",
-    "REF-0139"
+    "REF-0189"
    ],
    "tags": [
     "#00B38C",
@@ -1040,11 +1040,11 @@
    ],
    "ref_related": [
     "REF-0028",
+    "REF-0188",
     "REF-0057",
     "REF-0021",
     "REF-0091",
-    "REF-0029",
-    "REF-0035"
+    "REF-0029"
    ],
    "tags": [
     "#017737",
@@ -3372,10 +3372,9 @@
    "anatomy": "",
    "states": "",
    "rules": "preço por uso exposto antes do cadastro; sem letras miúdas; comparar com \"o que os outros escondem\" só com dado verificável (inferência).",
-   "refs": "`10C_FIN_wise_precos-transparentes_1.jpg` (`service-price-card`); `website-ui/references/website-patterns.md` §4. --- ### Estado vazio de pagamento (variação, sem código próprio) Cartão de destaque \"Adicionar método de pagamento\" com ilustração e um botão, acima da tabela de faturas (`10C_FIN_dribbble-flexy_faturamento-seguro-tablet_1.jpg`…",
+   "refs": "`10C_FIN_wise_precos-transparentes_1.jpg` (`service-price-card`); `website-ui/references/website-patterns.md` §4.",
    "ref_images": [
-    "10C_FIN_wise_precos-transparentes_1.jpg",
-    "10C_FIN_dribbble-flexy_faturamento-seguro-tablet_1.jpg"
+    "10C_FIN_wise_precos-transparentes_1.jpg"
    ],
    "source_file": ".claude/skills/segmento-financeiro/references/componentes.md",
    "date_added": "2026-11-27T22:19:19Z",
@@ -3383,8 +3382,7 @@
     "detalhe"
    ],
    "ref_codes": [
-    "REF-0162",
-    "REF-0153"
+    "REF-0162"
    ],
    "ref_related": [
     "REF-0028",
@@ -3400,6 +3398,169 @@
     "dados",
     "detalhe",
     "website"
+   ]
+  },
+  {
+   "type": "component",
+   "code": "CMP-FIN-15",
+   "name": "Envelhecimento de recebíveis (aging)",
+   "segment": "FIN",
+   "category": "dados",
+   "platforms": [
+    "desktop"
+   ],
+   "description": "rótulo em caixa-alta (\"EM ABERTO\") → valor total grande → barra empilhada por faixa de atraso (a vencer, 1–30, 31–60, 60+ dias) → legenda com valor de cada faixa.",
+   "anatomy": "",
+   "states": "sem atraso (1 faixa só), faixa selecionada filtra a lista abaixo.",
+   "rules": "cada faixa tem rótulo e valor em texto, não só cor; a faixa mais atrasada usa a cor de erro do projeto; a barra não cresce animada ao entrar na tela (§4 do `SKILL.md`; inferência).",
+   "refs": "`11_invelo_R4-10.jpg` (Invoices: OUTSTANDING + barra), `11_invelo_R4-18.jpg`.",
+   "ref_images": [
+    "11_invelo_R4-10.jpg",
+    "11_invelo_R4-18.jpg"
+   ],
+   "source_file": ".claude/skills/segmento-financeiro/references/componentes.md",
+   "date_added": "2026-11-27T22:19:19Z",
+   "screens": [],
+   "ref_codes": [
+    "REF-0187"
+   ],
+   "ref_related": [
+    "REF-0067",
+    "REF-0121",
+    "REF-0081",
+    "REF-0028",
+    "REF-0042",
+    "REF-0044"
+   ],
+   "tags": [
+    "FIN",
+    "componente",
+    "dados",
+    "desktop"
+   ]
+  },
+  {
+   "type": "component",
+   "code": "CMP-FIN-16",
+   "name": "Fatura com etapas (master-detail)",
+   "segment": "FIN",
+   "category": "dados",
+   "platforms": [
+    "desktop"
+   ],
+   "description": "lista de faturas (≈ 1/3: número, cliente, valor, prazo/atraso) → folha da fatura (≈ 2/3): etapas Rascunho → Enviada → Vista → Paga, cobrado de, projeto, emissão e vencimento, itens com quantidade, subtotal, impostos, total a pagar, instrução de pagamento → ações (copiar link, mais, Enviar fatura).",
+   "anatomy": "",
+   "states": "rascunho, enviada, vista, paga, em atraso (texto \"27 dias de atraso\" + cor de erro), lembrete enviado (toast \"Lembrete enviado · Desfazer\").",
+   "rules": "total com `tabular-nums` e moeda; a etapa atual em texto além do marcador; editar sem sair da lista.",
+   "refs": "`11_invelo_R4-12.jpg`; layout em `desktop-app-ui` §1 (master-detail).",
+   "ref_images": [
+    "11_invelo_R4-12.jpg"
+   ],
+   "source_file": ".claude/skills/segmento-financeiro/references/componentes.md",
+   "date_added": "2026-11-27T22:19:19Z",
+   "screens": [
+    "lista/tabela"
+   ],
+   "ref_codes": [
+    "REF-0187"
+   ],
+   "ref_related": [
+    "REF-0081",
+    "REF-0028",
+    "REF-0042",
+    "REF-0067",
+    "REF-0121",
+    "REF-0069"
+   ],
+   "tags": [
+    "FIN",
+    "componente",
+    "dados",
+    "desktop",
+    "lista/tabela"
+   ]
+  },
+  {
+   "type": "component",
+   "code": "CMP-FIN-17",
+   "name": "Extrato pesquisável com contagem",
+   "segment": "FIN",
+   "category": "dados",
+   "platforms": [
+    "desktop"
+   ],
+   "description": "abas Todos / Entradas / Saídas → filtro + busca → tabela (data, descrição, categoria, status, valor à direita) → rodapé \"Mostrando 1–2 de 2\".",
+   "anatomy": "",
+   "states": "buscando (a lista filtra a cada tecla), sem resultado (frase + limpar busca), carregando.",
+   "rules": "cabeçalho em caixa-alta pequena; valores `tabular-nums` com sinal; entrada nova aparece no topo com cross-fade ≤ 200 ms, sem contagem de números (inferência). Detalhe de linha em `CMP-FIN-02`.",
+   "refs": "`11_ventus_R3-05.jpg` (Transactions com busca).",
+   "ref_images": [
+    "11_ventus_R3-05.jpg"
+   ],
+   "source_file": ".claude/skills/segmento-financeiro/references/componentes.md",
+   "date_added": "2026-11-27T22:19:19Z",
+   "screens": [
+    "lista/tabela",
+    "formulário"
+   ],
+   "ref_codes": [
+    "REF-0189"
+   ],
+   "ref_related": [
+    "REF-0081",
+    "REF-0028",
+    "REF-0042",
+    "REF-0039",
+    "REF-0067",
+    "REF-0121"
+   ],
+   "tags": [
+    "FIN",
+    "componente",
+    "dados",
+    "desktop",
+    "formulário",
+    "lista/tabela"
+   ]
+  },
+  {
+   "type": "component",
+   "code": "CMP-FIN-18",
+   "name": "Cartão de aprovação",
+   "segment": "FIN",
+   "category": "layout",
+   "platforms": [
+    "desktop"
+   ],
+   "description": "chip de tipo (reembolso, despesa, baixa) → id + data → título → valor → nota em caixa cinza → quem pediu + cliente → Rejeitar (secundário com contorno) / Aprovar (primário).",
+   "anatomy": "",
+   "states": "aguardando, saindo (após decidir), decidido (vai para a aba \"Decididos\").",
+   "rules": "acima dos cards, chips de filtro com contagem que desce na hora ao decidir; o card sai e os vizinhos se reacomodam (≈ 500 ms, `ui-motion` §19); decisão com desfazer (inferência).",
+   "refs": "`11_invelo_R4-05.jpg` (Approvals em masonry de 3 colunas). --- ### Estado vazio de pagamento (variação, sem código próprio) Cartão de destaque \"Adicionar método de pagamento\" com ilustração e um botão, acima da tabela de faturas (`10C_FIN_dribbble-flexy_faturamento-seguro-tablet_1.jpg`, `payment-promo-card`, `invoice-table`). Use ilustração própria.",
+   "ref_images": [
+    "11_invelo_R4-05.jpg",
+    "10C_FIN_dribbble-flexy_faturamento-seguro-tablet_1.jpg"
+   ],
+   "source_file": ".claude/skills/segmento-financeiro/references/componentes.md",
+   "date_added": "2026-11-27T22:19:19Z",
+   "screens": [],
+   "ref_codes": [
+    "REF-0187",
+    "REF-0153"
+   ],
+   "ref_related": [
+    "REF-0080",
+    "REF-0189",
+    "REF-0121",
+    "REF-0081",
+    "REF-0067",
+    "REF-0062"
+   ],
+   "tags": [
+    "FIN",
+    "componente",
+    "desktop",
+    "layout"
    ]
   },
   {
@@ -3665,9 +3826,9 @@
     "REF-0149",
     "REF-0057",
     "REF-0145",
+    "REF-0188",
     "REF-0148",
-    "REF-0151",
-    "REF-0138"
+    "REF-0151"
    ],
    "tags": [
     "CRM",
@@ -3924,10 +4085,10 @@
    "ref_related": [
     "REF-0024",
     "REF-0113",
+    "REF-0188",
     "REF-0148",
     "REF-0151",
-    "REF-0030",
-    "REF-0149"
+    "REF-0030"
    ],
    "tags": [
     "CRM",
@@ -4048,11 +4209,11 @@
    ],
    "ref_related": [
     "REF-0035",
+    "REF-0188",
     "REF-0057",
     "REF-0021",
     "REF-0151",
-    "REF-0109",
-    "REF-0059"
+    "REF-0109"
    ],
    "tags": [
     "CRM",
@@ -4103,6 +4264,133 @@
     "confiança",
     "landing",
     "website"
+   ]
+  },
+  {
+   "type": "component",
+   "code": "CMP-CRM-17",
+   "name": "Caixa de respostas em 3 colunas",
+   "segment": "CRM",
+   "category": "layout",
+   "platforms": [
+    "desktop"
+   ],
+   "description": "lista de respostas (≈ 25%: avatar, nome, trecho, chip de intenção com % de confiança, hora) → conversa (≈ 40%) → painel de contexto do contato (≈ 25%: fuso e horário local, empresa, etapa, próximos passos). Quando há IA classificando, um bloco \"por que esta intenção\" mostra as evidências em chips + barra de confiança.",
+   "anatomy": "",
+   "states": "linha não lida, selecionada (fundo tingido + barra de 2–3px à esquerda), respondida, confiança baixa (texto \"revisar\", sem cor de sucesso).",
+   "rules": "a confiança é texto + número, nunca só cor; a ação que a IA sugere fica como sugestão com 1 botão, e a pessoa confirma (inferência). Abaixo de 1440px o contexto vira painel recolhível (`desktop-app-ui` §1).",
+   "refs": "`11_pitchlark_R1-06.jpg` (Inbox: lista | thread | \"Their time\"); `CMP-CRM-12` para a caixa de IA.",
+   "ref_images": [
+    "11_pitchlark_R1-06.jpg"
+   ],
+   "source_file": ".claude/skills/segmento-crm/references/componentes.md",
+   "date_added": "2026-11-27T22:21:55Z",
+   "screens": [
+    "dashboard",
+    "lista/tabela",
+    "detalhe"
+   ],
+   "ref_codes": [
+    "REF-0188"
+   ],
+   "ref_related": [
+    "REF-0035",
+    "REF-0057",
+    "REF-0028",
+    "REF-0029",
+    "REF-0042",
+    "REF-0091"
+   ],
+   "tags": [
+    "CRM",
+    "componente",
+    "dashboard",
+    "desktop",
+    "detalhe",
+    "layout",
+    "lista/tabela"
+   ]
+  },
+  {
+   "type": "component",
+   "code": "CMP-CRM-18",
+   "name": "Ranking com abas de critério",
+   "segment": "CRM",
+   "category": "navegação",
+   "platforms": [
+    "desktop"
+   ],
+   "description": "título + período → abas segmentadas do critério (ex.: Gerados / Escritos / Agendados) → linhas com posição, avatar, nome, barra proporcional e valor + contagem à direita.",
+   "anatomy": "",
+   "states": "trocando de critério (as linhas trocam de lugar), linha do usuário destacada, empate.",
+   "rules": "ao trocar de critério, as linhas deslizam para a nova posição (FLIP ≈ 200–280 ms, sem overshoot; `ui-motion` `micro-interactions.md` §19). Os números trocam direto, sem contar. Nunca reordenar sozinho enquanto a pessoa lê: só após o clique na aba. Valor com `tabular-nums` (inferência).",
+   "refs": "`11_pitchlark_R1-07.jpg` (Leaderboard no Meetings), `11_pitchlark_R1-11.jpg` (reordenação).",
+   "ref_images": [
+    "11_pitchlark_R1-07.jpg",
+    "11_pitchlark_R1-11.jpg"
+   ],
+   "source_file": ".claude/skills/segmento-crm/references/componentes.md",
+   "date_added": "2026-11-27T22:21:55Z",
+   "screens": [],
+   "ref_codes": [
+    "REF-0188"
+   ],
+   "ref_related": [
+    "REF-0149",
+    "REF-0024",
+    "REF-0030",
+    "REF-0035",
+    "REF-0147",
+    "REF-0113"
+   ],
+   "tags": [
+    "CRM",
+    "componente",
+    "desktop",
+    "navegação"
+   ]
+  },
+  {
+   "type": "component",
+   "code": "CMP-CRM-19",
+   "name": "Horários no fuso do contato",
+   "segment": "CRM",
+   "category": "feedback",
+   "platforms": [
+    "mobile",
+    "desktop"
+   ],
+   "description": "modal curto (≈ 480px): nome do contato + fuso → 4–6 horários, cada um com hora dele / sua hora → 1 botão primário. Depois de confirmar: toast \"Reunião marcada · Desfazer\" e o evento destacado no calendário.",
+   "anatomy": "",
+   "states": "horário selecionado, horário indisponível (texto, não só cinza), confirmado.",
+   "rules": "os dois fusos sempre escritos; o \"Desfazer\" do toast cancela o agendamento (inferência).",
+   "refs": "`11_pitchlark_R1-07.jpg` (evento novo contornado no calendário); modal e toast em `docs/achados/rodada-11.md` (R1-05, R1-06).",
+   "ref_images": [
+    "11_pitchlark_R1-07.jpg"
+   ],
+   "source_file": ".claude/skills/segmento-crm/references/componentes.md",
+   "date_added": "2026-11-27T22:21:55Z",
+   "screens": [
+    "detalhe"
+   ],
+   "ref_codes": [
+    "REF-0188"
+   ],
+   "ref_related": [
+    "REF-0057",
+    "REF-0035",
+    "REF-0028",
+    "REF-0029",
+    "REF-0042",
+    "REF-0148"
+   ],
+   "tags": [
+    "CRM",
+    "componente",
+    "desktop",
+    "detalhe",
+    "feedback",
+    "mobile"
    ]
   },
   {
@@ -17968,7 +18256,7 @@
     "segmento-financeiro"
    ],
    "cited_by": [
-    "CMP-FIN-14"
+    "CMP-FIN-18"
    ]
   },
   {
@@ -20034,6 +20322,408 @@
    ],
    "cited_by": [
     "TPL-PUB-03"
+   ]
+  },
+  {
+   "type": "reference",
+   "kind": "print",
+   "id_post": "11_crextio",
+   "name": "Crextio — workspace de RH",
+   "author": "@buildindex.dev",
+   "author_name": "",
+   "url": "",
+   "what": "Dashboard (00:00.1): Top bar em pílulas, 4 cards, checklist escuro (2/8, 18%)",
+   "when": "Navegação em top bar para app com áreas planas (`desktop-app-ui` §1); um bloco escuro por tela",
+   "caption": "",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "desktop",
+    "mobile",
+    "website"
+   ],
+   "skills": [
+    "dashboard-ui"
+   ],
+   "date_added": "2026-11-30T19:30:40Z",
+   "date_source": "upload",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "11_crextio_R2-03.jpg",
+    "11_crextio_R2-01.jpg",
+    "11_crextio_R2-02.jpg",
+    "11_crextio_R2-04.jpg",
+    "11_crextio_R2-05.jpg",
+    "11_crextio_R2-06.jpg",
+    "11_crextio_R2-07.jpg",
+    "11_crextio_R2-08.jpg",
+    "11_crextio_R2-09.jpg",
+    "11_crextio_R2-10.jpg",
+    "11_crextio_R2-11.jpg"
+   ],
+   "image": "referencias/prints/11_crextio_R2-03.jpg",
+   "doc": "",
+   "skill_images": [
+    ".claude/skills/dashboard-ui/assets/visual-refs/11_crextio_R2-03.jpg",
+    ".claude/skills/dashboard-ui/assets/visual-refs/11_crextio_R2-05.jpg",
+    ".claude/skills/dashboard-ui/assets/visual-refs/11_crextio_R2-06.jpg",
+    ".claude/skills/dashboard-ui/assets/visual-refs/11_crextio_R2-08.jpg"
+   ],
+   "screens": [
+    "dashboard"
+   ],
+   "code": "REF-0186",
+   "media": [
+    {
+     "src": "media/REF-0186/1.jpg",
+     "w": 1456,
+     "h": 836,
+     "t": null
+    },
+    {
+     "src": "media/REF-0186/2.jpg",
+     "w": 1456,
+     "h": 836,
+     "t": null
+    },
+    {
+     "src": "media/REF-0186/3.jpg",
+     "w": 1456,
+     "h": 836,
+     "t": null
+    },
+    {
+     "src": "media/REF-0186/4.jpg",
+     "w": 1456,
+     "h": 836,
+     "t": null
+    }
+   ],
+   "thumb": "media/REF-0186/1.jpg",
+   "thumb_w": 1456,
+   "thumb_h": 836,
+   "loop": null,
+   "tags": [
+    "@buildindex.dev",
+    "GER",
+    "dark mode",
+    "dashboard",
+    "dashboard-ui",
+    "desktop",
+    "mobile",
+    "print",
+    "referência",
+    "website"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "print",
+   "id_post": "11_invelo",
+   "name": "Invelo — faturas, aprovações e recebíveis",
+   "author": "@_code_and_chill_",
+   "author_name": "",
+   "url": "",
+   "what": "Overview completa (parte alta) (00:01.4): Nav, saudação, gráfico, \"Receivables health\"",
+   "when": "Calendário + agenda lateral; estado vazio \"A clear day\" está em R4-08",
+   "caption": "",
+   "segment": "FIN",
+   "segments": [
+    "FIN"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [
+    "dashboard-ui",
+    "segmento-financeiro"
+   ],
+   "date_added": "2026-11-30T19:30:40Z",
+   "date_source": "upload",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "11_invelo_R4-03.jpg",
+    "11_invelo_R4-01.jpg",
+    "11_invelo_R4-02.jpg",
+    "11_invelo_R4-04.jpg",
+    "11_invelo_R4-05.jpg",
+    "11_invelo_R4-06.jpg",
+    "11_invelo_R4-07.jpg",
+    "11_invelo_R4-08.jpg",
+    "11_invelo_R4-09.jpg",
+    "11_invelo_R4-10.jpg",
+    "11_invelo_R4-11.jpg",
+    "11_invelo_R4-12.jpg",
+    "11_invelo_R4-13.jpg",
+    "11_invelo_R4-14.jpg",
+    "11_invelo_R4-15.jpg",
+    "11_invelo_R4-16.jpg",
+    "11_invelo_R4-17.jpg",
+    "11_invelo_R4-18.jpg",
+    "11_invelo_R4-19.jpg"
+   ],
+   "image": "referencias/prints/11_invelo_R4-03.jpg",
+   "doc": "",
+   "skill_images": [
+    ".claude/skills/dashboard-ui/assets/visual-refs/11_invelo_R4-09.jpg",
+    ".claude/skills/segmento-financeiro/assets/visual-refs/11_invelo_R4-03.jpg",
+    ".claude/skills/segmento-financeiro/assets/visual-refs/11_invelo_R4-05.jpg",
+    ".claude/skills/segmento-financeiro/assets/visual-refs/11_invelo_R4-10.jpg",
+    ".claude/skills/segmento-financeiro/assets/visual-refs/11_invelo_R4-12.jpg",
+    ".claude/skills/segmento-financeiro/assets/visual-refs/11_invelo_R4-18.jpg"
+   ],
+   "screens": [],
+   "code": "REF-0187",
+   "media": [
+    {
+     "src": "media/REF-0187/1.jpg",
+     "w": 1456,
+     "h": 836,
+     "t": null
+    },
+    {
+     "src": "media/REF-0187/2.jpg",
+     "w": 1456,
+     "h": 836,
+     "t": null
+    },
+    {
+     "src": "media/REF-0187/3.jpg",
+     "w": 1456,
+     "h": 836,
+     "t": null
+    },
+    {
+     "src": "media/REF-0187/4.jpg",
+     "w": 1456,
+     "h": 836,
+     "t": null
+    }
+   ],
+   "thumb": "media/REF-0187/1.jpg",
+   "thumb_w": 1456,
+   "thumb_h": 836,
+   "loop": null,
+   "tags": [
+    "@_code_and_chill_",
+    "FIN",
+    "dashboard-ui",
+    "desktop",
+    "gráfico",
+    "print",
+    "referência",
+    "segmento-financeiro"
+   ],
+   "cited_by": [
+    "CMP-FIN-15",
+    "CMP-FIN-16",
+    "CMP-FIN-18"
+   ]
+  },
+  {
+   "type": "reference",
+   "kind": "print",
+   "id_post": "11_pitchlark",
+   "name": "Pitchlark — console de vendas outbound com IA",
+   "author": "@buildindex.dev",
+   "author_name": "",
+   "url": "",
+   "what": "Meetings (00:07.9): Calendário, donut de pipeline, heatmap, leaderboard",
+   "when": "sidebar com visões salvas e contadores (`CMP-CRM-01`); 1 bloco de cor por tela, com a cor do projeto",
+   "caption": "",
+   "segment": "CRM",
+   "segments": [
+    "CRM"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [
+    "segmento-crm"
+   ],
+   "date_added": "2026-11-30T19:30:40Z",
+   "date_source": "upload",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "11_pitchlark_R1-07.jpg",
+    "11_pitchlark_R1-01.jpg",
+    "11_pitchlark_R1-02.jpg",
+    "11_pitchlark_R1-03.jpg",
+    "11_pitchlark_R1-04.jpg",
+    "11_pitchlark_R1-05.jpg",
+    "11_pitchlark_R1-06.jpg",
+    "11_pitchlark_R1-08.jpg",
+    "11_pitchlark_R1-09.jpg",
+    "11_pitchlark_R1-10.jpg",
+    "11_pitchlark_R1-11.jpg",
+    "11_pitchlark_R1-GIF-f01.jpg",
+    "11_pitchlark_R1-GIF-f02.jpg",
+    "11_pitchlark_R1-GIF-f03.jpg",
+    "11_pitchlark_R1-GIF-f04.jpg",
+    "11_pitchlark_R1-GIF-f05.jpg",
+    "11_pitchlark_R1-GIF-f06.jpg",
+    "11_pitchlark_R1-GIF-f07.jpg",
+    "11_pitchlark_R1-GIF-f08.jpg"
+   ],
+   "image": "referencias/prints/11_pitchlark_R1-07.jpg",
+   "doc": "",
+   "skill_images": [
+    ".claude/skills/segmento-crm/assets/visual-refs/11_pitchlark_R1-03.jpg",
+    ".claude/skills/segmento-crm/assets/visual-refs/11_pitchlark_R1-06.jpg",
+    ".claude/skills/segmento-crm/assets/visual-refs/11_pitchlark_R1-07.jpg",
+    ".claude/skills/segmento-crm/assets/visual-refs/11_pitchlark_R1-11.jpg"
+   ],
+   "screens": [
+    "lista/tabela"
+   ],
+   "code": "REF-0188",
+   "media": [
+    {
+     "src": "media/REF-0188/1.jpg",
+     "w": 1456,
+     "h": 836,
+     "t": null
+    },
+    {
+     "src": "media/REF-0188/2.jpg",
+     "w": 1456,
+     "h": 836,
+     "t": null
+    },
+    {
+     "src": "media/REF-0188/3.jpg",
+     "w": 1456,
+     "h": 836,
+     "t": null
+    },
+    {
+     "src": "media/REF-0188/4.jpg",
+     "w": 1456,
+     "h": 836,
+     "t": null
+    }
+   ],
+   "thumb": "media/REF-0188/1.jpg",
+   "thumb_w": 1456,
+   "thumb_h": 836,
+   "loop": null,
+   "tags": [
+    "@buildindex.dev",
+    "CRM",
+    "IA",
+    "desktop",
+    "gráfico",
+    "lista/tabela",
+    "print",
+    "referência",
+    "segmento-crm"
+   ],
+   "cited_by": [
+    "CMP-CRM-17",
+    "CMP-CRM-18",
+    "CMP-CRM-19"
+   ]
+  },
+  {
+   "type": "reference",
+   "kind": "print",
+   "id_post": "11_ventus",
+   "name": "Ventus — painel de finanças pessoais (escuro)",
+   "author": "@buildindex.dev",
+   "author_name": "",
+   "url": "",
+   "what": "Analytics (00:07.8): Linha dupla, donut, ranking",
+   "when": "1 série em destaque e o resto em cinza; acento próprio, sem neon (`TPL-FIN-05`)",
+   "caption": "",
+   "segment": "FIN",
+   "segments": [
+    "FIN"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [
+    "segmento-financeiro"
+   ],
+   "date_added": "2026-11-30T19:30:40Z",
+   "date_source": "upload",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "11_ventus_R3-06.jpg",
+    "11_ventus_R3-01.jpg",
+    "11_ventus_R3-02.jpg",
+    "11_ventus_R3-03.jpg",
+    "11_ventus_R3-04.jpg",
+    "11_ventus_R3-05.jpg",
+    "11_ventus_R3-07.jpg",
+    "11_ventus_R3-08.jpg",
+    "11_ventus_R3-09.jpg",
+    "11_ventus_R3-10.jpg",
+    "11_ventus_R3-11.jpg",
+    "11_ventus_R3-12.jpg"
+   ],
+   "image": "referencias/prints/11_ventus_R3-06.jpg",
+   "doc": "",
+   "skill_images": [
+    ".claude/skills/segmento-financeiro/assets/visual-refs/11_ventus_R3-02.jpg",
+    ".claude/skills/segmento-financeiro/assets/visual-refs/11_ventus_R3-05.jpg",
+    ".claude/skills/segmento-financeiro/assets/visual-refs/11_ventus_R3-06.jpg",
+    ".claude/skills/segmento-financeiro/assets/visual-refs/11_ventus_R3-08.jpg"
+   ],
+   "screens": [
+    "dashboard"
+   ],
+   "code": "REF-0189",
+   "media": [
+    {
+     "src": "media/REF-0189/1.jpg",
+     "w": 1456,
+     "h": 836,
+     "t": null
+    },
+    {
+     "src": "media/REF-0189/2.jpg",
+     "w": 1456,
+     "h": 836,
+     "t": null
+    },
+    {
+     "src": "media/REF-0189/3.jpg",
+     "w": 1456,
+     "h": 836,
+     "t": null
+    },
+    {
+     "src": "media/REF-0189/4.jpg",
+     "w": 1456,
+     "h": 836,
+     "t": null
+    }
+   ],
+   "thumb": "media/REF-0189/1.jpg",
+   "thumb_w": 1456,
+   "thumb_h": 836,
+   "loop": null,
+   "tags": [
+    "@buildindex.dev",
+    "FIN",
+    "dark mode",
+    "dashboard",
+    "desktop",
+    "gamificação",
+    "print",
+    "referência",
+    "segmento-financeiro"
+   ],
+   "cited_by": [
+    "CMP-FIN-17"
    ]
   }
  ]

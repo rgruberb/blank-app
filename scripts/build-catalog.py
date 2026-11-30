@@ -788,6 +788,20 @@ def probe_size(path):
 # ---------------------------------------------------------------- biblioteca referencias/ (fonte principal)
 ID_RX = r"[A-Za-z0-9_\-]{10,11}"
 MAX_MEDIA_FILES = 509
+MAX_PRINT_IMAGES = 4          # por referência de prints no catálogo (limite de 511 arquivos; a biblioteca mantém todas)
+_SKILL_IMAGES = None
+
+
+def skill_image_names():
+    """Nomes das imagens copiadas para alguma skill (assets/visual-refs)."""
+    global _SKILL_IMAGES
+    if _SKILL_IMAGES is None:
+        _SKILL_IMAGES = set()
+        for s in os.listdir(SKILLS):
+            vr = os.path.join(SKILLS, s, "assets", "visual-refs")
+            if os.path.isdir(vr):
+                _SKILL_IMAGES.update(os.listdir(vr))
+    return _SKILL_IMAGES
 THUMB_REUSE_W = 800
 THUMB_REUSE_BYTES = 120 * 1024
 KIND_LABEL = {"reel": "Reel", "carrossel": "Carrossel", "print": "Print", "galeria": "Galeria", "skill": "Imagem de skill"}
@@ -841,10 +855,17 @@ def load_library():
         else:
             imgs = [{"path": "referencias/" + x["arquivo"], "w": x["w"], "h": x["h"]} for x in a.get("imagens", [])]
             loop = None
+        all_imgs = imgs
+        if rec["tipo"] != "reel" and len(imgs) > MAX_PRINT_IMAGES:
+            # Frames de reel em lote (rodada 11): a capa e os escolhidos pelas skills primeiro; o resto fica
+            # só em referencias/prints/ (limite de arquivos por versão do Artifact).
+            chosen = skill_image_names()
+            imgs = imgs[:1] + sorted(imgs[1:], key=lambda i: os.path.basename(i["path"]) not in chosen)
+            imgs = imgs[:MAX_PRINT_IMAGES]
         segs = [x for x in rec.get("segmentos") or ["GER"]]
         nonger = [x for x in segs if x != "GER"]
         segs = nonger or ["GER"]
-        files = [os.path.basename(i["path"]) for i in imgs if "/prints/" in i["path"]]
+        files = [os.path.basename(i["path"]) for i in all_imgs if "/prints/" in i["path"]]
         out.append({
             "type": "reference", "kind": rec["tipo"], "id_post": rec["id_post"],
             "name": short_name(rec.get("nome"), *((rec.get("o_que_mostra"), rec.get("legenda"))

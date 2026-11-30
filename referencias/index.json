@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-28T00:28:02Z",
+ "gerado_em": "2026-11-30T19:38:59Z",
  "fontes": {
   "scratch": "<scratchpad da sessão>",
   "pastas": [
@@ -16,7 +16,8 @@
    "jpg-new/rodada-6",
    "jpg-new/rodada-7",
    "nova/jpg9",
-   "r10/jpg"
+   "r10/jpg",
+   "r11/jpg"
   ],
   "chats": [
    "4bf5eb8d-chat.md",
@@ -9663,6 +9664,449 @@
     "imagem": "prints/9C_portfolio_siteinspire_1.jpg"
    },
    "fonte": "nova/jpg9",
+   "doc": ""
+  },
+  {
+   "id_post": "11_crextio",
+   "tipo": "print",
+   "autor": "@buildindex.dev",
+   "autor_nome": "",
+   "nome": "Crextio — workspace de RH",
+   "legenda": "",
+   "legenda_completa": "",
+   "url": "",
+   "data_envio": "2026-11-30T19:30:40Z",
+   "data_envio_fonte": "upload",
+   "data_origem": null,
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "Dashboard (00:00.1): Top bar em pílulas, 4 cards, checklist escuro (2/8, 18%)",
+   "tags": [
+    "dark mode",
+    "dashboard"
+   ],
+   "skills": [
+    "dashboard-ui"
+   ],
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/11_crextio_R2-03.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_crextio_R2-01.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_crextio_R2-02.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_crextio_R2-04.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_crextio_R2-05.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_crextio_R2-06.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_crextio_R2-07.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_crextio_R2-08.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_crextio_R2-09.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_crextio_R2-10.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_crextio_R2-11.jpg",
+      "w": 1456,
+      "h": 836
+     }
+    ],
+    "imagem": "prints/11_crextio_R2-03.jpg"
+   },
+   "fonte": "r11/jpg",
+   "doc": ""
+  },
+  {
+   "id_post": "11_invelo",
+   "tipo": "print",
+   "autor": "@_code_and_chill_",
+   "autor_nome": "",
+   "nome": "Invelo — faturas, aprovações e recebíveis",
+   "legenda": "",
+   "legenda_completa": "",
+   "url": "",
+   "data_envio": "2026-11-30T19:30:40Z",
+   "data_envio_fonte": "upload",
+   "data_origem": null,
+   "segmentos": [
+    "FIN"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "Overview completa (parte alta) (00:01.4): Nav, saudação, gráfico, \"Receivables health\"",
+   "tags": [
+    "gráfico"
+   ],
+   "skills": [
+    "dashboard-ui",
+    "segmento-financeiro"
+   ],
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/11_invelo_R4-03.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_invelo_R4-01.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_invelo_R4-02.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_invelo_R4-04.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_invelo_R4-05.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_invelo_R4-06.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_invelo_R4-07.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_invelo_R4-08.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_invelo_R4-09.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_invelo_R4-10.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_invelo_R4-11.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_invelo_R4-12.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_invelo_R4-13.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_invelo_R4-14.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_invelo_R4-15.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_invelo_R4-16.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_invelo_R4-17.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_invelo_R4-18.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_invelo_R4-19.jpg",
+      "w": 1456,
+      "h": 836
+     }
+    ],
+    "imagem": "prints/11_invelo_R4-03.jpg"
+   },
+   "fonte": "r11/jpg",
+   "doc": ""
+  },
+  {
+   "id_post": "11_pitchlark",
+   "tipo": "print",
+   "autor": "@buildindex.dev",
+   "autor_nome": "",
+   "nome": "Pitchlark — console de vendas outbound com IA",
+   "legenda": "",
+   "legenda_completa": "",
+   "url": "",
+   "data_envio": "2026-11-30T19:30:40Z",
+   "data_envio_fonte": "upload",
+   "data_origem": null,
+   "segmentos": [
+    "CRM"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "Meetings (00:07.9): Calendário, donut de pipeline, heatmap, leaderboard",
+   "tags": [
+    "IA",
+    "gráfico",
+    "lista/tabela"
+   ],
+   "skills": [
+    "segmento-crm"
+   ],
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/11_pitchlark_R1-07.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_pitchlark_R1-01.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_pitchlark_R1-02.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_pitchlark_R1-03.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_pitchlark_R1-04.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_pitchlark_R1-05.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_pitchlark_R1-06.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_pitchlark_R1-08.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_pitchlark_R1-09.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_pitchlark_R1-10.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_pitchlark_R1-11.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_pitchlark_R1-GIF-f01.jpg",
+      "w": 728,
+      "h": 418
+     },
+     {
+      "arquivo": "prints/11_pitchlark_R1-GIF-f02.jpg",
+      "w": 728,
+      "h": 418
+     },
+     {
+      "arquivo": "prints/11_pitchlark_R1-GIF-f03.jpg",
+      "w": 728,
+      "h": 418
+     },
+     {
+      "arquivo": "prints/11_pitchlark_R1-GIF-f04.jpg",
+      "w": 728,
+      "h": 418
+     },
+     {
+      "arquivo": "prints/11_pitchlark_R1-GIF-f05.jpg",
+      "w": 728,
+      "h": 418
+     },
+     {
+      "arquivo": "prints/11_pitchlark_R1-GIF-f06.jpg",
+      "w": 728,
+      "h": 418
+     },
+     {
+      "arquivo": "prints/11_pitchlark_R1-GIF-f07.jpg",
+      "w": 728,
+      "h": 418
+     },
+     {
+      "arquivo": "prints/11_pitchlark_R1-GIF-f08.jpg",
+      "w": 728,
+      "h": 418
+     }
+    ],
+    "imagem": "prints/11_pitchlark_R1-07.jpg"
+   },
+   "fonte": "r11/jpg",
+   "doc": ""
+  },
+  {
+   "id_post": "11_ventus",
+   "tipo": "print",
+   "autor": "@buildindex.dev",
+   "autor_nome": "",
+   "nome": "Ventus — painel de finanças pessoais (escuro)",
+   "legenda": "",
+   "legenda_completa": "",
+   "url": "",
+   "data_envio": "2026-11-30T19:30:40Z",
+   "data_envio_fonte": "upload",
+   "data_origem": null,
+   "segmentos": [
+    "FIN"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "Analytics (00:07.8): Linha dupla, donut, ranking",
+   "tags": [
+    "dark mode",
+    "dashboard",
+    "gamificação"
+   ],
+   "skills": [
+    "segmento-financeiro"
+   ],
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/11_ventus_R3-06.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_ventus_R3-01.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_ventus_R3-02.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_ventus_R3-03.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_ventus_R3-04.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_ventus_R3-05.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_ventus_R3-07.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_ventus_R3-08.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_ventus_R3-09.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_ventus_R3-10.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_ventus_R3-11.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_ventus_R3-12.jpg",
+      "w": 1456,
+      "h": 836
+     }
+    ],
+    "imagem": "prints/11_ventus_R3-06.jpg"
+   },
+   "fonte": "r11/jpg",
    "doc": ""
   }
  ]

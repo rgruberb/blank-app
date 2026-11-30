@@ -1,6 +1,6 @@
 # Componentes CRM
 
-Origem: 10B §14 (CMP-CRM-01 a 09) e galeria 10C/C2/C4/10A (CMP-CRM-10 a 16). Nomes entre crases (`deal-card`) são
+Origem: 10B §14 (CMP-CRM-01 a 09) e galeria 10C/C2/C4/10A (CMP-CRM-10 a 16) e rodada 11 (CMP-CRM-17 a 19). Nomes entre crases (`deal-card`) são
 os nomes sugeridos nas fichas da galeria. **(inferência)** = regra desta skill, não da fonte.
 Regras transversais: `tabular-nums` em valores, contagens e datas; status com texto + ícone + cor; foco visível e
 ação por teclado em tudo; alvo mínimo 24px na web (44pt/48dp no mobile).
@@ -116,3 +116,32 @@ ação por teclado em tudo; alvo mínimo 24px na web (44pt/48dp no mobile).
 - **Regras:** só certificações que o produto tem; adapte à LGPD no Brasil (inferência).
 - **Plataformas:** website. **Referências:** `10C_CRM_pipedrive_home-hero-confianca_1.jpg` (`trust-line`),
   `10C_CRM_hubspot_home-card-contato_1.jpg` (`award-badge`); `website-ui/references/website-patterns.md` §2.
+
+## CMP-CRM-17 — Caixa de respostas em 3 colunas
+- **Anatomia:** lista de respostas (≈ 25%: avatar, nome, trecho, **chip de intenção com % de confiança**, hora) →
+  conversa (≈ 40%) → painel de contexto do contato (≈ 25%: fuso e horário local, empresa, etapa, próximos passos).
+  Quando há IA classificando, um bloco "por que esta intenção" mostra as evidências em chips + barra de confiança.
+- **Estados:** linha não lida, selecionada (fundo tingido + barra de 2–3px à esquerda), respondida, confiança baixa
+  (texto "revisar", sem cor de sucesso).
+- **Regras:** a confiança é texto + número, nunca só cor; a ação que a IA sugere fica como **sugestão** com 1 botão,
+  e a pessoa confirma (inferência). Abaixo de 1440px o contexto vira painel recolhível (`desktop-app-ui` §1).
+- **Plataformas:** desktop. **Referências:** `11_pitchlark_R1-06.jpg` (Inbox: lista | thread | "Their time");
+  `CMP-CRM-12` para a caixa de IA.
+
+## CMP-CRM-18 — Ranking com abas de critério
+- **Anatomia:** título + período → abas segmentadas do critério (ex.: Gerados / Escritos / Agendados) → linhas com
+  posição, avatar, nome, **barra proporcional** e valor + contagem à direita.
+- **Estados:** trocando de critério (as linhas trocam de lugar), linha do usuário destacada, empate.
+- **Regras:** ao trocar de critério, as linhas **deslizam** para a nova posição (FLIP ≈ 200–280 ms, sem overshoot;
+  `ui-motion` `micro-interactions.md` §19). Os números **trocam direto**, sem contar. Nunca reordenar sozinho
+  enquanto a pessoa lê: só após o clique na aba. Valor com `tabular-nums` (inferência).
+- **Plataformas:** desktop. **Referências:** `11_pitchlark_R1-07.jpg` (Leaderboard no Meetings),
+  `11_pitchlark_R1-11.jpg` (reordenação).
+
+## CMP-CRM-19 — Horários no fuso do contato
+- **Anatomia:** modal curto (≈ 480px): nome do contato + fuso → 4–6 horários, cada um com **hora dele / sua hora**
+  → 1 botão primário. Depois de confirmar: toast "Reunião marcada · Desfazer" e o evento destacado no calendário.
+- **Estados:** horário selecionado, horário indisponível (texto, não só cinza), confirmado.
+- **Regras:** os dois fusos sempre escritos; o "Desfazer" do toast cancela o agendamento (inferência).
+- **Plataformas:** desktop (no mobile, vira bottom sheet). **Referências:** `11_pitchlark_R1-07.jpg` (evento novo
+  contornado no calendário); modal e toast em `docs/achados/rodada-11.md` (R1-05, R1-06).

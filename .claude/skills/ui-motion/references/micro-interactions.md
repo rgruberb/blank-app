@@ -148,3 +148,24 @@ Regra da legenda: **cada animação de texto dura menos de 1 s**, para não atra
 
 ## 18. Componentes "com física" — The Kitchen (Df5J3c6EabL, @samro_ai sobre a biblioteca de dqnamo, rodada 10A)
 Grade vista: Cassette Button, Scramble Text, Hold-to-delete, Cassette Player (carretéis girando), Hold to Confirm, Drum Zone, e um checkout que "imprime" um recibo. Código em cada página; a legenda oferece uma skill do Claude por DM (não verificada). Lições: **ação destrutiva com segurar para confirmar** (igual ao "hold to publish" de `react-bits.md`); personalidade física vale em **um** componente de destaque, não no produto inteiro. Biblioteca não instalada nem auditada.
+
+## 19. Tempos medidos em 4 web apps de desktop (rodada 11: Pitchlark, Crextio, Ventus, Invelo)
+Medição quadro a quadro, com passo de 40–50 ms (±40 ms). As curvas são só aparência; não foi possível medi-las. Detalhes em
+`docs/achados/rodada-11.md`; os prints citados (`11_*`) estão em `referencias/prints/` na raiz da repo (fora do plugin). Servem para **calibrar** os tokens do `SKILL.md`. Não autorizam animar mais.
+
+| Interação | Medido | Token desta skill que cobre | Print |
+|---|---|---|---|
+| Troca de área pela navegação | **corte seco ≈ 80 ms** (Pitchlark, Crextio); fade ≈ 300–450 ms (Ventus); 350–500 ms (Invelo) | Em app de trabalho, prefira o corte ou um fade ≤ 200 ms; troca de página padrão **não** conta como momento (`scroll-and-screen-transitions.md` §5) | `11_pitchlark_R1-01` |
+| Modal abrindo (opacidade + escala leve, fundo escurece) | **120–200 ms** | dentro da faixa de 100–500 ms; fechar mais rápido que abrir | `11_pitchlark_R1-10`, `11_ventus_R3-09` |
+| Ranking reordenando ao trocar o critério | **≈ 280 ms**, sem overshoot, ≤ 40 ms entre linhas | `--dur-reorder` 200 ms + FLIP (`css-recipes.md`) | `11_pitchlark_R1-11` |
+| Pílula de aba/filtro deslizando | **≈ 250 ms** | §13 (pílula que desliza) | `11_invelo_R4-18` |
+| Card decidido sai e os vizinhos se reacomodam | **≈ 500 ms** no total, com pico em ~100 ms; os contadores dos filtros descem junto | saída curta + `--dur-reorder`; o contador troca direto | `11_invelo_R4-15` |
+| Marcar tarefa do checklist | anel de pulso **≈ 450 ms** + contador 2/8→3/8 | `--dur-success` 470 ms | `11_crextio_R2-08` |
+| Busca filtrando a lista | ao vivo a cada tecla; painel de detalhe troca em cross-fade ≈ 150 ms | sem animação na lista; só o cross-fade | `11_crextio_R2-11` |
+
+**Contra-exemplos (o que os reels fazem e as skills não adotam em produto):**
+- **Valor em dinheiro contando ao entrar na tela.** Ventus leva ≈ 600 ms; Invelo chega a 99% em ≈ 600 ms e termina ≈ 1,5 s depois. Em produto financeiro, troque o valor direto ou com cross-fade ≤ 200 ms (`segmento-financeiro` §4). Fora dele, continua valendo a contagem de KPI ao entrar na viewport (`scroll-and-screen-transitions.md` §1): uma vez, < 1 s.
+- **Grade do calendário revelada linha a linha** (Invelo, 150–200 ms por linha). Isso é cascata em tela de trabalho: só pode entrar se for **o** momento da tela (§5 do `scroll-and-screen-transitions.md`).
+- **Texto de IA "digitando" letra a letra** (Pitchlark, ≈ 900 ms). Só vale com streaming real (§17).
+- **Relógio e contadores "ao vivo" e mapa pulsando**: decoração de demo.
+- **Zoom e pan de câmera** (Invelo): pós-produção do vídeo, não do app.

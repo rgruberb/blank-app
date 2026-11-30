@@ -66,6 +66,21 @@
       "skills": [
         "./projetos/marca-pessoal-app"
       ]
+    },
+    {
+      "name": "crm-assessoria-app",
+      "source": "./",
+      "strict": false,
+      "description": "Skill exclusiva do CRM para assessoria de investimentos (sugestões da rodada 11 por tela, o que evitar, decisões em aberto). Instale só na repo desse app.",
+      "category": "design",
+      "keywords": [
+        "app",
+        "crm",
+        "assessoria de investimentos"
+      ],
+      "skills": [
+        "./projetos/crm-assessoria-app"
+      ]
     }
   ]
 }

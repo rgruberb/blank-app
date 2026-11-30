@@ -1,6 +1,6 @@
 ---
 name: segmento-crm
-description: 'Camada de SEGMENTO CRM (código CRM) para qualquer produto de gestão de clientes e vendas — CRM, pipeline, funil de vendas, leads, contas, atividades, tarefas comerciais e relatórios de metas. Traz tom eficiente e denso, paleta medida (neutros frios + cor só para ação e estado: Attio, Linear, Pipedrive, HubSpot), Inter + mono, densidade alta, o que nunca animar (reordenar linhas lidas, atrasar atalho), números do funil (soma por etapa, probabilidade, data prevista), histórico auditável, LGPD no registro do contato, 4 templates TPL-CRM e 16 componentes CMP-CRM, diferenças website × desktop × mobile e ponteiros para as skills de plataforma e tema. Use quando falarem em "CRM", "pipeline", "funil de vendas", "kanban de negócios", "deals", "gestão de clientes", "leads", "lead scoring", "contatos", "contas", "oportunidades", "linha do tempo do cliente", "follow-up", "vendas B2B", "time comercial", "SDR" ou "gestão de carteira de clientes".'
+description: 'Camada de SEGMENTO CRM (código CRM) para qualquer produto de gestão de clientes e vendas — CRM, pipeline, funil de vendas, leads, contas, atividades, tarefas comerciais e relatórios de metas. Traz tom eficiente e denso, paleta medida (neutros frios + cor só para ação e estado: Attio, Linear, Pipedrive, HubSpot), Inter + mono, densidade alta, o que nunca animar (reordenar linhas lidas, atrasar atalho), números do funil (soma por etapa, probabilidade, data prevista), histórico auditável, LGPD no registro do contato, 4 templates TPL-CRM e 19 componentes CMP-CRM, diferenças website × desktop × mobile e ponteiros para as skills de plataforma e tema. Use quando falarem em "CRM", "pipeline", "funil de vendas", "kanban de negócios", "deals", "gestão de clientes", "leads", "lead scoring", "contatos", "contas", "oportunidades", "linha do tempo do cliente", "follow-up", "vendas B2B", "time comercial", "SDR" ou "gestão de carteira de clientes".'
 ---
 
 # segmento-crm (CRM)
@@ -11,7 +11,7 @@ atividades. Vale para qualquer CRM ou módulo comercial; não descreve nenhum ap
 **(inferência)** = conclusão da pesquisa, não da fonte.
 
 ## Código do segmento
-`CRM`. Templates `TPL-CRM-01…04` (`references/templates.md`), componentes `CMP-CRM-01…16`
+`CRM`. Templates `TPL-CRM-01…04` (`references/templates.md`), componentes `CMP-CRM-01…19`
 (`references/componentes.md`), imagens em `assets/visual-refs/` (índice: `references/visual-index.md`).
 
 ## Quando usar
@@ -106,6 +106,8 @@ necessário (art. 6º). Marketing por e-mail/WhatsApp: **não verificado**.
 | `CMP-CRM-06` | Badge de etapa/estado | `CMP-CRM-14` | Cartão de tarefa (mobile) |
 | `CMP-CRM-07` | Barra de filtros combináveis | `CMP-CRM-15` | Alternância de visão (kanban/lista/gráfico; tabela/cards) |
 | `CMP-CRM-08` | Paleta de comandos | `CMP-CRM-16` | Linha de confiança (site) |
+| `CMP-CRM-17` | Caixa de respostas em 3 colunas | `CMP-CRM-18` | Ranking com abas de critério |
+| `CMP-CRM-19` | Horários no fuso do contato | | |
 
 ## Anti-padrões
 - Campos obrigatórios demais; perder o contexto ao abrir registro; filtro que reseta ao navegar (inferência).

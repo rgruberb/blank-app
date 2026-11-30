@@ -1,6 +1,6 @@
 ---
 name: segmento-financeiro
-description: Camada de SEGMENTO financeiro (código FIN) para qualquer empresa do setor — banco digital, fintech, corretora, carteira, pagamentos, crédito, investimento, cobrança e faturamento. Traz tom (preciso, calmo, transparente), paleta medida em produtos reais (branco + 1 cor de marca), números tabulares e R$ com 2 casas, o que nunca animar, confiança e selos, regulação que muda a tela (CET da Res. CMN 4.881/2020, LGPD, aviso de rentabilidade), 5 templates TPL-FIN e 14 componentes CMP-FIN, diferenças website × desktop × mobile e ponteiros para as skills de plataforma e tema. Use quando falarem em "app de banco", "banco digital", "fintech", "corretora", "carteira", "wallet", "pagamentos", "checkout de pagamento", "extrato", "saldo", "Pix", "transferência", "cartão de crédito", "fatura", "crédito", "empréstimo", "CET", "investimentos", "rentabilidade", "cripto", "trading" ou "página de preços de fintech".
+description: Camada de SEGMENTO financeiro (código FIN) para qualquer empresa do setor — banco digital, fintech, corretora, carteira, pagamentos, crédito, investimento, cobrança e faturamento. Traz tom (preciso, calmo, transparente), paleta medida em produtos reais (branco + 1 cor de marca), números tabulares e R$ com 2 casas, o que nunca animar, confiança e selos, regulação que muda a tela (CET da Res. CMN 4.881/2020, LGPD, aviso de rentabilidade), 5 templates TPL-FIN e 18 componentes CMP-FIN, diferenças website × desktop × mobile e ponteiros para as skills de plataforma e tema. Use quando falarem em "app de banco", "banco digital", "fintech", "corretora", "carteira", "wallet", "pagamentos", "checkout de pagamento", "extrato", "saldo", "Pix", "transferência", "cartão de crédito", "fatura", "crédito", "empréstimo", "CET", "investimentos", "rentabilidade", "cripto", "trading" ou "página de preços de fintech".
 ---
 
 # segmento-financeiro (FIN)
@@ -11,7 +11,7 @@ Fonte principal: pesquisa 10B (27/11/2026; hex por `getComputedStyle` em página
 galeria 10C/C2–C4/10A. **(inferência)** = conclusão da pesquisa, não da fonte.
 
 ## Código do segmento
-`FIN`. Templates `TPL-FIN-01…05` (`references/templates.md`), componentes `CMP-FIN-01…14`
+`FIN`. Templates `TPL-FIN-01…05` (`references/templates.md`), componentes `CMP-FIN-01…18`
 (`references/componentes.md`), imagens em `assets/visual-refs/` (índice: `references/visual-index.md`).
 
 ## Quando usar
@@ -62,7 +62,9 @@ contraste (docs ✅).
 
 **4. Motion.** Aceitável: transição curta de estado, confirmação de sucesso, carregamento de saldo (tokens em
 `ui-motion`). **Nunca animar** (inferência): valor monetário contando na tela de confirmação, botão de confirmar que se
-move, aviso de custo/risco. Contador ao vivo só em marketing e rotulado (Ramp, `10C_FIN_ramp_…`). Durações nos
+move, aviso de custo/risco. **Evite também** valor monetário contando **ao entrar na tela** (saldo, total em aberto,
+KPI): os demos da rodada 11 levam de 0,6 a 1,5 s para mostrar o número final (`11_ventus_R3-08`, `11_invelo_R4-18`).
+Troque o valor direto ou com cross-fade ≤ 200 ms (`ui-motion` `micro-interactions.md` §19). Contador ao vivo só em marketing e rotulado (Ramp, `10C_FIN_ramp_…`). Durações nos
 produtos: não verificado.
 
 **5. Dados, números e precisão.**
@@ -113,6 +115,8 @@ grandes na confirmação (44pt/48dp, `mobile-app-ui` regra 1); siglas explicadas
 | `CMP-FIN-05` | Selo de rentabilidade com data e aviso | `CMP-FIN-12` | Barra de limite usado/disponível |
 | `CMP-FIN-06` | Alerta de segurança/fraude | `CMP-FIN-13` | Ações rápidas + seletor de moeda/conta |
 | `CMP-FIN-07` | Seletor de período | `CMP-FIN-14` | Cartão de preço por serviço |
+| `CMP-FIN-15` | Envelhecimento de recebíveis (aging) | `CMP-FIN-16` | Fatura com etapas (master-detail) |
+| `CMP-FIN-17` | Extrato pesquisável com contagem | `CMP-FIN-18` | Cartão de aprovação |
 
 ## Anti-padrões
 - Esconder tarifa/CET depois do botão principal; "rentabilidade" sem data nem período (inferência).

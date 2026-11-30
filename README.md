@@ -1,6 +1,6 @@
 # Skills de Design, UI/UX e Investimentos para Claude Code
 
-Skills próprias, destiladas de ~70 reels do Instagram (vídeo + frames + transcrição do áudio), de 10 rodadas de coleta com a extensão Claude in Chrome (carrosséis, perfis e vídeos do Facebook, ver `docs/achados/`) e de um curso de 2h no YouTube, mais um instalador para as 7 skills de terceiros recomendadas pelo Chase AI.
+Skills próprias, destiladas de ~70 reels do Instagram (vídeo + frames + transcrição do áudio), de 11 rodadas de coleta com a extensão Claude in Chrome (carrosséis, perfis e vídeos do Facebook, ver `docs/achados/`) e de um curso de 2h no YouTube, mais um instalador para as 7 skills de terceiros recomendadas pelo Chase AI.
 
 ## Estrutura
 
@@ -49,6 +49,7 @@ Cada skill de tema tem:
 `projetos/<app>/` guarda skills feitas para um app específico. Elas ficam fora de `.claude/skills/` para não carregarem nos outros projetos. Para usar uma delas, copie a pasta para `.claude/skills/` na repo daquele app.
 
 - `projetos/marca-pessoal-app/`: app de gestão de marca pessoal, com as decisões D1–D8, os itens obrigatórios do dia 1 e a síntese da pesquisa em `references/sintese.md`.
+- `projetos/crm-assessoria-app/`: CRM para assessoria de investimentos (web app de desktop), com as sugestões por tela tiradas de 4 apps de referência (rodada 11), o que evitar e as decisões em aberto.
 
 ## Catálogo de design (Artifact)
 
@@ -61,13 +62,14 @@ Página para navegar e escolher templates, componentes e referências por segmen
 
 ## Instalar como plugin (recomendado: atualiza sem copiar pastas)
 
-Esta repo é um **marketplace de plugins** do Claude Code (`design-skills`), com 3 plugins:
+Esta repo é um **marketplace de plugins** do Claude Code (`design-skills`), com 4 plugins:
 
 | Plugin | O que traz |
 |---|---|
 | `design-ui` | As 13 skills de design: plataforma, segmento e tema |
 | `quant-investing` | Validação de estratégias de investimento |
 | `marca-pessoal-app` | Skill exclusiva do app de marca pessoal. Instale só na repo desse app |
+| `crm-assessoria-app` | Skill exclusiva do CRM de assessoria de investimentos. Instale só na repo desse app |
 
 **No seu computador (todos os projetos).** No terminal:
 
