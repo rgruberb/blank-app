@@ -36,7 +36,7 @@ Se o projeto é de um setor, abra primeiro a skill `segmento-*` correspondente.
 
 | Conflito | Vale | Em vez de |
 |---|---|---|
-| **Quantidade de animação** | **1 momento animado por página**: a entrada do hero **ou** um momento no CTA/seção, nunca os dois. Página longa também fica com 1. Não contam: micro-feedback funcional (press, hover, foco, sucesso), o reveal discreto de seção (linha "Scroll reveal") e a transição de navegação padrão (fade/slide). Transição **expressiva** (shared element, morph, card→página) **conta** | `design-taste-frontend`: entrada do hero + 1 momento por página (2 em página longa) |
+| **Quantidade de animação** | Segue o **perfil de animação** escolhido (Baixo / Médio / Alto / Muito alto) ou, sem escolha, o sugerido pelo segmento; Alto e Muito alto só em site, landing, portfólio e onboarding (`ui-motion/references/animation-profiles.md`). No perfil **Médio** (padrão): **1 momento animado por página**: a entrada do hero **ou** um momento no CTA/seção, nunca os dois. Página longa também fica com 1. Não contam: micro-feedback funcional (press, hover, foco, sucesso), o reveal discreto de seção (linha "Scroll reveal") e a transição de navegação padrão (fade/slide). Transição **expressiva** (shared element, morph, card→página) **conta** | `design-taste-frontend`: entrada do hero + 1 momento por página (2 em página longa) |
 | **Durações** | Os tokens de `ui-motion`: press **160 ms** (feedback em 0 ms), stagger **70–100 ms**, expandir card/abrir painel **350 ms**, sucesso **470 ms**, reveal do momento **≤ 700 ms** (reveal discreto de seção **≤ 400 ms**). Onde `ui-motion` não tem número, use o token de `transitions-dev` (micro 80 ms, quick 150 ms, fast 250 ms) | `transitions-dev`: stagger 40 ms, panel open 400 ms, success check 500 ms |
 | **Sombras** | Seções e blocos se separam por **espaço ou mudança de fundo**, sem sombra (as duas fontes concordam). **Sombra tingida** (cor do fundo, blur = 2× Y, ~8%) **só em elementos que flutuam**: dropdown, popover, modal, card arrastável, toast | `design-taste-frontend` sem sombras em nada; e sombra preta genérica |
 | **Motion em app nativo/RN** | Os mesmos tokens de `ui-motion` (press **0,95 em 160 ms**, painel **350 ms**, sucesso **470 ms**); as skills `expo` (como `expo-animation`) entram só com a implementação (Reanimated na thread de UI, springs, haptics) | `expo-animation`: press 0,97 em 100–150 ms e tudo < 300 ms; ECC `motion-foundations` (não instalada): fast 180 / normal 350 / slow 600 ms |
@@ -118,7 +118,7 @@ Se o projeto é de um setor, abra primeiro a skill `segmento-*` correspondente.
   `react-bits.md`).
 
 **9. Motion de site**
-- **Um momento animado por página: hero OU CTA**, não os dois; "se tudo mexe, nada é especial". Não contam: feedback
+- **Um momento animado por página: hero OU CTA** (perfil Médio, o padrão; outros perfis em `ui-motion/references/animation-profiles.md`), não os dois; "se tudo mexe, nada é especial". Não contam: feedback
   funcional (press, hover, foco), o reveal discreto de seção e a transição de navegação padrão (fade/slide); transição
   expressiva (shared element, morph, card→página) conta (`ui-motion` → `scroll-and-screen-transitions.md` §5).
 - Scroll reveal fora do momento: **1 por seção**, opacidade + deslocamento **≤ 8px**, **≤ 400 ms**, **uma vez só**,
@@ -168,7 +168,7 @@ Se o projeto é de um setor, abra primeiro a skill `segmento-*` correspondente.
 - [ ] Escala 1,25 em tokens, corpo 16px (18px só em leitura longa, declarado), parágrafos ≤ `--measure` (50ch; 45–75 caracteres), line-height caindo com o tamanho.
 - [ ] Grade de 8; container ≤ 1280px; sem scroll horizontal em 320/375.
 - [ ] Título + CTA no primeiro paint; nada competindo acima da dobra.
-- [ ] Um momento animado (≤ 700 ms); reveal de seção ≤ 400 ms, ≤ 8px, sem stagger, uma vez; `prefers-reduced-motion` testado.
+- [ ] Momentos animados conforme o perfil (Médio: 1, ≤ 700 ms); reveal de seção ≤ 400 ms, ≤ 8px, sem stagger, uma vez; `prefers-reduced-motion` testado.
 - [ ] LCP ≤ 2,5 s, CLS ≤ 0,1 em mobile throttled; imagens com dimensões, WebP/AVIF, lazy abaixo da dobra.
 - [ ] Alvos ≥ 24px (meta 44), contraste 4,5/3:1, foco visível em todo link/botão, navegação por Tab completa.
 - [ ] Title/description/OG, landmarks, alt, JSON-LD do tipo de página.

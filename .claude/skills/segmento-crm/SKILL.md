@@ -56,7 +56,7 @@ secundário, não a área clicável.
 flexível com temas e caminho para dark mode (✅). Abrir registro **sem perder o contexto** (painel lateral, não página
 nova) (`desktop-app-ui/references/desktop-patterns.md` §7; NN/g data-tables em `ux-patterns`).
 
-**4. Motion.** Aceitável: arrastar cartão no kanban, abrir painel lateral, destacar linha atualizada (tokens de
+**4. Motion.** **Perfil de animação sugerido: Médio** (`ui-motion/references/animation-profiles.md`). Aceitável: arrastar cartão no kanban, abrir painel lateral, destacar linha atualizada (tokens de
 `ui-motion`: painel 350 ms, reorder com lift 105%). **Nunca animar** (inferência): reordenar linhas enquanto o usuário
 lê; contadores do pipeline ao filtrar; nada que atrase atalho de teclado. Durações nos produtos: não verificado.
 

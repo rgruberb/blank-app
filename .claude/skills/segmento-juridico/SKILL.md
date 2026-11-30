@@ -26,7 +26,8 @@ sobrepõe o que diz explicitamente; no resto valem plataforma e tema. Sobreposi�
   GOV.UK é **19px/25px em telas pequenas e grandes** (a escala de tela grande, acima de 640px, só muda títulos).
   Verificado no GOV.UK (`references/fontes.md`). Nas demais telas (site de legaltech `TPL-JUR-02` fora da leitura
   longa, app de gestão de processos/prazos `TPL-JUR-04`), vale o corpo **16px** da escala geral.
-- **Motion:** mais restritivo que `website-ui`/`ui-motion`: o "um momento animado por página" nunca cai em botão de
+- **Motion:** mais restritivo que `website-ui`/`ui-motion`. **Perfil de animação sugerido: Baixo**
+  (`ui-motion/references/animation-profiles.md`). Em qualquer perfil, nenhum momento animado cai em botão de
   assinar, prazo, valor ou cláusula (lista "nunca animar" abaixo).
 - **Medida:** a mesma do projeto (`--measure: 50ch`, 45–75 caracteres); esta skill não a sobrepõe.
 
