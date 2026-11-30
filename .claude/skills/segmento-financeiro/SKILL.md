@@ -60,7 +60,7 @@ da plataforma.
 negócio** (Stripe Dashboard: listas, filtros, detalhe de objeto). Stripe Apps limita personalização de cor para manter
 contraste (docs ✅).
 
-**4. Motion.** Aceitável: transição curta de estado, confirmação de sucesso, carregamento de saldo (tokens em
+**4. Motion.** **Perfil de animação sugerido: Baixo** (`ui-motion/references/animation-profiles.md`). Aceitável: transição curta de estado, confirmação de sucesso, carregamento de saldo (tokens em
 `ui-motion`). **Nunca animar** (inferência): valor monetário contando na tela de confirmação, botão de confirmar que se
 move, aviso de custo/risco. **Evite também** valor monetário contando **ao entrar na tela** (saldo, total em aberto,
 KPI): os demos da rodada 11 levam de 0,6 a 1,5 s para mostrar o número final (`11_ventus_R3-08`, `11_invelo_R4-18`).

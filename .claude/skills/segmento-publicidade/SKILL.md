@@ -53,6 +53,8 @@ e tema. Ex.: densidade alta numa tabela de campanhas mesmo no mobile de consulta
   gestor compara linhas; o anúncio é lido em segundos (inferência, 10B).
 
 **Motion**
+- **Perfil de animação sugerido: Alto** (`ui-motion/references/animation-profiles.md`) no site e no criativo; na
+  ferramenta (gerenciador, painel de campanhas), o teto é Médio.
 - Aceitável: prévia animada de anúncio, vídeo e carrossel (são o produto); transição de painel. A Meta recomenda
   "movimento e som" em anúncio de vídeo (Ads Guide).
 - **Nunca animar** (inferência): números de gasto/orçamento enquanto o usuário edita; botão de publicar.

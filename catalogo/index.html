@@ -223,6 +223,10 @@ main { min-width: 0; }
 .modal-h { display: flex; align-items: center; gap: 12px; padding: 16px 20px; border-bottom: 1px solid var(--line-2); }
 .modal-h h2 { margin: 0; font: 700 22px/1.1 var(--font-display); letter-spacing: -.02em; }
 .modal-b { padding: 14px 20px; display: grid; gap: 10px; min-height: 0; overflow: auto; }
+[hidden] { display: none !important; }
+.mlevel { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.mlevel-l { font-size: 13px; font-weight: 600; }
+.mlevel-h { color: var(--ink-2); font-size: 12.5px; flex-basis: 100%; }
 .modal-b textarea { width: 100%; min-height: 50vh; border: 1px solid var(--line); border-radius: 8px; background: var(--sunk); padding: 12px; font: 12.5px/1.55 var(--font-mono); resize: vertical; }
 .modal-f { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; padding: 12px 20px 16px; border-top: 1px solid var(--line-2); }
 .copied { color: var(--ink-2); font-size: 13px; }
@@ -609,6 +613,13 @@ a.btn { text-decoration: none; color: var(--ink); }
     </div>
     <div class="modal-b">
       <p style="margin:0;color:var(--ink-2)">Cole na raiz do projeto como <code>CLAUDE.md</code> (ou no início da conversa). O texto é editável e selecionável.</p>
+      <div class="mlevel" id="mlevelRow">
+        <span class="mlevel-l" id="mlevelLbl">Nível de animação</span>
+        <div class="seg-ctl" role="group" aria-labelledby="mlevelLbl" id="mlevel">
+          <button type="button" data-mlevel="baixo">Baixo</button><button type="button" data-mlevel="medio">Médio</button><button type="button" data-mlevel="alto">Alto</button><button type="button" data-mlevel="muito-alto">Muito alto</button>
+        </div>
+        <small class="mlevel-h" id="mlevelHint"></small>
+      </div>
       <label class="sr" for="promptText">Texto do CLAUDE.md</label>
       <textarea id="promptText" spellcheck="false"></textarea>
     </div>
@@ -679,15 +690,15 @@ a.btn { text-decoration: none; color: var(--ink); }
   };
 
   var D = null, ALL = {}, segRules = {}, segTpl = {}, LIST = [], INSP = [], inspShown = false;
-  var S = { tab: "templates", seg: "", screen: "", cat: "", kind: "", plats: ["mobile", "desktop", "website"], sort: "recent", q: "", kit: { tpl: null, cmps: [], refs: [] } };
+  var S = { tab: "templates", seg: "", screen: "", cat: "", kind: "", plats: ["mobile", "desktop", "website"], sort: "recent", q: "", motion: "", motionSeg: "", kit: { tpl: null, cmps: [], refs: [] } };
   var drawerReturn = null, drawerPv = null;
 
   function $(id) { return document.getElementById(id); }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function md(s) { return esc(s).replace(/`([^`]+)`/g, "<code>$1</code>"); }
   function norm(s) { return String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
-  function load() { try { var v = JSON.parse(localStorage.getItem(LS_KEY) || "null"); if (v && typeof v === "object") { ["tab", "seg", "screen", "cat", "kind", "sort"].forEach(function (k) { if (typeof v[k] === "string") S[k] = v[k]; }); if (Array.isArray(v.plats) && v.plats.length) S.plats = v.plats; if (v.kit && typeof v.kit === "object") S.kit = { tpl: v.kit.tpl || null, cmps: v.kit.cmps || [], refs: v.kit.refs || [] }; } } catch (e) { } }
-  function save() { try { localStorage.setItem(LS_KEY, JSON.stringify({ tab: S.tab, seg: S.seg, screen: S.screen, cat: S.cat, kind: S.kind, plats: S.plats, sort: S.sort, kit: S.kit })); } catch (e) { } }
+  function load() { try { var v = JSON.parse(localStorage.getItem(LS_KEY) || "null"); if (v && typeof v === "object") { ["tab", "seg", "screen", "cat", "kind", "sort", "motion", "motionSeg"].forEach(function (k) { if (typeof v[k] === "string") S[k] = v[k]; }); if (Array.isArray(v.plats) && v.plats.length) S.plats = v.plats; if (v.kit && typeof v.kit === "object") S.kit = { tpl: v.kit.tpl || null, cmps: v.kit.cmps || [], refs: v.kit.refs || [] }; } } catch (e) { } }
+  function save() { try { localStorage.setItem(LS_KEY, JSON.stringify({ tab: S.tab, seg: S.seg, screen: S.screen, cat: S.cat, kind: S.kind, plats: S.plats, sort: S.sort, motion: S.motion, motionSeg: S.motionSeg, kit: S.kit })); } catch (e) { } }
   var toastT = null;
   function toast(msg) { var t = $("toast"); t.textContent = msg; t.hidden = false; clearTimeout(toastT); toastT = setTimeout(function () { t.hidden = true; }, 2200); }
   function copyText(text, onOk, onFail) {
@@ -1132,6 +1143,44 @@ a.btn { text-decoration: none; color: var(--ink); }
   $("lbFig").addEventListener("touchstart", function (e) { tx = e.touches[0].clientX; }, { passive: true });
   $("lbFig").addEventListener("touchend", function (e) { if (tx == null) return; var dx = e.changedTouches[0].clientX - tx; if (Math.abs(dx) > 40) lbStep(dx < 0 ? 1 : -1); tx = null; });
 
+  /* ---------- perfis de animação (espelho de ui-motion/references/animation-profiles.md) ---------- */
+  var MOTION_LEVELS = {
+    "baixo": { name: "Baixo", short: "só feedback funcional, nenhum momento animado", rules: [
+      "Só feedback funcional: press 0,95 em 160 ms (feedback em 0 ms), hover, foco, sucesso, toast, skeleton.",
+      "Troca de tela com corte ou fade de até 200 ms.",
+      "Nenhum reveal ao rolar, nenhum momento animado, nenhuma cascata, nenhum número contando."] },
+    "medio": { name: "Médio", short: "1 momento animado por página (padrão das skills)", rules: [
+      "Tudo do Baixo + transição de navegação padrão (fade/slide).",
+      "1 reveal discreto por seção: opacidade + deslocamento até 8px, até 400 ms, uma vez, sem cascata (não conta como momento).",
+      "1 momento animado por página: a entrada do hero OU um momento no CTA/seção, nunca os dois (até 700 ms).",
+      "Cascata (stagger 70–100 ms) ou transição expressiva (card→página) só se for O momento da página."] },
+    "alto": { name: "Alto", short: "até 3 momentos por página em site, landing, portfólio e onboarding", rules: [
+      "Tudo do Médio, com até 3 momentos animados por página.",
+      "Permitidos: galeria em cascata (stagger 70–100 ms), 1 transição expressiva (card→página, shared element), números de KPI contando uma vez (< 1 s), 1 seção com scroll pin/scrub, 1 efeito de cursor (com equivalente no toque ou nada no mobile).",
+      "WebGL/3D/vídeo de fundo: no máximo 1 por página."] },
+    "muito-alto": { name: "Muito alto", short: "estilo vitrine, em site, landing, portfólio e onboarding", rules: [
+      "Tudo do Alto, sem teto fixo de momentos: no máximo 1 por seção.",
+      "Narrativa com scroll pin/scrub em várias seções (o scroll do usuário manda; parou de rolar, para).",
+      "Transição expressiva em toda navegação principal; efeitos de cursor com equivalente no toque ou nada no mobile.",
+      "WebGL/3D/vídeo de fundo: no máximo 1 por página."] }
+  };
+  var MOTION_BY_SEG = { FIN: "baixo", JUR: "baixo", SAU: "baixo", CRM: "medio", PUB: "alto", MPE: "alto", GER: "medio" };
+  function kitSegment() {
+    var k = S.kit, tpl = k.tpl ? ALL[k.tpl] : null, cmps = k.cmps.map(function (c) { return ALL[c]; }), refs = k.refs.map(function (c) { return ALL[c]; });
+    return tpl ? tpl.segment : cmps.length ? cmps[0].segment : refs.length ? (refs[0].segments.filter(function (s) { return s !== "GER"; })[0] || "GER") : "GER";
+  }
+  // A escolha vale para o segmento em que foi feita; trocar o segmento do kit volta ao sugerido.
+  function motionChosen(seg) { return MOTION_LEVELS[S.motion] && S.motionSeg === seg; }
+  function motionLevel(seg) { return motionChosen(seg) ? S.motion : (MOTION_BY_SEG[seg] || "medio"); }
+  function renderMotionCtl() {
+    var seg = kitSegment(), sug = MOTION_BY_SEG[seg] || "medio", cur = motionLevel(seg);
+    Array.prototype.forEach.call(document.querySelectorAll("[data-mlevel]"), function (b) {
+      b.setAttribute("aria-pressed", b.dataset.mlevel === cur ? "true" : "false");
+      b.textContent = MOTION_LEVELS[b.dataset.mlevel].name + (b.dataset.mlevel === sug ? " · sugerido" : "");
+    });
+    $("mlevelHint").textContent = MOTION_LEVELS[cur].name + ": " + MOTION_LEVELS[cur].short + ". Sugerido para " + segName(seg) + ": " + MOTION_LEVELS[sug].name + ". Trocar o nível refaz o texto abaixo.";
+  }
+
   /* ---------- prompt ---------- */
   function buildPrompt() {
     var k = S.kit, tpl = k.tpl ? ALL[k.tpl] : null, cmps = k.cmps.map(function (c) { return ALL[c]; }), refs = k.refs.map(function (c) { return ALL[c]; });
@@ -1198,10 +1247,16 @@ a.btn { text-decoration: none; color: var(--ink); }
       });
       L.push("");
     }
+    var ml = motionLevel(seg), MLv = MOTION_LEVELS[ml];
+    L.push("## Animação — perfil " + MLv.name);
+    L.push("Perfil " + (motionChosen(seg) ? "escolhido pelo usuário" : "sugerido para o segmento " + seg) + ". Definição completa em `.claude/skills/ui-motion/references/animation-profiles.md`.");
+    MLv.rules.forEach(function (x) { L.push("- " + x); });
+    if (ml === "alto" || ml === "muito-alto") L.push("- **Teto em telas de trabalho:** em tabela, formulário, painel, dashboard, settings e checkout, o máximo é o perfil Médio. O perfil " + MLv.name + " vale em site, landing, portfólio e onboarding.");
+    L.push("- **Em qualquer perfil:** nada dos itens de \"Nunca animar\" do segmento; `prefers-reduced-motion` troca deslocamento, escala e scrub por fade curto (até 150 ms) ou nada; só `transform` e `opacity`; tokens de duração da `ui-motion`.", "");
     L.push("## Como trabalhar");
     L.push("1. Leia a skill do segmento e declare os tokens acima como CSS custom properties antes de escrever componentes.");
     L.push("2. Construa as telas de " + plats.map(function (p) { return PLAT_NAMES[p]; }).join(", ") + " seguindo a skill de cada plataforma (alvos 44pt/48dp no mobile, 24px na web, foco visível).");
-    L.push("3. Um momento animado por página, nunca nos itens de \"Nunca animar\"; respeite `prefers-reduced-motion`.");
+    L.push("3. Anime conforme o perfil " + MLv.name + " acima, nunca nos itens de \"Nunca animar\"; respeite `prefers-reduced-motion`.");
     L.push("4. Confira contraste (4,5:1 texto, 3:1 ícones e bordas), dark mode coerente e a regulação do segmento antes de entregar.");
     return L.join("\n");
   }
@@ -1209,6 +1264,7 @@ a.btn { text-decoration: none; color: var(--ink); }
     var n = (S.kit.tpl ? 1 : 0) + S.kit.cmps.length + S.kit.refs.length;
     if (!n) { toast("O kit está vazio. Adicione um template ou componente."); return; }
     drawerReturn = document.activeElement;
+    $("mlevelRow").hidden = false; renderMotionCtl();
     $("promptText").value = buildPrompt();
     $("copyMsg").textContent = "";
     $("modal").hidden = false; $("scrim").hidden = false;
@@ -1241,6 +1297,7 @@ a.btn { text-decoration: none; color: var(--ink); }
     var d = t.dataset;
     if (d.lb) { $("results").hidden = true; openLB(d.lb, ctxList(d.ctx, d.lb)); return; }
     if (d.slide) { LB.slide = +d.slide; renderLB(); return; }
+    if (d.mlevel) { S.motion = d.mlevel; S.motionSeg = kitSegment(); save(); renderMotionCtl(); $("promptText").value = buildPrompt(); $("copyMsg").textContent = ""; return; }
     if (d.add) { toggleKit(d.add); return; }
     if (d.open) { $("results").hidden = true; if (!$("lb").hidden && ALL[d.open] && ALL[d.open].type !== "reference") closeLB(); openDrawer(d.open); return; }
     if (d.rm) { toggleKit(d.rm); return; }
@@ -1257,7 +1314,7 @@ a.btn { text-decoration: none; color: var(--ink); }
     }
     if (d.dpv) { drawerPv = d.dpv; openDrawer($("drawer").dataset.code, true); return; }
     if (d.copy) { var hx = d.copy; copyText(hx, function () { toast(hx + " copiado"); }, function () { toast("Copie manualmente: " + hx); }); return; }
-    if (d.copycss) { var css = tokensCss(ALL[d.copycss]); copyText(css, function () { toast("Tokens CSS copiados"); }, function () { $("promptText").value = css; $("mdTitle").textContent = "Tokens CSS"; $("modal").hidden = false; $("scrim").hidden = false; $("promptText").select(); $("copyMsg").textContent = "Cópia automática bloqueada: texto selecionado, use Ctrl+C."; }); return; }
+    if (d.copycss) { var css = tokensCss(ALL[d.copycss]); copyText(css, function () { toast("Tokens CSS copiados"); }, function () { $("promptText").value = css; $("mdTitle").textContent = "Tokens CSS"; $("mlevelRow").hidden = true; $("modal").hidden = false; $("scrim").hidden = false; $("promptText").select(); $("copyMsg").textContent = "Cópia automática bloqueada: texto selecionado, use Ctrl+C."; }); return; }
     if (d.showall) { applyQuery(d.showall); return; }
     if (d.act === "clearq") { $("q").value = ""; S.q = ""; render(); return; }
     if (d.act === "clearf") { clearFilters(); return; }

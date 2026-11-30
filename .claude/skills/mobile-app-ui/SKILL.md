@@ -32,7 +32,7 @@ Se o projeto é de um setor, abra primeiro a skill `segmento-*` correspondente.
 
 | Conflito | Vale | Em vez de |
 |---|---|---|
-| **Quantidade de animação** | **1 momento animado por página**: a entrada do hero **ou** um momento no CTA/seção, nunca os dois. Página longa também fica com 1. Não contam: micro-feedback funcional (press, hover, foco, sucesso), o reveal discreto de seção (linha "Scroll reveal") e a transição de navegação padrão (fade/slide). Transição **expressiva** (shared element, morph, card→página) **conta** | `design-taste-frontend`: entrada do hero + 1 momento por página (2 em página longa) |
+| **Quantidade de animação** | Segue o **perfil de animação** escolhido (Baixo / Médio / Alto / Muito alto) ou, sem escolha, o sugerido pelo segmento; Alto e Muito alto só em site, landing, portfólio e onboarding (`ui-motion/references/animation-profiles.md`). No perfil **Médio** (padrão): **1 momento animado por página**: a entrada do hero **ou** um momento no CTA/seção, nunca os dois. Página longa também fica com 1. Não contam: micro-feedback funcional (press, hover, foco, sucesso), o reveal discreto de seção (linha "Scroll reveal") e a transição de navegação padrão (fade/slide). Transição **expressiva** (shared element, morph, card→página) **conta** | `design-taste-frontend`: entrada do hero + 1 momento por página (2 em página longa) |
 | **Durações** | Os tokens de `ui-motion`: press **160 ms** (feedback em 0 ms), stagger **70–100 ms**, expandir card/abrir painel **350 ms**, sucesso **470 ms**, reveal do momento **≤ 700 ms** (reveal discreto de seção **≤ 400 ms**). Onde `ui-motion` não tem número, use o token de `transitions-dev` (micro 80 ms, quick 150 ms, fast 250 ms) | `transitions-dev`: stagger 40 ms, panel open 400 ms, success check 500 ms |
 | **Sombras** | Seções e blocos se separam por **espaço ou mudança de fundo**, sem sombra (as duas fontes concordam). **Sombra tingida** (cor do fundo, blur = 2× Y, ~8%) **só em elementos que flutuam**: dropdown, popover, modal, card arrastável, toast | `design-taste-frontend` sem sombras em nada; e sombra preta genérica |
 | **Motion em app nativo/RN** | Os mesmos tokens de `ui-motion` (press **0,95 em 160 ms**, painel **350 ms**, sucesso **470 ms**); as skills `expo` (como `expo-animation`) entram só com a implementação (Reanimated na thread de UI, springs, haptics) | `expo-animation`: press 0,97 em 100–150 ms e tudo < 300 ms; ECC `motion-foundations` (não instalada): fast 180 / normal 350 / slow 600 ms |
@@ -206,7 +206,7 @@ segundo o HIG (9A). Bibliotecas e camada iOS própria: `references/component-lib
 - [ ] Sheet com snap e backdrop; card → detalhe sem corte seco; modal só para tarefa autocontida.
 - [ ] Nada sob notch/Dynamic Island/home indicator; status bar não cobre conteúdo.
 - [ ] Uma escala tipográfica; Dynamic Type/font scale testados em 200% sem cortar texto.
-- [ ] Feedback no touchdown (0 ms), press 0,95, springs interrompíveis, 1 momento lúdico por tela.
+- [ ] Feedback no touchdown (0 ms), press 0,95, springs interrompíveis, 1 momento lúdico por tela (perfil Médio; telas de trabalho nunca acima disso).
 - [ ] Teclado certo por campo, `autocomplete`, campo focado visível acima do teclado.
 - [ ] Estados vazio/carregando/erro/texto longo/offline desenhados; skeleton sem layout shift.
 - [ ] Lista: pull-to-refresh, back restaura posição, "End of results", virtualização.

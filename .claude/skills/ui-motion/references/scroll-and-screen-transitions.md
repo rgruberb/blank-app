@@ -60,6 +60,8 @@ Antes de colocar motion ligado a scroll ou a uma transição de tela, responda:
 - **Verificação.** Use `ext-playwright-cli` para rolar a página e gravar screenshots ou vídeo do comportamento antes de dar como pronto.
 
 ## 5. Um momento animado por página ou tela (rodada 5)
+> É o perfil **Médio**, o padrão. Para Baixo, Alto e Muito alto, veja `animation-profiles.md`.
+
 Regra repetida em 2 posts do @noahelhadedy:
 - `De_J0aOl9SJ` (bibliotecas de UI animada): "escolha **um momento animado por página**. Hero **ou** CTA, não os dois. Menos movimento parece mais premium."
 - `Dfo__tSjk9k` (componentes de motion): "um momento lúdico por tela. **Se tudo mexe, nada é especial.**"

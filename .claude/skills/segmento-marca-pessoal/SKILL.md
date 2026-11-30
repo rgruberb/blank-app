@@ -25,8 +25,9 @@ pesquisa 9C e `docs/pesquisa-marca-pessoal/sintese.md` (só o que é geral). "(i
 ## Prioridade
 skill de app específico (ex.: `marca-pessoal-app`) > **segmento (esta)** > plataforma > tema > terceiros (`ext-*`).
 Esta skill só sobrepõe o que diz explicitamente (paleta da pessoa, tom, densidade baixa, regulação); no resto valem
-plataforma e tema. **Motion "tolerante" não sobrepõe o limite de 1 momento animado por página** de `website-ui`/`ui-motion`:
-a tolerância é de *estilo* (hover e microinterações com personalidade, easing mais expressivo), não de quantidade.
+plataforma e tema. **Perfil de animação sugerido: Alto** (`ui-motion/references/animation-profiles.md`): até 3 momentos por página em site,
+portfólio e link na bio; no app de gestão, o teto é Médio. A tolerância de *estilo* (hover e microinterações com
+personalidade, easing mais expressivo) vale em qualquer perfil.
 
 ## Tom e personalidade
 - Autoral, expressivo, direto, humano, memorável. O dono quer identidade própria; o visitante quer entender **quem é
@@ -55,14 +56,14 @@ a tolerância é de *estilo* (hover e microinterações com personalidade, easin
   contatar (Behance blog, via busca). Link na bio: botões principais primeiro, sem dezenas sem hierarquia.
 
 **Motion**
-- O segmento **mais tolerante** no estilo: microinterações, transição de portfólio, hover (10B). Quantidade: continua
-  1 momento expressivo por página (ver Prioridade). Transição grade→case **expressiva** (shared element, morph,
+- O segmento **mais tolerante** no estilo: microinterações, transição de portfólio, hover (10B). Quantidade: a do perfil
+  (sugerido **Alto**: até 3 momentos; no **Médio**, 1 por página). Transição grade→case **expressiva** (shared element, morph,
   card→página) **conta** como o momento: com ela, o hero do case/portfólio fica estático (ou o hero anima e a transição
   é fade/slide padrão, que não conta). Reveal discreto de seção (≤ 8px, ≤ 400 ms, sem stagger) não conta.
 - **Nunca** (inferência, 10B): animar o botão de contato/CTA principal; atrasar o carregamento do link na bio;
   ignorar `prefers-reduced-motion`.
 - Scroll: "Motion should follow the visitor" — parou de rolar, o movimento para; não sequestrar o scroll
-  (10A `DgEyy8nRybB`). Um momento animado por página (`website-ui`); toda interação "premium" tem custo em mobile,
+  (10A `DgEyy8nRybB`). A quantidade segue o perfil de animação; toda interação "premium" tem custo em mobile,
   contraste e performance (10A `DgNTvDZCMNX`).
 
 **Dados e números**
