@@ -86,7 +86,9 @@ FOLDER_UPLOAD = {"nova/jpg9": "7d77a0e8-Nova_rodada.zip", "r10/jpg": "dd00b13e-p
                  "r11/jpg": "3e636834-prints.zip"}
 
 # Capa de referências com vários frames (a 1ª imagem é a que aparece no catálogo).
-COVER = {"11_pitchlark_R1-07", "11_crextio_R2-03", "11_ventus_R3-06", "11_invelo_R4-03"}
+COVER = {"11_pitchlark_R1-07", "11_crextio_R2-03", "11_ventus_R3-06", "11_invelo_R4-03", "11_frieda_R5-05"}
+# Zip de origem por referência, quando difere do da pasta (data de envio = upload do zip).
+UPLOAD_BY_KEY = {"11_frieda": "34e39ea8-prints_R5.zip", "11_invelo": "36a5a02e-prints_R4.zip"}
 
 # Investimento/quant e fora do tema: nunca entram.
 EXCLUDE_IDS = {
@@ -824,7 +826,8 @@ def main():
         if key.startswith("11_"):
             ds, dsrc = None, None   # rodada 11: a data é a do upload do zip (os docs que citam os arquivos são mais antigos)
         if not ds:
-            z = os.path.join(UPLOADS, FOLDER_UPLOAD.get(os.path.relpath(os.path.dirname(files[0][0]), SCRATCH), "-"))
+            z = os.path.join(UPLOADS, UPLOAD_BY_KEY.get(key) or
+                             FOLDER_UPLOAD.get(os.path.relpath(os.path.dirname(files[0][0]), SCRATCH), "-"))
             if os.path.exists(z):
                 ds = datetime.datetime.fromtimestamp(os.path.getmtime(z), datetime.timezone.utc).strftime(
                     "%Y-%m-%dT%H:%M:%SZ")

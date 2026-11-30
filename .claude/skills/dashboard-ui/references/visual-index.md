@@ -113,7 +113,7 @@ descritos em `domain-examples.md` §30b).
 ## Prints da rodada 11 (`11_<app>_<print>.jpg`, 30/11/2026)
 
 Frames de reel (app gravado em ≈ 1440 px). Relatório completo em `docs/achados/rodada-11.md`; os 61 frames estão em
-`referencias/prints/`. Pitchlark, Ventus e Invelo estão nos visual-index de `segmento-crm` e `segmento-financeiro`.
+`referencias/prints/`. Pitchlark, Ventus, Invelo e Frieda (R5-05, R5-07) estão nos visual-index de `segmento-crm` e `segmento-financeiro`.
 
 | arquivo | autor | URL | o que mostra | quando abrir |
 |---|---|---|---|---|
@@ -121,6 +121,7 @@ Frames de reel (app gravado em ≈ 1440 px). Relatório completo em `docs/achado
 | `11_crextio_R2-05.jpg` | @buildindex.dev (Crextio) | reel | diretório 8/4: busca, chips de time, lista e painel do membro; tela termina em ≈ 55% da altura | Lista → ficha sem trocar de página |
 | `11_crextio_R2-06.jpg` | @buildindex.dev (Crextio) | reel | modal de mover candidato: chips de estágio, Cancel / Move to Interview, fundo desfocado | Modal curto de 2 botões (`desktop-app-ui` §1) |
 | `11_crextio_R2-08.jpg` | @buildindex.dev (Crextio) | reel | prancha: marcar tarefa → anel de pulso ≈ 450 ms, 2/8→3/8, 18%→32% | Feedback de progresso em checklist (`ui-motion` §19); gamificação leve (`domain-examples.md`) |
+| `11_frieda_R5-03.jpg` | @themesbahlab (Frieda, template financeiro escuro) | reel (sem ID registrado) | pilha de telas em perspectiva (Analytics, My cards) e laptop com Documents em grade de 3 colunas; fundo quase preto com vinheta, acento turquesa `#04CACB` | Dashboard escuro com 1 acento; grade de documentos com miniatura clara (`layout-patterns.md` §13) |
 | `11_invelo_R4-09.jpg` | @_code_and_chill_ (Invelo) | reel | calendário mensal 8/4 com agenda do dia; dia selecionado com contorno; chips de legenda com contagem | Calendário + agenda lateral; estado vazio "A clear day" está em R4-08 |
 
 ## Perfis avaliados
