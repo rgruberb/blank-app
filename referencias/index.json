@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-30T23:06:30Z",
+ "gerado_em": "2026-11-30T23:10:33Z",
  "fontes": {
   "scratch": "<scratchpad da sessão>",
   "pastas": [
@@ -325,7 +325,11 @@
    "fonte": "ig/vid_hd",
    "origem_video": "ig/vid_hd/DfIaULMIRC-.mp4",
    "video_w": 1440,
-   "video_h": 2560
+   "video_h": 2560,
+   "curadoria": {
+    "classe": "paleta",
+    "motivo": "reel de paleta (2 bases + 1 acento aplicadas em landings); está na aba Paletas (PAL-001 a PAL-003)"
+   }
   },
   {
    "id_post": "DfKxflroHj3",
@@ -401,7 +405,11 @@
    "fonte": "ig/vid_hd",
    "origem_video": "ig/vid_hd/DfKxflroHj3.mp4",
    "video_w": 1440,
-   "video_h": 2560
+   "video_h": 2560,
+   "curadoria": {
+    "classe": "paleta",
+    "motivo": "reel de paleta (2 bases + 1 acento aplicadas em landings); está na aba Paletas (PAL-004 a PAL-006)"
+   }
   },
   {
    "id_post": "DfSIP2iBuFI",
@@ -556,7 +564,11 @@
    "fonte": "ig/vid_hd",
    "origem_video": "ig/vid_hd/DfVlIwHISSv.mp4",
    "video_w": 1080,
-   "video_h": 1920
+   "video_h": 1920,
+   "curadoria": {
+    "classe": "paleta",
+    "motivo": "reel de paleta (2 bases + 1 acento aplicadas em landings); está na aba Paletas (PAL-013 a PAL-015)"
+   }
   },
   {
    "id_post": "Dfa860wIQn4",
@@ -630,7 +642,11 @@
    "fonte": "ig/vid_hd",
    "origem_video": "ig/vid_hd/Dfa860wIQn4.mp4",
    "video_w": 1080,
-   "video_h": 1920
+   "video_h": 1920,
+   "curadoria": {
+    "classe": "paleta",
+    "motivo": "reel de paleta (2 bases + 1 acento aplicadas em landings); está na aba Paletas (PAL-007 a PAL-009)"
+   }
   },
   {
    "id_post": "Dfc-Q-0yy0W",
@@ -706,7 +722,11 @@
    "fonte": "ig/vid_hd",
    "origem_video": "ig/vid_hd/Dfc-Q-0yy0W.mp4",
    "video_w": 1080,
-   "video_h": 1920
+   "video_h": 1920,
+   "curadoria": {
+    "classe": "paleta",
+    "motivo": "reel de paleta (2 bases + 1 acento aplicadas em landings); está na aba Paletas (PAL-010 a PAL-012)"
+   }
   },
   {
    "id_post": "DfyFShTounu",
