@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T23:10:58Z",
+ "generated_at": "2026-11-30T23:27:37Z",
  "theme_skills": [
   "design-direction",
   "dashboard-ui",
@@ -213,2599 +213,649 @@
    }
   }
  ],
- "templates": [
+ "templates": [],
+ "styles": [
   {
-   "type": "template",
-   "code": "TPL-FIN-01",
-   "name": "Sóbrio institucional",
-   "segment": "FIN",
-   "tokens": {
-    "palette": [
-     "#FFFFFF",
-     "#F1F2F4",
-     "#000000",
-     "#3B3B3B",
-     "#CFD1D3",
-     "#FF6200",
-     "#000066"
-    ],
-    "palette_roles": {
-     "bg": [
-      "#FFFFFF",
-      "#F1F2F4",
-      "#CFD1D3"
-     ],
-     "text": [
-      "#000000",
-      "#3B3B3B"
-     ],
-     "action": [
-      "#FF6200",
-      "#000066"
-     ],
-     "border": [],
-     "state": [],
-     "unknown": []
-    },
-    "palette_approx": [],
-    "fonts": "família própria de display + texto neutro (Itaú usa `Itau Display`/`Itau Text`); sem família própria: sans neutra do catálogo de `design-direction/references/typography-pairing.md` (inferência)",
-    "scale": "1,25 no site; 1,2 no app (inferência)",
-    "radius_shadow": "Raio: médio, constante (inferência; não medido) · Sombra: nenhuma em seções; tingida só em menu/modal",
-    "density": "média",
-    "motion": "mínimo: estado e foco"
+   "code": "STY-01",
+   "type": "style",
+   "name": "Institucional sóbrio",
+   "theme": "claro",
+   "font_display": "Arial",
+   "font_body": "Arial",
+   "font_mono": null,
+   "scale": {
+    "ratio": 1.2,
+    "body": 19
    },
-   "when": "banco tradicional, cooperativa, previdência, seguradora, público mais velho; quando a marca precisa parecer instituição.",
-   "sources": "itau.com.br (10B ✅).",
-   "images": [
-    "10C_FIN_wise_selos-confianca-regulacao_1.jpg",
-    "10C_FIN_mercury_home-aviso-regulatorio_1.jpg"
+   "radius": 2,
+   "pill": false,
+   "shadow": "nenhuma",
+   "density": "regular",
+   "density_label": "regular",
+   "nav": "topo simples",
+   "display": "normal",
+   "motion": [
+    "baixo",
+    "baixo"
    ],
-   "rules_excerpt": "",
-   "preview": {
-    "bg": "#FFFFFF",
-    "surface": "#F1F2F4",
-    "text": "#000000",
-    "muted": "#3B3B3B",
-    "action": "#FF6200",
-    "on_action": "#111111",
-    "action_text": "#CC4E00",
-    "accent2": "#000066",
-    "border": "#DBDBDB",
-    "dark": false,
-    "font_display": "Inter",
-    "font_body": "Inter",
-    "font_mono": "JetBrains Mono",
-    "radius": 10,
-    "pill": false,
-    "density": "regular",
-    "adjusted": true
-   },
-   "platforms": [
-    "mobile",
-    "website"
+   "motion_label": "Baixo / Baixo",
+   "when": "órgão público, banco tradicional, jurídico, saúde pública; uma pergunta por tela; confiança acima de personalidade",
+   "templates": [
+    "TPL-FIN-01",
+    "TPL-JUR-01",
+    "TPL-SAU-01"
    ],
-   "source_file": ".claude/skills/segmento-financeiro/references/templates.md",
-   "date_added": "2026-11-27T22:19:19Z",
-   "screens": [],
+   "segments": [
+    "FIN",
+    "JUR",
+    "SAU"
+   ],
+   "segment": "GER",
    "ref_codes": [
     "REF-0163",
-    "REF-0155"
+    "REF-0155",
+    "REF-0123"
    ],
-   "ref_related": [
-    "REF-0067",
-    "REF-0069",
-    "REF-0154",
-    "REF-0044",
-    "REF-0152",
-    "REF-0153"
-   ],
-   "tags": [
-    "#000000",
-    "#000066",
-    "#3B3B3B",
-    "#CFD1D3",
-    "#F1F2F4",
-    "#FF6200",
-    "#FFFFFF",
-    "FIN",
-    "mobile",
-    "template",
-    "website"
-   ]
-  },
-  {
-   "type": "template",
-   "code": "TPL-FIN-02",
-   "name": "Fintech moderna",
-   "segment": "FIN",
-   "tokens": {
-    "palette": [
-     "#FFFFFF",
-     "#F8FAFD",
-     "#E5EDF5",
-     "#F3EFE6",
-     "#ECDFFF",
-     "#061B31",
-     "#50617A",
-     "#64748D",
-     "#000000",
-     "#533AFD",
-     "#7F7DFC",
-     "#8D0DE3",
-     "#5D0599",
-     "#1E002F"
-    ],
-    "palette_roles": {
-     "bg": [
-      "#FFFFFF",
-      "#F8FAFD",
-      "#E5EDF5",
-      "#F3EFE6",
-      "#ECDFFF"
-     ],
-     "text": [
-      "#061B31",
-      "#50617A",
-      "#64748D",
-      "#000000"
-     ],
-     "action": [
-      "#533AFD",
-      "#7F7DFC",
-      "#8D0DE3",
-      "#5D0599",
-      "#1E002F"
-     ],
-     "border": [],
-     "state": [],
-     "unknown": []
-    },
-    "palette_approx": [],
-    "fonts": "sans geométrica (Stripe `sohne-var`; Nubank `nuSansDisplay` + `nuSansText`)",
-    "scale": "1,25 site / 1,2 app",
-    "radius_shadow": "Raio: CTA em pílula (Stripe, imagens) · Sombra: card de produto flutuante sobre gradiente (Stripe, imagens)",
-    "density": "baixa no varejo; média-alta no painel B2B",
-    "motion": "suave de estado"
-   },
-   "when": "fintech de varejo, pagamentos, SaaS financeiro; quando a marca tem uma cor forte e o resto pode ser neutro.",
-   "sources": "nubank.com.br, stripe.com/br, docs.stripe.com/stripe-apps/design (10B ✅).",
-   "images": [
-    "10C_FIN_stripe_checkout-pagamento_1.jpg",
-    "10C_FIN_stripe-billing_planos-precos-cards_1.jpg",
-    "10C_FIN_stripe-invoicing_fatura-pagamento-moeda_1.jpg"
-   ],
-   "rules_excerpt": "",
-   "preview": {
-    "bg": "#FFFFFF",
-    "surface": "#F8FAFD",
-    "text": "#061B31",
-    "muted": "#50617A",
-    "action": "#533AFD",
-    "on_action": "#FFFFFF",
-    "action_text": "#533AFD",
-    "accent2": "#7F7DFC",
-    "border": "#DCDFE2",
-    "dark": false,
-    "font_display": "Inter",
-    "font_body": "Inter",
-    "font_mono": "JetBrains Mono",
-    "radius": 8,
-    "pill": true,
-    "density": "airy",
-    "adjusted": false
-   },
    "platforms": [
     "mobile",
     "desktop",
     "website"
    ],
-   "source_file": ".claude/skills/segmento-financeiro/references/templates.md",
-   "date_added": "2026-11-27T22:19:19Z",
-   "screens": [],
+   "tags": [
+    "Arial",
+    "FIN",
+    "JUR",
+    "SAU",
+    "TPL-FIN-01",
+    "TPL-JUR-01",
+    "TPL-SAU-01",
+    "claro",
+    "estilo",
+    "regular",
+    "topo simples"
+   ]
+  },
+  {
+   "code": "STY-02",
+   "type": "style",
+   "name": "Produto moderno amigável",
+   "theme": "claro",
+   "font_display": "Inter",
+   "font_body": "Inter",
+   "font_mono": null,
+   "scale": {
+    "ratio": 1.25,
+    "body": 16
+   },
+   "radius": 14,
+   "pill": true,
+   "shadow": "suave",
+   "density": "airy",
+   "density_label": "arejada",
+   "nav": "topo com busca",
+   "display": "grande",
+   "motion": [
+    "medio",
+    "baixo"
+   ],
+   "motion_label": "Médio / Baixo",
+   "when": "fintech de varejo, marketplace, legaltech, assinatura de contrato; uma ação principal por tela",
+   "templates": [
+    "TPL-FIN-02",
+    "TPL-FIN-03",
+    "TPL-JUR-02",
+    "TPL-JUR-03",
+    "TPL-SAU-02"
+   ],
+   "segments": [
+    "FIN",
+    "JUR",
+    "SAU"
+   ],
+   "segment": "GER",
    "ref_codes": [
     "REF-0160",
     "REF-0158",
-    "REF-0159"
-   ],
-   "ref_related": [
-    "REF-0044",
-    "REF-0154",
-    "REF-0080",
-    "REF-0081",
-    "REF-0067",
-    "REF-0062"
-   ],
-   "tags": [
-    "#000000",
-    "#061B31",
-    "#1E002F",
-    "#50617A",
-    "#533AFD",
-    "#5D0599",
-    "#64748D",
-    "#7F7DFC",
-    "#8D0DE3",
-    "#E5EDF5",
-    "#ECDFFF",
-    "#F3EFE6",
-    "#F8FAFD",
-    "#FFFFFF",
-    "FIN",
-    "desktop",
-    "mobile",
-    "template",
-    "website"
-   ]
-  },
-  {
-   "type": "template",
-   "code": "TPL-FIN-03",
-   "name": "Verde confiança",
-   "segment": "FIN",
-   "tokens": {
-    "palette": [
-     "#163300",
-     "#9FE870",
-     "#FFFFFF",
-     "#E8EBE6",
-     "#0E0F0C",
-     "#454745"
-    ],
-    "palette_roles": {
-     "bg": [
-      "#FFFFFF",
-      "#E8EBE6"
-     ],
-     "text": [
-      "#9FE870",
-      "#163300",
-      "#0E0F0C",
-      "#454745"
-     ],
-     "action": [
-      "#163300",
-      "#9FE870"
-     ],
-     "border": [],
-     "state": [],
-     "unknown": []
-    },
-    "palette_approx": [],
-    "fonts": "display condensado próprio (`Wise Sans`) + `Inter` no corpo",
-    "scale": "display muito grande em caixa-alta no hero; corpo 1,25 (inferência)",
-    "radius_shadow": "Raio: alto em cartões de preço; CTA pílula e botão circular de seta (imagens) · Sombra: quase nenhuma; contraste por cor de fundo",
-    "density": "baixa",
-    "motion": "não verificado; manter mínimo (inferência)"
-   },
-   "when": "câmbio, remessa, conta global, qualquer produto cuja mensagem é \"taxa clara\"; o número da taxa vira título (`1,1% IOF`).",
-   "sources": "wise.com/br (10B ✅); wise.design 🔒.",
-   "images": [
-    "10C_FIN_wise_home-hero_1.jpg",
-    "10C_FIN_wise_selos-confianca-regulacao_1.jpg",
-    "10C_FIN_wise_precos-transparentes_1.jpg"
-   ],
-   "rules_excerpt": "Cuidado: marca verde compete com o verde de \"ganho\". Use outro tom/ícone para variação (`dashboard-ui` §8).",
-   "preview": {
-    "bg": "#FFFFFF",
-    "surface": "#E8EBE6",
-    "text": "#0E0F0C",
-    "muted": "#163300",
-    "action": "#163300",
-    "on_action": "#FFFFFF",
-    "action_text": "#163300",
-    "accent2": "#9FE870",
-    "border": "#DDDDDD",
-    "dark": false,
-    "font_display": "Inter",
-    "font_body": "Inter",
-    "font_mono": "JetBrains Mono",
-    "radius": 16,
-    "pill": true,
-    "density": "airy",
-    "adjusted": false
-   },
-   "platforms": [
-    "website"
-   ],
-   "source_file": ".claude/skills/segmento-financeiro/references/templates.md",
-   "date_added": "2026-11-27T22:19:19Z",
-   "screens": [],
-   "ref_codes": [
+    "REF-0159",
     "REF-0161",
     "REF-0163",
-    "REF-0162"
+    "REF-0162",
+    "REF-0167",
+    "REF-0178"
    ],
-   "ref_related": [
-    "REF-0067",
-    "REF-0069",
-    "REF-0154",
-    "REF-0155",
-    "REF-0156",
-    "REF-0157"
+   "platforms": [
+    "mobile",
+    "desktop",
+    "website"
    ],
    "tags": [
-    "#0E0F0C",
-    "#163300",
-    "#454745",
-    "#9FE870",
-    "#E8EBE6",
-    "#FFFFFF",
     "FIN",
-    "template",
-    "website"
+    "Inter",
+    "JUR",
+    "SAU",
+    "TPL-FIN-02",
+    "TPL-FIN-03",
+    "TPL-JUR-02",
+    "TPL-JUR-03",
+    "TPL-SAU-02",
+    "arejada",
+    "claro",
+    "estilo",
+    "topo com busca"
    ]
   },
   {
-   "type": "template",
-   "code": "TPL-FIN-04",
-   "name": "Preto premium",
-   "segment": "FIN",
-   "tokens": {
-    "palette": [
-     "#191C1F",
-     "#000000",
-     "#F7F7F7",
-     "#1F1F1F",
-     "#C9C9CD",
-     "#717173"
-    ],
-    "palette_roles": {
-     "bg": [
-      "#191C1F",
-      "#000000",
-      "#F7F7F7"
-     ],
-     "text": [
-      "#1F1F1F",
-      "#C9C9CD",
-      "#717173"
-     ],
-     "action": [],
-     "border": [],
-     "state": [],
-     "unknown": []
-    },
-    "palette_approx": [],
-    "fonts": "`Aeonik Pro` (display) + `Inter` (texto)",
-    "scale": "1,25 site / 1,2 app",
-    "radius_shadow": "Raio: não verificado · Sombra: nenhuma; elevação por tom (dark mode em `mobile-app-ui` regra 14)",
-    "density": "média",
-    "motion": "contido"
+   "code": "STY-03",
+   "type": "style",
+   "name": "Premium escuro",
+   "theme": "escuro",
+   "font_display": "DM Serif Display",
+   "font_body": "Inter",
+   "font_mono": null,
+   "scale": {
+    "ratio": 1.25,
+    "body": 16
    },
-   "when": "conta premium, cartão de alta renda, investimento para público que valoriza status discreto.",
-   "sources": "revolut.com/en-BR (10B ✅; poupança com \"taxa variável\" na mesma seção).",
-   "images": [
-    "10C_FIN_dribbble-conceptzilla_banco-app-ios-saldo-transacoes_1.jpg"
+   "radius": 10,
+   "pill": true,
+   "shadow": "tom",
+   "density": "regular",
+   "density_label": "regular",
+   "nav": "topo mínimo",
+   "display": "grande",
+   "motion": [
+    "medio",
+    "baixo"
    ],
-   "rules_excerpt": "",
-   "preview": {
-    "bg": "#191C1F",
-    "surface": "#000000",
-    "text": "#C9C9CD",
-    "muted": "#868688",
-    "action": "#C9C9CD",
-    "on_action": "#111111",
-    "action_text": "#C9C9CD",
-    "accent2": null,
-    "border": "#323437",
-    "dark": true,
-    "font_display": "Inter",
-    "font_body": "Inter",
-    "font_mono": "JetBrains Mono",
-    "radius": 8,
-    "pill": false,
-    "density": "regular",
-    "adjusted": false
-   },
-   "platforms": [
-    "mobile",
-    "website"
+   "motion_label": "Médio / Baixo",
+   "when": "conta premium, alta renda, portfólio escuro; elevação por tom, não por sombra",
+   "templates": [
+    "TPL-FIN-04",
+    "TPL-MPE-02"
    ],
-   "source_file": ".claude/skills/segmento-financeiro/references/templates.md",
-   "date_added": "2026-11-27T22:19:19Z",
-   "screens": [],
+   "segments": [
+    "FIN",
+    "MPE"
+   ],
+   "segment": "GER",
    "ref_codes": [
-    "REF-0152"
+    "REF-0152",
+    "REF-0170"
    ],
-   "ref_related": [
-    "REF-0154",
-    "REF-0044",
-    "REF-0153",
-    "REF-0155",
-    "REF-0156",
-    "REF-0157"
+   "platforms": [
+    "mobile",
+    "desktop",
+    "website"
    ],
    "tags": [
-    "#000000",
-    "#191C1F",
-    "#1F1F1F",
-    "#717173",
-    "#C9C9CD",
-    "#F7F7F7",
+    "DM Serif Display",
     "FIN",
-    "mobile",
-    "template",
-    "website"
+    "Inter",
+    "MPE",
+    "TPL-FIN-04",
+    "TPL-MPE-02",
+    "escuro",
+    "estilo",
+    "regular",
+    "topo mínimo"
    ]
   },
   {
-   "type": "template",
-   "code": "TPL-FIN-05",
-   "name": "Painel escuro de investimento",
-   "segment": "FIN",
-   "tokens": {
-    "palette": [
-     "#0B0B0D",
-     "#D4FF3A",
-     "#B4E33B",
-     "#00B38C",
-     "#8F2B4B",
-     "#FFFFFF"
-    ],
-    "palette_roles": {
-     "bg": [
-      "#0B0B0D"
-     ],
-     "text": [
-      "#FFFFFF"
-     ],
-     "action": [
-      "#D4FF3A",
-      "#B4E33B",
-      "#00B38C",
-      "#8F2B4B"
-     ],
-     "border": [],
-     "state": [],
-     "unknown": []
-    },
-    "palette_approx": [
-     "#00B38C",
-     "#0B0B0D",
-     "#8F2B4B",
-     "#B4E33B",
-     "#D4FF3A",
-     "#FFFFFF"
-    ],
-    "fonts": "preço em sans, dados auxiliares em mono (`dashboard-ui` §8); `DgPLR1SDouB` usa Akshar",
-    "scale": "1,2 (inferência)",
-    "radius_shadow": "Raio: cards arredondados \"para manter o visual calmo\" (legenda `DgPLR1SDouB`) · Sombra: nenhuma; textura granulada sutil possível (Vaulto, `dashboard-ui` §10)",
-    "density": "média-alta",
-    "motion": "filtros de tempo a um toque; gráfico ao vivo; nunca animar o valor da ordem na confirmação"
+   "code": "STY-04",
+   "type": "style",
+   "name": "Painel denso escuro",
+   "theme": "escuro",
+   "font_display": "Inter",
+   "font_body": "Inter",
+   "font_mono": "JetBrains Mono",
+   "scale": {
+    "ratio": 1.2,
+    "body": 14
    },
-   "when": "corretora, cripto, app de investimento, painel de tesouraria. Saldo e ativos à esquerda, ação principal no único gradiente da tela, Deposit/Buy ao lado do gráfico (legenda `DgPLR1SDouB`).",
-   "sources": "10A `DgPLR1SDouB` (sem imagem legível); `dashboard-ui/references/layout-patterns.md` §8, §10; `dashboard-ui/references/domain-examples.md` §20, §22.",
-   "images": [
-    "DXeeUP7FKGs_1.jpg",
-    "DfcdrhgFFMR_1.jpg",
-    "Dfr6X8qFPwC_2.jpg"
+   "radius": 8,
+   "pill": false,
+   "shadow": "borda",
+   "density": "compact",
+   "density_label": "compacta",
+   "nav": "barra lateral",
+   "display": "normal",
+   "motion": [
+    "baixo",
+    "baixo"
    ],
-   "rules_excerpt": "Atenção: hex deste template não foram medidos; confirme com a marca do cliente.",
-   "preview": {
-    "bg": "#0B0B0D",
-    "surface": "#171719",
-    "text": "#FFFFFF",
-    "muted": "#A2A2A3",
-    "action": "#D4FF3A",
-    "on_action": "#111111",
-    "action_text": "#D4FF3A",
-    "accent2": "#B4E33B",
-    "border": "#2D2D2F",
-    "dark": true,
-    "font_display": "Akshar",
-    "font_body": "Inter",
-    "font_mono": "JetBrains Mono",
-    "radius": 10,
-    "pill": false,
-    "density": "compact",
-    "adjusted": false
-   },
-   "platforms": [
-    "mobile",
-    "desktop"
+   "motion_label": "Baixo / Baixo",
+   "when": "trading, operação, CRM para power users, painel de campanhas e de clínica; atalhos e ⌘K",
+   "templates": [
+    "TPL-FIN-05",
+    "TPL-CRM-01",
+    "TPL-PUB-04",
+    "TPL-SAU-04"
    ],
-   "source_file": ".claude/skills/segmento-financeiro/references/templates.md",
-   "date_added": "2026-11-27T22:19:19Z",
-   "screens": [
-    "dashboard"
+   "segments": [
+    "FIN",
+    "CRM",
+    "PUB",
+    "SAU"
    ],
+   "segment": "GER",
    "ref_codes": [
     "REF-0069",
     "REF-0081",
-    "REF-0062"
-   ],
-   "ref_related": [
-    "REF-0067",
-    "REF-0044",
-    "REF-0154",
-    "REF-0042",
-    "REF-0190",
-    "REF-0189"
-   ],
-   "tags": [
-    "#00B38C",
-    "#0B0B0D",
-    "#8F2B4B",
-    "#B4E33B",
-    "#D4FF3A",
-    "#FFFFFF",
-    "FIN",
-    "dashboard",
-    "desktop",
-    "mobile",
-    "template"
-   ]
-  },
-  {
-   "type": "template",
-   "code": "TPL-CRM-01",
-   "name": "Produtividade escura",
-   "segment": "CRM",
-   "tokens": {
-    "palette": [
-     "#0F1011",
-     "#08090A",
-     "#F7F8F8",
-     "#D0D6E0",
-     "#8A8F98",
-     "#62666D",
-     "#27A644",
-     "#F34E52"
-    ],
-    "palette_roles": {
-     "bg": [
-      "#0F1011",
-      "#08090A"
-     ],
-     "text": [
-      "#F7F8F8",
-      "#D0D6E0",
-      "#8A8F98",
-      "#62666D"
-     ],
-     "action": [
-      "#27A644",
-      "#F34E52"
-     ],
-     "border": [],
-     "state": [],
-     "unknown": []
-    },
-    "palette_approx": [],
-    "fonts": "`Inter Variable` + `Berkeley Mono` (IDs, atalhos)",
-    "scale": "1,2 (inferência)",
-    "radius_shadow": "Raio: pequeno/médio (inferência; não medido) · Sombra: nenhuma; elevação por tom de fundo (dark mode em `desktop-app-ui` regra 11)",
-    "density": "alta",
-    "motion": "mínimo; foco em atalho e ⌘K"
-   },
-   "when": "time técnico ou power users, uso de muitas horas, produto que vende velocidade.",
-   "sources": "linear.app (10B ✅). Linear é ferramenta de projetos citada pela 10B como referência de densidade para CRM.",
-   "images": [
-    "10A_DgAT3fVBJ8B_1.jpg"
-   ],
-   "rules_excerpt": "",
-   "preview": {
-    "bg": "#0F1011",
-    "surface": "#08090A",
-    "text": "#F7F8F8",
-    "muted": "#D0D6E0",
-    "action": "#27A644",
-    "on_action": "#111111",
-    "action_text": "#27A644",
-    "accent2": "#F34E52",
-    "border": "#2F3031",
-    "dark": true,
-    "font_display": "Inter",
-    "font_body": "Inter",
-    "font_mono": "JetBrains Mono",
-    "radius": 6,
-    "pill": false,
-    "density": "compact",
-    "adjusted": false
-   },
-   "platforms": [
-    "mobile",
-    "desktop",
-    "website"
-   ],
-   "source_file": ".claude/skills/segmento-crm/references/templates.md",
-   "date_added": "2026-11-27T22:21:55Z",
-   "screens": [],
-   "ref_codes": [
-    "REF-0091"
-   ],
-   "ref_related": [
-    "REF-0145",
-    "REF-0149",
-    "REF-0134",
-    "REF-0028",
-    "REF-0029",
-    "REF-0030"
-   ],
-   "tags": [
-    "#08090A",
-    "#0F1011",
-    "#27A644",
-    "#62666D",
-    "#8A8F98",
-    "#D0D6E0",
-    "#F34E52",
-    "#F7F8F8",
-    "CRM",
-    "desktop",
-    "mobile",
-    "template",
-    "website"
-   ]
-  },
-  {
-   "type": "template",
-   "code": "TPL-CRM-02",
-   "name": "Clara e fluida",
-   "segment": "CRM",
-   "tokens": {
-    "palette": [
-     "#FFFFFF",
-     "#ECECED",
-     "#242629",
-     "#101112",
-     "#505155",
-     "#75777C",
-     "#CDCED2",
-     "#266DF0",
-     "#9B69FF",
-     "#007D53",
-     "#E0FCED"
-    ],
-    "palette_roles": {
-     "bg": [
-      "#FFFFFF",
-      "#ECECED"
-     ],
-     "text": [
-      "#242629",
-      "#101112",
-      "#505155",
-      "#75777C"
-     ],
-     "action": [
-      "#266DF0",
-      "#9B69FF"
-     ],
-     "border": [
-      "#CDCED2"
-     ],
-     "state": [
-      "#007D53",
-      "#E0FCED"
-     ],
-     "unknown": []
-    },
-    "palette_approx": [],
-    "fonts": "`Inter` / `Inter Display` + `JetBrains Mono`",
-    "scale": "1,2 (inferência)",
-    "radius_shadow": "Raio: médio; CTA escuro preenchido + secundário em contorno (imagem Attio) · Sombra: janela do app flutuante no site; no app, só menus (inferência)",
-    "density": "alta-média",
-    "motion": "contido"
-   },
-   "when": "CRM moderno para startups e times de receita; quando o produto precisa parecer leve sem perder densidade.",
-   "sources": "attio.com (10B ✅).",
-   "images": [
-    "10C_CRM_attio_home-workspace-ia_1.jpg",
-    "10C_CRM_dribbble-conceptzilla_crm-leads-tabela_1.jpg"
-   ],
-   "rules_excerpt": "",
-   "preview": {
-    "bg": "#FFFFFF",
-    "surface": "#ECECED",
-    "text": "#242629",
-    "muted": "#101112",
-    "action": "#266DF0",
-    "on_action": "#FFFFFF",
-    "action_text": "#266DF0",
-    "accent2": "#9B69FF",
-    "border": "#CDCED2",
-    "dark": false,
-    "font_display": "Inter",
-    "font_body": "Inter",
-    "font_mono": "JetBrains Mono",
-    "radius": 10,
-    "pill": false,
-    "density": "compact",
-    "adjusted": false
-   },
-   "platforms": [
-    "mobile",
-    "desktop",
-    "website"
-   ],
-   "source_file": ".claude/skills/segmento-crm/references/templates.md",
-   "date_added": "2026-11-27T22:21:55Z",
-   "screens": [],
-   "ref_codes": [
-    "REF-0145",
-    "REF-0146"
-   ],
-   "ref_related": [
-    "REF-0149",
-    "REF-0134",
+    "REF-0062",
     "REF-0091",
-    "REF-0028",
-    "REF-0029",
-    "REF-0030"
+    "REF-0058",
+    "REF-0035",
+    "REF-0079",
+    "REF-0092"
    ],
-   "tags": [
-    "#007D53",
-    "#101112",
-    "#242629",
-    "#266DF0",
-    "#505155",
-    "#75777C",
-    "#9B69FF",
-    "#CDCED2",
-    "#E0FCED",
-    "#ECECED",
-    "#FFFFFF",
-    "CRM",
-    "desktop",
-    "mobile",
-    "template",
-    "website"
-   ]
-  },
-  {
-   "type": "template",
-   "code": "TPL-CRM-03",
-   "name": "Funil amigável",
-   "segment": "CRM",
-   "tokens": {
-    "palette": [
-     "#FFFFFF",
-     "#F3FCF2",
-     "#D7F9D3",
-     "#192435",
-     "#27455C",
-     "#6861F2",
-     "#FFDE00",
-     "#017737"
-    ],
-    "palette_roles": {
-     "bg": [
-      "#FFFFFF",
-      "#F3FCF2",
-      "#D7F9D3"
-     ],
-     "text": [
-      "#192435",
-      "#27455C"
-     ],
-     "action": [
-      "#6861F2",
-      "#FFDE00"
-     ],
-     "border": [],
-     "state": [
-      "#017737"
-     ],
-     "unknown": []
-    },
-    "palette_approx": [],
-    "fonts": "`Inter` + `Haffer` (display)",
-    "scale": "1,2 no app; 1,25 no site (inferência)",
-    "radius_shadow": "Raio: médio nos cartões; CTA pílula no site (imagens) · Sombra: leve no cartão de negócio (imagem)",
-    "density": "média",
-    "motion": "arrastar cartão entre etapas"
-   },
-   "when": "PMEs, time comercial pouco técnico, venda consultiva em que o kanban é a tela principal.",
-   "sources": "pipedrive.com (10B ✅).",
-   "images": [
-    "10C_CRM_pipedrive_deals-kanban-app_1.jpg",
-    "10C_CRM_pipedrive_home-hero-confianca_1.jpg",
-    "10C_CRM_rd-station-crm_home-funil-kanban_1.jpg"
-   ],
-   "rules_excerpt": "",
-   "preview": {
-    "bg": "#FFFFFF",
-    "surface": "#F3FCF2",
-    "text": "#192435",
-    "muted": "#27455C",
-    "action": "#6861F2",
-    "on_action": "#FFFFFF",
-    "action_text": "#6861F2",
-    "accent2": "#FFDE00",
-    "border": "#DFE0E3",
-    "dark": false,
-    "font_display": "Inter",
-    "font_body": "Inter",
-    "font_mono": "JetBrains Mono",
-    "radius": 10,
-    "pill": true,
-    "density": "regular",
-    "adjusted": false
-   },
    "platforms": [
     "mobile",
     "desktop",
     "website"
    ],
-   "source_file": ".claude/skills/segmento-crm/references/templates.md",
-   "date_added": "2026-11-27T22:21:55Z",
-   "screens": [
-    "lista/tabela"
+   "tags": [
+    "CRM",
+    "FIN",
+    "Inter",
+    "PUB",
+    "SAU",
+    "TPL-CRM-01",
+    "TPL-FIN-05",
+    "TPL-PUB-04",
+    "TPL-SAU-04",
+    "barra lateral",
+    "compacta",
+    "escuro",
+    "estilo"
+   ]
+  },
+  {
+   "code": "STY-05",
+   "type": "style",
+   "name": "Painel denso claro",
+   "theme": "claro",
+   "font_display": "Inter",
+   "font_body": "Inter",
+   "font_mono": "JetBrains Mono",
+   "scale": {
+    "ratio": 1.2,
+    "body": 14
+   },
+   "radius": 6,
+   "pill": false,
+   "shadow": "borda",
+   "density": "compact",
+   "density_label": "compacta",
+   "nav": "barra lateral",
+   "display": "normal",
+   "motion": [
+    "baixo",
+    "baixo"
    ],
+   "motion_label": "Baixo / Baixo",
+   "when": "CRM, ads manager, agenda clínica, gestão de escritório; tabela como tela principal",
+   "templates": [
+    "TPL-CRM-02",
+    "TPL-CRM-04",
+    "TPL-PUB-01",
+    "TPL-SAU-03",
+    "TPL-JUR-04"
+   ],
+   "segments": [
+    "CRM",
+    "PUB",
+    "SAU",
+    "JUR"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0145",
+    "REF-0146",
+    "REF-0148",
+    "REF-0173",
+    "REF-0179",
+    "REF-0164",
+    "REF-0166",
+    "REF-0165"
+   ],
+   "platforms": [
+    "mobile",
+    "desktop",
+    "website"
+   ],
+   "tags": [
+    "CRM",
+    "Inter",
+    "JUR",
+    "PUB",
+    "SAU",
+    "TPL-CRM-02",
+    "TPL-CRM-04",
+    "TPL-JUR-04",
+    "TPL-PUB-01",
+    "TPL-SAU-03",
+    "barra lateral",
+    "claro",
+    "compacta",
+    "estilo"
+   ]
+  },
+  {
+   "code": "STY-06",
+   "type": "style",
+   "name": "Ferramenta amigável",
+   "theme": "claro",
+   "font_display": "Inter Tight",
+   "font_body": "Inter",
+   "font_mono": null,
+   "scale": {
+    "ratio": 1.2,
+    "body": 15
+   },
+   "radius": 12,
+   "pill": true,
+   "shadow": "suave",
+   "density": "regular",
+   "density_label": "regular",
+   "nav": "barra lateral",
+   "display": "normal",
+   "motion": [
+    "medio",
+    "medio"
+   ],
+   "motion_label": "Médio / Médio",
+   "when": "funil em kanban, compositor de anúncio com prévia, home de ferramenta de marketing",
+   "templates": [
+    "TPL-CRM-03",
+    "TPL-PUB-02",
+    "TPL-PUB-05"
+   ],
+   "segments": [
+    "CRM",
+    "PUB"
+   ],
+   "segment": "GER",
    "ref_codes": [
     "REF-0149",
     "REF-0150",
-    "REF-0151"
-   ],
-   "ref_related": [
-    "REF-0028",
-    "REF-0188",
-    "REF-0057",
-    "REF-0021",
-    "REF-0091",
-    "REF-0029"
-   ],
-   "tags": [
-    "#017737",
-    "#192435",
-    "#27455C",
-    "#6861F2",
-    "#D7F9D3",
-    "#F3FCF2",
-    "#FFDE00",
-    "#FFFFFF",
-    "CRM",
-    "desktop",
-    "lista/tabela",
-    "mobile",
-    "template",
-    "website"
-   ]
-  },
-  {
-   "type": "template",
-   "code": "TPL-CRM-04",
-   "name": "Plataforma corporativa",
-   "segment": "CRM",
-   "tokens": {
-    "palette": [
-     "#FCFCFA",
-     "#F8F5EE",
-     "#1F1F1F",
-     "#FF4800",
-     "#061C1D",
-     "#124548"
-    ],
-    "palette_roles": {
-     "bg": [
-      "#FCFCFA",
-      "#F8F5EE"
-     ],
-     "text": [
-      "#1F1F1F"
-     ],
-     "action": [
-      "#FF4800",
-      "#124548"
-     ],
-     "border": [],
-     "state": [],
-     "unknown": [
-      "#061C1D"
-     ]
-    },
-    "palette_approx": [],
-    "fonts": "`HubSpot Sans` + `HubSpot Serif` (marca própria); sem família própria, sans neutra + serifada para títulos de marketing (inferência)",
-    "scale": "1,2 no app (inferência)",
-    "radius_shadow": "Raio: médio · Sombra: menus e popovers",
-    "density": "alta; muitos módulos",
-    "motion": "contido"
-   },
-   "when": "suíte com marketing + vendas + atendimento, empresas maiores, muitos módulos e permissões. SLDS 2: tokens como CSS custom properties e caminho para dark mode (✅).",
-   "sources": "hubspot.com, lightningdesignsystem.com (10B ✅). HubSpot Canvas: ❌ design system público não confirmado.",
-   "images": [
-    "10C_CRM_hubspot_home-card-contato_1.jpg"
-   ],
-   "rules_excerpt": "",
-   "preview": {
-    "bg": "#FCFCFA",
-    "surface": "#F8F5EE",
-    "text": "#1F1F1F",
-    "muted": "#737372",
-    "action": "#FF4800",
-    "on_action": "#111111",
-    "action_text": "#CC3A00",
-    "accent2": "#124548",
-    "border": "#DDDDDB",
-    "dark": false,
-    "font_display": "Inter",
-    "font_body": "Inter",
-    "font_mono": "JetBrains Mono",
-    "radius": 10,
-    "pill": false,
-    "density": "compact",
-    "adjusted": true
-   },
-   "platforms": [
-    "mobile"
-   ],
-   "source_file": ".claude/skills/segmento-crm/references/templates.md",
-   "date_added": "2026-11-27T22:21:55Z",
-   "screens": [
-    "onboarding"
-   ],
-   "ref_codes": [
-    "REF-0148"
-   ],
-   "ref_related": [
-    "REF-0021",
-    "REF-0029",
-    "REF-0030",
-    "REF-0147",
-    "REF-0139",
-    "REF-0134"
-   ],
-   "tags": [
-    "#061C1D",
-    "#124548",
-    "#1F1F1F",
-    "#F8F5EE",
-    "#FCFCFA",
-    "#FF4800",
-    "CRM",
-    "mobile",
-    "onboarding",
-    "template"
-   ]
-  },
-  {
-   "type": "template",
-   "code": "TPL-PUB-01",
-   "name": "Painel de mídia claro",
-   "segment": "PUB",
-   "tokens": {
-    "palette": [
-     "#FFFFFF",
-     "#F8F9FA",
-     "#F8FAFD",
-     "#E8F0FE",
-     "#202124",
-     "#3C4043",
-     "#5F6368",
-     "#1A73E8"
-    ],
-    "palette_roles": {
-     "bg": [
-      "#FFFFFF",
-      "#F8F9FA",
-      "#F8FAFD",
-      "#E8F0FE"
-     ],
-     "text": [
-      "#202124",
-      "#3C4043",
-      "#5F6368"
-     ],
-     "action": [
-      "#1A73E8"
-     ],
-     "border": [],
-     "state": [],
-     "unknown": []
-    },
-    "palette_approx": [],
-    "fonts": "`Google Sans` (títulos) + `Google Sans Text` (texto) na fonte; equivalente livre: Inter (inferência). Números `tabular-nums`.",
-    "scale": "app 1,2 (`desktop-app-ui`); linhas de tabela 13–14px, KPI ≤ ~30px numa linha (10A `Deq_kvJBI3g`).",
-    "radius_shadow": "não medidos; separar por fundo e borda, sombra só no que flutua (`design-direction`).",
-    "density": "alta (tabela de campanhas com colunas configuráveis).",
-    "motion": "mínimo; nada se mexe em orçamento ou no botão de publicar."
-   },
-   "when": "gerenciador de anúncios, relatório de mídia, painel interno de agência.",
-   "sources": "10B PUB §2, §13 direção 1 (https://ads.google.com/intl/pt-BR_br/home/).",
-   "images": [
-    "10C_PUB_dribbble-vektora_nebula-analytics-campanhas_1.jpg",
-    "10A_Deq_kvJBI3g_1.jpg"
-   ],
-   "rules_excerpt": "",
-   "preview": {
-    "bg": "#FFFFFF",
-    "surface": "#F8F9FA",
-    "text": "#202124",
-    "muted": "#3C4043",
-    "action": "#1A73E8",
-    "on_action": "#FFFFFF",
-    "action_text": "#1A73E8",
-    "accent2": null,
-    "border": "#E0E0E0",
-    "dark": false,
-    "font_display": "Inter",
-    "font_body": "Inter",
-    "font_mono": "JetBrains Mono",
-    "radius": 8,
-    "pill": false,
-    "density": "compact",
-    "adjusted": false
-   },
-   "platforms": [
-    "mobile",
-    "desktop"
-   ],
-   "source_file": ".claude/skills/segmento-publicidade/references/templates.md",
-   "date_added": "2026-11-27T22:19:19Z",
-   "screens": [
-    "dashboard"
-   ],
-   "ref_codes": [
-    "REF-0173"
-   ],
-   "ref_related": [
-    "REF-0174",
-    "REF-0172",
-    "REF-0058",
-    "REF-0021",
-    "REF-0042",
-    "REF-0068"
-   ],
-   "tags": [
-    "#1A73E8",
-    "#202124",
-    "#3C4043",
-    "#5F6368",
-    "#E8F0FE",
-    "#F8F9FA",
-    "#F8FAFD",
-    "#FFFFFF",
-    "PUB",
-    "dashboard",
-    "desktop",
-    "mobile",
-    "template"
-   ]
-  },
-  {
-   "type": "template",
-   "code": "TPL-PUB-02",
-   "name": "Social ads claro",
-   "segment": "PUB",
-   "tokens": {
-    "palette": [
-     "#F1F4F7",
-     "#F5F6F6",
-     "#FFFFFF",
-     "#1C1E21",
-     "#1C2B33",
-     "#465A69",
-     "#0064E0"
-    ],
-    "palette_roles": {
-     "bg": [
-      "#F1F4F7",
-      "#F5F6F6",
-      "#FFFFFF"
-     ],
-     "text": [
-      "#1C1E21",
-      "#1C2B33",
-      "#465A69"
-     ],
-     "action": [
-      "#0064E0"
-     ],
-     "border": [],
-     "state": [],
-     "unknown": []
-    },
-    "palette_approx": [],
-    "fonts": "`Optimistic VF` na fonte; sans humanista equivalente (inferência).",
-    "scale": "1,2 no app; prévias de criativo em tamanho real do posicionamento.",
-    "radius_shadow": "não medidos.",
-    "density": "média-alta; prévias grandes ao lado do formulário.",
-    "motion": "só a prévia (vídeo/carrossel) se move; transição de painel curta."
-   },
-   "when": "criação de anúncio para redes sociais, fluxo objetivo → público → orçamento → criativo.",
-   "sources": "10B PUB §2, §6, §13 direção 2 (https://www.facebook.com/business/tools/ads-manager; https://www.facebook.com/business/ads-guide/update/image).",
-   "images": [],
-   "rules_excerpt": "",
-   "preview": {
-    "bg": "#F1F4F7",
-    "surface": "#F5F6F6",
-    "text": "#1C1E21",
-    "muted": "#1C2B33",
-    "action": "#0064E0",
-    "on_action": "#FFFFFF",
-    "action_text": "#0064E0",
-    "accent2": null,
-    "border": "#D3D6D9",
-    "dark": false,
-    "font_display": "Inter",
-    "font_body": "Inter",
-    "font_mono": "JetBrains Mono",
-    "radius": 8,
-    "pill": false,
-    "density": "compact",
-    "adjusted": false
-   },
-   "platforms": [
-    "mobile"
-   ],
-   "source_file": ".claude/skills/segmento-publicidade/references/templates.md",
-   "date_added": "2026-11-27T22:19:19Z",
-   "screens": [],
-   "ref_codes": [],
-   "ref_related": [
-    "REF-0174",
-    "REF-0068",
-    "REF-0172",
-    "REF-0072",
-    "REF-0171",
-    "REF-0133"
-   ],
-   "tags": [
-    "#0064E0",
-    "#1C1E21",
-    "#1C2B33",
-    "#465A69",
-    "#F1F4F7",
-    "#F5F6F6",
-    "#FFFFFF",
-    "PUB",
-    "mobile",
-    "template"
-   ]
-  },
-  {
-   "type": "template",
-   "code": "TPL-PUB-03",
-   "name": "Vitrine de agência",
-   "segment": "PUB",
-   "tokens": {
-    "palette": [
-     "#222222",
-     "#F8F8F8",
-     "#EDEDED",
-     "#FFF083",
-     "#B42625"
-    ],
-    "palette_roles": {
-     "bg": [],
-     "text": [],
-     "action": [
-      "#FFF083",
-      "#B42625"
-     ],
-     "border": [],
-     "state": [],
-     "unknown": [
-      "#222222",
-      "#F8F8F8",
-      "#EDEDED"
-     ]
-    },
-    "palette_approx": [],
-    "fonts": "grotesca — `Inter Tight` na fonte; display grande para o nome da agência/case.",
-    "scale": "site 1,25 (16/20/25/32; 10A `DfzcornCO73`), título de case em corpo muito grande.",
-    "radius_shadow": "não medidos.",
-    "density": "baixa (um case por dobra).",
-    "motion": "expressivo só na vitrine (showreel em tela cheia, rodapé que sobe — 10A `DgNTvDZCMNX`); cada interação tem custo em mobile, contraste e performance; respeitar `prefers-reduced-motion`."
-   },
-   "when": "site de agência/estúdio, página de case, portfólio de campanhas.",
-   "sources": "10B PUB §13 direção 3 (https://www.awwwards.com/websites/advertising-agencies/); SiteInspire categoria \"Agencies & Consultancies\" (9C).",
-   "images": [
-    "10C_PUB_dribbble-talha-sarwar_adexa-case-dashboard-anuncios_1.jpg",
-    "9C_portfolio_siteinspire_1.jpg"
-   ],
-   "rules_excerpt": "",
-   "preview": {
-    "bg": "#F8F8F8",
-    "surface": "#EDEDED",
-    "text": "#222222",
-    "muted": "#6D6D6D",
-    "action": "#FFF083",
-    "on_action": "#111111",
-    "action_text": "#222222",
-    "accent2": "#B42625",
-    "border": "#DADADA",
-    "dark": false,
-    "font_display": "Inter Tight",
-    "font_body": "Inter",
-    "font_mono": "JetBrains Mono",
-    "radius": 8,
-    "pill": false,
-    "density": "airy",
-    "adjusted": false
-   },
-   "platforms": [
-    "website"
-   ],
-   "source_file": ".claude/skills/segmento-publicidade/references/templates.md",
-   "date_added": "2026-11-27T22:19:19Z",
-   "screens": [
-    "landing",
-    "detalhe"
-   ],
-   "ref_codes": [
-    "REF-0172"
-   ],
-   "ref_related": [
-    "REF-0070",
-    "REF-0072",
-    "REF-0068",
-    "REF-0175",
-    "REF-0042",
-    "REF-0174"
-   ],
-   "tags": [
-    "#222222",
-    "#B42625",
-    "#EDEDED",
-    "#F8F8F8",
-    "#FFF083",
-    "PUB",
-    "detalhe",
-    "landing",
-    "template",
-    "website"
-   ]
-  },
-  {
-   "type": "template",
-   "code": "TPL-PUB-04",
-   "name": "Painel de campanhas escuro",
-   "segment": "PUB",
-   "tokens": {
-    "palette": [
-     "#131416",
-     "#15161B",
-     "#7088E0"
-    ],
-    "palette_roles": {
-     "bg": [
-      "#131416",
-      "#15161B"
-     ],
-     "text": [],
-     "action": [
-      "#7088E0"
-     ],
-     "border": [],
-     "state": [],
-     "unknown": []
-    },
-    "palette_approx": [
-     "#131416",
-     "#7088E0"
-    ],
-    "fonts": "não identificado na fonte; sans neutra + `tabular-nums` (inferência).",
-    "scale": "1,2; gasto como número herói no topo.",
-    "radius_shadow": "pílulas totalmente arredondadas na top nav; resto não medido.",
-    "density": "média-alta (Overview, Reports, Campaigns).",
-    "motion": "pílula da top nav estica entre itens (`slidePill`, ~0,3 s `power3.out`, trail ~0,55 s); gasto conta ao entrar na página — nunca durante edição."
-   },
-   "when": "painel de agência/anunciante com várias campanhas e canais; quando o cliente pede tema escuro.",
-   "sources": "`dashboard-ui/references/domain-examples.md` §11 (`DfXoXVFPBfd`, @_code_and_chill_).",
-   "images": [
-    "DfXoXVFPBfd.jpg"
-   ],
-   "rules_excerpt": "",
-   "preview": {
-    "bg": "#131416",
-    "surface": "#15161B",
-    "text": "#F3F4F6",
-    "muted": "#9E9FA1",
-    "action": "#7088E0",
-    "on_action": "#111111",
-    "action_text": "#7088E0",
-    "accent2": null,
-    "border": "#323335",
-    "dark": true,
-    "font_display": "Inter",
-    "font_body": "Inter",
-    "font_mono": "JetBrains Mono",
-    "radius": 10,
-    "pill": true,
-    "density": "compact",
-    "adjusted": false
-   },
-   "platforms": [
-    "desktop"
-   ],
-   "source_file": ".claude/skills/segmento-publicidade/references/templates.md",
-   "date_added": "2026-11-27T22:19:19Z",
-   "screens": [
-    "dashboard"
-   ],
-   "ref_codes": [
-    "REF-0058"
-   ],
-   "ref_related": [
-    "REF-0172",
-    "REF-0174",
-    "REF-0021",
-    "REF-0042",
-    "REF-0173",
-    "REF-0072"
-   ],
-   "tags": [
-    "#131416",
-    "#15161B",
-    "#7088E0",
-    "PUB",
-    "dashboard",
-    "desktop",
-    "template"
-   ]
-  },
-  {
-   "type": "template",
-   "code": "TPL-PUB-05",
-   "name": "Home de ferramenta de marketing",
-   "segment": "PUB",
-   "tokens": {
-    "palette": [],
-    "palette_roles": {
-     "bg": [],
-     "text": [],
-     "action": [],
-     "border": [],
-     "state": [],
-     "unknown": []
-    },
-    "palette_approx": [],
-    "fonts": "não medido; Mailchimp usa serifada em título de seção (\"Recommended for your business\").",
-    "scale": "site 1,25 (`website-ui`).",
-    "radius_shadow": "CTA em pílula em todos os prints (observação).",
-    "density": "baixa no hero; média nas seções de módulos.",
-    "motion": "um momento por página (`website-ui`); a home do Framer/Semrush demonstra o produto no hero."
-   },
-   "when": "landing/site de SaaS de marketing, agendador, e-mail marketing, SEO.",
-   "sources": "10C/C2 (https://www.semrush.com/, https://www.mailchimp.com/, https://buffer.com/, https://www.klaviyo.com/).",
-   "images": [
-    "10C_PUB_semrush_home-busca-insights_1.jpg",
-    "10C_PUB_mailchimp_home-selos-avaliacao_1.jpg",
-    "10C_PUB_buffer_agendamento-ideias-boards_1.jpg",
-    "10C_PUB_klaviyo_dashboard-receita-atribuida_1.jpg"
-   ],
-   "rules_excerpt": "Estrutura: (1) uma ação principal — campo de busca/e-mail com CTA (Semrush \"Get insights\", Buffer \"Get started for free\" com aviso de e-mail logo abaixo); (2) prova social com número e origem (Mailchimp 33.000+ reviews + selos; Buffer 375.227); (3) cards de módulo com mock do produto; (4) segundo CTA para quem não decidiu (\"Find the right plan\").",
-   "preview": {
-    "bg": "#FFFFFF",
-    "surface": "#F6F6F6",
-    "text": "#1A1C1F",
-    "muted": "#717274",
-    "action": "#1A1C1F",
-    "on_action": "#FFFFFF",
-    "action_text": "#1A1C1F",
-    "accent2": null,
-    "border": "#DFDFE0",
-    "dark": false,
-    "font_display": "Inter",
-    "font_body": "Inter",
-    "font_mono": "JetBrains Mono",
-    "radius": 8,
-    "pill": true,
-    "density": "airy",
-    "adjusted": false
-   },
-   "platforms": [
-    "desktop",
-    "website"
-   ],
-   "source_file": ".claude/skills/segmento-publicidade/references/templates.md",
-   "date_added": "2026-11-27T22:19:19Z",
-   "screens": [
-    "landing"
-   ],
-   "ref_codes": [
+    "REF-0151",
     "REF-0176",
     "REF-0175",
     "REF-0171",
     "REF-0174"
    ],
-   "ref_related": [
-    "REF-0072",
-    "REF-0068",
-    "REF-0070",
-    "REF-0042",
-    "REF-0172",
-    "REF-0173"
+   "platforms": [
+    "mobile",
+    "desktop",
+    "website"
    ],
    "tags": [
+    "CRM",
+    "Inter",
+    "Inter Tight",
     "PUB",
-    "desktop",
-    "landing",
-    "template",
-    "website"
+    "TPL-CRM-03",
+    "TPL-PUB-02",
+    "TPL-PUB-05",
+    "barra lateral",
+    "claro",
+    "estilo",
+    "regular"
    ]
   },
   {
-   "type": "template",
-   "code": "TPL-MPE-01",
-   "name": "Link-hub vibrante",
-   "segment": "MPE",
-   "tokens": {
-    "palette": [
-     "#FFFFFF",
-     "#1E2330",
-     "#E9C0E9",
-     "#D2E823",
-     "#ECFEF2",
-     "#676B5F"
-    ],
-    "palette_roles": {
-     "bg": [
-      "#FFFFFF",
-      "#676B5F"
-     ],
-     "text": [
-      "#1E2330"
-     ],
-     "action": [
-      "#E9C0E9",
-      "#D2E823",
-      "#ECFEF2"
-     ],
-     "border": [],
-     "state": [],
-     "unknown": []
-    },
-    "palette_approx": [],
-    "fonts": "`Linksans` (própria) na fonte; uma sans com personalidade + mesma família no texto (inferência).",
-    "scale": "mobile, corpo 16; nome em destaque; botões largos de uma coluna.",
-    "radius_shadow": "não medidos.",
-    "density": "baixa; 3–5 ações principais no topo (inferência), o resto abaixo.",
-    "motion": "hover/press nos botões; nada atrasa o carregamento."
+   "code": "STY-07",
+   "type": "style",
+   "name": "Vitrine editorial",
+   "theme": "claro",
+   "font_display": "Inter Tight",
+   "font_body": "Inter",
+   "font_mono": null,
+   "scale": {
+    "ratio": 1.333,
+    "body": 18
    },
-   "when": "link na bio, página única de creator aberta do Instagram/TikTok.",
-   "sources": "10B MPE §2, §13 direção 1 (https://linktr.ee/).",
-   "images": [
-    "10C_MPE_beacons_perfil-link-bio-mock_1.jpg"
+   "radius": 0,
+   "pill": false,
+   "shadow": "nenhuma",
+   "density": "airy",
+   "density_label": "arejada",
+   "nav": "topo mínimo",
+   "display": "gigante",
+   "motion": [
+    "alto",
+    "medio"
    ],
-   "rules_excerpt": "",
-   "preview": {
-    "bg": "#FFFFFF",
-    "surface": "#F6F6F6",
-    "text": "#1E2330",
-    "muted": "#6D7179",
-    "action": "#E9C0E9",
-    "on_action": "#111111",
-    "action_text": "#1E2330",
-    "accent2": "#D2E823",
-    "border": "#E0E0E2",
-    "dark": false,
-    "font_display": "Inter",
-    "font_body": "Inter",
-    "font_mono": "JetBrains Mono",
-    "radius": 8,
-    "pill": false,
-    "density": "airy",
-    "adjusted": false
-   },
-   "platforms": [
-    "mobile",
-    "website"
+   "motion_label": "Alto / Médio",
+   "when": "agência, portfólio autoral, estudo de caso; um projeto por dobra, nome em display enorme",
+   "templates": [
+    "TPL-PUB-03",
+    "TPL-MPE-03",
+    "TPL-MPE-04"
    ],
-   "source_file": ".claude/skills/segmento-marca-pessoal/references/templates.md",
-   "date_added": "2026-11-27T22:21:55Z",
-   "screens": [],
+   "segments": [
+    "PUB",
+    "MPE"
+   ],
+   "segment": "GER",
    "ref_codes": [
-    "REF-0168"
-   ],
-   "ref_related": [
-    "REF-0169",
-    "REF-0171",
-    "REF-0130",
-    "REF-0133",
+    "REF-0172",
     "REF-0134",
-    "REF-0092"
-   ],
-   "tags": [
-    "#1E2330",
-    "#676B5F",
-    "#D2E823",
-    "#E9C0E9",
-    "#ECFEF2",
-    "#FFFFFF",
-    "MPE",
-    "mobile",
-    "template",
-    "website"
-   ]
-  },
-  {
-   "type": "template",
-   "code": "TPL-MPE-02",
-   "name": "Portfólio escuro editorial",
-   "segment": "MPE",
-   "tokens": {
-    "palette": [
-     "#1F1F1F",
-     "#111111",
-     "#FFFFFF",
-     "#999999",
-     "#0099FF"
-    ],
-    "palette_roles": {
-     "bg": [],
-     "text": [
-      "#FFFFFF",
-      "#999999"
-     ],
-     "action": [
-      "#0099FF"
-     ],
-     "border": [],
-     "state": [],
-     "unknown": [
-      "#1F1F1F",
-      "#111111"
-     ]
-    },
-    "palette_approx": [],
-    "fonts": "`Inter` (+ `walsheim`) na fonte; grotesca para título e texto.",
-    "scale": "site 1,25 (16/20/25/32; 10A `DfzcornCO73`).",
-    "radius_shadow": "não medidos; no escuro, separar por tom de superfície, não por sombra (`design-direction`).",
-    "density": "baixa (um projeto por bloco).",
-    "motion": "entrada suave; o produto pode ser demonstrado no hero com uma interação viva (Framer: prompt digitando sobre canvas azul) — um momento por página."
-   },
-   "when": "designer, dev, fotógrafo, estúdio de uma pessoa; portfólio com cases.",
-   "sources": "10B MPE §13 direção 2 (https://www.framer.com/marketplace/templates/); C3 (https://www.framer.com/).",
-   "images": [
-    "10C_MPE_framer_home-prompt-canvas_1.jpg"
-   ],
-   "rules_excerpt": "",
-   "preview": {
-    "bg": "#111111",
-    "surface": "#1F1F1F",
-    "text": "#FFFFFF",
-    "muted": "#999999",
-    "action": "#0099FF",
-    "on_action": "#111111",
-    "action_text": "#0099FF",
-    "accent2": null,
-    "border": "#323232",
-    "dark": true,
-    "font_display": "Inter",
-    "font_body": "Inter",
-    "font_mono": "JetBrains Mono",
-    "radius": 8,
-    "pill": false,
-    "density": "airy",
-    "adjusted": false
-   },
-   "platforms": [
-    "website"
-   ],
-   "source_file": ".claude/skills/segmento-marca-pessoal/references/templates.md",
-   "date_added": "2026-11-27T22:21:55Z",
-   "screens": [
-    "detalhe"
-   ],
-   "ref_codes": [
-    "REF-0170"
-   ],
-   "ref_related": [
-    "REF-0168",
-    "REF-0130",
-    "REF-0131",
-    "REF-0132",
-    "REF-0072",
-    "REF-0002"
-   ],
-   "tags": [
-    "#0099FF",
-    "#111111",
-    "#1F1F1F",
-    "#999999",
-    "#FFFFFF",
-    "MPE",
-    "detalhe",
-    "template",
-    "website"
-   ]
-  },
-  {
-   "type": "template",
-   "code": "TPL-MPE-03",
-   "name": "Minimalista de processo",
-   "segment": "MPE",
-   "tokens": {
-    "palette": [],
-    "palette_roles": {
-     "bg": [],
-     "text": [],
-     "action": [],
-     "border": [],
-     "state": [],
-     "unknown": []
-    },
-    "palette_approx": [],
-    "fonts": "não medido (o caso cita `sofia pro`).",
-    "scale": "1,25; texto de case em 45–75 caracteres por linha.",
-    "radius_shadow": "não medidos.",
-    "density": "baixa; estudo de caso em 4 blocos: introdução, problema, processo, exemplos anotados (`CMP-MPE-05`).",
-    "motion": "nulo ou mínimo."
-   },
-   "when": "quem vende raciocínio (UX, consultoria, estratégia); recrutador como público.",
-   "sources": "10B MPE §6, §13 direção 3 (https://www.behance.net/gallery/47094559/Portfolio-2017, via busca).",
-   "images": [
-    "9C_propostas_cook_2.jpg"
-   ],
-   "rules_excerpt": "",
-   "preview": {
-    "bg": "#FFFFFF",
-    "surface": "#F6F6F6",
-    "text": "#1A1C1F",
-    "muted": "#717274",
-    "action": "#1A1C1F",
-    "on_action": "#FFFFFF",
-    "action_text": "#1A1C1F",
-    "accent2": null,
-    "border": "#DFDFE0",
-    "dark": false,
-    "font_display": "Inter",
-    "font_body": "Inter",
-    "font_mono": "JetBrains Mono",
-    "radius": 8,
-    "pill": false,
-    "density": "airy",
-    "adjusted": false
-   },
-   "platforms": [
-    "mobile",
-    "desktop",
-    "website"
-   ],
-   "source_file": ".claude/skills/segmento-marca-pessoal/references/templates.md",
-   "date_added": "2026-11-27T22:21:55Z",
-   "screens": [
-    "lista/tabela"
-   ],
-   "ref_codes": [
-    "REF-0134"
-   ],
-   "ref_related": [
-    "REF-0168",
-    "REF-0081",
-    "REF-0092",
-    "REF-0170",
-    "REF-0072",
-    "REF-0002"
-   ],
-   "tags": [
-    "MPE",
-    "desktop",
-    "lista/tabela",
-    "mobile",
-    "template",
-    "website"
-   ]
-  },
-  {
-   "type": "template",
-   "code": "TPL-MPE-04",
-   "name": "Vitrine autoral",
-   "segment": "MPE",
-   "tokens": {
-    "palette": [
-     "#222222",
-     "#F8F8F8",
-     "#FFF083"
-    ],
-    "palette_roles": {
-     "bg": [],
-     "text": [],
-     "action": [
-      "#FFF083"
-     ],
-     "border": [],
-     "state": [],
-     "unknown": [
-      "#222222",
-      "#F8F8F8"
-     ]
-    },
-    "palette_approx": [],
-    "fonts": "grotesca (`Inter Tight` na Awwwards); nome da pessoa em display muito grande, caixa-alta.",
-    "scale": "1,25 com display no topo da escala.",
-    "radius_shadow": "não medidos.",
-    "density": "baixa.",
-    "motion": "editorial (showreel em tela cheia, galeria em que \"cada projeto tem seu momento\"); scroll que segue o visitante (10A `DgEyy8nRybB`); custo em mobile e performance (10A `DgNTvDZCMNX`)."
-   },
-   "when": "artista, diretor, designer sênior, palestrante com forte identidade.",
-   "sources": "10B MPE §13 direção 4; 9C Awwwards Portfolio (https://www.awwwards.com/websites/portfolio/).",
-   "images": [
-    "9C_portfolio_awwwards-daniel-neath_1.jpg",
-    "9C_landing_land-book_1.jpg",
-    "10A_DgEyy8nRybB_1.jpg"
-   ],
-   "rules_excerpt": "",
-   "preview": {
-    "bg": "#F8F8F8",
-    "surface": "#EFEFEF",
-    "text": "#222222",
-    "muted": "#6D6D6D",
-    "action": "#FFF083",
-    "on_action": "#111111",
-    "action_text": "#222222",
-    "accent2": null,
-    "border": "#DADADA",
-    "dark": false,
-    "font_display": "Inter Tight",
-    "font_body": "Inter",
-    "font_mono": "JetBrains Mono",
-    "radius": 8,
-    "pill": false,
-    "density": "airy",
-    "adjusted": false
-   },
-   "platforms": [
-    "website"
-   ],
-   "source_file": ".claude/skills/segmento-marca-pessoal/references/templates.md",
-   "date_added": "2026-11-27T22:21:55Z",
-   "screens": [
-    "landing"
-   ],
-   "ref_codes": [
     "REF-0184"
    ],
-   "ref_related": [
-    "REF-0170",
-    "REF-0072",
-    "REF-0002",
-    "REF-0168",
-    "REF-0169",
-    "REF-0171"
+   "platforms": [
+    "mobile",
+    "desktop",
+    "website"
    ],
    "tags": [
-    "#222222",
-    "#F8F8F8",
-    "#FFF083",
+    "Inter",
+    "Inter Tight",
     "MPE",
-    "landing",
-    "template",
-    "website"
+    "PUB",
+    "TPL-MPE-03",
+    "TPL-MPE-04",
+    "TPL-PUB-03",
+    "arejada",
+    "claro",
+    "estilo",
+    "topo mínimo"
    ]
   },
   {
-   "type": "template",
-   "code": "TPL-MPE-05",
-   "name": "Perfil de creator com monetização",
+   "code": "STY-08",
+   "type": "style",
+   "name": "Creator e link na bio",
+   "theme": "claro",
+   "font_display": "Akshar",
+   "font_body": "Inter",
+   "font_mono": null,
+   "scale": {
+    "ratio": 1.25,
+    "body": 16
+   },
+   "radius": 18,
+   "pill": true,
+   "shadow": "suave",
+   "density": "airy",
+   "density_label": "arejada",
+   "nav": "link na bio",
+   "display": "grande",
+   "motion": [
+    "alto",
+    "medio"
+   ],
+   "motion_label": "Alto / Médio",
+   "when": "creator, influenciador, link na bio, perfil com monetização; mobile primeiro, botões grandes",
+   "templates": [
+    "TPL-MPE-01",
+    "TPL-MPE-05"
+   ],
+   "segments": [
+    "MPE"
+   ],
    "segment": "MPE",
-   "tokens": {
-    "palette": [],
-    "palette_roles": {
-     "bg": [],
-     "text": [],
-     "action": [],
-     "border": [],
-     "state": [],
-     "unknown": []
-    },
-    "palette_approx": [],
-    "fonts": "não medido; sans pesada no título (observação dos prints).",
-    "scale": "mobile, corpo 16.",
-    "radius_shadow": "botões e cards bem arredondados nos mocks (observação).",
-    "density": "baixa-média: perfil → ações → conteúdo → produtos.",
-    "motion": "carrossel de produtos; nada no CTA principal."
-   },
-   "when": "creator que vende produto, call, assinatura ou mídia kit.",
-   "sources": "C2 (https://beacons.ai/); 9C Nomey (https://www.behance.net/gallery/254485187/Nomey-Creator-Monetization-Platform).",
-   "images": [
-    "10C_MPE_beacons_perfil-link-bio-mock_1.jpg",
-    "9C_perfil-criador_nomey_1.jpg",
-    "9C_perfil-criador_nomey_2.jpg",
-    "9C_perfil-criador_nomey_3.jpg"
-   ],
-   "rules_excerpt": "Estrutura: (1) cabeçalho com foto, nome, ícones sociais e bio curta; (2) 1–3 botões de ação (\"Book a 1:1 call\", \"Work with me\", material gratuito); (3) vídeo/conteúdo em destaque; (4) vitrine de produtos; (5) um CTA de assinatura/compra no card de perfil (Nomey \"Subscribe for $4.99/month\").",
-   "preview": {
-    "bg": "#FFFFFF",
-    "surface": "#F6F6F6",
-    "text": "#1A1C1F",
-    "muted": "#717274",
-    "action": "#1A1C1F",
-    "on_action": "#FFFFFF",
-    "action_text": "#1A1C1F",
-    "accent2": null,
-    "border": "#DFDFE0",
-    "dark": false,
-    "font_display": "Inter",
-    "font_body": "Inter",
-    "font_mono": "JetBrains Mono",
-    "radius": 16,
-    "pill": false,
-    "density": "airy",
-    "adjusted": false
-   },
-   "platforms": [
-    "mobile"
-   ],
-   "source_file": ".claude/skills/segmento-marca-pessoal/references/templates.md",
-   "date_added": "2026-11-27T22:21:55Z",
-   "screens": [
-    "detalhe"
-   ],
    "ref_codes": [
     "REF-0168",
     "REF-0130",
     "REF-0131",
     "REF-0132"
    ],
-   "ref_related": [
-    "REF-0170",
-    "REF-0072",
-    "REF-0002",
-    "REF-0169",
-    "REF-0171",
-    "REF-0133"
+   "platforms": [
+    "mobile",
+    "desktop",
+    "website"
    ],
    "tags": [
+    "Akshar",
+    "Inter",
     "MPE",
-    "detalhe",
-    "mobile",
-    "template"
-   ]
-  },
-  {
-   "type": "template",
-   "code": "TPL-SAU-01",
-   "name": "Sistema público claro",
-   "segment": "SAU",
-   "tokens": {
-    "palette": [
-     "#FFFFFF",
-     "#F0F4F5",
-     "#D8DDE0",
-     "#212B32",
-     "#005EB8",
-     "#003087",
-     "#007F3B"
-    ],
-    "palette_roles": {
-     "bg": [
-      "#FFFFFF",
-      "#F0F4F5"
-     ],
-     "text": [
-      "#212B32"
-     ],
-     "action": [
-      "#005EB8",
-      "#003087",
-      "#007F3B"
-     ],
-     "border": [
-      "#D8DDE0"
-     ],
-     "state": [],
-     "unknown": []
-    },
-    "palette_approx": [],
-    "fonts": "Frutiger (marca NHS) → Arial fora do NHS; uma família só",
-    "scale": "corpo 19px a partir de 641px (tablet e desktop) / 16px abaixo; pequeno ~16/14px com moderação; títulos até 64px (NHS)",
-    "radius_shadow": "Raio: 0–4px, cantos quase retos (inferência; não medido) · Sombra: nenhuma ou borda inferior sólida no botão (inferência; não medido)",
-    "density": "baixa; uma pergunta por tela em formulário",
-    "motion": "mínimo; só foco/carregamento; nada em resultado/dose"
-   },
-   "when": "serviço público ou quase público, triagem, formulário longo de paciente, público idoso",
-   "sources": "https://service-manual.nhs.uk/design-system · /styles/typography",
-   "images": [
-    "9B_formularios_slack-forca-senha_1.jpg"
-   ],
-   "rules_excerpt": "",
-   "preview": {
-    "bg": "#FFFFFF",
-    "surface": "#F0F4F5",
-    "text": "#212B32",
-    "muted": "#6F767A",
-    "action": "#005EB8",
-    "on_action": "#FFFFFF",
-    "action_text": "#005EB8",
-    "accent2": "#003087",
-    "border": "#D8DDE0",
-    "dark": false,
-    "font_display": "Arial",
-    "font_body": "Arial",
-    "font_mono": "JetBrains Mono",
-    "radius": 4,
-    "pill": false,
-    "density": "airy",
-    "adjusted": false
-   },
-   "platforms": [
-    "mobile",
-    "desktop"
-   ],
-   "source_file": ".claude/skills/segmento-saude/references/templates.md",
-   "date_added": "2026-11-27T22:19:19Z",
-   "screens": [
-    "formulário"
-   ],
-   "ref_codes": [
-    "REF-0123"
-   ],
-   "ref_related": [
-    "REF-0180",
-    "REF-0178",
-    "REF-0182",
-    "REF-0092",
-    "REF-0077",
-    "REF-0179"
-   ],
-   "tags": [
-    "#003087",
-    "#005EB8",
-    "#007F3B",
-    "#212B32",
-    "#D8DDE0",
-    "#F0F4F5",
-    "#FFFFFF",
-    "SAU",
-    "desktop",
-    "formulário",
-    "mobile",
-    "template"
-   ]
-  },
-  {
-   "type": "template",
-   "code": "TPL-SAU-02",
-   "name": "Marketplace acolhedor",
-   "segment": "SAU",
-   "tokens": {
-    "palette": [
-     "#006A59",
-     "#DFF9F2",
-     "#EEE8E3",
-     "#B6AEA5",
-     "#2A2623",
-     "#35495E",
-     "#27455C"
-    ],
-    "palette_roles": {
-     "bg": [
-      "#006A59",
-      "#DFF9F2",
-      "#EEE8E3",
-      "#B6AEA5"
-     ],
-     "text": [
-      "#2A2623",
-      "#35495E",
-      "#27455C"
-     ],
-     "action": [],
-     "border": [],
-     "state": [],
-     "unknown": []
-    },
-    "palette_approx": [],
-    "fonts": "`system-ui` (Doctoralia); se quiser personalidade, 1 sans humanista + mesma sans no corpo (inferência)",
-    "scale": "corpo 16px abaixo de 641px; 19px a partir de 641px nas telas de paciente (regra NHS)",
-    "radius_shadow": "Raio: médio, cartões e campo de busca arredondados (observado na imagem; valor não medido) · Sombra: leve, só no bloco de busca (observado; valor não medido)",
-    "density": "média; lista de especialidades e convênios em texto corrido com \"Mais\"",
-    "motion": "leve (hover, abertura de lista); nunca no preço ou no horário"
-   },
-   "when": "busca e agendamento de profissionais, rede de clínicas, site de clínica com agenda online",
-   "sources": "https://www.doctoralia.com.br/",
-   "images": [
-    "10C_SAU_doctoralia_home-busca-especialista_1.jpg",
-    "10C_SAU_zocdoc_home-busca-seguro-saude_1.jpg"
-   ],
-   "rules_excerpt": "",
-   "preview": {
-    "bg": "#DFF9F2",
-    "surface": "#EEE8E3",
-    "text": "#2A2623",
-    "muted": "#35495E",
-    "action": "#006A59",
-    "on_action": "#FFFFFF",
-    "action_text": "#006A59",
-    "accent2": null,
-    "border": "#C6DBD5",
-    "dark": false,
-    "font_display": "system-ui",
-    "font_body": "system-ui",
-    "font_mono": "JetBrains Mono",
-    "radius": 10,
-    "pill": false,
-    "density": "regular",
-    "adjusted": false
-   },
-   "platforms": [
-    "website"
-   ],
-   "source_file": ".claude/skills/segmento-saude/references/templates.md",
-   "date_added": "2026-11-27T22:19:19Z",
-   "screens": [
-    "landing",
-    "formulário"
-   ],
-   "ref_codes": [
-    "REF-0178",
-    "REF-0182"
-   ],
-   "ref_related": [
-    "REF-0177",
-    "REF-0123",
-    "REF-0077",
-    "REF-0035",
-    "REF-0180",
-    "REF-0179"
-   ],
-   "tags": [
-    "#006A59",
-    "#27455C",
-    "#2A2623",
-    "#35495E",
-    "#B6AEA5",
-    "#DFF9F2",
-    "#EEE8E3",
-    "SAU",
-    "formulário",
-    "landing",
-    "template",
-    "website"
-   ]
-  },
-  {
-   "type": "template",
-   "code": "TPL-SAU-03",
-   "name": "Clínico profissional",
-   "segment": "SAU",
-   "tokens": {
-    "palette": [
-     "#27455C",
-     "#005EB8"
-    ],
-    "palette_roles": {
-     "bg": [
-      "#27455C"
-     ],
-     "text": [],
-     "action": [
-      "#005EB8"
-     ],
-     "border": [],
-     "state": [],
-     "unknown": []
-    },
-    "palette_approx": [],
-    "fonts": "sans de sistema/Inter + `tabular-nums` em agenda e exames (complemento)",
-    "scale": "corpo 16px (escala geral de app); 13–14px só em célula e rótulo (inferência); nunca dado clínico < 14px",
-    "radius_shadow": "Raio: 6–8px (inferência) · Sombra: bordas 1px em vez de sombra (inferência)",
-    "density": "média-alta (agenda, prontuário) — não verificado",
-    "motion": "funcional: abrir painel lateral, salvar; nada em valores clínicos"
-   },
-   "when": "prontuário, agenda do consultório, recepção, laboratório",
-   "sources": "ficha 10B (direção 3, inferência); padrões de app em `desktop-app-ui`",
-   "images": [
-    "10C_SAU_dribbble-phenomenon-lably_dashboard-exames-ia_1.jpg"
-   ],
-   "rules_excerpt": "",
-   "preview": {
-    "bg": "#FFFFFF",
-    "surface": "#F6F6F6",
-    "text": "#1A1C1F",
-    "muted": "#717274",
-    "action": "#005EB8",
-    "on_action": "#FFFFFF",
-    "action_text": "#005EB8",
-    "accent2": null,
-    "border": "#DFDFE0",
-    "dark": false,
-    "font_display": "Inter",
-    "font_body": "Inter",
-    "font_mono": "JetBrains Mono",
-    "radius": 8,
-    "pill": false,
-    "density": "compact",
-    "adjusted": false
-   },
-   "platforms": [
-    "mobile"
-   ],
-   "source_file": ".claude/skills/segmento-saude/references/templates.md",
-   "date_added": "2026-11-27T22:19:19Z",
-   "screens": [
-    "detalhe"
-   ],
-   "ref_codes": [
-    "REF-0179"
-   ],
-   "ref_related": [
-    "REF-0035",
-    "REF-0180",
-    "REF-0092",
-    "REF-0087",
-    "REF-0077",
-    "REF-0177"
-   ],
-   "tags": [
-    "#005EB8",
-    "#27455C",
-    "SAU",
-    "detalhe",
-    "mobile",
-    "template"
-   ]
-  },
-  {
-   "type": "template",
-   "code": "TPL-SAU-04",
-   "name": "Operação clínica escura",
-   "segment": "SAU",
-   "tokens": {
-    "palette": [
-     "#0B0C0E",
-     "#151618",
-     "#2FB58F"
-    ],
-    "palette_roles": {
-     "bg": [
-      "#0B0C0E",
-      "#151618"
-     ],
-     "text": [],
-     "action": [
-      "#2FB58F"
-     ],
-     "border": [],
-     "state": [],
-     "unknown": []
-    },
-    "palette_approx": [
-     "#0B0C0E",
-     "#151618",
-     "#2FB58F"
-    ],
-    "fonts": "sans geométrica; números grandes em peso leve (dashboard-ui §7)",
-    "scale": "ver `dashboard-ui` (KPI strip, tabela \"Needs attention\")",
-    "radius_shadow": "Raio: cards ~16px (dashboard-ui §7) · Sombra: borda sutil + glow verde muito leve (dashboard-ui §7)",
-    "density": "alta (operação: autorização prévia, convênio, fila)",
-    "motion": "entrada da sidebar e conteúdo; gráfico troca estado; nada piscando em prazo"
-   },
-   "when": "back-office de autorização prévia, faturamento de convênio, central de agendamento — não para paciente",
-   "sources": "reel `DfV39ohhwAC` (@ui.iliasmiah000), conceito",
-   "images": [
-    "DfV39ohhwAC.jpg",
-    "DfUvP_ulPC6_2.jpg",
-    "10A_DgAqhGGDBws_1.jpg"
-   ],
-   "rules_excerpt": "",
-   "preview": {
-    "bg": "#0B0C0E",
-    "surface": "#151618",
-    "text": "#F3F4F6",
-    "muted": "#9B9C9E",
-    "action": "#2FB58F",
-    "on_action": "#111111",
-    "action_text": "#2FB58F",
-    "accent2": null,
-    "border": "#2B2C2E",
-    "dark": true,
-    "font_display": "Inter",
-    "font_body": "Inter",
-    "font_mono": "JetBrains Mono",
-    "radius": 16,
-    "pill": false,
-    "density": "compact",
-    "adjusted": false
-   },
-   "platforms": [
-    "desktop"
-   ],
-   "source_file": ".claude/skills/segmento-saude/references/templates.md",
-   "date_added": "2026-11-27T22:19:19Z",
-   "screens": [
-    "formulário"
-   ],
-   "ref_codes": [
-    "REF-0035",
-    "REF-0079",
-    "REF-0092"
-   ],
-   "ref_related": [
-    "REF-0178",
-    "REF-0180",
-    "REF-0182",
-    "REF-0123",
-    "REF-0179",
-    "REF-0077"
-   ],
-   "tags": [
-    "#0B0C0E",
-    "#151618",
-    "#2FB58F",
-    "SAU",
-    "desktop",
-    "formulário",
-    "template"
-   ]
-  },
-  {
-   "type": "template",
-   "code": "TPL-JUR-01",
-   "name": "Sóbrio institucional",
-   "segment": "JUR",
-   "tokens": {
-    "palette": [
-     "#FFFFFF",
-     "#F4F8FB",
-     "#0B0C0C",
-     "#484949",
-     "#1D70B8",
-     "#1A65A6",
-     "#0F7A52"
-    ],
-    "palette_roles": {
-     "bg": [
-      "#FFFFFF",
-      "#F4F8FB"
-     ],
-     "text": [
-      "#0B0C0C",
-      "#484949"
-     ],
-     "action": [
-      "#1D70B8",
-      "#1A65A6"
-     ],
-     "border": [],
-     "state": [
-      "#0F7A52"
-     ],
-     "unknown": []
-    },
-    "palette_approx": [],
-    "fonts": "GDS Transport só no gov.uk → fora dele Helvetica ou Arial; uma família",
-    "scale": "corpo 19px em todas as larguras (`govuk-body` 19/25px); `govuk-body-s` 14px com moderação (GOV.UK)",
-    "radius_shadow": "Raio: 0px (inferência; cantos retos do estilo GOV.UK não medidos) · Sombra: nenhuma; borda inferior sólida no botão (inferência)",
-    "density": "média; formulário uma pergunta por página quando longo (NN/g §5)",
-    "motion": "nulo (10B)"
-   },
-   "when": "portal do cliente, formulário jurídico longo, serviço público ou quase público, público leigo/idoso",
-   "sources": "https://design-system.service.gov.uk/ · /styles/typography/",
-   "images": [
-    "9B_formularios_slack-forca-senha_1.jpg"
-   ],
-   "rules_excerpt": "",
-   "preview": {
-    "bg": "#FFFFFF",
-    "surface": "#F4F8FB",
-    "text": "#0B0C0C",
-    "muted": "#484949",
-    "action": "#1D70B8",
-    "on_action": "#FFFFFF",
-    "action_text": "#1D70B8",
-    "accent2": "#1A65A6",
-    "border": "#DDDDDD",
-    "dark": false,
-    "font_display": "Arial",
-    "font_body": "Arial",
-    "font_mono": "JetBrains Mono",
-    "radius": 0,
-    "pill": false,
-    "density": "regular",
-    "adjusted": false
-   },
-   "platforms": [
-    "mobile",
-    "desktop",
-    "website"
-   ],
-   "source_file": ".claude/skills/segmento-juridico/references/templates.md",
-   "date_added": "2026-11-27T22:19:19Z",
-   "screens": [
-    "formulário"
-   ],
-   "ref_codes": [
-    "REF-0123"
-   ],
-   "ref_related": [
-    "REF-0167",
-    "REF-0107",
-    "REF-0166",
-    "REF-0035",
-    "REF-0155",
-    "REF-0164"
-   ],
-   "tags": [
-    "#0B0C0C",
-    "#0F7A52",
-    "#1A65A6",
-    "#1D70B8",
-    "#484949",
-    "#F4F8FB",
-    "#FFFFFF",
-    "JUR",
-    "desktop",
-    "formulário",
-    "mobile",
-    "template",
-    "website"
-   ]
-  },
-  {
-   "type": "template",
-   "code": "TPL-JUR-02",
-   "name": "Legaltech editorial",
-   "segment": "JUR",
-   "tokens": {
-    "palette": [
-     "#0F172A",
-     "#F1F5F9",
-     "#007A5F",
-     "#00A37F",
-     "#455468",
-     "#5C6F8A"
-    ],
-    "palette_roles": {
-     "bg": [
-      "#F1F5F9"
-     ],
-     "text": [
-      "#0F172A",
-      "#455468",
-      "#5C6F8A"
-     ],
-     "action": [
-      "#007A5F",
-      "#00A37F"
-     ],
-     "border": [],
-     "state": [],
-     "unknown": []
-    },
-    "palette_approx": [],
-    "fonts": "Inter em tudo (Jusbrasil)",
-    "scale": "corpo 16px no site; 19px em leitura longa, em todas as larguras (regra GOV.UK)",
-    "radius_shadow": "Raio: campo de busca e chips em pílula (observado na imagem; valor não medido) · Sombra: brilho verde suave ao redor da busca (observado; não medido)",
-    "density": "baixa na home; média na consulta",
-    "motion": "mínimo"
-   },
-   "when": "consulta processual, jurisprudência, conteúdo para leigo, marketplace de advogados",
-   "sources": "https://www.jusbrasil.com.br/",
-   "images": [
-    "10C_JUR_jusbrasil_home-busca-processo_1.jpg"
-   ],
-   "rules_excerpt": "",
-   "preview": {
-    "bg": "#F1F5F9",
-    "surface": "#E9ECF0",
-    "text": "#0F172A",
-    "muted": "#455468",
-    "action": "#007A5F",
-    "on_action": "#FFFFFF",
-    "action_text": "#007A5F",
-    "accent2": "#00A37F",
-    "border": "#D1D6DC",
-    "dark": false,
-    "font_display": "Inter",
-    "font_body": "Inter",
-    "font_mono": "JetBrains Mono",
-    "radius": 8,
-    "pill": true,
-    "density": "airy",
-    "adjusted": false
-   },
-   "platforms": [
-    "mobile",
-    "desktop",
-    "website"
-   ],
-   "source_file": ".claude/skills/segmento-juridico/references/templates.md",
-   "date_added": "2026-11-27T22:19:19Z",
-   "screens": [],
-   "ref_codes": [
-    "REF-0167"
-   ],
-   "ref_related": [
-    "REF-0165",
-    "REF-0166",
-    "REF-0035",
-    "REF-0155",
-    "REF-0164",
-    "REF-0122"
-   ],
-   "tags": [
-    "#007A5F",
-    "#00A37F",
-    "#0F172A",
-    "#455468",
-    "#5C6F8A",
-    "#F1F5F9",
-    "JUR",
-    "desktop",
-    "mobile",
-    "template",
-    "website"
-   ]
-  },
-  {
-   "type": "template",
-   "code": "TPL-JUR-03",
-   "name": "Contrato digital",
-   "segment": "JUR",
-   "tokens": {
-    "palette": [
-     "#130032",
-     "#F8F3F0",
-     "#4C00FF",
-     "#151B17"
-    ],
-    "palette_roles": {
-     "bg": [
-      "#F8F3F0"
-     ],
-     "text": [],
-     "action": [
-      "#4C00FF",
-      "#151B17"
-     ],
-     "border": [],
-     "state": [],
-     "unknown": [
-      "#130032"
-     ]
-    },
-    "palette_approx": [],
-    "fonts": "grotesca própria (`DSIndigo`); substituta: uma grotesca licenciada do projeto (inferência)",
-    "scale": "corpo 19px na leitura do documento em todas as larguras (GOV.UK `govuk-body`); 16px nas telas de ação fora da leitura",
-    "radius_shadow": "Raio: não medido (página coberta por modal de cookies na C3) · Sombra: não medido",
-    "density": "baixa no fluxo de assinatura (10B)",
-    "motion": "mínimo; nada no botão de assinar; confirmação final sem festa"
-   },
-   "when": "envio e assinatura de contratos, termos, procurações",
-   "sources": "https://www.docusign.com/pt-br",
-   "images": [],
-   "rules_excerpt": "",
-   "preview": {
-    "bg": "#F8F3F0",
-    "surface": "#EFEAE8",
-    "text": "#151B17",
-    "muted": "#6B6D69",
-    "action": "#4C00FF",
-    "on_action": "#FFFFFF",
-    "action_text": "#4C00FF",
-    "accent2": "#130032",
-    "border": "#D8D5D2",
-    "dark": false,
-    "font_display": "Inter",
-    "font_body": "Inter",
-    "font_mono": "JetBrains Mono",
-    "radius": 8,
-    "pill": false,
-    "density": "airy",
-    "adjusted": false
-   },
-   "platforms": [
-    "mobile",
-    "desktop",
-    "website"
-   ],
-   "source_file": ".claude/skills/segmento-juridico/references/templates.md",
-   "date_added": "2026-11-27T22:19:19Z",
-   "screens": [],
-   "ref_codes": [],
-   "ref_related": [
-    "REF-0166",
-    "REF-0035",
-    "REF-0155",
-    "REF-0164",
-    "REF-0165",
-    "REF-0167"
-   ],
-   "tags": [
-    "#130032",
-    "#151B17",
-    "#4C00FF",
-    "#F8F3F0",
-    "JUR",
-    "desktop",
-    "mobile",
-    "template",
-    "website"
-   ]
-  },
-  {
-   "type": "template",
-   "code": "TPL-JUR-04",
-   "name": "Gestão moderna de escritório",
-   "segment": "JUR",
-   "tokens": {
-    "palette": [
-     "#000000",
-     "#F5F5F5",
-     "#1A56FF",
-     "#012587",
-     "#F5CE9B"
-    ],
-    "palette_roles": {
-     "bg": [],
-     "text": [],
-     "action": [
-      "#1A56FF",
-      "#012587",
-      "#F5CE9B"
-     ],
-     "border": [],
-     "state": [],
-     "unknown": [
-      "#000000",
-      "#F5F5F5"
-     ]
-    },
-    "palette_approx": [],
-    "fonts": "display leve (`Facility`) + mono (`Openinto Mono`) (Clio); alternativa serifada nos KPIs como Harvey (sem hex medido)",
-    "scale": "números de destaque grandes em peso leve (imagem Clio); corpo 16px no app",
-    "radius_shadow": "Raio: botão com raio pequeno (observado; não medido) · Sombra: não medido",
-    "density": "média-alta (painel, faturamento)",
-    "motion": "funcional"
-   },
-   "when": "gestão de escritório, faturamento por tempo, painel de prazos",
-   "sources": "https://www.clio.com/ ; https://www.harvey.ai/ (sem hex)",
-   "images": [
-    "10C_JUR_clio_home-numeros-confianca_1.jpg",
-    "10C_JUR_harvey_command-center-dashboard_1.jpg",
-    "10C_JUR_dribbble-mara-bureau_painel-prioridades-ia_1.jpg"
-   ],
-   "rules_excerpt": "",
-   "preview": {
-    "bg": "#F5F5F5",
-    "surface": "#ECECEC",
-    "text": "#000000",
-    "muted": "#5D5D5D",
-    "action": "#1A56FF",
-    "on_action": "#FFFFFF",
-    "action_text": "#1A56FF",
-    "accent2": "#012587",
-    "border": "#D3D3D3",
-    "dark": false,
-    "font_display": "Inter",
-    "font_body": "Inter",
-    "font_mono": "JetBrains Mono",
-    "radius": 6,
-    "pill": false,
-    "density": "compact",
-    "adjusted": false
-   },
-   "platforms": [
-    "mobile",
-    "desktop"
-   ],
-   "source_file": ".claude/skills/segmento-juridico/references/templates.md",
-   "date_added": "2026-11-27T22:19:19Z",
-   "screens": [
-    "dashboard"
-   ],
-   "ref_codes": [
-    "REF-0164",
-    "REF-0166",
-    "REF-0165"
-   ],
-   "ref_related": [
-    "REF-0125",
-    "REF-0035",
-    "REF-0155",
-    "REF-0167",
-    "REF-0122",
-    "REF-0123"
-   ],
-   "tags": [
-    "#000000",
-    "#012587",
-    "#1A56FF",
-    "#F5CE9B",
-    "#F5F5F5",
-    "JUR",
-    "dashboard",
-    "desktop",
-    "mobile",
-    "template"
+    "TPL-MPE-01",
+    "TPL-MPE-05",
+    "arejada",
+    "claro",
+    "estilo",
+    "link na bio"
    ]
   }
  ],
+ "template_map": {
+  "TPL-FIN-01": {
+   "style": "STY-01",
+   "palette": "PAL-041",
+   "name": "Sóbrio institucional"
+  },
+  "TPL-FIN-02": {
+   "style": "STY-02",
+   "palette": "PAL-042",
+   "name": "Fintech moderna"
+  },
+  "TPL-FIN-03": {
+   "style": "STY-02",
+   "palette": "PAL-043",
+   "name": "Verde confiança"
+  },
+  "TPL-FIN-04": {
+   "style": "STY-03",
+   "palette": "PAL-044",
+   "name": "Preto premium"
+  },
+  "TPL-FIN-05": {
+   "style": "STY-04",
+   "palette": "PAL-045",
+   "name": "Painel escuro de investimento"
+  },
+  "TPL-CRM-01": {
+   "style": "STY-04",
+   "palette": "PAL-046",
+   "name": "Produtividade escura"
+  },
+  "TPL-CRM-02": {
+   "style": "STY-05",
+   "palette": "PAL-047",
+   "name": "Clara e fluida"
+  },
+  "TPL-CRM-03": {
+   "style": "STY-06",
+   "palette": "PAL-048",
+   "name": "Funil amigável"
+  },
+  "TPL-CRM-04": {
+   "style": "STY-05",
+   "palette": "PAL-049",
+   "name": "Plataforma corporativa"
+  },
+  "TPL-PUB-01": {
+   "style": "STY-05",
+   "palette": "PAL-050",
+   "name": "Painel de mídia claro"
+  },
+  "TPL-PUB-02": {
+   "style": "STY-06",
+   "palette": "PAL-051",
+   "name": "Social ads claro"
+  },
+  "TPL-PUB-03": {
+   "style": "STY-07",
+   "palette": "PAL-052",
+   "name": "Vitrine de agência"
+  },
+  "TPL-PUB-04": {
+   "style": "STY-04",
+   "palette": "PAL-053",
+   "name": "Painel de campanhas escuro"
+  },
+  "TPL-PUB-05": {
+   "style": "STY-06",
+   "palette": "PAL-054",
+   "name": "Home de ferramenta de marketing"
+  },
+  "TPL-MPE-01": {
+   "style": "STY-08",
+   "palette": "PAL-055",
+   "name": "Link-hub vibrante"
+  },
+  "TPL-MPE-02": {
+   "style": "STY-03",
+   "palette": "PAL-056",
+   "name": "Portfólio escuro editorial"
+  },
+  "TPL-MPE-03": {
+   "style": "STY-07",
+   "palette": "PAL-057",
+   "name": "Minimalista de processo"
+  },
+  "TPL-MPE-04": {
+   "style": "STY-07",
+   "palette": "PAL-058",
+   "name": "Vitrine autoral"
+  },
+  "TPL-MPE-05": {
+   "style": "STY-08",
+   "palette": "PAL-059",
+   "name": "Perfil de creator com monetização"
+  },
+  "TPL-SAU-01": {
+   "style": "STY-01",
+   "palette": "PAL-060",
+   "name": "Sistema público claro"
+  },
+  "TPL-SAU-02": {
+   "style": "STY-02",
+   "palette": "PAL-061",
+   "name": "Marketplace acolhedor"
+  },
+  "TPL-SAU-03": {
+   "style": "STY-05",
+   "palette": "PAL-062",
+   "name": "Clínico profissional"
+  },
+  "TPL-SAU-04": {
+   "style": "STY-04",
+   "palette": "PAL-063",
+   "name": "Operação clínica escura"
+  },
+  "TPL-JUR-01": {
+   "style": "STY-01",
+   "palette": "PAL-064",
+   "name": "Sóbrio institucional"
+  },
+  "TPL-JUR-02": {
+   "style": "STY-02",
+   "palette": "PAL-065",
+   "name": "Legaltech editorial"
+  },
+  "TPL-JUR-03": {
+   "style": "STY-02",
+   "palette": "PAL-066",
+   "name": "Contrato digital"
+  },
+  "TPL-JUR-04": {
+   "style": "STY-05",
+   "palette": "PAL-067",
+   "name": "Gestão moderna de escritório"
+  }
+ },
  "components": [
   {
    "type": "component",
@@ -19708,6 +17758,2390 @@
    ],
    "segment": "GER",
    "ref_codes": [],
+   "source_posts": []
+  },
+  {
+   "name": "Sóbrio institucional · FIN",
+   "kind": "segmento",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#FFFFFF"
+    },
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#F1F2F4"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#000000"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#3B3B3B"
+    },
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#CFD1D3"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#FF6200"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#000066"
+    }
+   ],
+   "note": "banco tradicional, cooperativa, previdência, seguradora, público mais velho; quando a marca precisa parecer instituição.",
+   "brand_only": false,
+   "source": "TPL-FIN-01 · itau.com.br (10B ✅).",
+   "source_ids": [],
+   "tokens": {
+    "bg": "#FFFFFF",
+    "surface": "#F1F2F4",
+    "text": "#000000",
+    "muted": "#3B3B3B",
+    "border": "#DBDBDB",
+    "dark": false,
+    "action": "#FF6200",
+    "on_action": "#111111",
+    "action_text": "#CC4E00",
+    "accent2": "#000066"
+   },
+   "contrast": {
+    "text": 21.0,
+    "muted": 11.2,
+    "action": 3.0,
+    "on_action": 6.3
+   },
+   "adjusted": true,
+   "from_template": "TPL-FIN-01",
+   "ref_codes": [
+    "REF-0163",
+    "REF-0155"
+   ],
+   "code": "PAL-041",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#FFFFFF",
+    "#F1F2F4",
+    "#000000",
+    "#3B3B3B",
+    "#CFD1D3",
+    "#FF6200",
+    "#000066"
+   ],
+   "segment": "FIN",
+   "tags": [
+    "#000000",
+    "#000066",
+    "#3B3B3B",
+    "#CFD1D3",
+    "#F1F2F4",
+    "#FF6200",
+    "#FFFFFF",
+    "FIN",
+    "TPL-FIN-01",
+    "claro",
+    "paleta",
+    "segmento"
+   ],
+   "source_posts": []
+  },
+  {
+   "name": "Fintech moderna · FIN",
+   "kind": "segmento",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#FFFFFF"
+    },
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#F8FAFD"
+    },
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#E5EDF5"
+    },
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#F3EFE6"
+    },
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#ECDFFF"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#061B31"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#50617A"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#64748D"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#000000"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#533AFD"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#7F7DFC"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#8D0DE3"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#5D0599"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#1E002F"
+    }
+   ],
+   "note": "fintech de varejo, pagamentos, SaaS financeiro; quando a marca tem uma cor forte e o resto pode ser neutro.",
+   "brand_only": false,
+   "source": "TPL-FIN-02 · nubank.com.br, stripe.com/br, docs.stripe.com/stripe-apps/design (10B ✅).",
+   "source_ids": [],
+   "tokens": {
+    "bg": "#FFFFFF",
+    "surface": "#F8FAFD",
+    "text": "#061B31",
+    "muted": "#50617A",
+    "border": "#DCDFE2",
+    "dark": false,
+    "action": "#533AFD",
+    "on_action": "#FFFFFF",
+    "action_text": "#533AFD",
+    "accent2": "#7F7DFC"
+   },
+   "contrast": {
+    "text": 17.4,
+    "muted": 6.3,
+    "action": 6.2,
+    "on_action": 6.2
+   },
+   "adjusted": false,
+   "from_template": "TPL-FIN-02",
+   "ref_codes": [
+    "REF-0160",
+    "REF-0158",
+    "REF-0159"
+   ],
+   "code": "PAL-042",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#FFFFFF",
+    "#F8FAFD",
+    "#E5EDF5",
+    "#F3EFE6",
+    "#ECDFFF",
+    "#061B31",
+    "#50617A",
+    "#64748D",
+    "#000000",
+    "#533AFD",
+    "#7F7DFC",
+    "#8D0DE3",
+    "#5D0599",
+    "#1E002F"
+   ],
+   "segment": "FIN",
+   "tags": [
+    "#000000",
+    "#061B31",
+    "#1E002F",
+    "#50617A",
+    "#533AFD",
+    "#5D0599",
+    "#64748D",
+    "#7F7DFC",
+    "#8D0DE3",
+    "#E5EDF5",
+    "#ECDFFF",
+    "#F3EFE6",
+    "#F8FAFD",
+    "#FFFFFF",
+    "FIN",
+    "TPL-FIN-02",
+    "claro",
+    "paleta",
+    "segmento"
+   ],
+   "source_posts": []
+  },
+  {
+   "name": "Verde confiança · FIN",
+   "kind": "segmento",
+   "colors": [
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#163300"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#9FE870"
+    },
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#FFFFFF"
+    },
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#E8EBE6"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#0E0F0C"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#454745"
+    }
+   ],
+   "note": "câmbio, remessa, conta global, qualquer produto cuja mensagem é \"taxa clara\"; o número da taxa vira título (`1,1% IOF`).",
+   "brand_only": false,
+   "source": "TPL-FIN-03 · wise.com/br (10B ✅); wise.design 🔒.",
+   "source_ids": [],
+   "tokens": {
+    "bg": "#FFFFFF",
+    "surface": "#E8EBE6",
+    "text": "#0E0F0C",
+    "muted": "#163300",
+    "border": "#DDDDDD",
+    "dark": false,
+    "action": "#163300",
+    "on_action": "#FFFFFF",
+    "action_text": "#163300",
+    "accent2": "#9FE870"
+   },
+   "contrast": {
+    "text": 19.2,
+    "muted": 13.9,
+    "action": 13.9,
+    "on_action": 13.9
+   },
+   "adjusted": false,
+   "from_template": "TPL-FIN-03",
+   "ref_codes": [
+    "REF-0161",
+    "REF-0163",
+    "REF-0162"
+   ],
+   "code": "PAL-043",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#163300",
+    "#9FE870",
+    "#FFFFFF",
+    "#E8EBE6",
+    "#0E0F0C",
+    "#454745"
+   ],
+   "segment": "FIN",
+   "tags": [
+    "#0E0F0C",
+    "#163300",
+    "#454745",
+    "#9FE870",
+    "#E8EBE6",
+    "#FFFFFF",
+    "FIN",
+    "TPL-FIN-03",
+    "claro",
+    "paleta",
+    "segmento"
+   ],
+   "source_posts": []
+  },
+  {
+   "name": "Preto premium · FIN",
+   "kind": "segmento",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#191C1F"
+    },
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#000000"
+    },
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#F7F7F7"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#1F1F1F"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#C9C9CD"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#717173"
+    }
+   ],
+   "note": "conta premium, cartão de alta renda, investimento para público que valoriza status discreto.",
+   "brand_only": false,
+   "source": "TPL-FIN-04 · revolut.com/en-BR (10B ✅; poupança com \"taxa variável\" na mesma seção).",
+   "source_ids": [],
+   "tokens": {
+    "bg": "#191C1F",
+    "surface": "#000000",
+    "text": "#C9C9CD",
+    "muted": "#868688",
+    "border": "#323437",
+    "dark": true,
+    "action": "#C9C9CD",
+    "on_action": "#111111",
+    "action_text": "#C9C9CD"
+   },
+   "contrast": {
+    "text": 10.4,
+    "muted": 4.7,
+    "action": 10.4,
+    "on_action": 11.4
+   },
+   "adjusted": false,
+   "from_template": "TPL-FIN-04",
+   "ref_codes": [
+    "REF-0152"
+   ],
+   "code": "PAL-044",
+   "type": "palette",
+   "mode": "escuro",
+   "hexes": [
+    "#191C1F",
+    "#000000",
+    "#F7F7F7",
+    "#1F1F1F",
+    "#C9C9CD",
+    "#717173"
+   ],
+   "segment": "FIN",
+   "tags": [
+    "#000000",
+    "#191C1F",
+    "#1F1F1F",
+    "#717173",
+    "#C9C9CD",
+    "#F7F7F7",
+    "FIN",
+    "TPL-FIN-04",
+    "escuro",
+    "paleta",
+    "segmento"
+   ],
+   "source_posts": []
+  },
+  {
+   "name": "Painel escuro de investimento · FIN",
+   "kind": "segmento",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#0B0B0D"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#D4FF3A"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#B4E33B"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#00B38C"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#8F2B4B"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#FFFFFF"
+    }
+   ],
+   "note": "corretora, cripto, app de investimento, painel de tesouraria. Saldo e ativos à esquerda, ação principal no único gradiente da tela, Deposit/Buy ao lado do gráfico (legenda `DgPLR1SDouB`).",
+   "brand_only": false,
+   "source": "TPL-FIN-05 · 10A `DgPLR1SDouB` (sem imagem legível); `dashboard-ui/references/layout-patterns.md` §8, §10; `dashboard-ui/references/domain-examples.md` §20, §22.",
+   "source_ids": [],
+   "tokens": {
+    "bg": "#0B0B0D",
+    "surface": "#171719",
+    "text": "#FFFFFF",
+    "muted": "#A2A2A3",
+    "border": "#2D2D2F",
+    "dark": true,
+    "action": "#D4FF3A",
+    "on_action": "#111111",
+    "action_text": "#D4FF3A",
+    "accent2": "#B4E33B"
+   },
+   "contrast": {
+    "text": 19.7,
+    "muted": 7.7,
+    "action": 17.0,
+    "on_action": 16.3
+   },
+   "adjusted": false,
+   "from_template": "TPL-FIN-05",
+   "ref_codes": [
+    "REF-0069",
+    "REF-0081",
+    "REF-0062"
+   ],
+   "code": "PAL-045",
+   "type": "palette",
+   "mode": "escuro",
+   "hexes": [
+    "#0B0B0D",
+    "#D4FF3A",
+    "#B4E33B",
+    "#00B38C",
+    "#8F2B4B",
+    "#FFFFFF"
+   ],
+   "segment": "FIN",
+   "tags": [
+    "#00B38C",
+    "#0B0B0D",
+    "#8F2B4B",
+    "#B4E33B",
+    "#D4FF3A",
+    "#FFFFFF",
+    "FIN",
+    "TPL-FIN-05",
+    "escuro",
+    "paleta",
+    "segmento"
+   ],
+   "source_posts": []
+  },
+  {
+   "name": "Produtividade escura · CRM",
+   "kind": "segmento",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#0F1011"
+    },
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#08090A"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#F7F8F8"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#D0D6E0"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#8A8F98"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#62666D"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#27A644"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#F34E52"
+    }
+   ],
+   "note": "time técnico ou power users, uso de muitas horas, produto que vende velocidade.",
+   "brand_only": false,
+   "source": "TPL-CRM-01 · linear.app (10B ✅). Linear é ferramenta de projetos citada pela 10B como referência de densidade para CRM.",
+   "source_ids": [],
+   "tokens": {
+    "bg": "#0F1011",
+    "surface": "#08090A",
+    "text": "#F7F8F8",
+    "muted": "#D0D6E0",
+    "border": "#2F3031",
+    "dark": true,
+    "action": "#27A644",
+    "on_action": "#111111",
+    "action_text": "#27A644",
+    "accent2": "#F34E52"
+   },
+   "contrast": {
+    "text": 17.9,
+    "muted": 13.0,
+    "action": 6.0,
+    "on_action": 6.0
+   },
+   "adjusted": false,
+   "from_template": "TPL-CRM-01",
+   "ref_codes": [
+    "REF-0091"
+   ],
+   "code": "PAL-046",
+   "type": "palette",
+   "mode": "escuro",
+   "hexes": [
+    "#0F1011",
+    "#08090A",
+    "#F7F8F8",
+    "#D0D6E0",
+    "#8A8F98",
+    "#62666D",
+    "#27A644",
+    "#F34E52"
+   ],
+   "segment": "CRM",
+   "tags": [
+    "#08090A",
+    "#0F1011",
+    "#27A644",
+    "#62666D",
+    "#8A8F98",
+    "#D0D6E0",
+    "#F34E52",
+    "#F7F8F8",
+    "CRM",
+    "TPL-CRM-01",
+    "escuro",
+    "paleta",
+    "segmento"
+   ],
+   "source_posts": []
+  },
+  {
+   "name": "Clara e fluida · CRM",
+   "kind": "segmento",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#FFFFFF"
+    },
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#ECECED"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#242629"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#101112"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#505155"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#75777C"
+    },
+    {
+     "role": "borda",
+     "name": "",
+     "hex": "#CDCED2"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#266DF0"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#9B69FF"
+    },
+    {
+     "role": "estado",
+     "name": "",
+     "hex": "#007D53"
+    },
+    {
+     "role": "estado",
+     "name": "",
+     "hex": "#E0FCED"
+    }
+   ],
+   "note": "CRM moderno para startups e times de receita; quando o produto precisa parecer leve sem perder densidade.",
+   "brand_only": false,
+   "source": "TPL-CRM-02 · attio.com (10B ✅).",
+   "source_ids": [],
+   "tokens": {
+    "bg": "#FFFFFF",
+    "surface": "#ECECED",
+    "text": "#242629",
+    "muted": "#101112",
+    "border": "#CDCED2",
+    "dark": false,
+    "action": "#266DF0",
+    "on_action": "#FFFFFF",
+    "action_text": "#266DF0",
+    "accent2": "#9B69FF"
+   },
+   "contrast": {
+    "text": 15.2,
+    "muted": 18.9,
+    "action": 4.6,
+    "on_action": 4.6
+   },
+   "adjusted": false,
+   "from_template": "TPL-CRM-02",
+   "ref_codes": [
+    "REF-0145",
+    "REF-0146"
+   ],
+   "code": "PAL-047",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#FFFFFF",
+    "#ECECED",
+    "#242629",
+    "#101112",
+    "#505155",
+    "#75777C",
+    "#CDCED2",
+    "#266DF0",
+    "#9B69FF",
+    "#007D53",
+    "#E0FCED"
+   ],
+   "segment": "CRM",
+   "tags": [
+    "#007D53",
+    "#101112",
+    "#242629",
+    "#266DF0",
+    "#505155",
+    "#75777C",
+    "#9B69FF",
+    "#CDCED2",
+    "#E0FCED",
+    "#ECECED",
+    "#FFFFFF",
+    "CRM",
+    "TPL-CRM-02",
+    "claro",
+    "paleta",
+    "segmento"
+   ],
+   "source_posts": []
+  },
+  {
+   "name": "Funil amigável · CRM",
+   "kind": "segmento",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#FFFFFF"
+    },
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#F3FCF2"
+    },
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#D7F9D3"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#192435"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#27455C"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#6861F2"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#FFDE00"
+    },
+    {
+     "role": "estado",
+     "name": "",
+     "hex": "#017737"
+    }
+   ],
+   "note": "PMEs, time comercial pouco técnico, venda consultiva em que o kanban é a tela principal.",
+   "brand_only": false,
+   "source": "TPL-CRM-03 · pipedrive.com (10B ✅).",
+   "source_ids": [],
+   "tokens": {
+    "bg": "#FFFFFF",
+    "surface": "#F3FCF2",
+    "text": "#192435",
+    "muted": "#27455C",
+    "border": "#DFE0E3",
+    "dark": false,
+    "action": "#6861F2",
+    "on_action": "#FFFFFF",
+    "action_text": "#6861F2",
+    "accent2": "#FFDE00"
+   },
+   "contrast": {
+    "text": 15.6,
+    "muted": 10.0,
+    "action": 4.6,
+    "on_action": 4.6
+   },
+   "adjusted": false,
+   "from_template": "TPL-CRM-03",
+   "ref_codes": [
+    "REF-0149",
+    "REF-0150",
+    "REF-0151"
+   ],
+   "code": "PAL-048",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#FFFFFF",
+    "#F3FCF2",
+    "#D7F9D3",
+    "#192435",
+    "#27455C",
+    "#6861F2",
+    "#FFDE00",
+    "#017737"
+   ],
+   "segment": "CRM",
+   "tags": [
+    "#017737",
+    "#192435",
+    "#27455C",
+    "#6861F2",
+    "#D7F9D3",
+    "#F3FCF2",
+    "#FFDE00",
+    "#FFFFFF",
+    "CRM",
+    "TPL-CRM-03",
+    "claro",
+    "paleta",
+    "segmento"
+   ],
+   "source_posts": []
+  },
+  {
+   "name": "Plataforma corporativa · CRM",
+   "kind": "segmento",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#FCFCFA"
+    },
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#F8F5EE"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#1F1F1F"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#FF4800"
+    },
+    {
+     "role": "paleta",
+     "name": "",
+     "hex": "#061C1D"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#124548"
+    }
+   ],
+   "note": "suíte com marketing + vendas + atendimento, empresas maiores, muitos módulos e permissões. SLDS 2: tokens como CSS custom properties e caminho para dark mode (✅).",
+   "brand_only": false,
+   "source": "TPL-CRM-04 · hubspot.com, lightningdesignsystem.com (10B ✅). HubSpot Canvas: ❌ design system público não confirmado.",
+   "source_ids": [],
+   "tokens": {
+    "bg": "#FCFCFA",
+    "surface": "#F8F5EE",
+    "text": "#1F1F1F",
+    "muted": "#737372",
+    "border": "#DDDDDB",
+    "dark": false,
+    "action": "#FF4800",
+    "on_action": "#111111",
+    "action_text": "#CC3A00",
+    "accent2": "#124548"
+   },
+   "contrast": {
+    "text": 16.0,
+    "muted": 4.6,
+    "action": 3.3,
+    "on_action": 5.6
+   },
+   "adjusted": true,
+   "from_template": "TPL-CRM-04",
+   "ref_codes": [
+    "REF-0148"
+   ],
+   "code": "PAL-049",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#FCFCFA",
+    "#F8F5EE",
+    "#1F1F1F",
+    "#FF4800",
+    "#061C1D",
+    "#124548"
+   ],
+   "segment": "CRM",
+   "tags": [
+    "#061C1D",
+    "#124548",
+    "#1F1F1F",
+    "#F8F5EE",
+    "#FCFCFA",
+    "#FF4800",
+    "CRM",
+    "TPL-CRM-04",
+    "claro",
+    "paleta",
+    "segmento"
+   ],
+   "source_posts": []
+  },
+  {
+   "name": "Painel de mídia claro · PUB",
+   "kind": "segmento",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#FFFFFF"
+    },
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#F8F9FA"
+    },
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#F8FAFD"
+    },
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#E8F0FE"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#202124"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#3C4043"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#5F6368"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#1A73E8"
+    }
+   ],
+   "note": "gerenciador de anúncios, relatório de mídia, painel interno de agência.",
+   "brand_only": false,
+   "source": "TPL-PUB-01 · 10B PUB §2, §13 direção 1 (https://ads.google.com/intl/pt-BR_br/home/).",
+   "source_ids": [],
+   "tokens": {
+    "bg": "#FFFFFF",
+    "surface": "#F8F9FA",
+    "text": "#202124",
+    "muted": "#3C4043",
+    "border": "#E0E0E0",
+    "dark": false,
+    "action": "#1A73E8",
+    "on_action": "#FFFFFF",
+    "action_text": "#1A73E8"
+   },
+   "contrast": {
+    "text": 16.1,
+    "muted": 10.5,
+    "action": 4.5,
+    "on_action": 4.5
+   },
+   "adjusted": false,
+   "from_template": "TPL-PUB-01",
+   "ref_codes": [
+    "REF-0173"
+   ],
+   "code": "PAL-050",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#FFFFFF",
+    "#F8F9FA",
+    "#F8FAFD",
+    "#E8F0FE",
+    "#202124",
+    "#3C4043",
+    "#5F6368",
+    "#1A73E8"
+   ],
+   "segment": "PUB",
+   "tags": [
+    "#1A73E8",
+    "#202124",
+    "#3C4043",
+    "#5F6368",
+    "#E8F0FE",
+    "#F8F9FA",
+    "#F8FAFD",
+    "#FFFFFF",
+    "PUB",
+    "TPL-PUB-01",
+    "claro",
+    "paleta",
+    "segmento"
+   ],
+   "source_posts": []
+  },
+  {
+   "name": "Social ads claro · PUB",
+   "kind": "segmento",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#F1F4F7"
+    },
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#F5F6F6"
+    },
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#FFFFFF"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#1C1E21"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#1C2B33"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#465A69"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#0064E0"
+    }
+   ],
+   "note": "criação de anúncio para redes sociais, fluxo objetivo → público → orçamento → criativo.",
+   "brand_only": false,
+   "source": "TPL-PUB-02 · 10B PUB §2, §6, §13 direção 2 (https://www.facebook.com/business/tools/ads-manager; https://www.facebook.com/business/ads-guide/update/image).",
+   "source_ids": [],
+   "tokens": {
+    "bg": "#F1F4F7",
+    "surface": "#F5F6F6",
+    "text": "#1C1E21",
+    "muted": "#1C2B33",
+    "border": "#D3D6D9",
+    "dark": false,
+    "action": "#0064E0",
+    "on_action": "#FFFFFF",
+    "action_text": "#0064E0"
+   },
+   "contrast": {
+    "text": 15.1,
+    "muted": 13.2,
+    "action": 4.9,
+    "on_action": 5.4
+   },
+   "adjusted": false,
+   "from_template": "TPL-PUB-02",
+   "ref_codes": [],
+   "code": "PAL-051",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#F1F4F7",
+    "#F5F6F6",
+    "#FFFFFF",
+    "#1C1E21",
+    "#1C2B33",
+    "#465A69",
+    "#0064E0"
+   ],
+   "segment": "PUB",
+   "tags": [
+    "#0064E0",
+    "#1C1E21",
+    "#1C2B33",
+    "#465A69",
+    "#F1F4F7",
+    "#F5F6F6",
+    "#FFFFFF",
+    "PUB",
+    "TPL-PUB-02",
+    "claro",
+    "paleta",
+    "segmento"
+   ],
+   "source_posts": []
+  },
+  {
+   "name": "Vitrine de agência · PUB",
+   "kind": "segmento",
+   "colors": [
+    {
+     "role": "paleta",
+     "name": "",
+     "hex": "#222222"
+    },
+    {
+     "role": "paleta",
+     "name": "",
+     "hex": "#F8F8F8"
+    },
+    {
+     "role": "paleta",
+     "name": "",
+     "hex": "#EDEDED"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#FFF083"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#B42625"
+    }
+   ],
+   "note": "site de agência/estúdio, página de case, portfólio de campanhas.",
+   "brand_only": false,
+   "source": "TPL-PUB-03 · 10B PUB §13 direção 3 (https://www.awwwards.com/websites/advertising-agencies/); SiteInspire categoria \"Agencies & Consultancies\" (9C).",
+   "source_ids": [],
+   "tokens": {
+    "bg": "#F8F8F8",
+    "surface": "#EDEDED",
+    "text": "#222222",
+    "muted": "#6D6D6D",
+    "border": "#DADADA",
+    "dark": false,
+    "action": "#FFF083",
+    "on_action": "#111111",
+    "action_text": "#222222",
+    "accent2": "#B42625"
+   },
+   "contrast": {
+    "text": 15.0,
+    "muted": 4.9,
+    "action": 1.1,
+    "on_action": 16.2
+   },
+   "adjusted": false,
+   "from_template": "TPL-PUB-03",
+   "ref_codes": [
+    "REF-0172"
+   ],
+   "code": "PAL-052",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#222222",
+    "#F8F8F8",
+    "#EDEDED",
+    "#FFF083",
+    "#B42625"
+   ],
+   "segment": "PUB",
+   "tags": [
+    "#222222",
+    "#B42625",
+    "#EDEDED",
+    "#F8F8F8",
+    "#FFF083",
+    "PUB",
+    "TPL-PUB-03",
+    "claro",
+    "paleta",
+    "segmento"
+   ],
+   "source_posts": []
+  },
+  {
+   "name": "Painel de campanhas escuro · PUB",
+   "kind": "segmento",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#131416"
+    },
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#15161B"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#7088E0"
+    }
+   ],
+   "note": "painel de agência/anunciante com várias campanhas e canais; quando o cliente pede tema escuro.",
+   "brand_only": false,
+   "source": "TPL-PUB-04 · `dashboard-ui/references/domain-examples.md` §11 (`DfXoXVFPBfd`, @_code_and_chill_).",
+   "source_ids": [],
+   "tokens": {
+    "bg": "#131416",
+    "surface": "#15161B",
+    "text": "#F3F4F6",
+    "muted": "#9E9FA1",
+    "border": "#323335",
+    "dark": true,
+    "action": "#7088E0",
+    "on_action": "#111111",
+    "action_text": "#7088E0"
+   },
+   "contrast": {
+    "text": 16.7,
+    "muted": 7.0,
+    "action": 5.5,
+    "on_action": 5.7
+   },
+   "adjusted": false,
+   "from_template": "TPL-PUB-04",
+   "ref_codes": [
+    "REF-0058"
+   ],
+   "code": "PAL-053",
+   "type": "palette",
+   "mode": "escuro",
+   "hexes": [
+    "#131416",
+    "#15161B",
+    "#7088E0"
+   ],
+   "segment": "PUB",
+   "tags": [
+    "#131416",
+    "#15161B",
+    "#7088E0",
+    "PUB",
+    "TPL-PUB-04",
+    "escuro",
+    "paleta",
+    "segmento"
+   ],
+   "source_posts": []
+  },
+  {
+   "name": "Home de ferramenta de marketing · PUB",
+   "kind": "segmento",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#FFFFFF"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#1A1C1F"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#1A1C1F"
+    }
+   ],
+   "note": "landing/site de SaaS de marketing, agendador, e-mail marketing, SEO.",
+   "brand_only": false,
+   "source": "TPL-PUB-05 · 10C/C2 (https://www.semrush.com/, https://www.mailchimp.com/, https://buffer.com/, https://www.klaviyo.com/).",
+   "source_ids": [],
+   "tokens": {
+    "bg": "#FFFFFF",
+    "surface": "#F6F6F6",
+    "text": "#1A1C1F",
+    "muted": "#717274",
+    "border": "#DFDFE0",
+    "dark": false,
+    "action": "#1A1C1F",
+    "on_action": "#FFFFFF",
+    "action_text": "#1A1C1F"
+   },
+   "contrast": {
+    "text": 17.1,
+    "muted": 4.8,
+    "action": 17.1,
+    "on_action": 17.1
+   },
+   "adjusted": false,
+   "from_template": "TPL-PUB-05",
+   "ref_codes": [
+    "REF-0176",
+    "REF-0175",
+    "REF-0171",
+    "REF-0174"
+   ],
+   "code": "PAL-054",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#FFFFFF",
+    "#1A1C1F",
+    "#1A1C1F"
+   ],
+   "segment": "PUB",
+   "tags": [
+    "#1A1C1F",
+    "#FFFFFF",
+    "PUB",
+    "TPL-PUB-05",
+    "claro",
+    "paleta",
+    "segmento"
+   ],
+   "source_posts": []
+  },
+  {
+   "name": "Link-hub vibrante · MPE",
+   "kind": "segmento",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#FFFFFF"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#1E2330"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#E9C0E9"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#D2E823"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#ECFEF2"
+    },
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#676B5F"
+    }
+   ],
+   "note": "link na bio, página única de creator aberta do Instagram/TikTok.",
+   "brand_only": false,
+   "source": "TPL-MPE-01 · 10B MPE §2, §13 direção 1 (https://linktr.ee/).",
+   "source_ids": [],
+   "tokens": {
+    "bg": "#FFFFFF",
+    "surface": "#F6F6F6",
+    "text": "#1E2330",
+    "muted": "#6D7179",
+    "border": "#E0E0E2",
+    "dark": false,
+    "action": "#E9C0E9",
+    "on_action": "#111111",
+    "action_text": "#1E2330",
+    "accent2": "#D2E823"
+   },
+   "contrast": {
+    "text": 15.7,
+    "muted": 4.9,
+    "action": 1.6,
+    "on_action": 11.9
+   },
+   "adjusted": false,
+   "from_template": "TPL-MPE-01",
+   "ref_codes": [
+    "REF-0168"
+   ],
+   "code": "PAL-055",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#FFFFFF",
+    "#1E2330",
+    "#E9C0E9",
+    "#D2E823",
+    "#ECFEF2",
+    "#676B5F"
+   ],
+   "segment": "MPE",
+   "tags": [
+    "#1E2330",
+    "#676B5F",
+    "#D2E823",
+    "#E9C0E9",
+    "#ECFEF2",
+    "#FFFFFF",
+    "MPE",
+    "TPL-MPE-01",
+    "claro",
+    "paleta",
+    "segmento"
+   ],
+   "source_posts": []
+  },
+  {
+   "name": "Portfólio escuro editorial · MPE",
+   "kind": "segmento",
+   "colors": [
+    {
+     "role": "paleta",
+     "name": "",
+     "hex": "#1F1F1F"
+    },
+    {
+     "role": "paleta",
+     "name": "",
+     "hex": "#111111"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#FFFFFF"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#999999"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#0099FF"
+    }
+   ],
+   "note": "designer, dev, fotógrafo, estúdio de uma pessoa; portfólio com cases.",
+   "brand_only": false,
+   "source": "TPL-MPE-02 · 10B MPE §13 direção 2 (https://www.framer.com/marketplace/templates/); C3 (https://www.framer.com/).",
+   "source_ids": [],
+   "tokens": {
+    "bg": "#111111",
+    "surface": "#1F1F1F",
+    "text": "#FFFFFF",
+    "muted": "#999999",
+    "border": "#323232",
+    "dark": true,
+    "action": "#0099FF",
+    "on_action": "#111111",
+    "action_text": "#0099FF"
+   },
+   "contrast": {
+    "text": 18.9,
+    "muted": 6.6,
+    "action": 6.3,
+    "on_action": 6.3
+   },
+   "adjusted": false,
+   "from_template": "TPL-MPE-02",
+   "ref_codes": [
+    "REF-0170"
+   ],
+   "code": "PAL-056",
+   "type": "palette",
+   "mode": "escuro",
+   "hexes": [
+    "#1F1F1F",
+    "#111111",
+    "#FFFFFF",
+    "#999999",
+    "#0099FF"
+   ],
+   "segment": "MPE",
+   "tags": [
+    "#0099FF",
+    "#111111",
+    "#1F1F1F",
+    "#999999",
+    "#FFFFFF",
+    "MPE",
+    "TPL-MPE-02",
+    "escuro",
+    "paleta",
+    "segmento"
+   ],
+   "source_posts": []
+  },
+  {
+   "name": "Minimalista de processo · MPE",
+   "kind": "segmento",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#FFFFFF"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#1A1C1F"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#1A1C1F"
+    }
+   ],
+   "note": "quem vende raciocínio (UX, consultoria, estratégia); recrutador como público.",
+   "brand_only": false,
+   "source": "TPL-MPE-03 · 10B MPE §6, §13 direção 3 (https://www.behance.net/gallery/47094559/Portfolio-2017, via busca).",
+   "source_ids": [],
+   "tokens": {
+    "bg": "#FFFFFF",
+    "surface": "#F6F6F6",
+    "text": "#1A1C1F",
+    "muted": "#717274",
+    "border": "#DFDFE0",
+    "dark": false,
+    "action": "#1A1C1F",
+    "on_action": "#FFFFFF",
+    "action_text": "#1A1C1F"
+   },
+   "contrast": {
+    "text": 17.1,
+    "muted": 4.8,
+    "action": 17.1,
+    "on_action": 17.1
+   },
+   "adjusted": false,
+   "from_template": "TPL-MPE-03",
+   "ref_codes": [
+    "REF-0134"
+   ],
+   "code": "PAL-057",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#FFFFFF",
+    "#1A1C1F",
+    "#1A1C1F"
+   ],
+   "segment": "MPE",
+   "tags": [
+    "#1A1C1F",
+    "#FFFFFF",
+    "MPE",
+    "TPL-MPE-03",
+    "claro",
+    "paleta",
+    "segmento"
+   ],
+   "source_posts": []
+  },
+  {
+   "name": "Vitrine autoral · MPE",
+   "kind": "segmento",
+   "colors": [
+    {
+     "role": "paleta",
+     "name": "",
+     "hex": "#222222"
+    },
+    {
+     "role": "paleta",
+     "name": "",
+     "hex": "#F8F8F8"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#FFF083"
+    }
+   ],
+   "note": "artista, diretor, designer sênior, palestrante com forte identidade.",
+   "brand_only": false,
+   "source": "TPL-MPE-04 · 10B MPE §13 direção 4; 9C Awwwards Portfolio (https://www.awwwards.com/websites/portfolio/).",
+   "source_ids": [],
+   "tokens": {
+    "bg": "#F8F8F8",
+    "surface": "#EFEFEF",
+    "text": "#222222",
+    "muted": "#6D6D6D",
+    "border": "#DADADA",
+    "dark": false,
+    "action": "#FFF083",
+    "on_action": "#111111",
+    "action_text": "#222222"
+   },
+   "contrast": {
+    "text": 15.0,
+    "muted": 4.9,
+    "action": 1.1,
+    "on_action": 16.2
+   },
+   "adjusted": false,
+   "from_template": "TPL-MPE-04",
+   "ref_codes": [
+    "REF-0184"
+   ],
+   "code": "PAL-058",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#222222",
+    "#F8F8F8",
+    "#FFF083"
+   ],
+   "segment": "MPE",
+   "tags": [
+    "#222222",
+    "#F8F8F8",
+    "#FFF083",
+    "MPE",
+    "TPL-MPE-04",
+    "claro",
+    "paleta",
+    "segmento"
+   ],
+   "source_posts": []
+  },
+  {
+   "name": "Perfil de creator com monetização · MPE",
+   "kind": "segmento",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#FFFFFF"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#1A1C1F"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#1A1C1F"
+    }
+   ],
+   "note": "creator que vende produto, call, assinatura ou mídia kit.",
+   "brand_only": false,
+   "source": "TPL-MPE-05 · C2 (https://beacons.ai/); 9C Nomey (https://www.behance.net/gallery/254485187/Nomey-Creator-Monetization-Platform).",
+   "source_ids": [],
+   "tokens": {
+    "bg": "#FFFFFF",
+    "surface": "#F6F6F6",
+    "text": "#1A1C1F",
+    "muted": "#717274",
+    "border": "#DFDFE0",
+    "dark": false,
+    "action": "#1A1C1F",
+    "on_action": "#FFFFFF",
+    "action_text": "#1A1C1F"
+   },
+   "contrast": {
+    "text": 17.1,
+    "muted": 4.8,
+    "action": 17.1,
+    "on_action": 17.1
+   },
+   "adjusted": false,
+   "from_template": "TPL-MPE-05",
+   "ref_codes": [
+    "REF-0168",
+    "REF-0130",
+    "REF-0131",
+    "REF-0132"
+   ],
+   "code": "PAL-059",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#FFFFFF",
+    "#1A1C1F",
+    "#1A1C1F"
+   ],
+   "segment": "MPE",
+   "tags": [
+    "#1A1C1F",
+    "#FFFFFF",
+    "MPE",
+    "TPL-MPE-05",
+    "claro",
+    "paleta",
+    "segmento"
+   ],
+   "source_posts": []
+  },
+  {
+   "name": "Sistema público claro · SAU",
+   "kind": "segmento",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#FFFFFF"
+    },
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#F0F4F5"
+    },
+    {
+     "role": "borda",
+     "name": "",
+     "hex": "#D8DDE0"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#212B32"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#005EB8"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#003087"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#007F3B"
+    }
+   ],
+   "note": "serviço público ou quase público, triagem, formulário longo de paciente, público idoso",
+   "brand_only": false,
+   "source": "TPL-SAU-01 · https://service-manual.nhs.uk/design-system · /styles/typography",
+   "source_ids": [],
+   "tokens": {
+    "bg": "#FFFFFF",
+    "surface": "#F0F4F5",
+    "text": "#212B32",
+    "muted": "#6F767A",
+    "border": "#D8DDE0",
+    "dark": false,
+    "action": "#005EB8",
+    "on_action": "#FFFFFF",
+    "action_text": "#005EB8",
+    "accent2": "#003087"
+   },
+   "contrast": {
+    "text": 14.4,
+    "muted": 4.6,
+    "action": 6.4,
+    "on_action": 6.4
+   },
+   "adjusted": false,
+   "from_template": "TPL-SAU-01",
+   "ref_codes": [
+    "REF-0123"
+   ],
+   "code": "PAL-060",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#FFFFFF",
+    "#F0F4F5",
+    "#D8DDE0",
+    "#212B32",
+    "#005EB8",
+    "#003087",
+    "#007F3B"
+   ],
+   "segment": "SAU",
+   "tags": [
+    "#003087",
+    "#005EB8",
+    "#007F3B",
+    "#212B32",
+    "#D8DDE0",
+    "#F0F4F5",
+    "#FFFFFF",
+    "SAU",
+    "TPL-SAU-01",
+    "claro",
+    "paleta",
+    "segmento"
+   ],
+   "source_posts": []
+  },
+  {
+   "name": "Marketplace acolhedor · SAU",
+   "kind": "segmento",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#006A59"
+    },
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#DFF9F2"
+    },
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#EEE8E3"
+    },
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#B6AEA5"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#2A2623"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#35495E"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#27455C"
+    }
+   ],
+   "note": "busca e agendamento de profissionais, rede de clínicas, site de clínica com agenda online",
+   "brand_only": false,
+   "source": "TPL-SAU-02 · https://www.doctoralia.com.br/",
+   "source_ids": [],
+   "tokens": {
+    "bg": "#DFF9F2",
+    "surface": "#EEE8E3",
+    "text": "#2A2623",
+    "muted": "#35495E",
+    "border": "#C6DBD5",
+    "dark": false,
+    "action": "#006A59",
+    "on_action": "#FFFFFF",
+    "action_text": "#006A59"
+   },
+   "contrast": {
+    "text": 13.6,
+    "muted": 8.4,
+    "action": 5.9,
+    "on_action": 6.6
+   },
+   "adjusted": false,
+   "from_template": "TPL-SAU-02",
+   "ref_codes": [
+    "REF-0178",
+    "REF-0182"
+   ],
+   "code": "PAL-061",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#006A59",
+    "#DFF9F2",
+    "#EEE8E3",
+    "#B6AEA5",
+    "#2A2623",
+    "#35495E",
+    "#27455C"
+   ],
+   "segment": "SAU",
+   "tags": [
+    "#006A59",
+    "#27455C",
+    "#2A2623",
+    "#35495E",
+    "#B6AEA5",
+    "#DFF9F2",
+    "#EEE8E3",
+    "SAU",
+    "TPL-SAU-02",
+    "claro",
+    "paleta",
+    "segmento"
+   ],
+   "source_posts": []
+  },
+  {
+   "name": "Clínico profissional · SAU",
+   "kind": "segmento",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#27455C"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#005EB8"
+    }
+   ],
+   "note": "prontuário, agenda do consultório, recepção, laboratório",
+   "brand_only": false,
+   "source": "TPL-SAU-03 · ficha 10B (direção 3, inferência); padrões de app em `desktop-app-ui`",
+   "source_ids": [],
+   "tokens": {
+    "bg": "#FFFFFF",
+    "surface": "#F6F6F6",
+    "text": "#1A1C1F",
+    "muted": "#717274",
+    "border": "#DFDFE0",
+    "dark": false,
+    "action": "#005EB8",
+    "on_action": "#FFFFFF",
+    "action_text": "#005EB8"
+   },
+   "contrast": {
+    "text": 17.1,
+    "muted": 4.8,
+    "action": 6.4,
+    "on_action": 6.4
+   },
+   "adjusted": false,
+   "from_template": "TPL-SAU-03",
+   "ref_codes": [
+    "REF-0179"
+   ],
+   "code": "PAL-062",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#27455C",
+    "#005EB8"
+   ],
+   "segment": "SAU",
+   "tags": [
+    "#005EB8",
+    "#27455C",
+    "SAU",
+    "TPL-SAU-03",
+    "claro",
+    "paleta",
+    "segmento"
+   ],
+   "source_posts": []
+  },
+  {
+   "name": "Operação clínica escura · SAU",
+   "kind": "segmento",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#0B0C0E"
+    },
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#151618"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#2FB58F"
+    }
+   ],
+   "note": "back-office de autorização prévia, faturamento de convênio, central de agendamento — não para paciente",
+   "brand_only": false,
+   "source": "TPL-SAU-04 · reel `DfV39ohhwAC` (@ui.iliasmiah000), conceito",
+   "source_ids": [],
+   "tokens": {
+    "bg": "#0B0C0E",
+    "surface": "#151618",
+    "text": "#F3F4F6",
+    "muted": "#9B9C9E",
+    "border": "#2B2C2E",
+    "dark": true,
+    "action": "#2FB58F",
+    "on_action": "#111111",
+    "action_text": "#2FB58F"
+   },
+   "contrast": {
+    "text": 17.8,
+    "muted": 7.1,
+    "action": 7.6,
+    "on_action": 7.3
+   },
+   "adjusted": false,
+   "from_template": "TPL-SAU-04",
+   "ref_codes": [
+    "REF-0035",
+    "REF-0079",
+    "REF-0092"
+   ],
+   "code": "PAL-063",
+   "type": "palette",
+   "mode": "escuro",
+   "hexes": [
+    "#0B0C0E",
+    "#151618",
+    "#2FB58F"
+   ],
+   "segment": "SAU",
+   "tags": [
+    "#0B0C0E",
+    "#151618",
+    "#2FB58F",
+    "SAU",
+    "TPL-SAU-04",
+    "escuro",
+    "paleta",
+    "segmento"
+   ],
+   "source_posts": []
+  },
+  {
+   "name": "Sóbrio institucional · JUR",
+   "kind": "segmento",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#FFFFFF"
+    },
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#F4F8FB"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#0B0C0C"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#484949"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#1D70B8"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#1A65A6"
+    },
+    {
+     "role": "estado",
+     "name": "",
+     "hex": "#0F7A52"
+    }
+   ],
+   "note": "portal do cliente, formulário jurídico longo, serviço público ou quase público, público leigo/idoso",
+   "brand_only": false,
+   "source": "TPL-JUR-01 · https://design-system.service.gov.uk/ · /styles/typography/",
+   "source_ids": [],
+   "tokens": {
+    "bg": "#FFFFFF",
+    "surface": "#F4F8FB",
+    "text": "#0B0C0C",
+    "muted": "#484949",
+    "border": "#DDDDDD",
+    "dark": false,
+    "action": "#1D70B8",
+    "on_action": "#FFFFFF",
+    "action_text": "#1D70B8",
+    "accent2": "#1A65A6"
+   },
+   "contrast": {
+    "text": 19.6,
+    "muted": 9.0,
+    "action": 5.2,
+    "on_action": 5.2
+   },
+   "adjusted": false,
+   "from_template": "TPL-JUR-01",
+   "ref_codes": [
+    "REF-0123"
+   ],
+   "code": "PAL-064",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#FFFFFF",
+    "#F4F8FB",
+    "#0B0C0C",
+    "#484949",
+    "#1D70B8",
+    "#1A65A6",
+    "#0F7A52"
+   ],
+   "segment": "JUR",
+   "tags": [
+    "#0B0C0C",
+    "#0F7A52",
+    "#1A65A6",
+    "#1D70B8",
+    "#484949",
+    "#F4F8FB",
+    "#FFFFFF",
+    "JUR",
+    "TPL-JUR-01",
+    "claro",
+    "paleta",
+    "segmento"
+   ],
+   "source_posts": []
+  },
+  {
+   "name": "Legaltech editorial · JUR",
+   "kind": "segmento",
+   "colors": [
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#0F172A"
+    },
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#F1F5F9"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#007A5F"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#00A37F"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#455468"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#5C6F8A"
+    }
+   ],
+   "note": "consulta processual, jurisprudência, conteúdo para leigo, marketplace de advogados",
+   "brand_only": false,
+   "source": "TPL-JUR-02 · https://www.jusbrasil.com.br/",
+   "source_ids": [],
+   "tokens": {
+    "bg": "#F1F5F9",
+    "surface": "#E9ECF0",
+    "text": "#0F172A",
+    "muted": "#455468",
+    "border": "#D1D6DC",
+    "dark": false,
+    "action": "#007A5F",
+    "on_action": "#FFFFFF",
+    "action_text": "#007A5F",
+    "accent2": "#00A37F"
+   },
+   "contrast": {
+    "text": 16.3,
+    "muted": 7.0,
+    "action": 4.9,
+    "on_action": 5.3
+   },
+   "adjusted": false,
+   "from_template": "TPL-JUR-02",
+   "ref_codes": [
+    "REF-0167"
+   ],
+   "code": "PAL-065",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#0F172A",
+    "#F1F5F9",
+    "#007A5F",
+    "#00A37F",
+    "#455468",
+    "#5C6F8A"
+   ],
+   "segment": "JUR",
+   "tags": [
+    "#007A5F",
+    "#00A37F",
+    "#0F172A",
+    "#455468",
+    "#5C6F8A",
+    "#F1F5F9",
+    "JUR",
+    "TPL-JUR-02",
+    "claro",
+    "paleta",
+    "segmento"
+   ],
+   "source_posts": []
+  },
+  {
+   "name": "Contrato digital · JUR",
+   "kind": "segmento",
+   "colors": [
+    {
+     "role": "paleta",
+     "name": "",
+     "hex": "#130032"
+    },
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#F8F3F0"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#4C00FF"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#151B17"
+    }
+   ],
+   "note": "envio e assinatura de contratos, termos, procurações",
+   "brand_only": false,
+   "source": "TPL-JUR-03 · https://www.docusign.com/pt-br",
+   "source_ids": [],
+   "tokens": {
+    "bg": "#F8F3F0",
+    "surface": "#EFEAE8",
+    "text": "#151B17",
+    "muted": "#6B6D69",
+    "border": "#D8D5D2",
+    "dark": false,
+    "action": "#4C00FF",
+    "on_action": "#FFFFFF",
+    "action_text": "#4C00FF",
+    "accent2": "#130032"
+   },
+   "contrast": {
+    "text": 15.9,
+    "muted": 4.7,
+    "action": 6.9,
+    "on_action": 7.6
+   },
+   "adjusted": false,
+   "from_template": "TPL-JUR-03",
+   "ref_codes": [],
+   "code": "PAL-066",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#130032",
+    "#F8F3F0",
+    "#4C00FF",
+    "#151B17"
+   ],
+   "segment": "JUR",
+   "tags": [
+    "#130032",
+    "#151B17",
+    "#4C00FF",
+    "#F8F3F0",
+    "JUR",
+    "TPL-JUR-03",
+    "claro",
+    "paleta",
+    "segmento"
+   ],
+   "source_posts": []
+  },
+  {
+   "name": "Gestão moderna de escritório · JUR",
+   "kind": "segmento",
+   "colors": [
+    {
+     "role": "paleta",
+     "name": "",
+     "hex": "#000000"
+    },
+    {
+     "role": "paleta",
+     "name": "",
+     "hex": "#F5F5F5"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#1A56FF"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#012587"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#F5CE9B"
+    }
+   ],
+   "note": "gestão de escritório, faturamento por tempo, painel de prazos",
+   "brand_only": false,
+   "source": "TPL-JUR-04 · https://www.clio.com/ ; https://www.harvey.ai/ (sem hex)",
+   "source_ids": [],
+   "tokens": {
+    "bg": "#F5F5F5",
+    "surface": "#ECECEC",
+    "text": "#000000",
+    "muted": "#5D5D5D",
+    "border": "#D3D3D3",
+    "dark": false,
+    "action": "#1A56FF",
+    "on_action": "#FFFFFF",
+    "action_text": "#1A56FF",
+    "accent2": "#012587"
+   },
+   "contrast": {
+    "text": 19.3,
+    "muted": 6.0,
+    "action": 5.0,
+    "on_action": 5.5
+   },
+   "adjusted": false,
+   "from_template": "TPL-JUR-04",
+   "ref_codes": [
+    "REF-0164",
+    "REF-0166",
+    "REF-0165"
+   ],
+   "code": "PAL-067",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#000000",
+    "#F5F5F5",
+    "#1A56FF",
+    "#012587",
+    "#F5CE9B"
+   ],
+   "segment": "JUR",
+   "tags": [
+    "#000000",
+    "#012587",
+    "#1A56FF",
+    "#F5CE9B",
+    "#F5F5F5",
+    "JUR",
+    "TPL-JUR-04",
+    "claro",
+    "paleta",
+    "segmento"
+   ],
    "source_posts": []
   }
  ],
