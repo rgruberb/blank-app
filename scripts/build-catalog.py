@@ -1200,7 +1200,8 @@ def main():
     # curadoria: cortadas/sem design e regras saem do catálogo (os códigos das demais não mudam)
     cur = load_curadoria()
     hidden = [{"code": r["code"], "id_post": r["id_post"], "name": r["name"], "classe": cur[r["id_post"]]["classe"],
-               "motivo": cur[r["id_post"]]["motivo"]} for r in references if r["id_post"] in cur]
+               "motivo": cur[r["id_post"]]["motivo"], "url": r.get("url") or "", "author": r.get("author") or ""}
+              for r in references if r["id_post"] in cur]
     references = [r for r in references if r["id_post"] not in cur]
     build_media(references, make_thumbs)
     palettes = parse_palettes()
@@ -1218,8 +1219,11 @@ def main():
             if c and c not in out:
                 out.append(c)
         return out
+    hidden_by_id = {h["id_post"]: h for h in hidden}
     for pl in palettes:
         pl["ref_codes"] = resolve(pl["source_ids"])
+        pl["source_posts"] = [{"code": hidden_by_id[i]["code"], "url": hidden_by_id[i]["url"], "author": hidden_by_id[i]["author"],
+                               "name": hidden_by_id[i]["name"]} for i in pl["source_ids"] if i in hidden_by_id]
     for t in templates:
         t["ref_codes"] = resolve(t["images"])
     for c in components:

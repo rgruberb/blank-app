@@ -216,6 +216,39 @@ main { min-width: 0; }
 .kit-sel-l { font-size: 13px; font-weight: 600; display: flex; gap: 6px; align-items: baseline; flex-wrap: wrap; }
 .kit-sel-l small { font-weight: 400; color: var(--ink-2); font-size: 12px; }
 .kit-sel { width: 100%; min-height: 36px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); color: inherit; padding: 6px 10px; font: inherit; font-size: 13.5px; }
+.sidenav, .mnav { display: grid; gap: 2px; }
+.navi { display: flex; align-items: center; gap: 10px; width: 100%; border: 0; background: none; text-align: left; padding: 9px 12px; border-radius: 12px; min-height: 40px; font-weight: 500; color: var(--ink); }
+.navi:hover { background: var(--tile-hover); }
+.navi[aria-current="page"] { background: var(--pill-on); box-shadow: inset 0 0 0 1px var(--pill-on-ring); color: var(--pill-on-ink); font-weight: 600; }
+.navi svg { width: 18px; height: 18px; flex: none; opacity: .85; }
+.navi .ct { margin-left: auto; font: 500 12px/1 var(--font-mono); color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.mnav { display: none; }
+.msel { position: relative; }
+.msel-b { display: inline-flex; align-items: center; gap: 6px; min-height: 34px; padding: 0 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--tile); color: var(--ink); font-size: 13px; font-weight: 500; }
+.msel-b:hover { background: var(--tile-hover); }
+.msel-b[aria-expanded="true"] { box-shadow: 0 0 0 2px var(--action-soft); }
+.msel-b svg { width: 14px; height: 14px; }
+.msel-n { min-width: 20px; height: 20px; border-radius: 999px; background: var(--mark); color: var(--mark-ink); font: 600 11px/20px var(--font-mono); text-align: center; padding: 0 5px; }
+.msel-n:empty { display: none; }
+.msel-pop { position: absolute; z-index: 35; top: calc(100% + 6px); left: 0; width: max-content; min-width: 240px; max-width: min(360px, 86vw); padding: 10px; border-radius: 16px; display: grid; gap: 4px;
+  background: var(--panel); -webkit-backdrop-filter: var(--glass-blur); backdrop-filter: var(--glass-blur); border: 1px solid var(--line); box-shadow: var(--shadow); }
+.mopt { display: flex; align-items: center; gap: 10px; border: 0; background: none; color: var(--ink); text-align: left; padding: 8px 10px; border-radius: 10px; min-height: 36px; font-size: 13.5px; }
+.mopt:hover { background: var(--tile-hover); }
+.mopt .bx { width: 18px; height: 18px; border-radius: 5px; border: 1.5px solid var(--ink-2); flex: none; display: grid; place-items: center; }
+.mopt[aria-pressed="true"] .bx { background: var(--action); border-color: var(--action); }
+.mopt[aria-pressed="true"] .bx::after { content: ""; width: 5px; height: 9px; border: solid #fff; border-width: 0 2px 2px 0; transform: rotate(45deg) translate(-1px, -1px); }
+.mopt .sc { font: 600 11px/1 var(--font-mono); color: var(--ink-2); width: 30px; }
+.mopt .ct { margin-left: auto; font: 500 12px/1 var(--font-mono); color: var(--ink-2); }
+.mpop-f { display: flex; justify-content: space-between; gap: 8px; padding-top: 6px; margin-top: 4px; border-top: 1px solid var(--line-2); }
+.selpills { display: flex; flex-wrap: wrap; gap: 6px; margin: -8px 0 16px; }
+.selpills:empty { display: none; }
+.selp { display: inline-flex; align-items: center; gap: 4px; padding: 4px 4px 4px 12px; border-radius: 999px; background: var(--action-soft); color: var(--ink); font-size: 12.5px; border: 1px solid var(--line-2); }
+.selp button { border: 0; background: none; color: inherit; width: 24px; height: 24px; border-radius: 999px; font-size: 15px; line-height: 1; }
+.selp button:hover { background: var(--tile-hover); }
+.kit { grid-template-columns: minmax(0, 1fr); }
+.kit > *, .kit-sec > *, .kit-sec { min-width: 0; }
+.kit-sel { max-width: 100%; text-overflow: ellipsis; }
+@media (max-width: 1180px) { .mnav { display: flex; gap: 6px; overflow-x: auto; margin: 0 0 14px; } .mnav .navi { width: auto; flex: none; border: 1px solid var(--line); border-radius: 999px; min-height: 36px; } }
 .card.pal .pal-strip { display: flex; height: 64px; }
 .pal-sw { flex: 1; border: 0; padding: 0; min-width: 0; cursor: copy; }
 .pal-sw:focus-visible { outline-offset: -3px; }
@@ -629,16 +662,12 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
 </header>
 
 <div class="shell">
-  <aside class="side" id="side" aria-label="Filtros">
+  <aside class="side" id="side" aria-label="Navegação e filtros">
     <div style="display:flex;justify-content:space-between;align-items:center">
-      <h2 style="margin:0">Segmentos</h2>
-      <button class="xbtn side-close" id="sideClose" type="button" aria-label="Fechar filtros">×</button>
+      <h2 style="margin:0">Catálogo</h2>
+      <button class="xbtn side-close" id="sideClose" type="button" aria-label="Fechar">×</button>
     </div>
-    <div class="seglist" id="segList" style="margin-top:-12px"></div>
-    <div>
-      <h2>Tipo de tela</h2>
-      <div class="chips" id="screenChips"></div>
-    </div>
+    <nav class="sidenav" aria-label="Seções do catálogo" id="sideNav"></nav>
     <div id="kindBox">
       <h2>Formato</h2>
       <div class="chips" id="kindChips"></div>
@@ -669,15 +698,12 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
         <p id="showSub"></p>
       </div>
     </div>
-    <div class="tabs" role="tablist" aria-label="Tipo de item">
-      <button class="tab" role="tab" id="tab-templates" data-tab="templates" aria-controls="grid">Templates<span class="tc" id="tc-templates"></span></button>
-      <button class="tab" role="tab" id="tab-components" data-tab="components" aria-controls="grid">Componentes<span class="tc" id="tc-components"></span></button>
-      <button class="tab" role="tab" id="tab-references" data-tab="references" aria-controls="grid">Referências<span class="tc" id="tc-references"></span></button>
-      <button class="tab" role="tab" id="tab-palettes" data-tab="palettes" aria-controls="grid">Paletas<span class="tc" id="tc-palettes"></span></button>
-    </div>
+    <nav class="mnav" id="mNav" aria-label="Seções do catálogo"></nav>
     <div class="toolbar">
       <button class="btn sm filters-btn" id="filtersBtn" type="button" aria-controls="side">Filtros</button>
-      <span class="tool-l" id="platLbl">Plataformas</span>
+      <div class="msel" id="mselSeg"><button class="msel-b" type="button" data-msel="seg" aria-expanded="false" aria-controls="popSeg">Segmentos<span class="msel-n" id="nSeg"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button><div class="msel-pop" id="popSeg" role="group" aria-label="Segmentos (escolha vários)" hidden></div></div>
+      <div class="msel" id="mselScr"><button class="msel-b" type="button" data-msel="scr" aria-expanded="false" aria-controls="popScr">Tipo de tela<span class="msel-n" id="nScr"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button><div class="msel-pop" id="popScr" role="group" aria-label="Tipos de tela (escolha vários)" hidden></div></div>
+      <span class="tool-l" id="platLbl">Plataforma</span>
       <div class="seg-ctl" role="group" aria-labelledby="platLbl">
         <button type="button" id="plat-mobile" data-plat="mobile">Mobile</button>
         <button type="button" id="plat-desktop" data-plat="desktop">Desktop</button>
@@ -691,6 +717,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
       </select>
       <span id="activeQ"></span>
     </div>
+    <div class="selpills" id="selPills"></div>
     <div class="grid" id="grid" role="tabpanel" aria-live="polite">
       <div class="skel"></div><div class="skel"></div><div class="skel"></div>
       <p class="sr">Carregando catálogo…</p>
@@ -874,15 +901,15 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
   };
 
   var D = null, ALL = {}, segRules = {}, segTpl = {}, LIST = [], INSP = [], inspShown = false;
-  var S = { tab: "templates", seg: "", screen: "", cat: "", kind: "", plats: ["mobile", "desktop", "website"], sort: "recent", q: "", motion: "", motionV: "", motionT: "", kit: { tpl: null, pal: null, cmps: [], refs: [] } };
+  var S = { tab: "templates", seg: "", screen: "", cat: "", kind: "", plats: ["desktop"], sort: "recent", q: "", segs: [], screens: [], motion: "", motionV: "", motionT: "", kit: { tpl: null, pal: null, cmps: [], refs: [] } };
   var drawerReturn = null, drawerPv = null;
 
   function $(id) { return document.getElementById(id); }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function md(s) { return esc(s).replace(/`([^`]+)`/g, "<code>$1</code>"); }
   function norm(s) { return String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
-  function load() { try { var v = JSON.parse(localStorage.getItem(LS_KEY) || "null"); if (v && typeof v === "object") { ["tab", "seg", "screen", "cat", "kind", "sort", "motion", "motionV", "motionT"].forEach(function (k) { if (typeof v[k] === "string") S[k] = v[k]; }); if (S.motion && !S.motionV && !S.motionT) { S.motionV = S.motionT = S.motion; } S.motion = ""; if (Array.isArray(v.plats) && v.plats.length) S.plats = v.plats; if (v.kit && typeof v.kit === "object") S.kit = { tpl: v.kit.tpl || null, pal: v.kit.pal || null, cmps: v.kit.cmps || [], refs: v.kit.refs || [] }; } } catch (e) { } }
-  function save() { try { localStorage.setItem(LS_KEY, JSON.stringify({ tab: S.tab, seg: S.seg, screen: S.screen, cat: S.cat, kind: S.kind, plats: S.plats, sort: S.sort, motionV: S.motionV, motionT: S.motionT, kit: S.kit })); } catch (e) { } }
+  function load() { try { var v = JSON.parse(localStorage.getItem(LS_KEY) || "null"); if (v && typeof v === "object") { ["tab", "seg", "screen", "cat", "kind", "sort", "motion", "motionV", "motionT"].forEach(function (k) { if (typeof v[k] === "string") S[k] = v[k]; }); if (S.motion && !S.motionV && !S.motionT) { S.motionV = S.motionT = S.motion; } S.motion = ""; if (Array.isArray(v.plats) && v.plats.length === 1) S.plats = v.plats; if (Array.isArray(v.segs)) S.segs = v.segs; else if (v.seg) S.segs = [v.seg]; if (Array.isArray(v.screens)) S.screens = v.screens; else if (v.screen) S.screens = [v.screen]; if (v.kit && typeof v.kit === "object") S.kit = { tpl: v.kit.tpl || null, pal: v.kit.pal || null, cmps: v.kit.cmps || [], refs: v.kit.refs || [] }; } } catch (e) { } }
+  function save() { try { localStorage.setItem(LS_KEY, JSON.stringify({ tab: S.tab, segs: S.segs, screens: S.screens, cat: S.cat, kind: S.kind, plats: S.plats, sort: S.sort, motionV: S.motionV, motionT: S.motionT, kit: S.kit })); } catch (e) { } }
   var toastT = null;
   function toast(msg) { var t = $("toast"); t.textContent = msg; t.hidden = false; clearTimeout(toastT); toastT = setTimeout(function () { t.hidden = true; }, 2200); }
   function copyText(text, onOk, onFail) {
@@ -981,8 +1008,8 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
   function passFilters(it, kind, opts) {
     opts = opts || {};
     if (kind === "palettes") return match(it, S.q);
-    if (!opts.noSeg && S.seg) { if (kind === "references" ? (it.segments || []).indexOf(S.seg) < 0 : it.segment !== S.seg) return false; }
-    if (S.screen && (it.screens || []).indexOf(S.screen) < 0) return false;
+    if (!opts.noSeg && S.segs.length) { if (kind === "references" ? !(it.segments || []).some(function (s) { return S.segs.indexOf(s) >= 0; }) : S.segs.indexOf(it.segment) < 0) return false; }
+    if (!opts.noScr && S.screens.length && !(it.screens || []).some(function (s) { return S.screens.indexOf(s) >= 0; })) return false;
     if (kind === "components" && S.cat && it.category !== S.cat) return false;
     if (kind === "references" && S.kind && it.kind !== S.kind) return false;
     if (kind !== "templates" && it.platforms && it.platforms.length && !it.platforms.some(function (p) { return S.plats.indexOf(p) >= 0; })) return false;
@@ -1080,17 +1107,25 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
     }).join("");
     if (!inspShown) { inspShown = true; if (!RM.matches) { box.classList.add("enter"); setTimeout(function () { box.classList.remove("enter"); }, 1200); } }
   }
+  var navCounts = {};
+  var NAV_ITEMS = [
+    ["templates", "Templates", '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M3 9h18M9 21V9"></path></svg>'],
+    ["components", "Componentes", '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect></svg>'],
+    ["palettes", "Paletas", '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.7-.9 1.4-1.8-.4-1 .2-2.2 1.4-2.2H17a4 4 0 0 0 4-4c0-5.5-4-10-9-10Z"></path><circle cx="7.5" cy="11" r="1"></circle><circle cx="10" cy="7" r="1"></circle><circle cx="15" cy="7.5" r="1"></circle></svg>'],
+    ["references", "Referências", '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"></rect><circle cx="9" cy="10" r="2"></circle><path d="m21 16-5-5-9 9"></path></svg>']
+  ];
   function render() {
     if (!D) return;
     ["templates", "components", "references", "palettes"].forEach(function (k) {
       var n = D[k].filter(function (it) { return passFilters(it, k); }).length;
-      $("tc-" + k).textContent = n;
-      var tb = $("tab-" + k); tb.setAttribute("aria-selected", S.tab === k); tb.tabIndex = S.tab === k ? 0 : -1;
+      navCounts[k] = n;
     });
+    var navH = NAV_ITEMS.map(function (x) { return '<button class="navi" type="button" data-tab="' + x[0] + '"' + (S.tab === x[0] ? ' aria-current="page"' : "") + '>' + x[2] + '<span>' + x[1] + '</span><span class="ct">' + navCounts[x[0]] + '</span></button>'; }).join("");
+    $("sideNav").innerHTML = navH; $("mNav").innerHTML = navH;
     var info = TAB_INFO[S.tab];
     var list = sorted(D[S.tab].filter(function (it) { return passFilters(it, S.tab); }));
     if (S.tab === "references") LIST = list.map(function (r) { return r.code; });
-    $("showTitle").innerHTML = esc(S.seg ? info[0] + " " + segName(S.seg) : info[0]) + '<span class="cnt">' + list.length + '</span>';
+    $("showTitle").innerHTML = esc(S.segs.length && S.tab !== "palettes" ? info[0] + " · " + S.segs.map(segName).join(", ") : info[0]) + '<span class="cnt">' + list.length + '</span>';
     $("showSub").textContent = info[1];
     var g = $("grid");
     g.className = "grid" + (S.tab === "references" ? " refs" : "");
@@ -1103,12 +1138,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
       else g.innerHTML = list.map(S.tab === "templates" ? cardTpl : S.tab === "palettes" ? cardPal : cardCmp).join("");
     }
     // filtros
-    $("segList").innerHTML = '<button class="segbtn" type="button" id="seg-all" data-seg="" aria-pressed="' + (!S.seg) + '"><span class="sc">—</span>Todos<span class="ct">' + D[S.tab].filter(function (it) { return passFilters(it, S.tab, { noSeg: true }); }).length + '</span></button>' +
-      D.segments.map(function (s) {
-        var n = D[S.tab].filter(function (it) { return (S.tab === "references" ? (it.segments || []).indexOf(s.code) >= 0 : it.segment === s.code) && passFilters(it, S.tab, { noSeg: true }); }).length;
-        return '<button class="segbtn" type="button" id="seg-' + s.code + '" data-seg="' + s.code + '" aria-pressed="' + (S.seg === s.code) + '"><span class="sc">' + s.code + '</span>' + esc(s.name) + '<span class="ct">' + n + '</span></button>';
-      }).join("");
-    $("screenChips").innerHTML = SCREENS.map(function (s, i) { return '<button class="chip" type="button" id="scr-' + i + '" data-screen="' + s + '" aria-pressed="' + (S.screen === s) + '">' + s + '</button>'; }).join("");
+    renderMsel();
     var cats = CATS.filter(function (c) { return D.components.some(function (x) { return x.category === c; }); });
     $("catChips").innerHTML = cats.map(function (c, i) { return '<button class="chip" type="button" id="cat-' + i + '" data-cat="' + c + '" aria-pressed="' + (S.cat === c) + '">' + c + '</button>'; }).join("");
     $("catBox").hidden = S.tab !== "components";
@@ -1149,6 +1179,22 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
   document.addEventListener("mouseover", function (e) { var b = e.target.closest(".m-media, .insp-tile, .t-ref, .gal button"); if (!b) return; var im = b.querySelector("img[data-loop]"); if (im) playLoop(im, true); });
   document.addEventListener("mouseout", function (e) { var b = e.target.closest(".t-ref, .gal button"); if (!b || b.contains(e.relatedTarget)) return; var im = b.querySelector("img[data-loop]"); if (im) stopLoop(im); });
 
+  function renderMsel() {
+    var tab = S.tab === "palettes" ? "templates" : S.tab;
+    $("popSeg").innerHTML = D.segments.map(function (s) {
+      var n = D[tab].filter(function (it) { return (tab === "references" ? (it.segments || []).indexOf(s.code) >= 0 : it.segment === s.code) && passFilters(it, tab, { noSeg: true }); }).length;
+      return '<button class="mopt" type="button" data-segm="' + s.code + '" aria-pressed="' + (S.segs.indexOf(s.code) >= 0) + '"><span class="bx"></span><span class="sc">' + s.code + '</span>' + esc(s.name) + '<span class="ct">' + n + '</span></button>';
+    }).join("") + '<div class="mpop-f"><button class="btn sm" type="button" data-mclear="seg">Limpar</button><button class="btn sm primary" type="button" data-mclose="1">Pronto</button></div>';
+    $("popScr").innerHTML = SCREENS.map(function (s) {
+      var n = D[tab].filter(function (it) { return (it.screens || []).indexOf(s) >= 0 && passFilters(it, tab, { noScr: true }); }).length;
+      return '<button class="mopt" type="button" data-scrm="' + esc(s) + '" aria-pressed="' + (S.screens.indexOf(s) >= 0) + '"><span class="bx"></span>' + esc(s) + '<span class="ct">' + n + '</span></button>';
+    }).join("") + '<div class="mpop-f"><button class="btn sm" type="button" data-mclear="scr">Limpar</button><button class="btn sm primary" type="button" data-mclose="1">Pronto</button></div>';
+    $("nSeg").textContent = S.segs.length || ""; $("nScr").textContent = S.screens.length || "";
+    $("mselSeg").hidden = $("mselScr").hidden = S.tab === "palettes";
+    $("selPills").innerHTML = S.tab === "palettes" ? "" : S.segs.map(function (c) { return '<span class="selp">' + esc(segName(c)) + '<button type="button" data-unseg="' + c + '" aria-label="Tirar o filtro ' + esc(segName(c)) + '">×</button></span>'; }).join("") +
+      S.screens.map(function (s) { return '<span class="selp">' + esc(s) + '<button type="button" data-unscr="' + esc(s) + '" aria-label="Tirar o filtro ' + esc(s) + '">×</button></span>'; }).join("");
+  }
+  function closeMsel(except) { ["Seg", "Scr"].forEach(function (k) { if (k === except) return; $("pop" + k).hidden = true; var b = document.querySelector('[data-msel="' + k.toLowerCase() + '"]'); if (b) b.setAttribute("aria-expanded", "false"); }); }
   function kitRow(code) {
     var it = ALL[code]; if (!it) return "";
     return '<div class="kit-item"><span class="code marked">' + esc(code) + '</span><button class="nm" type="button" data-open="' + esc(code) + '" style="border:0;background:none;text-align:left;padding:0">' + esc(it.name) + '</button><button class="rm" type="button" data-rm="' + esc(code) + '" aria-label="Remover ' + esc(code) + ' do kit">×</button></div>';
@@ -1270,7 +1316,8 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
         '<dt>Tipo</dt><dd>' + esc(it.kind) + ' · ' + esc(it.mode) + '</dd>' + (it.note ? '<dt>Nota</dt><dd>' + md(it.note) + '</dd>' : "") + (it.source ? '<dt>Fonte</dt><dd>' + md(it.source) + '</dd>' : "") + '</dl>' +
         (it.adjusted ? '<p style="color:var(--ink-2);font-size:12.5px;margin:8px 0 0">Algum texto foi escurecido ou clareado para chegar a 4,5:1.</p>' : "") + (it.brand_only ? '<p style="color:var(--ink-2);font-size:12.5px;margin:8px 0 0">Violeta/lilás: só com marca ou escolha explícita (regra da skill design-direction).</p>' : "") +
         '<p style="margin:10px 0 0"><button class="btn sm" type="button" data-copypal="' + code + '">Copiar tokens CSS</button></p></div>';
-      b += refGallery(it);
+      if ((it.source_posts || []).length && !(it.ref_codes || []).length) b += '<div class="dsec"><h3>Post original</h3><ul class="rules">' + it.source_posts.map(function (s) { return '<li><a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.author + " · " + s.name) + '</a></li>'; }).join("") + '</ul></div>';
+      else b += refGallery(it);
     } else if (it.type === "component") {
       b += '<div class="dsec"><div class="pvbig">' + cmpPreview(it) + '</div><p style="color:var(--ink-2);font-size:12.5px;margin:8px 0 0">Esquema da categoria “' + esc(it.category) + '” nas cores do ' + esc((segTpl[it.segment] || {}).code || "tema neutro") + '.</p></div>';
       b += '<div class="dsec"><h3>Componente</h3><dl class="kv"><dt>Descrição</dt><dd>' + md(it.description) + '</dd>' + (it.anatomy ? '<dt>Anatomia</dt><dd>' + md(it.anatomy) + '</dd>' : "") + (it.states ? '<dt>Estados</dt><dd>' + md(it.states) + '</dd>' : "") + '<dt>Regras</dt><dd>' + md(it.rules) + '</dd><dt>Plataformas</dt><dd>' + it.platforms.map(function (p) { return PLAT_NAMES[p]; }).join(", ") + '</dd><dt>Categoria</dt><dd>' + esc(it.category) + '</dd>' + (it.refs ? '<dt>Fontes</dt><dd>' + md(it.refs) + '</dd>' : "") + '</dl></div>';
@@ -1546,6 +1593,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
 
   /* ---------- eventos ---------- */
   document.addEventListener("click", function (e) {
+    if (!e.target.closest(".msel")) closeMsel();
     var t = e.target.closest("button, a"); if (!t) { if (!e.target.closest(".search")) $("results").hidden = true; return; }
     if (!t.closest(".search")) $("results").hidden = true;
     var d = t.dataset;
@@ -1556,14 +1604,17 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
     if (d.open) { $("results").hidden = true; if (!$("lb").hidden && ALL[d.open] && ALL[d.open].type !== "reference") closeLB(); openDrawer(d.open); return; }
     if (d.rm) { toggleKit(d.rm); return; }
     if (d.tab) { S.tab = d.tab; save(); render(); return; }
-    if (d.seg !== undefined && t.classList.contains("segbtn")) { S.seg = d.seg; save(); render(); return; }
-    if (d.screen) { S.screen = S.screen === d.screen ? "" : d.screen; save(); render(); return; }
+    if (d.msel) { var K = d.msel === "seg" ? "Seg" : "Scr", pop = $("pop" + K), open = pop.hidden; closeMsel(); pop.hidden = !open; t.setAttribute("aria-expanded", open ? "true" : "false"); return; }
+    if (d.segm) { var i1 = S.segs.indexOf(d.segm); if (i1 >= 0) S.segs.splice(i1, 1); else S.segs.push(d.segm); save(); render(); var bb = document.querySelector('[data-segm="' + d.segm + '"]'); if (bb) bb.focus(); return; }
+    if (d.scrm) { var i2 = S.screens.indexOf(d.scrm); if (i2 >= 0) S.screens.splice(i2, 1); else S.screens.push(d.scrm); save(); render(); var bs2 = document.querySelector('[data-scrm="' + d.scrm + '"]'); if (bs2) bs2.focus(); return; }
+    if (d.mclear) { if (d.mclear === "seg") S.segs = []; else S.screens = []; save(); render(); return; }
+    if (d.mclose) { closeMsel(); return; }
+    if (d.unseg) { S.segs = S.segs.filter(function (x) { return x !== d.unseg; }); save(); render(); return; }
+    if (d.unscr) { S.screens = S.screens.filter(function (x) { return x !== d.unscr; }); save(); render(); return; }
     if (d.cat) { S.cat = S.cat === d.cat ? "" : d.cat; save(); render(); return; }
     if (d.kind) { S.kind = S.kind === d.kind ? "" : d.kind; save(); render(); return; }
     if (d.plat) {
-      var i = S.plats.indexOf(d.plat);
-      if (i >= 0) { if (S.plats.length === 1) { toast("Deixe ao menos uma plataforma ligada."); return; } S.plats.splice(i, 1); } else S.plats.push(d.plat);
-      S.plats.sort(function (a, b) { return ["mobile", "desktop", "website"].indexOf(a) - ["mobile", "desktop", "website"].indexOf(b); });
+      S.plats = [d.plat];
       save(); render(); return;
     }
     if (d.dpv) { drawerPv = d.dpv; openDrawer($("drawer").dataset.code, true); return; }
@@ -1575,7 +1626,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
     if (d.act === "clearf") { clearFilters(); return; }
     if (d.act === "tab-references") { S.tab = "references"; save(); render(); return; }
   });
-  function clearFilters() { S.seg = ""; S.screen = ""; S.cat = ""; S.kind = ""; S.plats = ["mobile", "desktop", "website"]; save(); render(); }
+  function clearFilters() { S.segs = []; S.screens = []; S.cat = ""; S.kind = ""; save(); render(); }
   $("clearFilters").addEventListener("click", clearFilters);
   $("sort").addEventListener("change", function () { S.sort = this.value; save(); render(); });
   $("q").addEventListener("input", renderResults);
@@ -1591,11 +1642,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
     else if (e.key === "ArrowUp") { e.preventDefault(); (i > 0 ? bs[i - 1] : $("q")).focus(); }
     else if (e.key === "Escape") { $("results").hidden = true; $("q").focus(); }
   });
-  document.querySelector(".tabs").addEventListener("keydown", function (e) {
-    if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
-    var tabs = ["templates", "components", "references", "palettes"], i = tabs.indexOf(S.tab);
-    S.tab = tabs[(i + (e.key === "ArrowRight" ? 1 : 2)) % 3]; save(); render(); $("tab-" + S.tab).focus();
-  });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && (!$("popSeg").hidden || !$("popScr").hidden)) { closeMsel(); } });
   document.addEventListener("keydown", function (e) {
     var tag = (e.target.tagName || "").toLowerCase(), typing = tag === "input" || tag === "textarea" || tag === "select";
     if ((e.metaKey || e.ctrlKey) && (e.key === "k" || e.key === "K") && $("lb").hidden) { e.preventDefault(); $("q").focus(); $("q").select(); return; }

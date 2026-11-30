@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-30T22:54:26Z",
+ "gerado_em": "2026-11-30T23:06:30Z",
  "fontes": {
   "scratch": "<scratchpad da sessão>",
   "pastas": [
@@ -5235,7 +5235,11 @@
     "imagem": "prints/DfEmKLLFEDi_1.jpg"
    },
    "fonte": "achados2/prints-jpg/rodada-1",
-   "doc": "docs/achados/rodada-1.md"
+   "doc": "docs/achados/rodada-1.md",
+   "curadoria": {
+    "classe": "paleta",
+    "motivo": "carrossel só de paletas (rampas de 6 tons); está na aba Paletas (PAL-019 a PAL-033)"
+   }
   },
   {
    "id_post": "DfRucYFjrac",
@@ -5391,7 +5395,11 @@
     "imagem": "prints/DfUnwyQGCTA_1.jpg"
    },
    "fonte": "achados2/prints-jpg/rodada-1",
-   "doc": "docs/achados/rodada-1.md"
+   "doc": "docs/achados/rodada-1.md",
+   "curadoria": {
+    "classe": "paleta",
+    "motivo": "carrossel só de paletas (rampas de 6 tons); está na aba Paletas (PAL-019 a PAL-033)"
+   }
   },
   {
    "id_post": "DfUvP_ulPC6",

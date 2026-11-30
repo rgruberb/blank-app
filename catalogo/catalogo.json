@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T22:54:53Z",
+ "generated_at": "2026-11-30T23:06:56Z",
  "theme_skills": [
   "design-direction",
   "dashboard-ui",
@@ -202,11 +202,11 @@
    "code": "GER",
    "name": "Geral",
    "skill": null,
-   "count": 51,
+   "count": 49,
    "counts": {
     "templates": 0,
     "components": 0,
-    "references": 51
+    "references": 49
    },
    "rules": {
     "tone": "Referências gerais das skills de tema e plataforma (design-direction, dashboard-ui, ui-motion, ux-patterns, mobile-app-ui, desktop-app-ui, website-ui). Valem para qualquer segmento, abaixo das regras do segmento."
@@ -11013,92 +11013,6 @@
   {
    "type": "reference",
    "kind": "carrossel",
-   "id_post": "DfEmKLLFEDi",
-   "name": "anuncia 9 paletas premium para projetos de UI e lista uma por linha…",
-   "author": "@uiuxaadi",
-   "author_name": "",
-   "url": "https://www.instagram.com/p/DfEmKLLFEDi/",
-   "what": "Mocha Earth: template de 6 cápsulas com hex e brilho lateral",
-   "when": "Mostrar o formato \"rampa de 6 tons\"",
-   "caption": "anuncia 9 paletas premium para projetos de UI e lista uma por linha, com emoji e dois adjetivos de clima: 💜 Purple Haze (futurista e elegante), 🌿 Forest Glow (fresca e terrosa), 🧡 Sunset Fusion (vibrante e enérgica), 🌸 Rose Blush (ousada e divertida), 🌊 Arctic Blue (fria e profissional), 🩵 Ocean Teal (calma e moderna), 💗 Neon Pop (vibrante e chamativa), 🫒 Olive Luxe (natural e sofisticada), 🤎 Mocha Earth (quente e atemporal). Pede para salvar, pergunta qual paleta a pessoa escolheria e manda seguir @uiuxaadi. Hashtags: #uidesign #uxdesign #colorpalette #figmadesign #designinspiration. (O…",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "mobile",
-    "desktop",
-    "website"
-   ],
-   "skills": [
-    "design-direction"
-   ],
-   "date_added": "2026-11-18T15:13:04Z",
-   "date_source": "git",
-   "date_origin": null,
-   "duration": null,
-   "aliases": [
-    "DfEmKLLFEDi_1.jpg",
-    "DfEmKLLFEDi_2.jpg",
-    "DfEmKLLFEDi_3.jpg"
-   ],
-   "image": "referencias/prints/DfEmKLLFEDi_1.jpg",
-   "doc": "docs/achados/rodada-1.md",
-   "skill_images": [
-    ".claude/skills/design-direction/assets/visual-refs/DfEmKLLFEDi_1.jpg"
-   ],
-   "screens": [
-    "lista/tabela",
-    "formulário",
-    "marca/cor"
-   ],
-   "code": "REF-0075",
-   "media": [
-    {
-     "src": "media/REF-0075/1.jpg",
-     "w": 360,
-     "h": 450,
-     "t": null
-    },
-    {
-     "src": "media/REF-0075/2.jpg",
-     "w": 360,
-     "h": 450,
-     "t": null
-    },
-    {
-     "src": "media/REF-0075/3.jpg",
-     "w": 240,
-     "h": 300,
-     "t": null
-    }
-   ],
-   "thumb": "media/REF-0075/1.jpg",
-   "thumb_w": 360,
-   "thumb_h": 450,
-   "loop": null,
-   "tags": [
-    "@uiuxaadi",
-    "GER",
-    "IA",
-    "carrossel",
-    "dark mode",
-    "design-direction",
-    "desktop",
-    "formulário",
-    "lista/tabela",
-    "login",
-    "marca/cor",
-    "mobile",
-    "paleta",
-    "referência",
-    "website"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "carrossel",
    "id_post": "DfUWa0jAed7",
    "name": "Here's an exploration of a simple / MediCore — Healthcare Dashboard UI…",
    "author": "@uiuxsharon",
@@ -11170,88 +11084,6 @@
     "mobile",
     "referência",
     "segmento-saude",
-    "website"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "carrossel",
-   "id_post": "DfUnwyQGCTA",
-   "name": "anuncia \"8 paletas incríveis\" para UI, cada uma com dois adjetivos…",
-   "author": "@uiuxaadi",
-   "author_name": "",
-   "url": "https://www.instagram.com/p/DfUnwyQGCTA/",
-   "what": "Ruby, com o rótulo `#243A66` errado sobre um swatch rosa",
-   "when": "Lembrar de conferir hex de post",
-   "caption": "anuncia \"8 paletas incríveis\" para UI, cada uma com dois adjetivos: Ruby (ousada e romântica), Aqua (fresca e futurista), Forest (calma e natural), Plum (elegante e luxuosa), Violet (criativa e moderna), Monochrome (atemporal e minimalista), Slate (elegante e profissional), Serenity (suave e relaxante). Pede para salvar e seguir. Hashtags: #uiuxdesign #colorpalette #uidesign #designinspiration #figma webdesign colortheory. - Slide a slide (mesmo template do post anterior: 6 cápsulas empilhadas com hex em sans, fundo com brilho na cor da paleta e `@uiuxaadi` entre fios no rodapé): 1. Ruby —…",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "website"
-   ],
-   "skills": [
-    "design-direction"
-   ],
-   "date_added": "2026-11-18T15:13:04Z",
-   "date_source": "git",
-   "date_origin": null,
-   "duration": null,
-   "aliases": [
-    "DfUnwyQGCTA_1.jpg",
-    "DfUnwyQGCTA_2.jpg",
-    "DfUnwyQGCTA_3.jpg"
-   ],
-   "image": "referencias/prints/DfUnwyQGCTA_1.jpg",
-   "doc": "docs/achados/rodada-1.md",
-   "skill_images": [
-    ".claude/skills/design-direction/assets/visual-refs/DfUnwyQGCTA_1.jpg"
-   ],
-   "screens": [
-    "lista/tabela",
-    "formulário",
-    "marca/cor"
-   ],
-   "code": "REF-0078",
-   "media": [
-    {
-     "src": "media/REF-0078/1.jpg",
-     "w": 360,
-     "h": 450,
-     "t": null
-    },
-    {
-     "src": "media/REF-0078/2.jpg",
-     "w": 240,
-     "h": 300,
-     "t": null
-    },
-    {
-     "src": "media/REF-0078/3.jpg",
-     "w": 240,
-     "h": 300,
-     "t": null
-    }
-   ],
-   "thumb": "media/REF-0078/1.jpg",
-   "thumb_w": 360,
-   "thumb_h": 450,
-   "loop": null,
-   "tags": [
-    "#243A66",
-    "@uiuxaadi",
-    "GER",
-    "IA",
-    "carrossel",
-    "design-direction",
-    "formulário",
-    "lista/tabela",
-    "login",
-    "marca/cor",
-    "paleta",
-    "referência",
     "website"
    ],
    "cited_by": []
@@ -17036,7 +16868,8 @@
    "segment": "GER",
    "ref_codes": [
     "REF-0004"
-   ]
+   ],
+   "source_posts": []
   },
   {
    "name": "Marshmallow White + Galactic Violet + Bubblegum Pink",
@@ -17105,7 +16938,8 @@
    "segment": "GER",
    "ref_codes": [
     "REF-0004"
-   ]
+   ],
+   "source_posts": []
   },
   {
    "name": "Aqua Jade + Midnight Abyss + Baby Pink",
@@ -17174,7 +17008,8 @@
    "segment": "GER",
    "ref_codes": [
     "REF-0004"
-   ]
+   ],
+   "source_posts": []
   },
   {
    "name": "Mandarin Orange + Forest Green + Crest Yellow",
@@ -17243,7 +17078,8 @@
    "segment": "GER",
    "ref_codes": [
     "REF-0005"
-   ]
+   ],
+   "source_posts": []
   },
   {
    "name": "Onyx Black + Electric Indigo + Tropical Mint",
@@ -17312,7 +17148,8 @@
    "segment": "GER",
    "ref_codes": [
     "REF-0005"
-   ]
+   ],
+   "source_posts": []
   },
   {
    "name": "Seal Blue + Navy Blue + Crimson Pink",
@@ -17381,7 +17218,8 @@
    "segment": "GER",
    "ref_codes": [
     "REF-0005"
-   ]
+   ],
+   "source_posts": []
   },
   {
    "name": "Obsidian Black + Ice Grey + Racing Red",
@@ -17450,7 +17288,8 @@
    "segment": "GER",
    "ref_codes": [
     "REF-0008"
-   ]
+   ],
+   "source_posts": []
   },
   {
    "name": "Deep Charcoal + Electric Violet + Acid Lime",
@@ -17519,7 +17358,8 @@
    "segment": "GER",
    "ref_codes": [
     "REF-0008"
-   ]
+   ],
+   "source_posts": []
   },
   {
    "name": "Raspberry Pink + Pale Pink + Butter Yellow",
@@ -17588,7 +17428,8 @@
    "segment": "GER",
    "ref_codes": [
     "REF-0008"
-   ]
+   ],
+   "source_posts": []
   },
   {
    "name": "Cream + Ink Black + Burnt Orange",
@@ -17657,7 +17498,8 @@
    "segment": "GER",
    "ref_codes": [
     "REF-0009"
-   ]
+   ],
+   "source_posts": []
   },
   {
    "name": "Navy + White + Hot Pink",
@@ -17726,7 +17568,8 @@
    "segment": "GER",
    "ref_codes": [
     "REF-0009"
-   ]
+   ],
+   "source_posts": []
   },
   {
    "name": "Charcoal + Sand + Electric Blue",
@@ -17795,7 +17638,8 @@
    "segment": "GER",
    "ref_codes": [
     "REF-0009"
-   ]
+   ],
+   "source_posts": []
   },
   {
    "name": "Midnight Black + Electric Blue + Neon Green",
@@ -17864,7 +17708,8 @@
    "segment": "GER",
    "ref_codes": [
     "REF-0007"
-   ]
+   ],
+   "source_posts": []
   },
   {
    "name": "Deep Purple + Soft Teal + Aurora Light",
@@ -17933,7 +17778,8 @@
    "segment": "GER",
    "ref_codes": [
     "REF-0007"
-   ]
+   ],
+   "source_posts": []
   },
   {
    "name": "Sky Blue + Grass Green + Sunset Peach",
@@ -18002,7 +17848,8 @@
    "segment": "GER",
    "ref_codes": [
     "REF-0007"
-   ]
+   ],
+   "source_posts": []
   },
   {
    "name": "Midnight Navy + Soft Blue + Coral Orange",
@@ -18069,7 +17916,8 @@
     "paleta"
    ],
    "segment": "GER",
-   "ref_codes": []
+   "ref_codes": [],
+   "source_posts": []
   },
   {
    "name": "Deep Burgundy + Pale Pink/creme + Mustard",
@@ -18136,7 +17984,8 @@
     "paleta"
    ],
    "segment": "GER",
-   "ref_codes": []
+   "ref_codes": [],
+   "source_posts": []
   },
   {
    "name": "Neon Black + Powder Blue + Poppy Red",
@@ -18203,7 +18052,8 @@
     "paleta"
    ],
    "segment": "GER",
-   "ref_codes": []
+   "ref_codes": [],
+   "source_posts": []
   },
   {
    "name": "Mocha Earth",
@@ -18276,9 +18126,20 @@
     "rampa"
    ],
    "segment": "GER",
-   "ref_codes": [
-    "REF-0075",
-    "REF-0078"
+   "ref_codes": [],
+   "source_posts": [
+    {
+     "code": "REF-0075",
+     "url": "https://www.instagram.com/p/DfEmKLLFEDi/",
+     "author": "@uiuxaadi",
+     "name": "anuncia 9 paletas premium para projetos de UI e lista uma por linha…"
+    },
+    {
+     "code": "REF-0078",
+     "url": "https://www.instagram.com/p/DfUnwyQGCTA/",
+     "author": "@uiuxaadi",
+     "name": "anuncia \"8 paletas incríveis\" para UI, cada uma com dois adjetivos…"
+    }
    ]
   },
   {
@@ -18352,9 +18213,20 @@
     "rampa"
    ],
    "segment": "GER",
-   "ref_codes": [
-    "REF-0075",
-    "REF-0078"
+   "ref_codes": [],
+   "source_posts": [
+    {
+     "code": "REF-0075",
+     "url": "https://www.instagram.com/p/DfEmKLLFEDi/",
+     "author": "@uiuxaadi",
+     "name": "anuncia 9 paletas premium para projetos de UI e lista uma por linha…"
+    },
+    {
+     "code": "REF-0078",
+     "url": "https://www.instagram.com/p/DfUnwyQGCTA/",
+     "author": "@uiuxaadi",
+     "name": "anuncia \"8 paletas incríveis\" para UI, cada uma com dois adjetivos…"
+    }
    ]
   },
   {
@@ -18428,9 +18300,20 @@
     "rampa"
    ],
    "segment": "GER",
-   "ref_codes": [
-    "REF-0075",
-    "REF-0078"
+   "ref_codes": [],
+   "source_posts": [
+    {
+     "code": "REF-0075",
+     "url": "https://www.instagram.com/p/DfEmKLLFEDi/",
+     "author": "@uiuxaadi",
+     "name": "anuncia 9 paletas premium para projetos de UI e lista uma por linha…"
+    },
+    {
+     "code": "REF-0078",
+     "url": "https://www.instagram.com/p/DfUnwyQGCTA/",
+     "author": "@uiuxaadi",
+     "name": "anuncia \"8 paletas incríveis\" para UI, cada uma com dois adjetivos…"
+    }
    ]
   },
   {
@@ -18516,9 +18399,20 @@
     "rampa"
    ],
    "segment": "GER",
-   "ref_codes": [
-    "REF-0075",
-    "REF-0078"
+   "ref_codes": [],
+   "source_posts": [
+    {
+     "code": "REF-0075",
+     "url": "https://www.instagram.com/p/DfEmKLLFEDi/",
+     "author": "@uiuxaadi",
+     "name": "anuncia 9 paletas premium para projetos de UI e lista uma por linha…"
+    },
+    {
+     "code": "REF-0078",
+     "url": "https://www.instagram.com/p/DfUnwyQGCTA/",
+     "author": "@uiuxaadi",
+     "name": "anuncia \"8 paletas incríveis\" para UI, cada uma com dois adjetivos…"
+    }
    ]
   },
   {
@@ -18604,9 +18498,20 @@
     "rampa"
    ],
    "segment": "GER",
-   "ref_codes": [
-    "REF-0075",
-    "REF-0078"
+   "ref_codes": [],
+   "source_posts": [
+    {
+     "code": "REF-0075",
+     "url": "https://www.instagram.com/p/DfEmKLLFEDi/",
+     "author": "@uiuxaadi",
+     "name": "anuncia 9 paletas premium para projetos de UI e lista uma por linha…"
+    },
+    {
+     "code": "REF-0078",
+     "url": "https://www.instagram.com/p/DfUnwyQGCTA/",
+     "author": "@uiuxaadi",
+     "name": "anuncia \"8 paletas incríveis\" para UI, cada uma com dois adjetivos…"
+    }
    ]
   },
   {
@@ -18692,9 +18597,20 @@
     "rampa"
    ],
    "segment": "GER",
-   "ref_codes": [
-    "REF-0075",
-    "REF-0078"
+   "ref_codes": [],
+   "source_posts": [
+    {
+     "code": "REF-0075",
+     "url": "https://www.instagram.com/p/DfEmKLLFEDi/",
+     "author": "@uiuxaadi",
+     "name": "anuncia 9 paletas premium para projetos de UI e lista uma por linha…"
+    },
+    {
+     "code": "REF-0078",
+     "url": "https://www.instagram.com/p/DfUnwyQGCTA/",
+     "author": "@uiuxaadi",
+     "name": "anuncia \"8 paletas incríveis\" para UI, cada uma com dois adjetivos…"
+    }
    ]
   },
   {
@@ -18780,9 +18696,20 @@
     "rampa"
    ],
    "segment": "GER",
-   "ref_codes": [
-    "REF-0075",
-    "REF-0078"
+   "ref_codes": [],
+   "source_posts": [
+    {
+     "code": "REF-0075",
+     "url": "https://www.instagram.com/p/DfEmKLLFEDi/",
+     "author": "@uiuxaadi",
+     "name": "anuncia 9 paletas premium para projetos de UI e lista uma por linha…"
+    },
+    {
+     "code": "REF-0078",
+     "url": "https://www.instagram.com/p/DfUnwyQGCTA/",
+     "author": "@uiuxaadi",
+     "name": "anuncia \"8 paletas incríveis\" para UI, cada uma com dois adjetivos…"
+    }
    ]
   },
   {
@@ -18868,9 +18795,20 @@
     "rampa"
    ],
    "segment": "GER",
-   "ref_codes": [
-    "REF-0075",
-    "REF-0078"
+   "ref_codes": [],
+   "source_posts": [
+    {
+     "code": "REF-0075",
+     "url": "https://www.instagram.com/p/DfEmKLLFEDi/",
+     "author": "@uiuxaadi",
+     "name": "anuncia 9 paletas premium para projetos de UI e lista uma por linha…"
+    },
+    {
+     "code": "REF-0078",
+     "url": "https://www.instagram.com/p/DfUnwyQGCTA/",
+     "author": "@uiuxaadi",
+     "name": "anuncia \"8 paletas incríveis\" para UI, cada uma com dois adjetivos…"
+    }
    ]
   },
   {
@@ -18944,9 +18882,20 @@
     "rampa"
    ],
    "segment": "GER",
-   "ref_codes": [
-    "REF-0075",
-    "REF-0078"
+   "ref_codes": [],
+   "source_posts": [
+    {
+     "code": "REF-0075",
+     "url": "https://www.instagram.com/p/DfEmKLLFEDi/",
+     "author": "@uiuxaadi",
+     "name": "anuncia 9 paletas premium para projetos de UI e lista uma por linha…"
+    },
+    {
+     "code": "REF-0078",
+     "url": "https://www.instagram.com/p/DfUnwyQGCTA/",
+     "author": "@uiuxaadi",
+     "name": "anuncia \"8 paletas incríveis\" para UI, cada uma com dois adjetivos…"
+    }
    ]
   },
   {
@@ -19027,9 +18976,20 @@
     "rampa"
    ],
    "segment": "GER",
-   "ref_codes": [
-    "REF-0075",
-    "REF-0078"
+   "ref_codes": [],
+   "source_posts": [
+    {
+     "code": "REF-0075",
+     "url": "https://www.instagram.com/p/DfEmKLLFEDi/",
+     "author": "@uiuxaadi",
+     "name": "anuncia 9 paletas premium para projetos de UI e lista uma por linha…"
+    },
+    {
+     "code": "REF-0078",
+     "url": "https://www.instagram.com/p/DfUnwyQGCTA/",
+     "author": "@uiuxaadi",
+     "name": "anuncia \"8 paletas incríveis\" para UI, cada uma com dois adjetivos…"
+    }
    ]
   },
   {
@@ -19110,9 +19070,20 @@
     "rampa"
    ],
    "segment": "GER",
-   "ref_codes": [
-    "REF-0075",
-    "REF-0078"
+   "ref_codes": [],
+   "source_posts": [
+    {
+     "code": "REF-0075",
+     "url": "https://www.instagram.com/p/DfEmKLLFEDi/",
+     "author": "@uiuxaadi",
+     "name": "anuncia 9 paletas premium para projetos de UI e lista uma por linha…"
+    },
+    {
+     "code": "REF-0078",
+     "url": "https://www.instagram.com/p/DfUnwyQGCTA/",
+     "author": "@uiuxaadi",
+     "name": "anuncia \"8 paletas incríveis\" para UI, cada uma com dois adjetivos…"
+    }
    ]
   },
   {
@@ -19193,9 +19164,20 @@
     "rampa"
    ],
    "segment": "GER",
-   "ref_codes": [
-    "REF-0075",
-    "REF-0078"
+   "ref_codes": [],
+   "source_posts": [
+    {
+     "code": "REF-0075",
+     "url": "https://www.instagram.com/p/DfEmKLLFEDi/",
+     "author": "@uiuxaadi",
+     "name": "anuncia 9 paletas premium para projetos de UI e lista uma por linha…"
+    },
+    {
+     "code": "REF-0078",
+     "url": "https://www.instagram.com/p/DfUnwyQGCTA/",
+     "author": "@uiuxaadi",
+     "name": "anuncia \"8 paletas incríveis\" para UI, cada uma com dois adjetivos…"
+    }
    ]
   },
   {
@@ -19276,9 +19258,20 @@
     "rampa"
    ],
    "segment": "GER",
-   "ref_codes": [
-    "REF-0075",
-    "REF-0078"
+   "ref_codes": [],
+   "source_posts": [
+    {
+     "code": "REF-0075",
+     "url": "https://www.instagram.com/p/DfEmKLLFEDi/",
+     "author": "@uiuxaadi",
+     "name": "anuncia 9 paletas premium para projetos de UI e lista uma por linha…"
+    },
+    {
+     "code": "REF-0078",
+     "url": "https://www.instagram.com/p/DfUnwyQGCTA/",
+     "author": "@uiuxaadi",
+     "name": "anuncia \"8 paletas incríveis\" para UI, cada uma com dois adjetivos…"
+    }
    ]
   },
   {
@@ -19359,9 +19352,20 @@
     "rampa"
    ],
    "segment": "GER",
-   "ref_codes": [
-    "REF-0075",
-    "REF-0078"
+   "ref_codes": [],
+   "source_posts": [
+    {
+     "code": "REF-0075",
+     "url": "https://www.instagram.com/p/DfEmKLLFEDi/",
+     "author": "@uiuxaadi",
+     "name": "anuncia 9 paletas premium para projetos de UI e lista uma por linha…"
+    },
+    {
+     "code": "REF-0078",
+     "url": "https://www.instagram.com/p/DfUnwyQGCTA/",
+     "author": "@uiuxaadi",
+     "name": "anuncia \"8 paletas incríveis\" para UI, cada uma com dois adjetivos…"
+    }
    ]
   },
   {
@@ -19442,9 +19446,20 @@
     "rampa"
    ],
    "segment": "GER",
-   "ref_codes": [
-    "REF-0075",
-    "REF-0078"
+   "ref_codes": [],
+   "source_posts": [
+    {
+     "code": "REF-0075",
+     "url": "https://www.instagram.com/p/DfEmKLLFEDi/",
+     "author": "@uiuxaadi",
+     "name": "anuncia 9 paletas premium para projetos de UI e lista uma por linha…"
+    },
+    {
+     "code": "REF-0078",
+     "url": "https://www.instagram.com/p/DfUnwyQGCTA/",
+     "author": "@uiuxaadi",
+     "name": "anuncia \"8 paletas incríveis\" para UI, cada uma com dois adjetivos…"
+    }
    ]
   },
   {
@@ -19539,7 +19554,8 @@
    "segment": "GER",
    "ref_codes": [
     "REF-0188"
-   ]
+   ],
+   "source_posts": []
   },
   {
    "name": "Crextio (RH)",
@@ -19626,7 +19642,8 @@
    "segment": "GER",
    "ref_codes": [
     "REF-0186"
-   ]
+   ],
+   "source_posts": []
   },
   {
    "name": "Ventus (finanças pessoais)",
@@ -19713,7 +19730,8 @@
    "segment": "GER",
    "ref_codes": [
     "REF-0189"
-   ]
+   ],
+   "source_posts": []
   },
   {
    "name": "Invelo (faturas)",
@@ -19807,7 +19825,8 @@
    "segment": "GER",
    "ref_codes": [
     "REF-0187"
-   ]
+   ],
+   "source_posts": []
   },
   {
    "name": "Frieda (dashboard financeiro)",
@@ -19901,7 +19920,8 @@
    "segment": "GER",
    "ref_codes": [
     "REF-0190"
-   ]
+   ],
+   "source_posts": []
   },
   {
    "name": "Source (marca, Ramotion)",
@@ -19991,7 +20011,8 @@
     "produto"
    ],
    "segment": "GER",
-   "ref_codes": []
+   "ref_codes": [],
+   "source_posts": []
   },
   {
    "name": "Borea AI (marca, Ramotion)",
@@ -20074,7 +20095,8 @@
     "produto"
    ],
    "segment": "GER",
-   "ref_codes": []
+   "ref_codes": [],
+   "source_posts": []
   }
  ],
  "hidden_references": [
@@ -20083,371 +20105,495 @@
    "id_post": "DfFBFpXDZLv",
    "name": "pede para comentar \"9T36N\" para receber o link de cada uma das 42…",
    "classe": "descartada",
-   "motivo": "sem design: divulgação de pacote de skills (capa e lista)"
+   "motivo": "sem design: divulgação de pacote de skills (capa e lista)",
+   "url": "https://www.instagram.com/p/DfFBFpXDZLv/",
+   "author": "@matheustilli"
   },
   {
    "code": "REF-0006",
    "id_post": "DfSIP2iBuFI",
    "name": "The layers get you remembered",
    "classe": "regra",
-   "motivo": "camadas identidade → profundidade → movimento (design-direction)"
+   "motivo": "camadas identidade → profundidade → movimento (design-direction)",
+   "url": "https://www.instagram.com/reel/DfSIP2iBuFI/",
+   "author": "@thedzianis"
   },
   {
    "code": "REF-0010",
    "id_post": "DfyFShTounu",
    "name": "Which page looks safe? Same words, different layout",
    "classe": "regra",
-   "motivo": "layout que transmite confiança (design-direction)"
+   "motivo": "layout que transmite confiança (design-direction)",
+   "url": "https://www.instagram.com/reel/DfyFShTounu/",
+   "author": "@theglidestudio"
   },
   {
    "code": "REF-0011",
    "id_post": "DUEjWRukT_2",
    "name": "Blank vs skeleton, like otimista 142→143, barra linear vs psicológica",
    "classe": "regra",
-   "motivo": "tela em branco × skeleton (ux-patterns, performance percebida)"
+   "motivo": "tela em branco × skeleton (ux-patterns, performance percebida)",
+   "url": "https://www.instagram.com/reel/DUEjWRukT_2/",
+   "author": "@designmotionhq"
   },
   {
    "code": "REF-0013",
    "id_post": "DZ2Dp5wt0pJ",
    "name": "Drag and drop UX tips",
    "classe": "regra",
-   "motivo": "dicas de drag-and-drop (ui-motion §10)"
+   "motivo": "dicas de drag-and-drop (ui-motion §10)",
+   "url": "https://www.instagram.com/reel/DZ2Dp5wt0pJ/",
+   "author": "@designmotionhq"
   },
   {
    "code": "REF-0015",
    "id_post": "Dc-4jNbtyJg",
    "name": "5 fixes to AI slop in dashboards",
    "classe": "regra",
-   "motivo": "correções de 'AI slop' em dashboard (ux-patterns)"
+   "motivo": "correções de 'AI slop' em dashboard (ux-patterns)",
+   "url": "https://www.instagram.com/reel/Dc-4jNbtyJg/",
+   "author": "@designmotionhq"
   },
   {
    "code": "REF-0016",
    "id_post": "Dd25eCoBJGr",
    "name": "Six UX laws, shown not told",
    "classe": "regra",
-   "motivo": "leis de UX (ux-patterns)"
+   "motivo": "leis de UX (ux-patterns)",
+   "url": "https://www.instagram.com/reel/Dd25eCoBJGr/",
+   "author": "@motion_ui_interface"
   },
   {
    "code": "REF-0017",
    "id_post": "Dd4UtBDBsIS",
    "name": "Six more laws. Every screen",
    "classe": "regra",
-   "motivo": "leis de UX (ux-patterns)"
+   "motivo": "leis de UX (ux-patterns)",
+   "url": "https://www.instagram.com/reel/Dd4UtBDBsIS/",
+   "author": "@motion_ui_interface"
   },
   {
    "code": "REF-0018",
    "id_post": "DdRneVWhBSY",
    "name": "You flipped one toggle. It signed 24 colleagues out",
    "classe": "regra",
-   "motivo": "settings e toggles (ux-patterns)"
+   "motivo": "settings e toggles (ux-patterns)",
+   "url": "https://www.instagram.com/reel/DdRneVWhBSY/",
+   "author": "@motion_ui_interface"
   },
   {
    "code": "REF-0019",
    "id_post": "DdtzWoMhLtW",
    "name": "You scrolled 400 rows. You tapped one listing",
    "classe": "regra",
-   "motivo": "menus e affordance (ux-patterns)"
+   "motivo": "menus e affordance (ux-patterns)",
+   "url": "https://www.instagram.com/reel/DdtzWoMhLtW/",
+   "author": "@motion_ui_interface"
   },
   {
    "code": "REF-0020",
    "id_post": "Ddy5RJOha1U",
    "name": "Same button. Six decisions",
    "classe": "regra",
-   "motivo": "botão primário (ux-patterns)"
+   "motivo": "botão primário (ux-patterns)",
+   "url": "https://www.instagram.com/reel/Ddy5RJOha1U/",
+   "author": "@motion_ui_interface"
   },
   {
    "code": "REF-0024",
    "id_post": "DeUr5-AhdvQ",
    "name": "Same results. Six decisions",
    "classe": "regra",
-   "motivo": "decisões de busca/input (ux-patterns)"
+   "motivo": "decisões de busca/input (ux-patterns)",
+   "url": "https://www.instagram.com/reel/DeUr5-AhdvQ/",
+   "author": "@motion_ui_interface"
   },
   {
    "code": "REF-0025",
    "id_post": "Del7XTgsuwI",
    "name": "Six laws. Six side-by-side proofs",
    "classe": "regra",
-   "motivo": "leis de UX (ux-patterns)"
+   "motivo": "leis de UX (ux-patterns)",
+   "url": "https://www.instagram.com/reel/Del7XTgsuwI/",
+   "author": "@motion_ui_interface"
   },
   {
    "code": "REF-0027",
    "id_post": "DerGbJAhUTm",
    "name": "Same chat. Same messages. Six decisions",
    "classe": "regra",
-   "motivo": "decisões de chat (ux-patterns)"
+   "motivo": "decisões de chat (ux-patterns)",
+   "url": "https://www.instagram.com/reel/DerGbJAhUTm/",
+   "author": "@motion_ui_interface"
   },
   {
    "code": "REF-0033",
    "id_post": "DfPJo9UBJ7D",
    "name": "Your app sounds generated before anyone reads a word",
    "classe": "regra",
-   "motivo": "app com cara de IA (ux-patterns)"
+   "motivo": "app com cara de IA (ux-patterns)",
+   "url": "https://www.instagram.com/reel/DfPJo9UBJ7D/",
+   "author": "@designmotionhq"
   },
   {
    "code": "REF-0039",
    "id_post": "Dfby7sPgMPU",
    "name": "App lento perde usuário",
    "classe": "regra",
-   "motivo": "app lento perde usuário (ux-patterns, performance)"
+   "motivo": "app lento perde usuário (ux-patterns, performance)",
+   "url": "https://www.instagram.com/reel/Dfby7sPgMPU/",
+   "author": "@gustagoat.ai"
   },
   {
    "code": "REF-0041",
    "id_post": "DfemaTCBncA",
    "name": "Six rules every button should follow",
    "classe": "regra",
-   "motivo": "regras do botão (ux-patterns)"
+   "motivo": "regras do botão (ux-patterns)",
+   "url": "https://www.instagram.com/reel/DfemaTCBncA/",
+   "author": "@designmotionhq"
   },
   {
    "code": "REF-0046",
    "id_post": "DfreUkyBNQg",
    "name": "Find the crop tool. Found it yet?",
    "classe": "regra",
-   "motivo": "lei de Hick (ux-patterns)"
+   "motivo": "lei de Hick (ux-patterns)",
+   "url": "https://www.instagram.com/reel/DfreUkyBNQg/",
+   "author": "@designmotionhq"
   },
   {
    "code": "REF-0049",
    "id_post": "Dfvja0XCyIi",
    "name": "This animation is one second too long",
    "classe": "regra",
-   "motivo": "duração de animação (ui-motion)"
+   "motivo": "duração de animação (ui-motion)",
+   "url": "https://www.instagram.com/reel/Dfvja0XCyIi/",
+   "author": "@theglidestudio"
   },
   {
    "code": "REF-0051",
    "id_post": "DfwhC1riuuO",
    "name": "You tap a card. Where did the page go?",
    "classe": "regra",
-   "motivo": "card → página sem perder contexto (ui-motion)"
+   "motivo": "card → página sem perder contexto (ui-motion)",
+   "url": "https://www.instagram.com/reel/DfwhC1riuuO/",
+   "author": "@theglidestudio"
   },
   {
    "code": "REF-0052",
    "id_post": "ref_dribbble_dashboard-ui_2",
    "name": "dribbble · dashboard ui",
    "classe": "descartada",
-   "motivo": "página de galeria (Dribbble); o link fica nas skills"
+   "motivo": "página de galeria (Dribbble); o link fica nas skills",
+   "url": "",
+   "author": ""
   },
   {
    "code": "REF-0073",
    "id_post": "De_FtT3k-tT",
    "name": "Bom design não é adivinhação, é sistema",
    "classe": "regra",
-   "motivo": "proporção 60/30/10 (design-direction)"
+   "motivo": "proporção 60/30/10 (design-direction)",
+   "url": "https://www.instagram.com/p/De_FtT3k-tT/",
+   "author": "@gg.designhub"
   },
   {
    "code": "REF-0074",
    "id_post": "DescJ2zTeSf",
    "name": "Font Pairing 😀\" (é a legenda inteira)",
    "classe": "regra",
-   "motivo": "pares tipográficos (design-direction)"
+   "motivo": "pares tipográficos (design-direction)",
+   "url": "https://www.instagram.com/p/DescJ2zTeSf/",
+   "author": "@gfx.om"
+  },
+  {
+   "code": "REF-0075",
+   "id_post": "DfEmKLLFEDi",
+   "name": "anuncia 9 paletas premium para projetos de UI e lista uma por linha…",
+   "classe": "paleta",
+   "motivo": "carrossel só de paletas (rampas de 6 tons); está na aba Paletas (PAL-019 a PAL-033)",
+   "url": "https://www.instagram.com/p/DfEmKLLFEDi/",
+   "author": "@uiuxaadi"
   },
   {
    "code": "REF-0076",
    "id_post": "DfRucYFjrac",
    "name": "Type that looks designed is mostly four numbers",
    "classe": "regra",
-   "motivo": "escala tipográfica (ux-patterns)"
+   "motivo": "escala tipográfica (ux-patterns)",
+   "url": "https://www.instagram.com/p/DfRucYFjrac/",
+   "author": "@designmotionhq"
+  },
+  {
+   "code": "REF-0078",
+   "id_post": "DfUnwyQGCTA",
+   "name": "anuncia \"8 paletas incríveis\" para UI, cada uma com dois adjetivos…",
+   "classe": "paleta",
+   "motivo": "carrossel só de paletas (rampas de 6 tons); está na aba Paletas (PAL-019 a PAL-033)",
+   "url": "https://www.instagram.com/p/DfUnwyQGCTA/",
+   "author": "@uiuxaadi"
   },
   {
    "code": "REF-0082",
    "id_post": "Dff1uulGoxb",
    "name": "CTA \"comente WEBSITE\" para receber o fluxo completo",
    "classe": "regra",
-   "motivo": "fluxo para animar site com o Claude (ui-motion §6)"
+   "motivo": "fluxo para animar site com o Claude (ui-motion §6)",
+   "url": "https://www.instagram.com/p/Dff1uulGoxb/",
+   "author": "@mobileeditingclub"
   },
   {
    "code": "REF-0093",
    "id_post": "9F_facebook-figma-uiux_1",
    "name": "facebook figma uiux",
    "classe": "descartada",
-   "motivo": "página de grupo do Facebook, sem design"
+   "motivo": "página de grupo do Facebook, sem design",
+   "url": "",
+   "author": ""
   },
   {
    "code": "REF-0094",
    "id_post": "9F_ionic-forum_1",
    "name": "ionic forum",
    "classe": "descartada",
-   "motivo": "fórum do Ionic, sem design"
+   "motivo": "fórum do Ionic, sem design",
+   "url": "",
+   "author": ""
   },
   {
    "code": "REF-0095",
    "id_post": "9F_smashing-magazine_1",
    "name": "smashing magazine",
    "classe": "descartada",
-   "motivo": "página de revista, sem design de referência"
+   "motivo": "página de revista, sem design de referência",
+   "url": "",
+   "author": ""
   },
   {
    "code": "REF-0096",
    "id_post": "9F_youtube-figma_1",
    "name": "youtube figma",
    "classe": "descartada",
-   "motivo": "canal do YouTube, sem design"
+   "motivo": "canal do YouTube, sem design",
+   "url": "",
+   "author": ""
   },
   {
    "code": "REF-0097",
    "id_post": "9F_youtube-nngroup_1",
    "name": "youtube nngroup",
    "classe": "descartada",
-   "motivo": "canal do YouTube, sem design"
+   "motivo": "canal do YouTube, sem design",
+   "url": "",
+   "author": ""
   },
   {
    "code": "REF-0098",
    "id_post": "ref_dribbble_ui-ux-design_1",
    "name": "dribbble · ui ux design",
    "classe": "descartada",
-   "motivo": "página de galeria (Dribbble)"
+   "motivo": "página de galeria (Dribbble)",
+   "url": "",
+   "author": ""
   },
   {
    "code": "REF-0099",
    "id_post": "ref_landbook_home_1",
    "name": "landbook · home",
    "classe": "descartada",
-   "motivo": "página de galeria (Land-book)"
+   "motivo": "página de galeria (Land-book)",
+   "url": "",
+   "author": ""
   },
   {
    "code": "REF-0100",
    "id_post": "ref_siteinspire_home_1",
    "name": "siteinspire · home",
    "classe": "descartada",
-   "motivo": "página de galeria (SiteInspire)"
+   "motivo": "página de galeria (SiteInspire)",
+   "url": "",
+   "author": ""
   },
   {
    "code": "REF-0101",
    "id_post": "tool_motion-react_1",
    "name": "motion react",
    "classe": "descartada",
-   "motivo": "página de documentação, sem design"
+   "motivo": "página de documentação, sem design",
+   "url": "",
+   "author": ""
   },
   {
    "code": "REF-0102",
    "id_post": "tool_shadcn-components_1",
    "name": "shadcn components",
    "classe": "descartada",
-   "motivo": "lista de componentes em documentação, sem design"
+   "motivo": "lista de componentes em documentação, sem design",
+   "url": "",
+   "author": ""
   },
   {
    "code": "REF-0110",
    "id_post": "9D_figma-ios27-kit_1",
    "name": "figma ios27 kit",
    "classe": "regra",
-   "motivo": "safe areas e margens (mobile-app-ui)"
+   "motivo": "safe areas e margens (mobile-app-ui)",
+   "url": "https://www.figma.com/community/file/1651309003795292092/ios-and-ipados-27",
+   "author": "figma.com"
   },
   {
    "code": "REF-0118",
    "id_post": "9D_shadcn-drawer_2",
    "name": "shadcn drawer",
    "classe": "descartada",
-   "motivo": "documentação com o painel vazio (o REF-0117 mostra o mesmo componente)"
+   "motivo": "documentação com o painel vazio (o REF-0117 mostra o mesmo componente)",
+   "url": "https://ui.shadcn.com/docs/components/drawer",
+   "author": "ui.shadcn.com"
   },
   {
    "code": "REF-0120",
    "id_post": "9A_carbon-easing-curves_1",
    "name": "carbon easing curves",
    "classe": "regra",
-   "motivo": "curvas de easing (ui-motion)"
+   "motivo": "curvas de easing (ui-motion)",
+   "url": "https://www.carbondesignsystem.com/building-blocks/foundations/motion/overview",
+   "author": "Carbon Design System (IBM, oficial)"
   },
   {
    "code": "REF-0121",
    "id_post": "9B_dashboards_linha-e-barras_1",
    "name": "dashboards · linha e barras",
    "classe": "regra",
-   "motivo": "escolha de gráfico NN/g (dashboard-ui §11)"
+   "motivo": "escolha de gráfico NN/g (dashboard-ui §11)",
+   "url": "https://www.nngroup.com/articles/dashboards-preattentive/",
+   "author": "NN/g (artigo)"
   },
   {
    "code": "REF-0126",
    "id_post": "9B_tabs_google-finance-in-page_1",
    "name": "tabs · google finance in page",
    "classe": "regra",
-   "motivo": "abas NN/g (ux-patterns)"
+   "motivo": "abas NN/g (ux-patterns)",
+   "url": "https://www.nngroup.com/articles/tabs-used-right/",
+   "author": "NN/g (`tabs-used-right`)"
   },
   {
    "code": "REF-0127",
    "id_post": "9B_touch-targets_target-app_1",
    "name": "touch targets · target app",
    "classe": "regra",
-   "motivo": "alvos de toque NN/g (ux-patterns)"
+   "motivo": "alvos de toque NN/g (ux-patterns)",
+   "url": "https://www.nngroup.com/articles/touch-target-size/",
+   "author": "NN/g (`touch-target-size`)"
   },
   {
    "code": "REF-0129",
    "id_post": "9C_coolors_contrast-checker_1",
    "name": "coolors · contrast checker",
    "classe": "regra",
-   "motivo": "checagem de contraste (design-direction)"
+   "motivo": "checagem de contraste (design-direction)",
+   "url": "https://coolors.co/contrast-checker/112a46-acc8e5",
+   "author": "Coolors"
   },
   {
    "code": "REF-0135",
    "id_post": "9C_typewolf_google-fonts_1",
    "name": "typewolf · google fonts",
    "classe": "descartada",
-   "motivo": "lista de fontes (Typewolf), sem design"
+   "motivo": "lista de fontes (Typewolf), sem design",
+   "url": "https://www.typewolf.com/google-fonts",
+   "author": "Typewolf"
   },
   {
    "code": "REF-0136",
    "id_post": "ref_dribbble_dashboard-ui_1",
    "name": "dribbble · dashboard ui",
    "classe": "descartada",
-   "motivo": "página de galeria (Dribbble, repetida)"
+   "motivo": "página de galeria (Dribbble, repetida)",
+   "url": "https://dribbble.com/tags/dashboard-ui",
+   "author": "Dribbble (galeria da tag)"
   },
   {
    "code": "REF-0137",
    "id_post": "DgFUOPxtOJK",
    "name": "The ABC of UI — 42 microinterações",
    "classe": "regra",
-   "motivo": "inventário de 42 micro-interações (ui-motion §15)"
+   "motivo": "inventário de 42 micro-interações (ui-motion §15)",
+   "url": "https://www.instagram.com/reel/DgFUOPxtOJK/",
+   "author": "@anside_design"
   },
   {
    "code": "REF-0138",
    "id_post": "DgEyy8nRybB",
    "name": "Scroll que segue o visitante (Follow, don't lead)",
    "classe": "regra",
-   "motivo": "scroll que segue o visitante (ui-motion)"
+   "motivo": "scroll que segue o visitante (ui-motion)",
+   "url": "https://www.instagram.com/reel/DgEyy8nRybB/",
+   "author": "@theglidestudio"
   },
   {
    "code": "REF-0140",
    "id_post": "1e6gnFwAJ5",
    "name": "6 leis de UX com prova lado a lado — Lei 06: excesso de escolha",
    "classe": "descartada",
-   "motivo": "cortada: reel escurecido dentro do Facebook, ilegível"
+   "motivo": "cortada: reel escurecido dentro do Facebook, ilegível",
+   "url": "https://www.facebook.com/reel/1672868617603233",
+   "author": "Motion Ui Interface"
   },
   {
    "code": "REF-0141",
    "id_post": "1A19QTSisE",
    "name": "Seis apps, um segredo cada",
    "classe": "descartada",
-   "motivo": "cortada: página do Facebook com o post pequeno"
+   "motivo": "cortada: página do Facebook com o post pequeno",
+   "url": "https://www.facebook.com/share/1A19QTSisE/",
+   "author": "Motion Ui Interface"
   },
   {
    "code": "REF-0142",
    "id_post": "Deq_kvJBI3g",
    "name": "5 correções de layout para celular de 375 px (UX Engine 2",
    "classe": "regra",
-   "motivo": "correções de layout mobile (ux-patterns)"
+   "motivo": "correções de layout mobile (ux-patterns)",
+   "url": "https://www.instagram.com/reel/Deq_kvJBI3g/",
+   "author": "@designmotionhq"
   },
   {
    "code": "REF-0143",
    "id_post": "DgDhbRvIG-T",
    "name": "8 repositórios de skills e ferramentas de IA (carrossel editorial bege…",
    "classe": "descartada",
-   "motivo": "sem design: divulgação de repositórios"
+   "motivo": "sem design: divulgação de repositórios",
+   "url": "https://www.instagram.com/p/DgDhbRvIG-T/",
+   "author": "@gut1n"
   },
   {
    "code": "REF-0144",
    "id_post": "Df4SUQYHWZA",
    "name": "8 repositórios do GitHub como base para apps com Claude Code",
    "classe": "descartada",
-   "motivo": "sem design: divulgação de repositórios"
+   "motivo": "sem design: divulgação de repositórios",
+   "url": "https://www.instagram.com/p/Df4SUQYHWZA/",
+   "author": "@gut1n"
   },
   {
    "code": "REF-0183",
    "id_post": "9C_landing_land-book_1",
    "name": "Galeria Land-book com filtros",
    "classe": "descartada",
-   "motivo": "página de galeria (Land-book, repetida)"
+   "motivo": "página de galeria (Land-book, repetida)",
+   "url": "https://land-book.com",
+   "author": "Land-book"
   },
   {
    "code": "REF-0185",
    "id_post": "9C_portfolio_siteinspire_1",
    "name": "Galeria SiteInspire com categorias",
    "classe": "descartada",
-   "motivo": "página de galeria (SiteInspire, repetida)"
+   "motivo": "página de galeria (SiteInspire, repetida)",
+   "url": "https://www.siteinspire.com/websites",
+   "author": "SiteInspire"
   }
  ]
 }
