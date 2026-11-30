@@ -46,5 +46,5 @@ Cada perfil inclui tudo o que o anterior permite.
 
 ## Como pedir
 - Numa conversa: "use o **perfil Alto** de animação" (ou Baixo, Médio, Muito alto).
-- No Catálogo de Design: escolha o nível no "Gerar prompt"; o CLAUDE.md sai com a seção "Animação — perfil X".
+- No Catálogo de Design: escolha o nível no kit ("Nível de animação") ou no "Gerar prompt". A escolha vale para qualquer segmento, até você voltar para "Sugerido". O CLAUDE.md sai com a seção "Animação — perfil X".
 - Numa skill de app: registre o perfil como decisão (ex.: "Perfil de animação: Baixo no painel, Alto no site").
