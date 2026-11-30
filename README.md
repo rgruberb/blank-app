@@ -57,6 +57,8 @@ Cada skill de tema tem:
 
 Página para navegar e escolher templates, componentes e referências por segmento e plataforma, com busca (`⌘K`), kit de seleção e geração de prompt `CLAUDE.md`: https://claude.ai/artifact/2CmNXN8Gsg144NSxXHrBLs (privado).
 
+- **Paletas:** aba própria com 40 paletas (`PAL-001`…), tiradas de `design-direction/references/color-palettes.md` (combinações 2+1, rampas e paletas medidas em produtos). Uma paleta por kit; ela troca só as cores do template.
+- **Curadoria:** `referencias/curadoria.json` lista as referências que saíram do catálogo (cortadas ou sem design, e as que só ilustram uma regra que já está nas skills). Os arquivos continuam em `referencias/`; para voltar uma, apague a linha.
 - **Dados:** gerados a partir das skills por `scripts/build-catalog.py`, que cria `catalogo/catalogo.json` e as miniaturas em `catalogo/thumbs/`.
 - **Atualizar depois de mudar as skills:**
   1. rode `python3 -I scripts/build-catalog.py`;

@@ -1,0 +1,323 @@
+{
+ "_sobre": "Curadoria do catálogo (30/11/2026). 'descartada' = cortada ou sem design; 'regra' = conteúdo que é regra de UI/UX (a regra está na skill indicada). As duas classes saem da aba Referências do catálogo; os arquivos continuam em referencias/. Para voltar uma referência, apague a linha.",
+ "itens": {
+  "DfFBFpXDZLv": {
+   "classe": "descartada",
+   "motivo": "sem design: divulgação de pacote de skills (capa e lista)",
+   "codigo": "REF-0003",
+   "nome": "pede para comentar \"9T36N\" para receber o link de cada uma das 42…"
+  },
+  "ref_dribbble_dashboard-ui_2": {
+   "classe": "descartada",
+   "motivo": "página de galeria (Dribbble); o link fica nas skills",
+   "codigo": "REF-0052",
+   "nome": "dribbble · dashboard ui"
+  },
+  "ref_dribbble_dashboard-ui_1": {
+   "classe": "descartada",
+   "motivo": "página de galeria (Dribbble, repetida)",
+   "codigo": "REF-0136",
+   "nome": "dribbble · dashboard ui"
+  },
+  "ref_dribbble_ui-ux-design_1": {
+   "classe": "descartada",
+   "motivo": "página de galeria (Dribbble)",
+   "codigo": "REF-0098",
+   "nome": "dribbble · ui ux design"
+  },
+  "ref_landbook_home_1": {
+   "classe": "descartada",
+   "motivo": "página de galeria (Land-book)",
+   "codigo": "REF-0099",
+   "nome": "landbook · home"
+  },
+  "9C_landing_land-book_1": {
+   "classe": "descartada",
+   "motivo": "página de galeria (Land-book, repetida)",
+   "codigo": "REF-0183",
+   "nome": "Galeria Land-book com filtros"
+  },
+  "ref_siteinspire_home_1": {
+   "classe": "descartada",
+   "motivo": "página de galeria (SiteInspire)",
+   "codigo": "REF-0100",
+   "nome": "siteinspire · home"
+  },
+  "9C_portfolio_siteinspire_1": {
+   "classe": "descartada",
+   "motivo": "página de galeria (SiteInspire, repetida)",
+   "codigo": "REF-0185",
+   "nome": "Galeria SiteInspire com categorias"
+  },
+  "9F_facebook-figma-uiux_1": {
+   "classe": "descartada",
+   "motivo": "página de grupo do Facebook, sem design",
+   "codigo": "REF-0093",
+   "nome": "facebook figma uiux"
+  },
+  "9F_ionic-forum_1": {
+   "classe": "descartada",
+   "motivo": "fórum do Ionic, sem design",
+   "codigo": "REF-0094",
+   "nome": "ionic forum"
+  },
+  "9F_smashing-magazine_1": {
+   "classe": "descartada",
+   "motivo": "página de revista, sem design de referência",
+   "codigo": "REF-0095",
+   "nome": "smashing magazine"
+  },
+  "9F_youtube-figma_1": {
+   "classe": "descartada",
+   "motivo": "canal do YouTube, sem design",
+   "codigo": "REF-0096",
+   "nome": "youtube figma"
+  },
+  "9F_youtube-nngroup_1": {
+   "classe": "descartada",
+   "motivo": "canal do YouTube, sem design",
+   "codigo": "REF-0097",
+   "nome": "youtube nngroup"
+  },
+  "tool_motion-react_1": {
+   "classe": "descartada",
+   "motivo": "página de documentação, sem design",
+   "codigo": "REF-0101",
+   "nome": "motion react"
+  },
+  "tool_shadcn-components_1": {
+   "classe": "descartada",
+   "motivo": "lista de componentes em documentação, sem design",
+   "codigo": "REF-0102",
+   "nome": "shadcn components"
+  },
+  "9C_typewolf_google-fonts_1": {
+   "classe": "descartada",
+   "motivo": "lista de fontes (Typewolf), sem design",
+   "codigo": "REF-0135",
+   "nome": "typewolf · google fonts"
+  },
+  "9D_shadcn-drawer_2": {
+   "classe": "descartada",
+   "motivo": "documentação com o painel vazio (o REF-0117 mostra o mesmo componente)",
+   "codigo": "REF-0118",
+   "nome": "shadcn drawer"
+  },
+  "1e6gnFwAJ5": {
+   "classe": "descartada",
+   "motivo": "cortada: reel escurecido dentro do Facebook, ilegível",
+   "codigo": "REF-0140",
+   "nome": "6 leis de UX com prova lado a lado — Lei 06: excesso de escolha"
+  },
+  "1A19QTSisE": {
+   "classe": "descartada",
+   "motivo": "cortada: página do Facebook com o post pequeno",
+   "codigo": "REF-0141",
+   "nome": "Seis apps, um segredo cada"
+  },
+  "DgDhbRvIG-T": {
+   "classe": "descartada",
+   "motivo": "sem design: divulgação de repositórios",
+   "codigo": "REF-0143",
+   "nome": "8 repositórios de skills e ferramentas de IA (carrossel editorial bege…"
+  },
+  "Df4SUQYHWZA": {
+   "classe": "descartada",
+   "motivo": "sem design: divulgação de repositórios",
+   "codigo": "REF-0144",
+   "nome": "8 repositórios do GitHub como base para apps com Claude Code"
+  },
+  "DfSIP2iBuFI": {
+   "classe": "regra",
+   "motivo": "camadas identidade → profundidade → movimento (design-direction)",
+   "codigo": "REF-0006",
+   "nome": "The layers get you remembered"
+  },
+  "DfyFShTounu": {
+   "classe": "regra",
+   "motivo": "layout que transmite confiança (design-direction)",
+   "codigo": "REF-0010",
+   "nome": "Which page looks safe? Same words, different layout"
+  },
+  "DUEjWRukT_2": {
+   "classe": "regra",
+   "motivo": "tela em branco × skeleton (ux-patterns, performance percebida)",
+   "codigo": "REF-0011",
+   "nome": "Blank vs skeleton, like otimista 142→143, barra linear vs psicológica"
+  },
+  "DZ2Dp5wt0pJ": {
+   "classe": "regra",
+   "motivo": "dicas de drag-and-drop (ui-motion §10)",
+   "codigo": "REF-0013",
+   "nome": "Drag and drop UX tips"
+  },
+  "Dc-4jNbtyJg": {
+   "classe": "regra",
+   "motivo": "correções de 'AI slop' em dashboard (ux-patterns)",
+   "codigo": "REF-0015",
+   "nome": "5 fixes to AI slop in dashboards"
+  },
+  "Dd25eCoBJGr": {
+   "classe": "regra",
+   "motivo": "leis de UX (ux-patterns)",
+   "codigo": "REF-0016",
+   "nome": "Six UX laws, shown not told"
+  },
+  "Dd4UtBDBsIS": {
+   "classe": "regra",
+   "motivo": "leis de UX (ux-patterns)",
+   "codigo": "REF-0017",
+   "nome": "Six more laws. Every screen"
+  },
+  "DdRneVWhBSY": {
+   "classe": "regra",
+   "motivo": "settings e toggles (ux-patterns)",
+   "codigo": "REF-0018",
+   "nome": "You flipped one toggle. It signed 24 colleagues out"
+  },
+  "DdtzWoMhLtW": {
+   "classe": "regra",
+   "motivo": "menus e affordance (ux-patterns)",
+   "codigo": "REF-0019",
+   "nome": "You scrolled 400 rows. You tapped one listing"
+  },
+  "Ddy5RJOha1U": {
+   "classe": "regra",
+   "motivo": "botão primário (ux-patterns)",
+   "codigo": "REF-0020",
+   "nome": "Same button. Six decisions"
+  },
+  "DeUr5-AhdvQ": {
+   "classe": "regra",
+   "motivo": "decisões de busca/input (ux-patterns)",
+   "codigo": "REF-0024",
+   "nome": "Same results. Six decisions"
+  },
+  "Del7XTgsuwI": {
+   "classe": "regra",
+   "motivo": "leis de UX (ux-patterns)",
+   "codigo": "REF-0025",
+   "nome": "Six laws. Six side-by-side proofs"
+  },
+  "DerGbJAhUTm": {
+   "classe": "regra",
+   "motivo": "decisões de chat (ux-patterns)",
+   "codigo": "REF-0027",
+   "nome": "Same chat. Same messages. Six decisions"
+  },
+  "DfPJo9UBJ7D": {
+   "classe": "regra",
+   "motivo": "app com cara de IA (ux-patterns)",
+   "codigo": "REF-0033",
+   "nome": "Your app sounds generated before anyone reads a word"
+  },
+  "Dfby7sPgMPU": {
+   "classe": "regra",
+   "motivo": "app lento perde usuário (ux-patterns, performance)",
+   "codigo": "REF-0039",
+   "nome": "App lento perde usuário"
+  },
+  "DfemaTCBncA": {
+   "classe": "regra",
+   "motivo": "regras do botão (ux-patterns)",
+   "codigo": "REF-0041",
+   "nome": "Six rules every button should follow"
+  },
+  "DfreUkyBNQg": {
+   "classe": "regra",
+   "motivo": "lei de Hick (ux-patterns)",
+   "codigo": "REF-0046",
+   "nome": "Find the crop tool. Found it yet?"
+  },
+  "Dfvja0XCyIi": {
+   "classe": "regra",
+   "motivo": "duração de animação (ui-motion)",
+   "codigo": "REF-0049",
+   "nome": "This animation is one second too long"
+  },
+  "DfwhC1riuuO": {
+   "classe": "regra",
+   "motivo": "card → página sem perder contexto (ui-motion)",
+   "codigo": "REF-0051",
+   "nome": "You tap a card. Where did the page go?"
+  },
+  "De_FtT3k-tT": {
+   "classe": "regra",
+   "motivo": "proporção 60/30/10 (design-direction)",
+   "codigo": "REF-0073",
+   "nome": "Bom design não é adivinhação, é sistema"
+  },
+  "DescJ2zTeSf": {
+   "classe": "regra",
+   "motivo": "pares tipográficos (design-direction)",
+   "codigo": "REF-0074",
+   "nome": "Font Pairing 😀\" (é a legenda inteira)"
+  },
+  "DfRucYFjrac": {
+   "classe": "regra",
+   "motivo": "escala tipográfica (ux-patterns)",
+   "codigo": "REF-0076",
+   "nome": "Type that looks designed is mostly four numbers"
+  },
+  "Dff1uulGoxb": {
+   "classe": "regra",
+   "motivo": "fluxo para animar site com o Claude (ui-motion §6)",
+   "codigo": "REF-0082",
+   "nome": "CTA \"comente WEBSITE\" para receber o fluxo completo"
+  },
+  "9D_figma-ios27-kit_1": {
+   "classe": "regra",
+   "motivo": "safe areas e margens (mobile-app-ui)",
+   "codigo": "REF-0110",
+   "nome": "figma ios27 kit"
+  },
+  "9A_carbon-easing-curves_1": {
+   "classe": "regra",
+   "motivo": "curvas de easing (ui-motion)",
+   "codigo": "REF-0120",
+   "nome": "carbon easing curves"
+  },
+  "9B_dashboards_linha-e-barras_1": {
+   "classe": "regra",
+   "motivo": "escolha de gráfico NN/g (dashboard-ui §11)",
+   "codigo": "REF-0121",
+   "nome": "dashboards · linha e barras"
+  },
+  "9B_tabs_google-finance-in-page_1": {
+   "classe": "regra",
+   "motivo": "abas NN/g (ux-patterns)",
+   "codigo": "REF-0126",
+   "nome": "tabs · google finance in page"
+  },
+  "9B_touch-targets_target-app_1": {
+   "classe": "regra",
+   "motivo": "alvos de toque NN/g (ux-patterns)",
+   "codigo": "REF-0127",
+   "nome": "touch targets · target app"
+  },
+  "9C_coolors_contrast-checker_1": {
+   "classe": "regra",
+   "motivo": "checagem de contraste (design-direction)",
+   "codigo": "REF-0129",
+   "nome": "coolors · contrast checker"
+  },
+  "DgFUOPxtOJK": {
+   "classe": "regra",
+   "motivo": "inventário de 42 micro-interações (ui-motion §15)",
+   "codigo": "REF-0137",
+   "nome": "The ABC of UI — 42 microinterações"
+  },
+  "DgEyy8nRybB": {
+   "classe": "regra",
+   "motivo": "scroll que segue o visitante (ui-motion)",
+   "codigo": "REF-0138",
+   "nome": "Scroll que segue o visitante (Follow, don't lead)"
+  },
+  "Deq_kvJBI3g": {
+   "classe": "regra",
+   "motivo": "correções de layout mobile (ux-patterns)",
+   "codigo": "REF-0142",
+   "nome": "5 correções de layout para celular de 375 px (UX Engine 2"
+  }
+ }
+}
