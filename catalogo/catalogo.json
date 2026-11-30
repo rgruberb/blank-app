@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T23:06:56Z",
+ "generated_at": "2026-11-30T23:10:58Z",
  "theme_skills": [
   "design-direction",
   "dashboard-ui",
@@ -79,11 +79,11 @@
    "code": "PUB",
    "name": "Publicidade",
    "skill": "segmento-publicidade",
-   "count": 33,
+   "count": 32,
    "counts": {
     "templates": 5,
     "components": 13,
-    "references": 15
+    "references": 14
    },
    "rules": {
     "priority": "skill de app específico > segmento (esta) > plataforma > tema > terceiros (`ext-*`). Esta skill só sobrepõe o que diz explicitamente (paleta, densidade, formatos de anúncio, o que não animar, regulação); no resto valem plataforma e tema. Ex.: densidade alta numa tabela de campanhas mesmo no mobile de consulta, sem reduzir alvos (44pt/48dp e 8px entre alvos no mobile, piso 24px na web): o que encolhe é padding e texto secundário, não a área de toque.",
@@ -202,11 +202,11 @@
    "code": "GER",
    "name": "Geral",
    "skill": null,
-   "count": 49,
+   "count": 45,
    "counts": {
     "templates": 0,
     "components": 0,
-    "references": 49
+    "references": 45
    },
    "rules": {
     "tone": "Referências gerais das skills de tema e plataforma (design-direction, dashboard-ui, ui-motion, ux-patterns, mobile-app-ui, desktop-app-ui, website-ui). Valem para qualquer segmento, abaixo das regras do segmento."
@@ -4488,9 +4488,9 @@
     "REF-0043",
     "REF-0174",
     "REF-0068",
-    "REF-0008",
     "REF-0172",
-    "REF-0072"
+    "REF-0072",
+    "REF-0171"
    ],
    "tags": [
     "PUB",
@@ -4569,7 +4569,7 @@
     "REF-0174",
     "REF-0175",
     "REF-0068",
-    "REF-0008"
+    "REF-0172"
    ],
    "tags": [
     "PUB",
@@ -4689,7 +4689,7 @@
     "REF-0058",
     "REF-0042",
     "REF-0173",
-    "REF-0008"
+    "REF-0043"
    ],
    "tags": [
     "PUB",
@@ -4925,9 +4925,9 @@
     "REF-0068",
     "REF-0172",
     "REF-0072",
-    "REF-0008",
     "REF-0176",
-    "REF-0070"
+    "REF-0070",
+    "REF-0058"
    ],
    "tags": [
     "PUB",
@@ -6721,469 +6721,6 @@
     "reel",
     "referência",
     "segmento-marca-pessoal",
-    "website",
-    "website-ui"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "reel",
-   "id_post": "DfIaULMIRC-",
-   "name": "You don’t need more colors. You just need one that stands out",
-   "author": "@niki.aroca",
-   "author_name": "Niki Aroca",
-   "url": "https://www.instagram.com/reel/DfIaULMIRC-/",
-   "what": "Sequência base→base→acento em 3 landings: \"Transform your content with Editeaze app\" (charcoal + royal blue, onda de glow azul; com tangerine entram CTA laranja e cards coloridos de app); \"Visualize your mind in motion\" (marshmallow white puro → gradiente violet → bubblegum pink no gradiente e no CTA; modelo com óculos VR, cards de dados); \"Hire Top Global Talent Without Borders\" (só aqua jade = tela preta → +…",
-   "when": "Ver o antes/depois passo a passo de um acento em hero dark e light",
-   "caption": "You don’t need more colors. You just need one that stands out. #business #entrepreneur #design #websesign #agency",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "mobile",
-    "website"
-   ],
-   "skills": [
-    "design-direction",
-    "website-ui"
-   ],
-   "date_added": "2026-11-16T13:55:10Z",
-   "date_source": "git",
-   "date_origin": "2026-10-30T20:14:08Z",
-   "duration": 18.6,
-   "aliases": [
-    "DfIaULMIRC-.jpg"
-   ],
-   "image": "referencias/reels/DfIaULMIRC-/frame-1.jpg",
-   "doc": "",
-   "skill_images": [
-    ".claude/skills/design-direction/assets/visual-refs/DfIaULMIRC-.jpg"
-   ],
-   "screens": [
-    "landing",
-    "motion",
-    "marca/cor"
-   ],
-   "code": "REF-0004",
-   "media": [
-    {
-     "src": "media/REF-0004/1.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 1.25
-    },
-    {
-     "src": "media/REF-0004/2.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 5.75
-    },
-    {
-     "src": "media/REF-0004/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 10.25
-    },
-    {
-     "src": "media/REF-0004/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 13.25
-    }
-   ],
-   "thumb": "media/REF-0004/thumb.webp",
-   "thumb_w": 640,
-   "thumb_h": 1138,
-   "loop": {
-    "src": "media/REF-0004/loop.webp",
-    "w": 540,
-    "h": 960,
-    "dur": 4.0
-   },
-   "tags": [
-    "@niki.aroca",
-    "GER",
-    "botão",
-    "design-direction",
-    "landing",
-    "marca/cor",
-    "mobile",
-    "motion",
-    "paleta",
-    "reel",
-    "referência",
-    "website",
-    "website-ui"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "reel",
-   "id_post": "DfKxflroHj3",
-   "name": "The first two colors set the mood",
-   "author": "@niki.aroca",
-   "author_name": "Niki Aroca",
-   "url": "https://www.instagram.com/reel/DfKxflroHj3/",
-   "what": "\"SPARKING\" (laranja chapado → headline display gigante verde → headline e botão circular \"SHOP NOW\" em crest yellow, foto de modelo com lata); \"CREATE *without* LIMITS *boundaries*\" (preto → fundo electric indigo → CTA tropical mint; display condensado + serif itálico, logos Adobe/Figma/Canva); \"Visionary *Intelligence*\" (azul gelo + navy, render 3D de lâminas de vidro → crimson pink no CTA e reflexo rosa na esfera)",
-   "when": "Acento num único botão/headline; mix display condensado + serif itálico",
-   "caption": "The first two colors set the mood. The accent gives it personality. #business #entrepreneur #design #webdesign #agency",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "mobile",
-    "website"
-   ],
-   "skills": [
-    "design-direction",
-    "website-ui"
-   ],
-   "date_added": "2026-11-16T13:55:10Z",
-   "date_source": "git",
-   "date_origin": "2026-10-31T18:15:26Z",
-   "duration": 16.0,
-   "aliases": [
-    "DfKxflroHj3.jpg"
-   ],
-   "image": "referencias/reels/DfKxflroHj3/frame-1.jpg",
-   "doc": "",
-   "skill_images": [
-    ".claude/skills/design-direction/assets/visual-refs/DfKxflroHj3.jpg"
-   ],
-   "screens": [
-    "marca/cor"
-   ],
-   "code": "REF-0005",
-   "media": [
-    {
-     "src": "media/REF-0005/1.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 2.75
-    },
-    {
-     "src": "media/REF-0005/2.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 4.75
-    },
-    {
-     "src": "media/REF-0005/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 7.25
-    },
-    {
-     "src": "media/REF-0005/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 9.25
-    }
-   ],
-   "thumb": "media/REF-0005/thumb.webp",
-   "thumb_w": 640,
-   "thumb_h": 1138,
-   "loop": {
-    "src": "media/REF-0005/loop.webp",
-    "w": 540,
-    "h": 960,
-    "dur": 4.0
-   },
-   "tags": [
-    "3D",
-    "@niki.aroca",
-    "GER",
-    "botão",
-    "branding",
-    "design-direction",
-    "glassmorphism",
-    "marca/cor",
-    "mobile",
-    "paleta",
-    "reel",
-    "referência",
-    "tipografia",
-    "website",
-    "website-ui"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "reel",
-   "id_post": "DfVlIwHISSv",
-   "name": "Turn data into decisions\" (midnight black + electric blue, orbe 3D →…",
-   "author": "@thearseniodev",
-   "author_name": "Arseni Ger",
-   "url": "https://www.instagram.com/reel/DfVlIwHISSv/",
-   "what": "\"Turn data into decisions\" (midnight black + electric blue, orbe 3D → neon green no CTA e faíscas); \"Motion instead of chrome\" (deep purple + soft teal, blob iridescente → luz Aurora Light atrás); \"*Tape doesn't last.*\" (sky blue + grass green + TV antiga num gramado → pôr do sol sunset peach, tela acesa); fecha com \"every site here is just three layers\"",
-   "when": "Terceira camada como luz ou objeto/cena, não só cor",
-   "caption": "✍🏼 Comment “LAYERS” and I’ll send you the link. The best way to use Claude Opus 5.5 for web design? Stop describing. Start showing. Most people try to explain a premium site in words. “Make it modern.” “Make it clean.” “Make it feel expensive.” Claude has no idea what expensive means to you. So it guesses. And you spend the next hour correcting the guess. Now I don’t describe the look at all. I point Claude to a real scene. A real transition. A real section that already feels right. That’s the workflow I use with MCP. Claude reads the actual components from my library, so it starts from…",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "desktop",
-    "website"
-   ],
-   "skills": [
-    "design-direction",
-    "website-ui"
-   ],
-   "date_added": "2026-11-16T13:55:10Z",
-   "date_source": "git",
-   "date_origin": "2026-11-04T22:57:19Z",
-   "duration": 15.3,
-   "aliases": [
-    "DfVlIwHISSv.jpg"
-   ],
-   "image": "referencias/reels/DfVlIwHISSv/frame-1.jpg",
-   "doc": "",
-   "skill_images": [
-    ".claude/skills/design-direction/assets/visual-refs/DfVlIwHISSv.jpg"
-   ],
-   "screens": [
-    "landing",
-    "motion"
-   ],
-   "code": "REF-0007",
-   "media": [
-    {
-     "src": "media/REF-0007/1.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 1.75
-    },
-    {
-     "src": "media/REF-0007/2.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 5.75
-    },
-    {
-     "src": "media/REF-0007/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 9.75
-    },
-    {
-     "src": "media/REF-0007/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 13.25
-    }
-   ],
-   "thumb": "media/REF-0007/thumb.webp",
-   "thumb_w": 640,
-   "thumb_h": 1138,
-   "loop": {
-    "src": "media/REF-0007/loop.webp",
-    "w": 540,
-    "h": 960,
-    "dur": 4.0
-   },
-   "tags": [
-    "3D",
-    "@thearseniodev",
-    "GER",
-    "IA",
-    "botão",
-    "design-direction",
-    "desktop",
-    "landing",
-    "micro-interação",
-    "motion",
-    "reel",
-    "referência",
-    "website",
-    "website-ui"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "reel",
-   "id_post": "Dfa860wIQn4",
-   "name": "First two colors set the mood",
-   "author": "@pierredelcourr",
-   "author_name": "Pierre",
-   "url": "https://www.instagram.com/reel/Dfa860wIQn4/",
-   "what": "Grids de identidade de marca, não sites: \"ZYOREX\" gear (só preto → + ice grey em PB → racing red no X, controle, relógio, fundos); \"LOOT\" (charcoal → electric violet → acid lime no logo, specimen \"AaBb Aa\", tile do símbolo, tela de celular, outdoor); \"Crumbz\" cookies (raspberry + pale pink; butter yellow aparece no swatch, mudança no packaging é sutil)",
-   "when": "Aplicar 2+1 em brand/packaging/social, não só web",
-   "caption": "First two colors set the mood. The accent gives people something to remember. #webdesign #business #agency #design #entrepreneur",
-   "segment": "PUB",
-   "segments": [
-    "PUB"
-   ],
-   "platforms": [
-    "mobile",
-    "desktop"
-   ],
-   "skills": [
-    "design-direction",
-    "segmento-publicidade"
-   ],
-   "date_added": "2026-11-16T13:55:10Z",
-   "date_source": "git",
-   "date_origin": "2026-11-07T01:01:29Z",
-   "duration": 19.5,
-   "aliases": [
-    "Dfa860wIQn4.jpg"
-   ],
-   "image": "referencias/reels/Dfa860wIQn4/frame-1.jpg",
-   "doc": "",
-   "skill_images": [
-    ".claude/skills/design-direction/assets/visual-refs/Dfa860wIQn4.jpg"
-   ],
-   "screens": [
-    "motion",
-    "marca/cor"
-   ],
-   "code": "REF-0008",
-   "media": [
-    {
-     "src": "media/REF-0008/1.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 0.75
-    },
-    {
-     "src": "media/REF-0008/2.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 6.25
-    },
-    {
-     "src": "media/REF-0008/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 11.25
-    },
-    {
-     "src": "media/REF-0008/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 15.75
-    }
-   ],
-   "thumb": "media/REF-0008/thumb.webp",
-   "thumb_w": 640,
-   "thumb_h": 1138,
-   "loop": {
-    "src": "media/REF-0008/loop.webp",
-    "w": 540,
-    "h": 960,
-    "dur": 4.0
-   },
-   "tags": [
-    "@pierredelcourr",
-    "PUB",
-    "branding",
-    "design-direction",
-    "desktop",
-    "marca/cor",
-    "mobile",
-    "motion",
-    "paleta",
-    "reel",
-    "referência",
-    "segmento-publicidade"
-   ],
-   "cited_by": []
-  },
-  {
-   "type": "reference",
-   "kind": "reel",
-   "id_post": "Dfc-Q-0yy0W",
-   "name": "website color palettes that look expensive, two colors and one that…",
-   "author": "@diego.a.does",
-   "author_name": "Diego Aranda",
-   "url": "https://www.instagram.com/reel/Dfc-Q-0yy0W/",
-   "what": "\"The ops teammate that *never sleeps.*\" (cream + ink → burnt orange no CTA, sublinhado e bloco atrás do card; foto urbana em PB); \"Split the bill before *the check lands.*\" (navy + white → hot pink no CTA e badge, mockup de app); \"The grid, rebuilt for the *AI era.*\" (charcoal + sand → electric blue no CTA, barra de topo e gráfico); diagrama \"get along = the whole page / doesn't = the button\"",
-   "when": "Melhor referência para \"acento só no botão\" em landing SaaS; headline sans + serif itálico",
-   "caption": "website color palettes that look expensive, two colors and one that pops cream and black plus burnt orange, navy and white plus hot pink, charcoal and sand plus electric blue. two colors that get along, one that doesn't, and that one only goes on the button save this for your next site. which one would you put on your site? #colortheory #webdesign #uidesign #colorpalette #design",
-   "segment": "GER",
-   "segments": [
-    "GER"
-   ],
-   "platforms": [
-    "mobile",
-    "website"
-   ],
-   "skills": [
-    "design-direction",
-    "website-ui"
-   ],
-   "date_added": "2026-11-16T13:55:10Z",
-   "date_source": "git",
-   "date_origin": "2026-11-07T19:51:27Z",
-   "duration": 23.2,
-   "aliases": [
-    "Dfc-Q-0yy0W.jpg"
-   ],
-   "image": "referencias/reels/Dfc-Q-0yy0W/frame-1.jpg",
-   "doc": "",
-   "skill_images": [
-    ".claude/skills/design-direction/assets/visual-refs/Dfc-Q-0yy0W.jpg"
-   ],
-   "screens": [
-    "landing",
-    "marca/cor"
-   ],
-   "code": "REF-0009",
-   "media": [
-    {
-     "src": "media/REF-0009/1.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 3.25
-    },
-    {
-     "src": "media/REF-0009/2.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 6.25
-    },
-    {
-     "src": "media/REF-0009/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 10.25
-    },
-    {
-     "src": "media/REF-0009/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 16.75
-    }
-   ],
-   "thumb": "media/REF-0009/thumb.webp",
-   "thumb_w": 640,
-   "thumb_h": 1138,
-   "loop": {
-    "src": "media/REF-0009/loop.webp",
-    "w": 540,
-    "h": 960,
-    "dur": 4.0
-   },
-   "tags": [
-    "@diego.a.does",
-    "GER",
-    "IA",
-    "botão",
-    "design-direction",
-    "gráfico",
-    "landing",
-    "marca/cor",
-    "mobile",
-    "paleta",
-    "reel",
-    "referência",
     "website",
     "website-ui"
    ],
@@ -16866,10 +16403,15 @@
     "paleta"
    ],
    "segment": "GER",
-   "ref_codes": [
-    "REF-0004"
-   ],
-   "source_posts": []
+   "ref_codes": [],
+   "source_posts": [
+    {
+     "code": "REF-0004",
+     "url": "https://www.instagram.com/reel/DfIaULMIRC-/",
+     "author": "@niki.aroca",
+     "name": "You don’t need more colors. You just need one that stands out"
+    }
+   ]
   },
   {
    "name": "Marshmallow White + Galactic Violet + Bubblegum Pink",
@@ -16936,10 +16478,15 @@
     "paleta"
    ],
    "segment": "GER",
-   "ref_codes": [
-    "REF-0004"
-   ],
-   "source_posts": []
+   "ref_codes": [],
+   "source_posts": [
+    {
+     "code": "REF-0004",
+     "url": "https://www.instagram.com/reel/DfIaULMIRC-/",
+     "author": "@niki.aroca",
+     "name": "You don’t need more colors. You just need one that stands out"
+    }
+   ]
   },
   {
    "name": "Aqua Jade + Midnight Abyss + Baby Pink",
@@ -17006,10 +16553,15 @@
     "paleta"
    ],
    "segment": "GER",
-   "ref_codes": [
-    "REF-0004"
-   ],
-   "source_posts": []
+   "ref_codes": [],
+   "source_posts": [
+    {
+     "code": "REF-0004",
+     "url": "https://www.instagram.com/reel/DfIaULMIRC-/",
+     "author": "@niki.aroca",
+     "name": "You don’t need more colors. You just need one that stands out"
+    }
+   ]
   },
   {
    "name": "Mandarin Orange + Forest Green + Crest Yellow",
@@ -17076,10 +16628,15 @@
     "paleta"
    ],
    "segment": "GER",
-   "ref_codes": [
-    "REF-0005"
-   ],
-   "source_posts": []
+   "ref_codes": [],
+   "source_posts": [
+    {
+     "code": "REF-0005",
+     "url": "https://www.instagram.com/reel/DfKxflroHj3/",
+     "author": "@niki.aroca",
+     "name": "The first two colors set the mood"
+    }
+   ]
   },
   {
    "name": "Onyx Black + Electric Indigo + Tropical Mint",
@@ -17146,10 +16703,15 @@
     "paleta"
    ],
    "segment": "GER",
-   "ref_codes": [
-    "REF-0005"
-   ],
-   "source_posts": []
+   "ref_codes": [],
+   "source_posts": [
+    {
+     "code": "REF-0005",
+     "url": "https://www.instagram.com/reel/DfKxflroHj3/",
+     "author": "@niki.aroca",
+     "name": "The first two colors set the mood"
+    }
+   ]
   },
   {
    "name": "Seal Blue + Navy Blue + Crimson Pink",
@@ -17216,10 +16778,15 @@
     "paleta"
    ],
    "segment": "GER",
-   "ref_codes": [
-    "REF-0005"
-   ],
-   "source_posts": []
+   "ref_codes": [],
+   "source_posts": [
+    {
+     "code": "REF-0005",
+     "url": "https://www.instagram.com/reel/DfKxflroHj3/",
+     "author": "@niki.aroca",
+     "name": "The first two colors set the mood"
+    }
+   ]
   },
   {
    "name": "Obsidian Black + Ice Grey + Racing Red",
@@ -17286,10 +16853,15 @@
     "paleta"
    ],
    "segment": "GER",
-   "ref_codes": [
-    "REF-0008"
-   ],
-   "source_posts": []
+   "ref_codes": [],
+   "source_posts": [
+    {
+     "code": "REF-0008",
+     "url": "https://www.instagram.com/reel/Dfa860wIQn4/",
+     "author": "@pierredelcourr",
+     "name": "First two colors set the mood"
+    }
+   ]
   },
   {
    "name": "Deep Charcoal + Electric Violet + Acid Lime",
@@ -17356,10 +16928,15 @@
     "paleta"
    ],
    "segment": "GER",
-   "ref_codes": [
-    "REF-0008"
-   ],
-   "source_posts": []
+   "ref_codes": [],
+   "source_posts": [
+    {
+     "code": "REF-0008",
+     "url": "https://www.instagram.com/reel/Dfa860wIQn4/",
+     "author": "@pierredelcourr",
+     "name": "First two colors set the mood"
+    }
+   ]
   },
   {
    "name": "Raspberry Pink + Pale Pink + Butter Yellow",
@@ -17426,10 +17003,15 @@
     "paleta"
    ],
    "segment": "GER",
-   "ref_codes": [
-    "REF-0008"
-   ],
-   "source_posts": []
+   "ref_codes": [],
+   "source_posts": [
+    {
+     "code": "REF-0008",
+     "url": "https://www.instagram.com/reel/Dfa860wIQn4/",
+     "author": "@pierredelcourr",
+     "name": "First two colors set the mood"
+    }
+   ]
   },
   {
    "name": "Cream + Ink Black + Burnt Orange",
@@ -17496,10 +17078,15 @@
     "paleta"
    ],
    "segment": "GER",
-   "ref_codes": [
-    "REF-0009"
-   ],
-   "source_posts": []
+   "ref_codes": [],
+   "source_posts": [
+    {
+     "code": "REF-0009",
+     "url": "https://www.instagram.com/reel/Dfc-Q-0yy0W/",
+     "author": "@diego.a.does",
+     "name": "website color palettes that look expensive, two colors and one that…"
+    }
+   ]
   },
   {
    "name": "Navy + White + Hot Pink",
@@ -17566,10 +17153,15 @@
     "paleta"
    ],
    "segment": "GER",
-   "ref_codes": [
-    "REF-0009"
-   ],
-   "source_posts": []
+   "ref_codes": [],
+   "source_posts": [
+    {
+     "code": "REF-0009",
+     "url": "https://www.instagram.com/reel/Dfc-Q-0yy0W/",
+     "author": "@diego.a.does",
+     "name": "website color palettes that look expensive, two colors and one that…"
+    }
+   ]
   },
   {
    "name": "Charcoal + Sand + Electric Blue",
@@ -17636,10 +17228,15 @@
     "paleta"
    ],
    "segment": "GER",
-   "ref_codes": [
-    "REF-0009"
-   ],
-   "source_posts": []
+   "ref_codes": [],
+   "source_posts": [
+    {
+     "code": "REF-0009",
+     "url": "https://www.instagram.com/reel/Dfc-Q-0yy0W/",
+     "author": "@diego.a.does",
+     "name": "website color palettes that look expensive, two colors and one that…"
+    }
+   ]
   },
   {
    "name": "Midnight Black + Electric Blue + Neon Green",
@@ -17706,10 +17303,15 @@
     "paleta"
    ],
    "segment": "GER",
-   "ref_codes": [
-    "REF-0007"
-   ],
-   "source_posts": []
+   "ref_codes": [],
+   "source_posts": [
+    {
+     "code": "REF-0007",
+     "url": "https://www.instagram.com/reel/DfVlIwHISSv/",
+     "author": "@thearseniodev",
+     "name": "Turn data into decisions\" (midnight black + electric blue, orbe 3D →…"
+    }
+   ]
   },
   {
    "name": "Deep Purple + Soft Teal + Aurora Light",
@@ -17776,10 +17378,15 @@
     "paleta"
    ],
    "segment": "GER",
-   "ref_codes": [
-    "REF-0007"
-   ],
-   "source_posts": []
+   "ref_codes": [],
+   "source_posts": [
+    {
+     "code": "REF-0007",
+     "url": "https://www.instagram.com/reel/DfVlIwHISSv/",
+     "author": "@thearseniodev",
+     "name": "Turn data into decisions\" (midnight black + electric blue, orbe 3D →…"
+    }
+   ]
   },
   {
    "name": "Sky Blue + Grass Green + Sunset Peach",
@@ -17846,10 +17453,15 @@
     "paleta"
    ],
    "segment": "GER",
-   "ref_codes": [
-    "REF-0007"
-   ],
-   "source_posts": []
+   "ref_codes": [],
+   "source_posts": [
+    {
+     "code": "REF-0007",
+     "url": "https://www.instagram.com/reel/DfVlIwHISSv/",
+     "author": "@thearseniodev",
+     "name": "Turn data into decisions\" (midnight black + electric blue, orbe 3D →…"
+    }
+   ]
   },
   {
    "name": "Midnight Navy + Soft Blue + Coral Orange",
@@ -20110,6 +19722,24 @@
    "author": "@matheustilli"
   },
   {
+   "code": "REF-0004",
+   "id_post": "DfIaULMIRC-",
+   "name": "You don’t need more colors. You just need one that stands out",
+   "classe": "paleta",
+   "motivo": "reel de paleta (2 bases + 1 acento aplicadas em landings); está na aba Paletas (PAL-001 a PAL-003)",
+   "url": "https://www.instagram.com/reel/DfIaULMIRC-/",
+   "author": "@niki.aroca"
+  },
+  {
+   "code": "REF-0005",
+   "id_post": "DfKxflroHj3",
+   "name": "The first two colors set the mood",
+   "classe": "paleta",
+   "motivo": "reel de paleta (2 bases + 1 acento aplicadas em landings); está na aba Paletas (PAL-004 a PAL-006)",
+   "url": "https://www.instagram.com/reel/DfKxflroHj3/",
+   "author": "@niki.aroca"
+  },
+  {
    "code": "REF-0006",
    "id_post": "DfSIP2iBuFI",
    "name": "The layers get you remembered",
@@ -20117,6 +19747,33 @@
    "motivo": "camadas identidade → profundidade → movimento (design-direction)",
    "url": "https://www.instagram.com/reel/DfSIP2iBuFI/",
    "author": "@thedzianis"
+  },
+  {
+   "code": "REF-0007",
+   "id_post": "DfVlIwHISSv",
+   "name": "Turn data into decisions\" (midnight black + electric blue, orbe 3D →…",
+   "classe": "paleta",
+   "motivo": "reel de paleta (2 bases + 1 acento aplicadas em landings); está na aba Paletas (PAL-013 a PAL-015)",
+   "url": "https://www.instagram.com/reel/DfVlIwHISSv/",
+   "author": "@thearseniodev"
+  },
+  {
+   "code": "REF-0008",
+   "id_post": "Dfa860wIQn4",
+   "name": "First two colors set the mood",
+   "classe": "paleta",
+   "motivo": "reel de paleta (2 bases + 1 acento aplicadas em landings); está na aba Paletas (PAL-007 a PAL-009)",
+   "url": "https://www.instagram.com/reel/Dfa860wIQn4/",
+   "author": "@pierredelcourr"
+  },
+  {
+   "code": "REF-0009",
+   "id_post": "Dfc-Q-0yy0W",
+   "name": "website color palettes that look expensive, two colors and one that…",
+   "classe": "paleta",
+   "motivo": "reel de paleta (2 bases + 1 acento aplicadas em landings); está na aba Paletas (PAL-010 a PAL-012)",
+   "url": "https://www.instagram.com/reel/Dfc-Q-0yy0W/",
+   "author": "@diego.a.does"
   },
   {
    "code": "REF-0010",

@@ -330,6 +330,36 @@
    "motivo": "carrossel só de paletas (rampas de 6 tons); está na aba Paletas (PAL-019 a PAL-033)",
    "codigo": "REF-0078",
    "nome": "anuncia 8 paletas incríveis para UI"
+  },
+  "DfIaULMIRC-": {
+   "classe": "paleta",
+   "motivo": "reel de paleta (2 bases + 1 acento aplicadas em landings); está na aba Paletas (PAL-001 a PAL-003)",
+   "codigo": "REF-0004",
+   "nome": "You don’t need more colors. You just need one that stands out"
+  },
+  "DfKxflroHj3": {
+   "classe": "paleta",
+   "motivo": "reel de paleta (2 bases + 1 acento aplicadas em landings); está na aba Paletas (PAL-004 a PAL-006)",
+   "codigo": "REF-0005",
+   "nome": "The first two colors set the mood"
+  },
+  "DfVlIwHISSv": {
+   "classe": "paleta",
+   "motivo": "reel de paleta (2 bases + 1 acento aplicadas em landings); está na aba Paletas (PAL-013 a PAL-015)",
+   "codigo": "REF-0007",
+   "nome": "Turn data into decisions\" (midnight black + electric blue, orbe 3D →…"
+  },
+  "Dfa860wIQn4": {
+   "classe": "paleta",
+   "motivo": "reel de paleta (2 bases + 1 acento aplicadas em landings); está na aba Paletas (PAL-007 a PAL-009)",
+   "codigo": "REF-0008",
+   "nome": "First two colors set the mood"
+  },
+  "Dfc-Q-0yy0W": {
+   "classe": "paleta",
+   "motivo": "reel de paleta (2 bases + 1 acento aplicadas em landings); está na aba Paletas (PAL-010 a PAL-012)",
+   "codigo": "REF-0009",
+   "nome": "website color palettes that look expensive, two colors and one that…"
   }
  }
 }
