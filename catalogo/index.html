@@ -249,6 +249,52 @@ main { min-width: 0; }
 .kit > *, .kit-sec > *, .kit-sec { min-width: 0; }
 .kit-sel { max-width: 100%; text-overflow: ellipsis; }
 @media (max-width: 1180px) { .mnav { display: flex; gap: 6px; overflow-x: auto; margin: 0 0 14px; } .mnav .navi { width: auto; flex: none; border: 1px solid var(--line); border-radius: 999px; min-height: 36px; } }
+.sp { font-size: 9px; color: var(--sp-tx); font-family: var(--sp-fb); line-height: 1.35; }
+.sp b, .sp i { font-style: normal; }
+.sp-scr { background: var(--sp-bg); border-radius: 8px; overflow: hidden; border: 1px solid var(--sp-bd); aspect-ratio: 16 / 10; display: flex; flex-direction: column; }
+.sp-h { font-family: var(--sp-fd); font-size: var(--sp-h1); line-height: 1.05; letter-spacing: -.01em; font-weight: 700; color: var(--sp-tx); }
+.sty-big .sp { font-size: 12px; }
+.sp-h2 { font-size: 1.5em; }
+.sp-ln { display: block; height: .55em; border-radius: 1em; background: var(--sp-mu); opacity: .35; margin: .35em 0; }
+.sp-btn { display: inline-flex; align-items: center; justify-content: center; padding: .55em 1.2em; border-radius: var(--sp-rc); background: var(--sp-ac); color: var(--sp-on); font-weight: 600; white-space: nowrap; align-self: flex-start; }
+.sp-card { background: var(--sp-sf); border-radius: var(--sp-r); box-shadow: var(--sp-sh); border: var(--sp-bw) solid var(--sp-bd); padding: var(--sp-p); display: flex; flex-direction: column; gap: .3em; min-width: 0; }
+.sp-card i { color: var(--sp-mu); }
+.sp-card b { font-family: var(--sp-fd); font-size: 1.35em; }
+.sp-app { flex-direction: row; }
+.sp-side { width: 22%; background: var(--sp-sf); border-right: 1px solid var(--sp-bd); padding: var(--sp-p); display: flex; flex-direction: column; gap: var(--sp-g); }
+.sp-logo { display: block; width: 1.6em; height: 1.6em; border-radius: var(--sp-r); background: var(--sp-ac); flex: none; }
+.sp-nav { display: block; height: 1.5em; border-radius: var(--sp-r); background: var(--sp-mu); opacity: .14; }
+.sp-nav.on { background: var(--sp-ac); opacity: .3; }
+.sp-main { flex: 1; min-width: 0; padding: var(--sp-p); display: flex; flex-direction: column; gap: calc(var(--sp-g) * 1.5); }
+.sp-top { display: flex; justify-content: space-between; align-items: center; }
+.sp-kpis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sp-g); }
+.sp-tb { gap: 0; padding-block: calc(var(--sp-p) * .4); }
+.sp-tr { display: flex; align-items: center; gap: .6em; padding: calc(.45em * var(--sp-row)) 0; border-bottom: 1px solid var(--sp-bd); }
+.sp-tr:last-child { border-bottom: 0; }
+.sp-tr i:first-child { flex: 1; color: var(--sp-tx); }
+.sp-num { font-family: var(--sp-fb); font-variant-numeric: tabular-nums; color: var(--sp-tx) !important; }
+.sp-tag { padding: .15em .6em; border-radius: var(--sp-rc); background: color-mix(in srgb, var(--sp-ac) 18%, transparent); color: var(--sp-tx) !important; }
+.sp-web { gap: 0; }
+.sp-bar { display: flex; align-items: center; gap: 1em; padding: .9em 1.2em; border-bottom: 1px solid var(--sp-bd); }
+.sp-menu { color: var(--sp-mu); flex: 1; }
+.sp-search { padding: .4em 1em; border-radius: var(--sp-rc); background: var(--sp-sf); border: 1px solid var(--sp-bd); color: var(--sp-mu); }
+.sp-hero { padding: 1.4em 1.4em .8em; display: flex; flex-direction: column; gap: .5em; }
+.sp-hero .sp-ln { width: 60%; }
+.sp-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sp-g); padding: 0 1.4em 1.2em; margin-top: auto; }
+.sp-img { min-height: 4em; background: linear-gradient(135deg, var(--sp-a2), var(--sp-ac)); opacity: .85; }
+.sp-center { align-items: center; justify-content: center; gap: .6em; padding: 1.2em; }
+.sp-av { width: 3.2em; height: 3.2em; border-radius: 50%; background: linear-gradient(135deg, var(--sp-a2), var(--sp-ac)); flex: none; }
+.sp-lk { width: 70%; text-align: center; padding: .7em; border-radius: var(--sp-rc); background: var(--sp-sf); border: 1px solid var(--sp-bd); box-shadow: var(--sp-sh); font-weight: 600; }
+.sp-lk.on { background: var(--sp-ac); color: var(--sp-on); border-color: transparent; }
+.sp-mobile { display: flex; justify-content: center; }
+.sp-phone { width: 46%; min-width: 150px; aspect-ratio: 9 / 17; background: var(--sp-bg); border: 1px solid var(--sp-bd); border-radius: 1.8em; padding: 1.4em 1em 0; display: flex; flex-direction: column; gap: var(--sp-g); overflow: hidden; }
+.sp-hc { gap: .4em; }
+.sp-tr.sp-card { flex-direction: row; }
+.sp-phone .sp-tr { padding: calc(.45em * var(--sp-row)) var(--sp-p); }
+.sp-tabs { margin-top: auto; display: flex; justify-content: space-around; padding: .9em 0 1.2em; border-top: 1px solid var(--sp-bd); }
+.sp-tabs i { width: 1.6em; height: 1.6em; border-radius: .5em; background: var(--sp-mu); opacity: .3; }
+.sp-tabs i.on { background: var(--sp-ac); opacity: 1; }
+.sty-note { margin: 6px 0 0; color: var(--ink-2); font-size: 12px; }
 .card.pal .pal-strip { display: flex; height: 64px; }
 .pal-sw { flex: 1; border: 0; padding: 0; min-width: 0; cursor: copy; }
 .pal-sw:focus-visible { outline-offset: -3px; }
@@ -731,7 +777,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
       <button class="xbtn kit-close" id="kitClose" type="button" aria-label="Fechar kit">×</button>
     </div>
     <div class="kit-sec">
-      <h2>Template (1)</h2>
+      <h2>Estilo (1)</h2>
       <div id="kitTpl"></div>
     </div>
     <div class="kit-sec">
@@ -882,10 +928,10 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
   var CATS = ["navegação", "dados", "formulário", "feedback", "motion", "layout", "confiança", "conteúdo"];
   var SCREENS = ["dashboard", "landing", "lista/tabela", "formulário", "detalhe", "onboarding", "motion", "marca/cor"];
   var TAB_INFO = {
-    templates: ["Templates", "Direções visuais por segmento. As prévias são mockups desenhados a partir dos tokens de cada template."],
+    styles: ["Estilos", "Forma sem cor: tipografia, escala, raio, sombra, densidade e navegação. Combine com qualquer paleta; a prévia usa a paleta do kit."],
     components: ["Componentes", "Peças avulsas com regras de UI/UX. Misture com um template ou use sozinhas."],
     references: ["Referências", "O que você enviou: reels (loop e frames), carrosséis, prints e galerias, com autor, data de envio e link do post. Clique para abrir em tela cheia."],
-    palettes: ["Paletas", "Combinações de cor das skills e das referências, com papel de cada cor e contraste conferido. No kit, a paleta substitui só as cores do template."]
+    palettes: ["Paletas", "Combinações de cor das skills e das referências, com papel de cada cor e contraste conferido. No kit, combine com um estilo."]
   };
   var KINDS = [["reel", "Reels"], ["carrossel", "Carrosséis"], ["print", "Prints"], ["galeria", "Galerias"], ["skill", "Imagens das skills"]];
   var KIND_ONE = { reel: "Reel", carrossel: "Carrossel", print: "Print", galeria: "Galeria", skill: "Skill" };
@@ -901,14 +947,14 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
   };
 
   var D = null, ALL = {}, segRules = {}, segTpl = {}, LIST = [], INSP = [], inspShown = false;
-  var S = { tab: "templates", seg: "", screen: "", cat: "", kind: "", plats: ["desktop"], sort: "recent", q: "", segs: [], screens: [], motion: "", motionV: "", motionT: "", kit: { tpl: null, pal: null, cmps: [], refs: [] } };
+  var S = { tab: "styles", seg: "", screen: "", cat: "", kind: "", plats: ["desktop"], sort: "recent", q: "", segs: [], screens: [], motion: "", motionV: "", motionT: "", kit: { sty: null, pal: null, cmps: [], refs: [] }, legacyTpl: null };
   var drawerReturn = null, drawerPv = null;
 
   function $(id) { return document.getElementById(id); }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function md(s) { return esc(s).replace(/`([^`]+)`/g, "<code>$1</code>"); }
   function norm(s) { return String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
-  function load() { try { var v = JSON.parse(localStorage.getItem(LS_KEY) || "null"); if (v && typeof v === "object") { ["tab", "seg", "screen", "cat", "kind", "sort", "motion", "motionV", "motionT"].forEach(function (k) { if (typeof v[k] === "string") S[k] = v[k]; }); if (S.motion && !S.motionV && !S.motionT) { S.motionV = S.motionT = S.motion; } S.motion = ""; if (Array.isArray(v.plats) && v.plats.length === 1) S.plats = v.plats; if (Array.isArray(v.segs)) S.segs = v.segs; else if (v.seg) S.segs = [v.seg]; if (Array.isArray(v.screens)) S.screens = v.screens; else if (v.screen) S.screens = [v.screen]; if (v.kit && typeof v.kit === "object") S.kit = { tpl: v.kit.tpl || null, pal: v.kit.pal || null, cmps: v.kit.cmps || [], refs: v.kit.refs || [] }; } } catch (e) { } }
+  function load() { try { var v = JSON.parse(localStorage.getItem(LS_KEY) || "null"); if (v && typeof v === "object") { ["tab", "seg", "screen", "cat", "kind", "sort", "motion", "motionV", "motionT"].forEach(function (k) { if (typeof v[k] === "string") S[k] = v[k]; }); if (S.motion && !S.motionV && !S.motionT) { S.motionV = S.motionT = S.motion; } S.motion = ""; if (Array.isArray(v.plats) && v.plats.length === 1) S.plats = v.plats; if (Array.isArray(v.segs)) S.segs = v.segs; else if (v.seg) S.segs = [v.seg]; if (Array.isArray(v.screens)) S.screens = v.screens; else if (v.screen) S.screens = [v.screen]; if (v.kit && typeof v.kit === "object") S.kit = { sty: v.kit.sty || null, pal: v.kit.pal || null, cmps: v.kit.cmps || [], refs: v.kit.refs || [] }; S.legacyTpl = v.kit.tpl || null; } } catch (e) { } }
   function save() { try { localStorage.setItem(LS_KEY, JSON.stringify({ tab: S.tab, segs: S.segs, screens: S.screens, cat: S.cat, kind: S.kind, plats: S.plats, sort: S.sort, motionV: S.motionV, motionT: S.motionT, kit: S.kit })); } catch (e) { } }
   var toastT = null;
   function toast(msg) { var t = $("toast"); t.textContent = msg; t.hidden = false; clearTimeout(toastT); toastT = setTimeout(function () { t.hidden = true; }, 2200); }
@@ -986,19 +1032,80 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
     return '<div class="mk mk-c" style="' + pvVars(p) + '" aria-hidden="true"><div class="cx">' + inner + '</div></div>';
   }
 
+  /* ---------- estilos (forma sem cor) ---------- */
+  var NEUTRAL = {
+    claro: { bg: "#F6F5F2", surface: "#FFFFFF", text: "#1A1C1F", muted: "#5F6368", action: "#2F5BD3", on_action: "#FFFFFF", action_text: "#2F5BD3", border: "#E2E1DC", accent2: "#E8A23A" },
+    escuro: { bg: "#111214", surface: "#1B1C1F", text: "#F2F2F3", muted: "#A1A1AA", action: "#7DA2FF", on_action: "#0B1A33", action_text: "#7DA2FF", border: "#2C2E33", accent2: "#E8A23A" }
+  };
+  var DENS_PX = { compact: [4, 7, 1.0], regular: [8, 10, 1.25], airy: [12, 14, 1.6] };
+  var SHADOWS = { "nenhuma": "none", "suave": "0 1px 2px rgba(0,0,0,.06), 0 6px 18px rgba(0,0,0,.08)", "borda": "none", "tom": "none" };
+  function famCss(f) { return f === "Arial" ? "Arial, Helvetica, sans-serif" : f === "system-ui" ? "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" : "'" + f + "', Inter, Arial, sans-serif"; }
+  function styColors(s) {
+    var pal = S.kit.pal ? ALL[S.kit.pal] : null;
+    if (pal) { var k = pal.tokens; return { bg: k.bg, surface: k.surface, text: k.text, muted: k.muted, action: k.action || k.text, on_action: k.on_action || k.bg, border: k.border, accent2: k.accent2 || k.secondary || k.action || k.muted, from: pal.code }; }
+    var n = NEUTRAL[s.theme === "escuro" ? "escuro" : "claro"]; return Object.assign({ from: "" }, n);
+  }
+  function styVars(s, c) {
+    var d = DENS_PX[s.density] || DENS_PX.regular, h1 = { normal: 1.5, grande: 2.1, gigante: 3.1 }[s.display] || 1.6;
+    return "--sp-bg:" + c.bg + ";--sp-sf:" + c.surface + ";--sp-tx:" + c.text + ";--sp-mu:" + c.muted + ";--sp-ac:" + c.action + ";--sp-on:" + c.on_action + ";--sp-bd:" + c.border + ";--sp-a2:" + c.accent2 +
+      ";--sp-fd:" + famCss(s.font_display) + ";--sp-fb:" + famCss(s.font_body) + ";--sp-r:" + (s.radius / 10) + "em;--sp-rc:" + (s.pill ? "3em" : (s.radius / 10) + "em") +
+      ";--sp-g:" + (d[0] / 10) + "em;--sp-p:" + (d[1] / 10) + "em;--sp-row:" + d[2] + ";--sp-sh:" + SHADOWS[s.shadow] + ";--sp-bw:" + (s.shadow === "borda" || s.shadow === "nenhuma" ? "1px" : "0px") + ";--sp-h1:" + h1 + "em;";
+  }
+  function spLines(n, w) { var h = ""; for (var i = 0; i < n; i++) h += '<i class="sp-ln" style="width:' + (w[i % w.length]) + '%"></i>'; return h; }
+  function spDesktop(s) {
+    if (s.nav === "link na bio") return '<div class="sp-scr sp-center"><span class="sp-av"></span><b class="sp-h">Seu nome</b><i class="sp-ln" style="width:40%"></i>' + ["Agendar uma call", "Portfólio", "Newsletter", "Loja"].map(function (x, i) { return '<span class="sp-lk' + (i ? "" : " on") + '">' + x + '</span>'; }).join("") + '</div>';
+    if (s.nav === "barra lateral") return '<div class="sp-scr sp-app"><div class="sp-side"><b class="sp-logo"></b>' + [1, 0, 0, 0, 0].map(function (on) { return '<span class="sp-nav' + (on ? " on" : "") + '"></span>'; }).join("") + '</div><div class="sp-main"><div class="sp-top"><b class="sp-h sp-h2">Visão geral</b><span class="sp-btn">Novo</span></div><div class="sp-kpis"><span class="sp-card"><i>Receita</i><b>R$ 84,2 mil</b></span><span class="sp-card"><i>Clientes</i><b>1.284</b></span><span class="sp-card"><i>Conversão</i><b>3,8%</b></span></div><div class="sp-card sp-tb">' + ["Ana Prado", "Ricardo Campos", "Luísa Tavares", "Paulo Reis"].map(function (x, i) { return '<span class="sp-tr"><i>' + x + '</i><i class="sp-tag">' + ["Ativo", "Novo", "Ativo", "Pausado"][i] + '</i><i class="sp-num">R$ ' + ["12.400", "8.950", "21.300", "4.120"][i] + '</i></span>'; }).join("") + '</div></div></div>';
+    return '<div class="sp-scr sp-web"><div class="sp-bar"><b class="sp-logo"></b><span class="sp-menu">Produto · Preços · Ajuda</span>' + (s.nav === "topo com busca" ? '<span class="sp-search">Buscar…</span>' : "") + '<span class="sp-btn">Entrar</span></div><div class="sp-hero"><b class="sp-h">Tudo em ordem, num lugar só.</b>' + spLines(2, [70, 52]) + '<span class="sp-btn">Começar agora</span></div><div class="sp-cards">' + [0, 1, 2].map(function () { return '<span class="sp-card">' + spLines(3, [80, 60, 70]) + '</span>'; }).join("") + '</div></div>';
+  }
+  function spMobile(s) {
+    if (s.nav === "link na bio") return '<div class="sp-phone sp-center"><span class="sp-av"></span><b class="sp-h sp-h2">Seu nome</b>' + ["Agendar", "Portfólio", "Loja"].map(function (x, i) { return '<span class="sp-lk' + (i ? "" : " on") + '">' + x + '</span>'; }).join("") + '</div>';
+    return '<div class="sp-phone"><b class="sp-h sp-h2">' + (s.nav === "barra lateral" ? "Hoje" : "Olá") + '</b><span class="sp-card sp-hc"><i>Saldo</i><b>R$ 12.480,00</b><span class="sp-btn">Ver detalhes</span></span>' + ["Reunião 14h", "Aporte recebido", "Contrato assinado"].map(function (x) { return '<span class="sp-tr sp-card"><i>' + x + '</i><i class="sp-num">›</i></span>'; }).join("") + '<span class="sp-tabs"><i class="on"></i><i></i><i></i><i></i></span></div>';
+  }
+  function spWebsite(s) {
+    return '<div class="sp-scr sp-web"><div class="sp-bar"><b class="sp-logo"></b><span class="sp-menu">Sobre · Trabalhos · Contato</span><span class="sp-btn">Fale conosco</span></div><div class="sp-hero sp-big"><b class="sp-h">Design que trabalha por você.</b>' + spLines(2, [64, 48]) + '<span class="sp-btn">Ver casos</span></div><div class="sp-cards">' + [0, 1, 2].map(function () { return '<span class="sp-card sp-img"></span>'; }).join("") + '</div></div>';
+  }
+  function stylePreview(s, plat) {
+    var c = styColors(s), p = plat || S.plats[0] || "desktop";
+    var inner = p === "mobile" ? spMobile(s) : p === "website" ? spWebsite(s) : spDesktop(s);
+    return '<div class="sp sp-' + p + '" style="' + styVars(s, c) + '" aria-hidden="true">' + inner + '</div>';
+  }
+  function styCss(s) {
+    var d = DENS_PX[s.density] || DENS_PX.regular;
+    var L = [":root {", "  /* " + s.code + " · " + s.name + ": forma (as cores vêm da paleta) */",
+      "  --font-display: " + famCss(s.font_display).replace(/'/g, '"') + ";", "  --font-body: " + famCss(s.font_body).replace(/'/g, '"') + ";",
+      "  --font-mono: " + (s.font_mono ? '"' + s.font_mono + '", ui-monospace, monospace' : "ui-monospace, monospace") + ";",
+      "  --text-base: " + s.scale.body + "px;", "  --scale-ratio: " + s.scale.ratio + ";",
+      "  --radius: " + s.radius + "px;", "  --radius-cta: " + (s.pill ? "999px" : s.radius + "px") + ";",
+      "  --shadow-card: " + SHADOWS[s.shadow] + "; /* " + s.shadow + (s.shadow === "borda" ? ": 1px solid var(--color-border)" : s.shadow === "tom" ? ": elevação por tom de superfície" : "") + " */",
+      "  --space: " + (d[0] * 2) + "px; /* densidade " + s.density_label + " */", "  --row-height: " + (s.density === "compact" ? 38 : s.density === "airy" ? 52 : 44) + "px;", "}"];
+    return L.join("\n");
+  }
+  function cardSty(s) {
+    var c = styColors(s);
+    return '<article class="card sty' + (inKit(s.code) ? " inkit" : "") + '"><button class="card-pv" type="button" data-open="' + s.code + '" tabindex="-1" aria-hidden="true">' + stylePreview(s) + '</button>' +
+      '<div class="card-b"><div class="card-meta"><span class="code">' + s.code + '</span><span>' + esc(s.theme + " · " + s.density_label) + '</span>' + addBtn(s) + '</div><h3><button type="button" data-open="' + s.code + '">' + esc(s.name) + '</button></h3>' +
+      '<div class="sub">' + md(s.when) + '</div><div class="pal-cs"><span class="pal-c">' + esc(s.font_display) + (s.font_display !== s.font_body ? " + " + esc(s.font_body) : "") + '</span><span class="pal-c">raio ' + s.radius + 'px' + (s.pill ? " · pílula" : "") + '</span><span class="pal-c">' + esc(s.nav) + '</span></div>' +
+      (c.from ? '<p class="sty-note">Prévia com as cores da ' + c.from + ' (paleta do kit).</p>' : "") + refStrip(s) + '</div></article>';
+  }
+
   /* ---------- busca e filtros ---------- */
   function buildIndex() {
     D.palettes = D.palettes || [];
-    ["templates", "components", "references", "palettes"].forEach(function (k) {
+    ["styles", "components", "references", "palettes"].forEach(function (k) {
       D[k].forEach(function (it) {
         var parts = [it.code, it.name, it.segment, segName(it.segment), (it.segments || []).join(" "), (it.platforms || []).join(" "), it.category, it.author, it.author_name, (it.tags || []).join(" "), it.when, it.description, it.what, it.caption, it.id_post, KIND_ONE[it.kind], (it.aliases || []).join(" ")];
+        if (it.type === "style") parts.push(it.nav, it.theme, it.density_label, it.font_display, it.font_body, it.shadow, (it.templates || []).join(" "));
         if (it.type === "palette") parts.push((it.hexes || []).join(" "), it.kind, it.mode, it.note, it.source, (it.colors || []).map(function (c) { return c.name + " " + c.role; }).join(" "));
         else if (it.tokens) parts.push(it.tokens.palette.join(" "), it.tokens.fonts);
         it._s = norm(parts.join(" "));
         ALL[it.code] = it;
       });
     });
-    D.templates.forEach(function (t) { if (!segTpl[t.segment]) segTpl[t.segment] = t; });
+    D.palettes.forEach(function (p) {   // cores de cada segmento para os esquemas de componente
+      if (!p.from_template || segTpl[p.segment]) return;
+      var k = p.tokens;
+      segTpl[p.segment] = { code: p.code, preview: { bg: k.bg, surface: k.surface, text: k.text, muted: k.muted, action: k.action || k.text, on_action: k.on_action || k.bg, action_text: k.action_text || k.text, accent2: k.accent2, border: k.border, radius: 8, pill: false, font_display: "Inter", font_body: "Inter" } };
+    });
     D.segments.forEach(function (s) { segRules[s.code] = s; });
   }
   function match(it, q) {
@@ -1007,12 +1114,12 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
   }
   function passFilters(it, kind, opts) {
     opts = opts || {};
-    if (kind === "palettes") return match(it, S.q);
-    if (!opts.noSeg && S.segs.length) { if (kind === "references" ? !(it.segments || []).some(function (s) { return S.segs.indexOf(s) >= 0; }) : S.segs.indexOf(it.segment) < 0) return false; }
+    if (kind === "palettes") return (!S.segs.length || opts.noSeg || S.segs.indexOf(it.segment) >= 0) && match(it, S.q);
+    if (!opts.noSeg && S.segs.length) { if (kind === "references" || kind === "styles" ? !(it.segments || []).some(function (s) { return S.segs.indexOf(s) >= 0; }) : S.segs.indexOf(it.segment) < 0) return false; }
     if (!opts.noScr && S.screens.length && !(it.screens || []).some(function (s) { return S.screens.indexOf(s) >= 0; })) return false;
     if (kind === "components" && S.cat && it.category !== S.cat) return false;
     if (kind === "references" && S.kind && it.kind !== S.kind) return false;
-    if (kind !== "templates" && it.platforms && it.platforms.length && !it.platforms.some(function (p) { return S.plats.indexOf(p) >= 0; })) return false;
+    if (kind !== "styles" && it.platforms && it.platforms.length && !it.platforms.some(function (p) { return S.plats.indexOf(p) >= 0; })) return false;
     return match(it, S.q);
   }
   function sorted(list) {
@@ -1025,7 +1132,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
   }
 
   /* ---------- render ---------- */
-  function inKit(code) { return S.kit.tpl === code || S.kit.pal === code || S.kit.cmps.indexOf(code) >= 0 || S.kit.refs.indexOf(code) >= 0; }
+  function inKit(code) { return S.kit.sty === code || S.kit.pal === code || S.kit.cmps.indexOf(code) >= 0 || S.kit.refs.indexOf(code) >= 0; }
   function addBtn(it) {
     var on = inKit(it.code);
     return '<button class="add" type="button" id="add-' + esc(it.code) + '" data-add="' + esc(it.code) + '" aria-pressed="' + on + '" aria-label="' + (on ? "Remover do kit: " : "Adicionar ao kit: ") + esc(it.code + " " + it.name) + '">' +
@@ -1109,14 +1216,14 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
   }
   var navCounts = {};
   var NAV_ITEMS = [
-    ["templates", "Templates", '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M3 9h18M9 21V9"></path></svg>'],
+    ["styles", "Estilos", '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M3 9h18M9 21V9"></path></svg>'],
     ["components", "Componentes", '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect></svg>'],
     ["palettes", "Paletas", '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.7-.9 1.4-1.8-.4-1 .2-2.2 1.4-2.2H17a4 4 0 0 0 4-4c0-5.5-4-10-9-10Z"></path><circle cx="7.5" cy="11" r="1"></circle><circle cx="10" cy="7" r="1"></circle><circle cx="15" cy="7.5" r="1"></circle></svg>'],
     ["references", "Referências", '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"></rect><circle cx="9" cy="10" r="2"></circle><path d="m21 16-5-5-9 9"></path></svg>']
   ];
   function render() {
     if (!D) return;
-    ["templates", "components", "references", "palettes"].forEach(function (k) {
+    ["styles", "components", "references", "palettes"].forEach(function (k) {
       var n = D[k].filter(function (it) { return passFilters(it, k); }).length;
       navCounts[k] = n;
     });
@@ -1135,7 +1242,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
         (S.tab !== "references" ? '<button class="btn" type="button" data-act="tab-references">Ver referências</button>' : "") + '</div></div>';
     } else {
       if (S.tab === "references") g.innerHTML = masonry(list);
-      else g.innerHTML = list.map(S.tab === "templates" ? cardTpl : S.tab === "palettes" ? cardPal : cardCmp).join("");
+      else g.innerHTML = list.map(S.tab === "styles" ? cardSty : S.tab === "palettes" ? cardPal : cardCmp).join("");
     }
     // filtros
     renderMsel();
@@ -1180,9 +1287,9 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
   document.addEventListener("mouseout", function (e) { var b = e.target.closest(".t-ref, .gal button"); if (!b || b.contains(e.relatedTarget)) return; var im = b.querySelector("img[data-loop]"); if (im) stopLoop(im); });
 
   function renderMsel() {
-    var tab = S.tab === "palettes" ? "templates" : S.tab;
+    var tab = S.tab;
     $("popSeg").innerHTML = D.segments.map(function (s) {
-      var n = D[tab].filter(function (it) { return (tab === "references" ? (it.segments || []).indexOf(s.code) >= 0 : it.segment === s.code) && passFilters(it, tab, { noSeg: true }); }).length;
+      var n = D[tab].filter(function (it) { return (tab === "references" || tab === "styles" ? (it.segments || []).indexOf(s.code) >= 0 : it.segment === s.code) && passFilters(it, tab, { noSeg: true }); }).length;
       return '<button class="mopt" type="button" data-segm="' + s.code + '" aria-pressed="' + (S.segs.indexOf(s.code) >= 0) + '"><span class="bx"></span><span class="sc">' + s.code + '</span>' + esc(s.name) + '<span class="ct">' + n + '</span></button>';
     }).join("") + '<div class="mpop-f"><button class="btn sm" type="button" data-mclear="seg">Limpar</button><button class="btn sm primary" type="button" data-mclose="1">Pronto</button></div>';
     $("popScr").innerHTML = SCREENS.map(function (s) {
@@ -1190,7 +1297,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
       return '<button class="mopt" type="button" data-scrm="' + esc(s) + '" aria-pressed="' + (S.screens.indexOf(s) >= 0) + '"><span class="bx"></span>' + esc(s) + '<span class="ct">' + n + '</span></button>';
     }).join("") + '<div class="mpop-f"><button class="btn sm" type="button" data-mclear="scr">Limpar</button><button class="btn sm primary" type="button" data-mclose="1">Pronto</button></div>';
     $("nSeg").textContent = S.segs.length || ""; $("nScr").textContent = S.screens.length || "";
-    $("mselSeg").hidden = $("mselScr").hidden = S.tab === "palettes";
+    $("mselScr").hidden = S.tab === "palettes"; $("mselSeg").hidden = false;
     $("selPills").innerHTML = S.tab === "palettes" ? "" : S.segs.map(function (c) { return '<span class="selp">' + esc(segName(c)) + '<button type="button" data-unseg="' + c + '" aria-label="Tirar o filtro ' + esc(segName(c)) + '">×</button></span>'; }).join("") +
       S.screens.map(function (s) { return '<span class="selp">' + esc(s) + '<button type="button" data-unscr="' + esc(s) + '" aria-label="Tirar o filtro ' + esc(s) + '">×</button></span>'; }).join("");
   }
@@ -1202,23 +1309,20 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
   function renderKit() {
     var k = S.kit;
     k.cmps = k.cmps.filter(function (c) { return ALL[c]; }); k.refs = k.refs.filter(function (c) { return ALL[c]; });
-    if (k.tpl && !ALL[k.tpl]) k.tpl = null;
+    if (k.sty && !ALL[k.sty]) k.sty = null;
     if (k.pal && !ALL[k.pal]) k.pal = null;
-    var n = (k.tpl ? 1 : 0) + (k.pal ? 1 : 0) + k.cmps.length + k.refs.length;
+    var n = (k.sty ? 1 : 0) + (k.pal ? 1 : 0) + k.cmps.length + k.refs.length;
     $("kitCount").textContent = n;
     $("kitBtn").setAttribute("aria-label", "Kit, " + n + " itens");
     $("kitSummary").textContent = n ? n + (n === 1 ? " item" : " itens") : "vazio";
     $("kitBarN").textContent = n + (n === 1 ? " item" : " itens") + " · ver kit";
-    $("kitTpl").innerHTML = k.tpl ? kitRow(k.tpl) : '<div class="kit-empty">Escolha 1 template na aba Templates (opcional).</div>';
-    $("kitPal").innerHTML = k.pal ? kitRow(k.pal) : '<div class="kit-empty">Opcional: 1 paleta da aba Paletas. Ela troca só as cores do template.</div>';
+    $("kitTpl").innerHTML = k.sty ? kitRow(k.sty) : '<div class="kit-empty">Opcional: 1 estilo (forma) da seção Estilos.</div>';
+    $("kitPal").innerHTML = k.pal ? kitRow(k.pal) : '<div class="kit-empty">Opcional: 1 paleta (cores) da seção Paletas.</div>';
     $("kitCmp").innerHTML = k.cmps.length ? k.cmps.map(kitRow).join("") : '<div class="kit-empty">Nenhum componente. Use o botão + nos cards.</div>';
     $("kitRef").innerHTML = k.refs.length ? k.refs.map(kitRow).join("") : '<div class="kit-empty">Sem referências.</div>';
     renderMotionCtl();
     var w = "";
-    if (k.tpl) {
-      var ts = ALL[k.tpl].segment;
-      var off = k.cmps.filter(function (c) { return ALL[c].segment !== ts; });
-      if (off.length) w = '<div class="warn" role="note"><strong>Segmentos diferentes.</strong> ' + off.map(esc).join(", ") + ' não ' + (off.length > 1 ? "são" : "é") + ' de ' + esc(segName(ts)) + '. O prompt manda seguir as regras de ' + esc(ts) + ' e usar esses componentes adaptados aos tokens do template.</div>';
+    if (false) {
     } else {
       var segs = {}; k.cmps.forEach(function (c) { segs[ALL[c].segment] = 1; });
       if (Object.keys(segs).length > 1) w = '<div class="warn" role="note"><strong>Componentes de vários segmentos</strong> (' + Object.keys(segs).join(", ") + ') e nenhum template. O prompt usa o segmento do primeiro componente como principal.</div>';
@@ -1230,9 +1334,9 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
   function toggleKit(code) {
     var it = ALL[code]; if (!it) return;
     var k = S.kit, msg;
-    if (it.type === "template") {
-      if (k.tpl === code) { k.tpl = null; msg = code + " saiu do kit"; }
-      else { msg = k.tpl ? "Template trocado: " + code + " no lugar de " + k.tpl : code + " no kit"; k.tpl = code; }
+    if (it.type === "style") {
+      if (k.sty === code) { k.sty = null; msg = code + " saiu do kit"; }
+      else { msg = k.sty ? "Estilo trocado: " + code + " no lugar de " + k.sty : code + " no kit"; k.sty = code; }
     } else if (it.type === "palette") {
       if (k.pal === code) { k.pal = null; msg = code + " saiu do kit"; }
       else { msg = k.pal ? "Paleta trocada: " + code + " no lugar de " + k.pal : code + " no kit"; k.pal = code; }
@@ -1241,7 +1345,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
       var i = arr.indexOf(code);
       if (i >= 0) { arr.splice(i, 1); msg = code + " saiu do kit"; } else { arr.push(code); msg = code + " no kit"; }
     }
-    save(); refreshKitMarks(); toast(msg);
+    save(); if (it.type === "palette" && S.tab === "styles") render(); refreshKitMarks(); toast(msg);
     if (!$("lb").hidden) renderLB();
     if (!$("drawer").hidden && $("drawer").dataset.code === code) openDrawer(code, true);
   }
@@ -1291,7 +1395,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
     if (it.type === "reference") { openLB(code, LIST.indexOf(code) >= 0 ? LIST : [code]); return; }
     if (!keep && $("drawer").hidden) drawerReturn = document.activeElement;
     var dr = $("drawer"); dr.dataset.code = code;
-    $("drMeta").innerHTML = '<span class="code' + (inKit(code) ? " marked" : "") + '">' + code + '</span><span>' + esc(it.type === "reference" ? it.segments.join(" · ") : it.type === "palette" ? "Paleta · " + it.kind : segName(it.segment)) + '</span>' + (inKit(code) ? '<span>· no kit</span>' : "");
+    $("drMeta").innerHTML = '<span class="code' + (inKit(code) ? " marked" : "") + '">' + code + '</span><span>' + esc(it.type === "reference" ? it.segments.join(" · ") : it.type === "palette" ? "Paleta · " + it.kind : it.type === "style" ? "Estilo · " + it.theme : segName(it.segment)) + '</span>' + (inKit(code) ? '<span>· no kit</span>' : "");
     $("drTitle").textContent = it.name;
     var b = "";
     if (it.type === "template") {
@@ -1306,6 +1410,13 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
         '<p style="margin:10px 0 0"><button class="btn sm" type="button" data-copycss="' + code + '">Copiar tokens CSS</button></p></div>';
       b += '<div class="dsec"><h3>Regras do segmento ' + esc(it.segment) + '</h3>' + listRules(it.segment) + '</div>';
       b += refGallery(it);
+    } else if (it.type === "style") {
+      if (!drawerPv || !keep) drawerPv = S.plats[0] || "desktop";
+      b += '<div class="dsec"><div class="seg-ctl pvtabs" role="group" aria-label="Prévia">' + ["mobile", "desktop", "website"].map(function (p) { return '<button type="button" id="dpv-' + p + '" data-dpv="' + p + '" aria-pressed="' + (drawerPv === p) + '">' + PLAT_NAMES[p] + '</button>'; }).join("") + '</div><div class="pvbig sty-big">' + stylePreview(it, drawerPv) + '</div>' +
+        '<p style="color:var(--ink-2);font-size:12.5px;margin:8px 0 0">' + (S.kit.pal ? "Cores da paleta do kit (" + S.kit.pal + ")." : "Cores neutras: escolha uma paleta para ver este estilo com ela.") + '</p></div>';
+      b += '<div class="dsec"><h3>Forma</h3><dl class="kv"><dt>Quando usar</dt><dd>' + md(it.when) + '</dd><dt>Tema sugerido</dt><dd>' + esc(it.theme) + '</dd><dt>Tipografia</dt><dd>' + esc(it.font_display) + ' (títulos) · ' + esc(it.font_body) + ' (texto)' + (it.font_mono ? ' · ' + esc(it.font_mono) + ' (números)' : "") + '</dd><dt>Escala</dt><dd>' + String(it.scale.ratio).replace(".", ",") + ' · corpo ' + it.scale.body + 'px · título ' + esc(it.display) + '</dd><dt>Raio</dt><dd>' + it.radius + 'px · CTA ' + (it.pill ? "em pílula" : "com o mesmo raio") + '</dd><dt>Sombra</dt><dd>' + esc(it.shadow) + '</dd><dt>Densidade</dt><dd>' + esc(it.density_label) + '</dd><dt>Navegação</dt><dd>' + esc(it.nav) + '</dd><dt>Animação sugerida</dt><dd>' + esc(it.motion_label) + ' (Vitrine / Trabalho)</dd><dt>Segmentos</dt><dd>' + esc(it.segments.map(segName).join(", ")) + '</dd><dt>Equivale a</dt><dd>' + esc(it.templates.join(", ")) + '</dd></dl>' +
+        '<p style="margin:10px 0 0"><button class="btn sm" type="button" data-copysty="' + code + '">Copiar tokens CSS</button></p></div>';
+      b += refGallery(it);
     } else if (it.type === "palette") {
       var tk = it.tokens, cn = it.contrast;
       b += '<div class="dsec"><div class="pal-strip" style="display:flex;height:84px;border-radius:14px;overflow:hidden">' + it.colors.map(function (c) { return '<span style="flex:1;background:' + c.hex + '"></span>'; }).join("") + '</div></div>';
@@ -1319,7 +1430,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
       if ((it.source_posts || []).length && !(it.ref_codes || []).length) b += '<div class="dsec"><h3>Post original</h3><ul class="rules">' + it.source_posts.map(function (s) { return '<li><a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.author + " · " + s.name) + '</a></li>'; }).join("") + '</ul></div>';
       else b += refGallery(it);
     } else if (it.type === "component") {
-      b += '<div class="dsec"><div class="pvbig">' + cmpPreview(it) + '</div><p style="color:var(--ink-2);font-size:12.5px;margin:8px 0 0">Esquema da categoria “' + esc(it.category) + '” nas cores do ' + esc((segTpl[it.segment] || {}).code || "tema neutro") + '.</p></div>';
+      b += '<div class="dsec"><div class="pvbig">' + cmpPreview(it) + '</div><p style="color:var(--ink-2);font-size:12.5px;margin:8px 0 0">Esquema da categoria “' + esc(it.category) + '” nas cores da ' + esc((segTpl[it.segment] || {}).code || "paleta neutra") + '.</p></div>';
       b += '<div class="dsec"><h3>Componente</h3><dl class="kv"><dt>Descrição</dt><dd>' + md(it.description) + '</dd>' + (it.anatomy ? '<dt>Anatomia</dt><dd>' + md(it.anatomy) + '</dd>' : "") + (it.states ? '<dt>Estados</dt><dd>' + md(it.states) + '</dd>' : "") + '<dt>Regras</dt><dd>' + md(it.rules) + '</dd><dt>Plataformas</dt><dd>' + it.platforms.map(function (p) { return PLAT_NAMES[p]; }).join(", ") + '</dd><dt>Categoria</dt><dd>' + esc(it.category) + '</dd>' + (it.refs ? '<dt>Fontes</dt><dd>' + md(it.refs) + '</dd>' : "") + '</dl></div>';
       b += '<div class="dsec"><h3>Regras do segmento ' + esc(it.segment) + '</h3>' + listRules(it.segment) + '</div>';
       b += refGallery(it);
@@ -1328,12 +1439,12 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
       b += '<div class="dsec"><dl class="kv"><dt>Autor</dt><dd>' + esc(it.author || "não informado") + '</dd><dt>Fonte</dt><dd>' + (it.url ? '<a href="' + esc(it.url) + '" target="_blank" rel="noopener">' + esc(it.url) + '</a>' : "sem link") + '</dd>' + (it.what ? '<dt>O que mostra</dt><dd>' + md(it.what) + '</dd>' : "") + (it.when ? '<dt>Quando abrir</dt><dd>' + md(it.when) + '</dd>' : "") +
         '<dt>Plataformas</dt><dd>' + (it.platforms.map(function (p) { return PLAT_NAMES[p]; }).join(", ") || "não informada") + '</dd><dt>Segmentos</dt><dd>' + esc(it.segments.map(segName).join(", ")) + '</dd><dt>Adicionada</dt><dd>' + esc((it.date_added || "sem data").slice(0, 10)) + '</dd><dt>Imagem original</dt><dd><code>' + esc(it.image) + '</code></dd></dl>' +
         '<p style="color:var(--ink-2);font-size:12.5px;margin:10px 0 0">Imagem de terceiros, guardada como referência pessoal. Miniatura de 480 px; a original está na repo.</p></div>';
-      var usedBy = D.templates.concat(D.components).filter(function (x) { return (x.ref_codes || []).indexOf(code) >= 0; });
+      var usedBy = D.styles.concat(D.components).filter(function (x) { return (x.ref_codes || []).indexOf(code) >= 0; });
       if (usedBy.length) b += '<div class="dsec"><h3>Citada em</h3><div class="chips">' + usedBy.map(function (x) { return '<button class="chip" type="button" data-open="' + x.code + '">' + x.code + '</button>'; }).join("") + '</div></div>';
     }
     $("drBody").innerHTML = b;
     var on = inKit(code);
-    $("drFoot").innerHTML = '<button class="btn ' + (on ? "" : "primary") + '" type="button" id="drAdd" data-add="' + code + '">' + (on ? "Remover do kit" : it.type === "template" && S.kit.tpl ? "Usar este template no kit" : "Adicionar ao kit") + '</button>' + (it.url ? '<a class="btn" href="' + esc(it.url) + '" target="_blank" rel="noopener">Abrir fonte</a>' : "");
+    $("drFoot").innerHTML = '<button class="btn ' + (on ? "" : "primary") + '" type="button" id="drAdd" data-add="' + code + '">' + (on ? "Remover do kit" : it.type === "style" && S.kit.sty ? "Usar este estilo no kit" : "Adicionar ao kit") + '</button>' + (it.url ? '<a class="btn" href="' + esc(it.url) + '" target="_blank" rel="noopener">Abrir fonte</a>' : "");
     dr.hidden = false; $("scrim").hidden = false;
     if (!keep) { $("drBody").scrollTop = 0; $("drClose").focus(); }
   }
@@ -1438,9 +1549,16 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
   var MOTION_BY_SEG = { FIN: ["baixo", "baixo"], JUR: ["baixo", "baixo"], SAU: ["baixo", "baixo"], CRM: ["medio", "medio"], PUB: ["alto", "medio"], MPE: ["alto", "medio"], GER: ["medio", "medio"] };
   var MGROUPS = { v: { name: "Vitrine", screens: "site, landing, portfólio, link na bio, onboarding, página de campanha", key: "motionV", idx: 0 },
                   t: { name: "Trabalho", screens: "tabela, formulário, painel, dashboard, settings, checkout, telas de uso diário", key: "motionT", idx: 1 } };
+  function kitSeg() {
+    var k = S.kit, sty = k.sty ? ALL[k.sty] : null, pal = k.pal ? ALL[k.pal] : null, cmps = k.cmps.map(function (c) { return ALL[c]; }), refs = k.refs.map(function (c) { return ALL[c]; });
+    if (cmps.length) return cmps[0].segment;
+    if (pal && pal.segment && pal.segment !== "GER") return pal.segment;
+    if (refs.length) { var rs = refs[0].segments.filter(function (s) { return s !== "GER"; })[0]; if (rs) return rs; }
+    if (sty && sty.segments.length === 1) return sty.segments[0];
+    return "GER";
+  }
   function kitSegment() {
-    var k = S.kit, tpl = k.tpl ? ALL[k.tpl] : null, cmps = k.cmps.map(function (c) { return ALL[c]; }), refs = k.refs.map(function (c) { return ALL[c]; });
-    return tpl ? tpl.segment : cmps.length ? cmps[0].segment : refs.length ? (refs[0].segments.filter(function (s) { return s !== "GER"; })[0] || "GER") : "GER";
+    return kitSeg();
   }
   // Escolha do kit por grupo de tela, independente do segmento; vazia = sugerido pelo segmento.
   function motionSug(seg, g) { return (MOTION_BY_SEG[seg] || MOTION_BY_SEG.GER)[MGROUPS[g].idx]; }
@@ -1467,8 +1585,8 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
 
   /* ---------- prompt ---------- */
   function buildPrompt() {
-    var k = S.kit, tpl = k.tpl ? ALL[k.tpl] : null, cmps = k.cmps.map(function (c) { return ALL[c]; }), refs = k.refs.map(function (c) { return ALL[c]; });
-    var seg = tpl ? tpl.segment : cmps.length ? cmps[0].segment : refs.length ? (refs[0].segments.filter(function (s) { return s !== "GER"; })[0] || "GER") : "GER";
+    var k = S.kit, sty = k.sty ? ALL[k.sty] : null, tpl = null, cmps = k.cmps.map(function (c) { return ALL[c]; }), refs = k.refs.map(function (c) { return ALL[c]; });
+    var seg = kitSeg();
     var skill = skillOf(seg), rules = (segRules[seg] || {}).rules || {};
     var plats = S.plats.slice();
     var platSkills = plats.map(function (p) { return D.platform_skills[p]; });
@@ -1476,35 +1594,34 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
     if (plats.indexOf("desktop") >= 0 || ["FIN", "CRM", "PUB", "SAU"].indexOf(seg) >= 0) theme.push("dashboard-ui");
     var L = [];
     L.push("# CLAUDE.md — direção de design", "");
-    L.push("Gerado pelo Catálogo de Design em " + new Date().toLocaleDateString("pt-BR") + ". Os códigos TPL-/CMP-/REF- existem nas skills de `.claude/skills/` e em `catalogo/catalogo.json`.", "");
+    L.push("Gerado pelo Catálogo de Design em " + new Date().toLocaleDateString("pt-BR") + ". Os códigos STY-/PAL-/CMP-/REF- existem nas skills de `.claude/skills/` e em `catalogo/catalogo.json`.", "");
     L.push("## Objetivo");
-    L.push("Construir a interface de um produto do segmento **" + segName(seg) + " (" + seg + ")** para " + plats.map(function (p) { return PLAT_NAMES[p]; }).join(", ") + (tpl ? ", na direção visual **" + tpl.code + " · " + tpl.name + "**" : "") + (S.kit.pal && ALL[S.kit.pal] ? ", com as cores da paleta **" + S.kit.pal + " · " + ALL[S.kit.pal].name + "**" : "") + (cmps.length ? ", com os componentes " + cmps.map(function (c) { return c.code; }).join(", ") : "") + ".", "");
+    L.push("Construir a interface de um produto do segmento **" + segName(seg) + " (" + seg + ")** para " + plats.map(function (p) { return PLAT_NAMES[p]; }).join(", ") + (sty ? ", no estilo **" + sty.code + " · " + sty.name + "**" : "") + (S.kit.pal && ALL[S.kit.pal] ? ", com as cores da paleta **" + S.kit.pal + " · " + ALL[S.kit.pal].name + "**" : "") + (cmps.length ? ", com os componentes " + cmps.map(function (c) { return c.code; }).join(", ") : "") + ".", "");
     L.push("## Skills a abrir (nesta ordem)");
     var n = 1;
-    if (skill) L.push(n++ + ". `" + skill + "` — abrir PRIMEIRO: `.claude/skills/" + skill + "/SKILL.md` e, dele, `references/templates.md`, `references/componentes.md`, `references/regulacao.md`.");
+    if (skill) L.push(n++ + ". `" + skill + "` — abrir PRIMEIRO: `.claude/skills/" + skill + "/SKILL.md` e, dele, `references/componentes.md`, `references/regulacao.md`.");
     platSkills.forEach(function (s) { L.push(n++ + ". Plataforma: `" + s + "` (`.claude/skills/" + s + "/SKILL.md`)."); });
     L.push(n++ + ". Tema: " + theme.map(function (s) { return "`" + s + "`"; }).join(", ") + ".", "");
     L.push("## Regra de prioridade");
     L.push("skill de app específico > segmento (`" + (skill || "—") + "`) > plataforma (" + platSkills.map(function (s) { return "`" + s + "`"; }).join(", ") + ") > tema (" + theme.join(", ") + ") > skills de terceiros (`ext-*`). Em conflito, vale a camada mais alta; o segmento só sobrepõe o que diz explicitamente.", "");
-    if (tpl) {
-      L.push("## Template " + tpl.code + " · " + tpl.name);
-      L.push("- Quando usar: " + tpl.when);
-      L.push("- Fontes: " + tpl.tokens.fonts);
-      L.push("- Escala: " + tpl.tokens.scale);
-      L.push("- Raio / sombra: " + tpl.tokens.radius_shadow);
-      L.push("- Densidade: " + tpl.tokens.density);
-      L.push("- Motion: " + tpl.tokens.motion);
-      if (tpl.rules_excerpt) L.push("- " + tpl.rules_excerpt);
-      L.push("- Medição: " + tpl.sources);
-      L.push("", "Tokens (papéis derivados da paleta do template; contraste do texto conferido em 4,5:1" + (tpl.preview.adjusted ? ", com ajuste" : "") + "; hex com `aproximado` não foi medido):", "", "```css", tokensCss(tpl), "```", "");
+    if (sty) {
+      L.push("## Estilo " + sty.code + " · " + sty.name + " (forma)");
+      L.push("O estilo define a forma; as cores vêm da paleta abaixo" + (k.pal ? "." : " (nenhuma escolhida: use a paleta da marca ou as regras de paleta do segmento).") + " Definição em `.claude/skills/design-direction/references/estilos.md`.");
+      L.push("- Quando usar: " + sty.when);
+      L.push("- Tema sugerido: " + sty.theme + " · Navegação: " + sty.nav + " · Título: " + sty.display);
+      L.push("- Tipografia: " + sty.font_display + " nos títulos, " + sty.font_body + " no texto" + (sty.font_mono ? ", " + sty.font_mono + " em números e códigos" : "") + "; escala " + String(sty.scale.ratio).replace(".", ",") + " com corpo " + sty.scale.body + "px");
+      L.push("- Raio " + sty.radius + "px · CTA " + (sty.pill ? "em pílula" : "com o mesmo raio") + " · Sombra: " + sty.shadow + " · Densidade: " + sty.density_label);
+      L.push("- Animação sugerida pelo estilo: " + sty.motion_label + " (Vitrine / Trabalho); o nível escolhido no kit, abaixo, vale sobre esta sugestão.");
+      L.push("- Equivale aos templates " + sty.templates.join(", ") + " das skills de segmento (fontes reais das marcas estão lá).");
+      L.push("", "```css", styCss(sty), "```", "");
     } else {
-      L.push("## Template", "Nenhum template escolhido: use a paleta da marca do cliente e as regras de paleta do segmento abaixo.", "");
+      L.push("## Estilo", "Nenhum estilo escolhido: siga a tipografia, a densidade e o raio das regras do segmento e da plataforma.", "");
     }
     var pal = S.kit.pal ? ALL[S.kit.pal] : null;
     if (pal) {
       var pt = pal.tokens, pc = pal.contrast;
       L.push("## Paleta " + pal.code + " · " + pal.name);
-      L.push(tpl ? "**Esta paleta substitui as cores do template " + tpl.code + ".** Fontes, escala, raio, sombra, densidade e motion continuam do template; use os tokens de cor abaixo no lugar dos `--color-*` dele." : "Use estes tokens de cor; o resto (fontes, raio, densidade) vem das regras do segmento e da plataforma.");
+      L.push(sty ? "Cores do kit. O estilo " + sty.code + " define fontes, escala, raio, sombra, densidade e navegação; esta paleta define os `--color-*`." : "Use estes tokens de cor; o resto (fontes, raio, densidade) vem das regras do segmento e da plataforma.");
       L.push("- Tipo: " + pal.kind + " · modo " + pal.mode + (pal.note ? " · " + pal.note : ""));
       L.push("- Cores: " + pal.colors.map(function (c) { return c.hex + " (" + c.role + (c.name ? ", " + c.name : "") + ")"; }).join(", "));
       L.push("- Contraste conferido: texto " + pc.text + ":1, texto secundário " + pc.muted + ":1" + (pc.on_action != null ? ", texto do botão " + pc.on_action + ":1, ação contra o fundo " + pc.action + ":1" : ", sem acento (escolha um de matiz oposto ao das bases)") + (pal.adjusted ? " (algum texto foi ajustado para 4,5:1)" : "") + ".");
@@ -1562,7 +1679,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
     return L.join("\n");
   }
   function openPrompt() {
-    var n = (S.kit.tpl ? 1 : 0) + (S.kit.pal ? 1 : 0) + S.kit.cmps.length + S.kit.refs.length;
+    var n = (S.kit.sty ? 1 : 0) + (S.kit.pal ? 1 : 0) + S.kit.cmps.length + S.kit.refs.length;
     if (!n) { toast("O kit está vazio. Adicione um template ou componente."); return; }
     drawerReturn = document.activeElement;
     $("mlevelRow").hidden = false; renderMotionCtl();
@@ -1577,7 +1694,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
   function renderResults() {
     var q = $("q").value.trim(), box = $("results");
     if (!q || !D) { box.hidden = true; $("q").setAttribute("aria-expanded", "false"); return; }
-    var groups = [["templates", "Templates"], ["components", "Componentes"], ["references", "Referências"], ["palettes", "Paletas"]], h = "", total = 0;
+    var groups = [["styles", "Estilos"], ["components", "Componentes"], ["references", "Referências"], ["palettes", "Paletas"]], h = "", total = 0;
     groups.forEach(function (g) {
       var hits = D[g[0]].filter(function (it) { return match(it, q); });
       total += hits.length;
@@ -1619,6 +1736,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
     }
     if (d.dpv) { drawerPv = d.dpv; openDrawer($("drawer").dataset.code, true); return; }
     if (d.copy) { var hx = d.copy; copyText(hx, function () { toast(hx + " copiado"); }, function () { toast("Copie manualmente: " + hx); }); return; }
+    if (d.copysty) { var scss = styCss(ALL[d.copysty]); copyText(scss, function () { toast("Tokens CSS do estilo copiados"); }, function () { toast("Cópia bloqueada pelo navegador"); }); return; }
     if (d.copypal) { var pcss = palCss(ALL[d.copypal]); copyText(pcss, function () { toast("Tokens CSS da paleta copiados"); }, function () { toast("Cópia bloqueada pelo navegador"); }); return; }
     if (d.copycss) { var css = tokensCss(ALL[d.copycss]); copyText(css, function () { toast("Tokens CSS copiados"); }, function () { $("promptText").value = css; $("mdTitle").textContent = "Tokens CSS"; $("mlevelRow").hidden = true; $("modal").hidden = false; $("scrim").hidden = false; $("promptText").select(); $("copyMsg").textContent = "Cópia automática bloqueada: texto selecionado, use Ctrl+C."; }); return; }
     if (d.showall) { applyQuery(d.showall); return; }
@@ -1677,7 +1795,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
   $("kitMotionT").addEventListener("change", function () { setMotion("t", this.value); });
   $("genPrompt").addEventListener("click", function () { $("mdTitle").textContent = "CLAUDE.md do kit"; openPrompt(); });
   $("kitBarGen").addEventListener("click", function () { $("mdTitle").textContent = "CLAUDE.md do kit"; openPrompt(); });
-  $("kitClear").addEventListener("click", function () { S.kit = { tpl: null, pal: null, cmps: [], refs: [] }; save(); render(); toast("Kit esvaziado"); });
+  $("kitClear").addEventListener("click", function () { S.kit = { sty: null, pal: null, cmps: [], refs: [] }; save(); render(); toast("Kit esvaziado"); });
   $("copyPrompt").addEventListener("click", function () {
     var ta = $("promptText");
     copyText(ta.value, function () { $("copyMsg").textContent = "Copiado para a área de transferência."; }, function () { ta.focus(); ta.select(); $("copyMsg").textContent = "Cópia automática bloqueada: o texto está selecionado, use Ctrl+C (⌘C)."; });
@@ -1704,8 +1822,13 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
       if (!r.ok) throw new Error("O servidor respondeu " + r.status + " para catalogo.json.");
       return r.json();
     }).then(function (data) {
-      if (!data || !Array.isArray(data.templates)) throw new Error("O arquivo catalogo.json não tem o formato esperado.");
-      D = data; ALL = {}; segTpl = {}; buildIndex(); render();
+      if (!data || !Array.isArray(data.styles)) throw new Error("O arquivo catalogo.json não tem o formato esperado.");
+      D = data; ALL = {}; segTpl = {}; buildIndex();
+      if (S.tab === "templates") S.tab = "styles";
+      if (S.legacyTpl && D.template_map && D.template_map[S.legacyTpl]) {   // kit antigo: template vira estilo + paleta
+        var mp = D.template_map[S.legacyTpl]; if (!S.kit.sty) S.kit.sty = mp.style; if (!S.kit.pal) S.kit.pal = mp.palette; S.legacyTpl = null; save();
+      }
+      render();
     }).catch(function (err) { showError(err && err.message ? err.message : String(err)); });
   }
   load();

@@ -1177,6 +1177,80 @@ def parse_palettes():
     return out
 
 
+# ------------------------------------------------------------------ estilos (forma sem cor)
+STYLES_DOC = os.path.join(SKILLS, "design-direction", "references", "estilos.md")
+DENS = {"compacta": "compact", "regular": "regular", "arejada": "airy"}
+
+
+def parse_styles(templates):
+    by_code = {t["code"]: t for t in templates}
+    out = []
+    for header, rows in tables(read(STYLES_DOC)):
+        if header[:2] != ["código", "estilo"]:
+            continue
+        for c in rows:
+            g = dict(zip(header, c))
+            tpls = re.findall(r"TPL-[A-Z]{3}-\d\d", g["templates"])
+            refs, segs = [], []
+            for tc in tpls:
+                tt = by_code.get(tc)
+                if not tt:
+                    continue
+                if tt["segment"] not in segs:
+                    segs.append(tt["segment"])
+                for rc in tt.get("ref_codes", []):
+                    if rc not in refs:
+                        refs.append(rc)
+            ratio, body = (re.findall(r"[\d,]+", g["escala"]) + ["1,2", "16"])[:2]
+            mv = [x.strip().lower() for x in g["animação"].split("/")]
+            mkey = {"baixo": "baixo", "médio": "medio", "alto": "alto", "muito alto": "muito-alto"}
+            out.append({
+                "code": clean(g["código"]), "type": "style", "name": clean(g["estilo"]), "theme": clean(g["tema"]),
+                "font_display": clean(g["fonte de título"]), "font_body": clean(g["fonte de texto"]),
+                "font_mono": None if clean(g["mono"]) in ("—", "-", "") else clean(g["mono"]),
+                "scale": {"ratio": float(ratio.replace(",", ".")), "body": int(body)},
+                "radius": int(re.findall(r"\d+", g["raio"])[0]), "pill": "pílula" in g["cta"],
+                "shadow": clean(g["sombra"]), "density": DENS.get(clean(g["densidade"]), "regular"),
+                "density_label": clean(g["densidade"]), "nav": clean(g["navegação"]), "display": clean(g["título"]),
+                "motion": [mkey.get(mv[0], "medio"), mkey.get(mv[1] if len(mv) > 1 else mv[0], "medio")],
+                "motion_label": clean(g["animação"]), "when": clean(g["quando usar"]),
+                "templates": tpls, "segments": segs, "segment": segs[0] if len(segs) == 1 else "GER",
+                "ref_codes": refs[:8], "platforms": ["mobile", "desktop", "website"],
+            })
+    for s in out:
+        s["tags"] = sorted(set(["estilo", s["theme"], s["density_label"], s["nav"], s["font_display"], s["font_body"]] + s["segments"] + s["templates"]))
+    return out
+
+
+def template_palettes(templates, start):
+    out = []
+    for t in templates:
+        pv = t["preview"]
+        tok, con, adj = palette_tokens(pv["bg"], pv["text"], pv["muted"], pv["surface"], pv["border"], pv["action"],
+                                       accent2=pv.get("accent2"))
+        roles = t["tokens"].get("palette_roles", {})
+        names = {"bg": "fundo", "text": "texto", "action": "ação", "border": "borda", "state": "estado", "unknown": "paleta"}
+        cols = []
+        for h in t["tokens"]["palette"]:
+            role = next((names[k] for k, v in roles.items() if h in v and k in names), "paleta")
+            cols.append({"role": role, "name": "", "hex": h.upper()})
+        if not cols:
+            cols = [{"role": "fundo", "name": "", "hex": pv["bg"]}, {"role": "texto", "name": "", "hex": pv["text"]},
+                    {"role": "ação", "name": "", "hex": pv["action"]}]
+        out.append({"name": "%s · %s" % (t["name"], t["segment"]), "kind": "segmento", "colors": cols,
+                    "note": t.get("when", ""), "brand_only": False, "source": "%s · %s" % (t["code"], clean(t.get("sources", ""), 200)),
+                    "source_ids": [], "tokens": tok, "contrast": con, "adjusted": adj or bool(pv.get("adjusted")),
+                    "from_template": t["code"], "segment_code": t["segment"], "ref_codes": t.get("ref_codes", [])})
+    for i, pl in enumerate(out, start):
+        pl["code"] = "PAL-%03d" % i
+        pl["type"] = "palette"
+        pl["mode"] = "escuro" if pl["tokens"]["dark"] else "claro"
+        pl["hexes"] = [c["hex"] for c in pl["colors"]]
+        pl["segment"] = pl.pop("segment_code")
+        pl["tags"] = sorted(set(["paleta", "segmento", pl["mode"], pl["segment"], pl["from_template"]] + pl["hexes"]))
+    return out
+
+
 def load_curadoria():
     try:
         with open(CURADORIA, encoding="utf-8") as f:
@@ -1222,12 +1296,18 @@ def main():
     hidden_by_id = {h["id_post"]: h for h in hidden}
     for pl in palettes:
         pl["ref_codes"] = resolve(pl["source_ids"])
+        pl.setdefault("source_posts", [])
         pl["source_posts"] = [{"code": hidden_by_id[i]["code"], "url": hidden_by_id[i]["url"], "author": hidden_by_id[i]["author"],
                                "name": hidden_by_id[i]["name"]} for i in pl["source_ids"] if i in hidden_by_id]
     for t in templates:
         t["ref_codes"] = resolve(t["images"])
     for c in components:
         c["ref_codes"] = resolve(c["ref_images"])
+    seg_pals = template_palettes(templates, len(palettes) + 1)
+    for pl in seg_pals:
+        pl["source_posts"] = []
+    palettes += seg_pals
+    styles = parse_styles(templates)
     # citações nas skills por ID de post (sem .jpg), dentro do texto do template/componente
     for coll in (templates, components):
         for it in coll:
@@ -1270,7 +1350,11 @@ def main():
         "theme_skills": ["design-direction", "dashboard-ui", "ui-motion", "ux-patterns"],
         "platform_skills": {"mobile": "mobile-app-ui", "desktop": "desktop-app-ui", "website": "website-ui"},
         "segments": segs,
-        "templates": templates,
+        "templates": [],
+        "styles": styles,
+        "template_map": {t["code"]: {"style": next((s["code"] for s in styles if t["code"] in s["templates"]), None),
+                                     "palette": next((p_["code"] for p_ in seg_pals if p_["from_template"] == t["code"]), None),
+                                     "name": t["name"]} for t in templates},
         "components": components,
         "references": references,
         "palettes": palettes,
@@ -1289,7 +1373,7 @@ def main():
             size += os.path.getsize(os.path.join(dp, f))
     from collections import Counter
     nodate = sum(1 for r in references if not r["date_added"])
-    print("paletas:     %d  (ocultas do catálogo: %d)" % (len(palettes), len(hidden)))
+    print("paletas:     %d  (ocultas do catálogo: %d)  estilos: %d" % (len(palettes), len(hidden), len(styles)))
     print("templates:   %d" % len(templates))
     print("componentes: %d" % len(components))
     print("referências: %d (sem data: %d) por tipo: %s" % (len(references), nodate, dict(Counter(r["kind"] for r in references))))
