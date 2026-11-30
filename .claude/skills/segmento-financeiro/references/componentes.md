@@ -1,6 +1,6 @@
 # Componentes FIN
 
-Origem: 10B §14 (CMP-FIN-01 a 08) e galeria 10C/C2–C4/10A (CMP-FIN-09 a 14) e rodada 11 (CMP-FIN-15 a 18). Nomes entre crases (`trust-strip`)
+Origem: 10B §14 (CMP-FIN-01 a 08) e galeria 10C/C2–C4/10A (CMP-FIN-09 a 14) e rodada 11 (CMP-FIN-15 a 20). Nomes entre crases (`trust-strip`)
 são os nomes sugeridos nas fichas da galeria. **(inferência)** = regra desta skill, não da fonte.
 Regras transversais: valor com `tabular-nums`; R$ com 2 casas; variação com sinal + cor; contraste 4,5:1 no texto e
 3:1 em ícones/bordas (`ux-patterns`); alvo 44pt/48dp no mobile, 24px mínimo na web.
@@ -151,6 +151,25 @@ Regras transversais: valor com `tabular-nums`; R$ com 2 casas; variação com si
 - **Regras:** acima dos cards, chips de filtro com contagem que **desce na hora** ao decidir; o card sai e os
   vizinhos se reacomodam (≈ 500 ms, `ui-motion` §19); decisão com desfazer (inferência).
 - **Plataformas:** desktop. **Referências:** `11_invelo_R4-05.jpg` (Approvals em masonry de 3 colunas).
+
+## CMP-FIN-19 — Orçamento previsto × realizado com restante
+- **Anatomia:** título → valor realizado grande "/ total previsto" menor → barra grossa de progresso com trilho escuro →
+  chip "restam R$ X" ao lado.
+- **Estados:** dentro do previsto (cor de ação), perto do teto (atenção, com texto), estourou (erro, com o valor que
+  passou em texto).
+- **Regras:** realizado e restante sempre em texto além da barra; `tabular-nums`; a cor muda só perto do teto
+  (como `CMP-FIN-12`; inferência).
+- **Plataformas:** desktop e mobile. **Referências:** `11_frieda_R5-07.jpg` (Budget this month: "$16,654 / $20,000",
+  chip "$3,346 left").
+
+## CMP-FIN-20 — Histórico com estado em 3 níveis
+- **Anatomia:** barras por mês na cor de ação → **tampa arredondada** colorida no topo de cada barra que passou de um
+  limite (amarelo = atenção, coral = estourou) → legenda de 3 níveis com texto (dentro / atenção / estourou).
+- **Estados:** os 3 níveis; mês corrente em andamento (contorno ou hachura).
+- **Regras:** o estado vem também em texto (legenda e tooltip), não só na cor; cores de estado ≠ cor de ação; em
+  produto financeiro, a barra não cresce animada ao entrar (§4 do `SKILL.md`). Valor da barra em chip sobre ela, sem
+  eixo Y, quando forem poucas barras (inferência).
+- **Plataformas:** desktop. **Referências:** `11_frieda_R5-07.jpg` (Budget history: tampas "Alarming" e "Over budget").
 
 ---
 

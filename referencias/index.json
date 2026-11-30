@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-30T19:38:59Z",
+ "gerado_em": "2026-11-30T21:51:01Z",
  "fontes": {
   "scratch": "<scratchpad da sessão>",
   "pastas": [
@@ -10105,6 +10105,96 @@
      }
     ],
     "imagem": "prints/11_ventus_R3-06.jpg"
+   },
+   "fonte": "r11/jpg",
+   "doc": ""
+  },
+  {
+   "id_post": "11_frieda",
+   "tipo": "print",
+   "autor": "@themesbahlab",
+   "autor_nome": "",
+   "nome": "Frieda — template de dashboard financeiro escuro",
+   "legenda": "",
+   "legenda_completa": "",
+   "url": "",
+   "data_envio": "2026-11-30T21:48:40Z",
+   "data_envio_fonte": "upload",
+   "data_origem": null,
+   "segmentos": [
+    "FIN"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "Wallet em push-in (recorte da UI) (00:12,4–00:13,4): Total Balance, Top spenders, Top earners, Top recipients; ponto de legibilidade máxima",
+   "tags": [
+    "dark mode",
+    "dashboard"
+   ],
+   "skills": [
+    "dashboard-ui",
+    "segmento-financeiro"
+   ],
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/11_frieda_R5-05.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_frieda_R5-01.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_frieda_R5-02.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_frieda_R5-03.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_frieda_R5-04.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_frieda_R5-06.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_frieda_R5-07.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_frieda_R5-08.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_frieda_R5-09.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_frieda_R5-10.jpg",
+      "w": 1456,
+      "h": 836
+     },
+     {
+      "arquivo": "prints/11_frieda_R5-11.jpg",
+      "w": 1456,
+      "h": 836
+     }
+    ],
+    "imagem": "prints/11_frieda_R5-05.jpg"
    },
    "fonte": "r11/jpg",
    "doc": ""

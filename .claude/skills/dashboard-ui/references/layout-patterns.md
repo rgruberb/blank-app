@@ -460,3 +460,16 @@ Detalhes de setor (saúde, financeiro, CRM) ficam nas skills `segmento-*`; aqui 
 - **Série glass de @code.xr** (Glassy Dashboard V43, Sidebar V15, Navigation Tabs V20, Admin V2): mesma receita de
   `glassmorphism.md` (vidro só sobre foto/conteúdo); nada novo em número. Templates animados de @buildindex.dev
   (Undertow, Switchboard, Conduit: 4 views cada) e Vivra (sono, @_code_and_chill_) só como referência visual.
+
+## 13. Rankings e barras sem eixo (rodada 11, R5 Frieda `11_frieda_R5-05`, `11_frieda_R5-07`)
+- **Ranking por luminosidade do mesmo matiz:** em lista ordenada (top clientes, top destinos), a barra do 1º é a mais
+  clara e as seguintes escurecem no mesmo matiz. A ordem fica visível sem gastar cores de categoria. Valor em texto ao
+  lado da barra (inferência: a luminosidade sozinha não é legível para todos).
+- **Valor em chip sobre a barra, sem eixo Y:** com até ~8 barras, cada uma leva o valor num chip no topo e o eixo some.
+  Com mais barras ou valores próximos, volte ao eixo (§11).
+- **Estado na tampa da barra:** barra na cor de ação com tampa amarela (atenção) ou coral (estourou), mais legenda de
+  3 níveis em texto (`segmento-financeiro` `CMP-FIN-20`).
+- **Número-herói com moeda menor:** o símbolo da moeda em tamanho menor e cor secundária, o número em peso regular e
+  ≈ 3× o rótulo, com chip de variação ao lado.
+- **Contraste:** o template usa cinza `#575758` sobre `#1D1D1D` (≈ 2,3:1) nos rótulos pequenos. Use texto secundário
+  de pelo menos 4,5:1 (no escuro, algo como `#A1A1AA` sobre `#1D1D1D`; confira).

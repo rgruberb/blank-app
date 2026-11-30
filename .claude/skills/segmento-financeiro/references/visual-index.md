@@ -24,8 +24,8 @@ Pessoas e nomes que aparecem nos mockups são fictícios das páginas de marketi
 | `10A_Deq_kvJBI3g_1.jpg` |  | "Big numbers: one line, capped size" | app mobile, website | @designmotionhq | https://www.instagram.com/reel/Deq_kvJBI3g/ | antes: €5.3M quebra em 48px; depois: uma linha; CSS `.kpi-value { white-space: nowrap; font-variant-numeric: tabular-nums; font-size: 30px }` | aplicar a regra a todo KPI monetário no celular | post de 19/10 (ano não exibido) |
 
 ## Imagens da rodada 11 (30/11/2026, frames de reel; app gravado em ≈ 1440 px)
-Relatório completo, com paleta medida e tempos de animação, em `docs/achados/rodada-11.md`. Ventus (@buildindex.dev) e
-Invelo (@_code_and_chill_) são demos; nomes e valores são fictícios.
+Relatório completo, com paleta medida e tempos de animação, em `docs/achados/rodada-11.md`. Ventus (@buildindex.dev),
+Invelo (@_code_and_chill_) e Frieda (@themesbahlab) são demos; nomes e valores são fictícios.
 
 | arquivo | código REF sugerido | nome | plataforma | produto/autor | URL | o que observar | como adaptar sem copiar | data |
 |---|---|---|---|---|---|---|---|---|
@@ -37,6 +37,8 @@ Invelo (@_code_and_chill_) são demos; nomes e valores são fictícios.
 | `11_invelo_R4-05.jpg` |  | Aprovações em cards (masonry) | app desktop | Invelo (@_code_and_chill_) | reel | abas Waiting/Decided; 3 KPIs; chips de filtro com contagem; cards com tipo, valor, nota e Reject/Approve | `CMP-FIN-18` | 30/11/2026 |
 | `11_invelo_R4-10.jpg` |  | Total em aberto por faixa de atraso | app desktop | Invelo (@_code_and_chill_) | reel | "OUTSTANDING" + barra empilhada por faixa de atraso com legenda em valor; 3 KPIs com ícone em quadrado tingido (vermelho = atraso) | `CMP-FIN-15` | 30/11/2026 |
 | `11_invelo_R4-12.jpg` |  | Fatura com etapas e toast com desfazer | app desktop | Invelo (@_code_and_chill_) | reel | lista escura + folha clara; etapas Draft→Sent→Viewed→Paid; itens, IVA, total; "Send invoice"; toast "Reminder sent · Undo" | `CMP-FIN-16` | 30/11/2026 |
+| `11_frieda_R5-05.jpg` |  | Carteira escura com número-herói e rankings | app desktop | Frieda (@themesbahlab, template gratuito) | reel (sem ID registrado) | push-in na tela Wallet: "$ 338,654" com "$" menor e cinza, chip +2%, área turquesa; Top spenders em 4 mini-cards com anel; ranking com barras do mesmo matiz indo do claro ao escuro; barras com valor em chip, sem eixo Y | ranking por luminosidade de 1 cor só; número-herói com moeda menor. **Evitar:** texto secundário `#575758` sobre `#1D1D1D` (≈ 2,3:1) | 30/11/2026 |
+| `11_frieda_R5-07.jpg` |  | Orçamento do mês e histórico com estado | app desktop | Frieda (@themesbahlab) | reel | "$16,654 / $20,000" com barra e chip "$3,346 left"; pizza de 4 cores com legenda em lista; histórico em barras com tampas amarela (atenção) e coral (estourou) | `CMP-FIN-19`, `CMP-FIN-20`; troque a pizza por barras | 30/11/2026 |
 | `11_invelo_R4-18.jpg` |  | Entrada de Invoices: barra crescendo e valores contando (contra-exemplo) | app desktop | Invelo (@_code_and_chill_) | reel | prancha 12,6–14,8 s: total conta por ≈ 1,5 s; pílula do filtro desliza para "Drafts" em ≈ 250 ms | copiar só a pílula do filtro; **não** a contagem (§4 do `SKILL.md`) | 30/11/2026 |
 
 ## Imagens em outras skills

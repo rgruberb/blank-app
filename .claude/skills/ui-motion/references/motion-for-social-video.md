@@ -58,6 +58,19 @@ Conteúdo citado (só como referência; comandos não verificados): skills front
 - **Reel de demo com código ao lado** (Code & Chill, `@_code_and_chill_`, Facebook, rodada 6): 9:16, ~5 s em loop, título curto no topo, gravação de tela do dashboard no meio e editor de código escuro embaixo com a função da animação (`slidePill`, GSAP). **O cursor aparece clicando a navegação: o movimento é a demonstração**, sem narração nem legenda. 4 telas em 5 s resumem o produto. **(complemento)**: deixe o cursor visível e um pouco maior que o padrão, com clique marcado (anel curto), e faça o loop fechar na tela inicial para não ter corte.
 - **Motion como marca de portfólio** (@uidesignpatterns, `DcyWWw-hCTz`, laurent.fyi): dezenas de miniaturas se reorganizam em formas (círculo, rosto, estrela) com blur de movimento. Só para portfólio/marca pessoal.
 
+## 7. Reel de produto SaaS em cenas (rodada 11, R5 Frieda, @themesbahlab)
+Prints em `referencias/prints/11_frieda_R5-*.jpg` (fora do plugin) e o relatório em `docs/achados/rodada-11.md`.
+- **Ritmo:** 7 cenas em 24 s, ≈ 3,5–4 s cada; **uma mensagem por cena**, legenda em caixa alta de até 2 linhas,
+  alternando base e topo.
+- **Abertura:** pílula ("Meet") → logo → subtítulo → produto; o monitor entra inclinado e esmaecido e se endireita
+  (≈ 1,2–1,4 s, ease-out).
+- **Troca de cena:** dissolve passando pelo fundo escuro (≈ 0,8–1,4 s); entre trocas, deriva lenta do mockup para a
+  imagem não ficar parada.
+- **Um push-in só, na tela de maior valor** (Wallet, 12,2–13,6 s): é o único momento em que a UI fica legível. Num reel de
+  produto, escolha a tela que vende e faça só ela ocupar o quadro.
+- **Fechamento:** produto em laptop + celular, título, pílula de URL e cartão final.
+- **Cuidado:** no resto do vídeo a UI aparece pequena demais para ler; se a tela importa, mostre-a grande por pelo menos 1 cena.
+
 ## Checklist rápido (vídeo/reel)
 - [ ] ≤ 6 palavras por tela, grandes, ~1,2 s cada; passa no teste "ler duas vezes".
 - [ ] Primeira imagem já mostra o título/produto (nada de tela em branco ou loading).

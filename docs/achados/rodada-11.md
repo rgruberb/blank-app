@@ -1,6 +1,6 @@
-# Rodada 11 — 4 apps desktop em reels (@buildindex.dev e @_code_and_chill_)
+# Rodada 11 — 5 apps desktop em reels (@buildindex.dev, @_code_and_chill_ e @themesbahlab)
 
-Coleta com a extensão Claude in Chrome, enviada em 30/11/2026 (zips `prints.zip` com R1–R3 e `prints_R4.zip` com R4).
+Coleta com a extensão Claude in Chrome, enviada em 30/11/2026 (zips `prints.zip` com R1–R3, `prints_R4.zip` com R4 e `prints_R5.zip` com R5).
 O pedido de origem era "CRM para assessoria de investimentos (desktop web)". Por isso, **as seções "9. Para o nosso
 CRM de assessoria" são sugestões para aquele app** e ficam em `projetos/crm-assessoria-app/`. O que vale para qualquer
 app entrou nas skills gerais:
@@ -11,9 +11,11 @@ app entrou nas skills gerais:
 | `ui-motion` `micro-interactions.md` §19 | tempos medidos nos 4 apps (corte de aba, modal, reordenação, recomposição da masonry, pílula de filtro) |
 | `segmento-crm` | CMP-CRM-17 a 19 (caixa de respostas em 3 colunas, ranking com abas, horários no fuso do contato) + 4 imagens |
 | `segmento-financeiro` | CMP-FIN-15 a 18 (envelhecimento de recebíveis, fatura com etapas, extrato pesquisável, cartão de aprovação) + 7 imagens; "nunca animar" ampliado para valor contando na entrada da tela |
-| `dashboard-ui` | Crextio (RH) e calendário do Invelo: 5 imagens |
+| `dashboard-ui` | Crextio (RH), calendário do Invelo e pilha de telas do Frieda: 6 imagens; ranking por luminosidade do mesmo matiz e valor em chip sem eixo Y (`layout-patterns.md`) |
+| `segmento-financeiro` (R5) | CMP-FIN-19 e 20 (orçamento previsto × realizado; histórico com estado em 3 níveis) + 2 imagens |
+| `ui-motion` `motion-for-social-video.md` | reel de produto em cenas de 3,5–4 s, dissolve pelo escuro e 1 push-in na tela de maior valor (R5) |
 
-Os arquivos têm o nome `11_<app>_<print>.jpg` (ex.: `11_pitchlark_R1-03.jpg`). Todos os 61 estão em
+Os arquivos têm o nome `11_<app>_<print>.jpg` (ex.: `11_pitchlark_R1-03.jpg`). Todos os 72 estão em
 `referencias/prints/`, e a tabela do fim deste arquivo descreve cada um. Os nomes de pessoas, empresas e valores nos
 apps são fictícios dos demos.
 
@@ -569,7 +571,179 @@ apps são fictícios dos demos.
 
 ---
 
-## Arquivos desta rodada (61)
+## Referência R5 — Frieda, template de dashboard financeiro escuro (@themesbahlab)
+
+Recebida em 30/11/2026 (`prints_R5.zip`), depois de R1–R4.
+
+Vídeo promocional de um template gratuito de dashboard financeiro (tema escuro, acento turquesa) mostrado em mockups 3D de monitor, laptop e celular.
+A UI inteira só fica legível no "push-in" de 12,2–14,8 s; nas demais cenas as telas aparecem pequenas (muito do texto é "não visível").
+**Tempo total:** 24,1 s · **Cenas distintas:** 7 (Dashboard em monitor, pilha de telas, Documents, Wallet, Budget, laptop+celular com CTA, cartão final) · **Telas de app distintas:** 6 (Dashboard, My cards, Analytics, Documents, Wallet, Budget) + versão mobile do Dashboard.
+
+### 1. Prints
+
+| Print | Tempo mm:ss | Tela/momento | O que observar |
+|---|---|---|---|
+| R5-01 | 00:00,1–00:01,5 | Abertura: pílula "Meet", logo FRIEDA, monitor com Dashboard | Monitor entra inclinado e esmaecido e se endireita; hierarquia pílula → logo → subtítulo → produto |
+| R5-02 | 00:03,2–00:04,6 | Saída do monitor, fundo vazio e entrada da pilha de telas | Dissolve passando pelo fundo escuro (3,8 s); legenda "BUILT FOR FINANCE SAAS TEAMS" embaixo |
+| R5-03 | 00:06,0–00:07,8 | Pilha de telas (Analytics, My cards) ampliada e depois laptop com Documents | Camadas mais espalhadas que em 4,6 s; legenda troca de base para topo |
+| R5-04 | 00:10,6–00:11,4 | Documents dissolvendo para Wallet | Mistura das duas cenas em 11,0 s |
+| R5-05 | 00:12,4–00:13,4 | Wallet em push-in (recorte da UI) | Total Balance, Top spenders, Top earners, Top recipients; ponto de legibilidade máxima |
+| R5-06 | 00:14,2–00:15,0 | Fim do pan no Wallet, dissolve, entrada do Budget com legenda nova | Saída em 14,6 s; Budget já em perspectiva em 15,0 s |
+| R5-07 | 00:16,0–00:17,8 | Budget (barra mensal, pizza, histórico empilhado) | Balanço lento de perspectiva entre os três frames |
+| R5-08 | 00:18,0–00:20,0 | Budget → laptop+celular, logo, "DOWNLOAD TODAY FOR FREE", pílula de URL | Título em cinza (meia opacidade) em 18,3 s e branco em 20,0 s |
+| R5-09 | 00:21,6–00:22,2 | Dissolve para o cartão final com logo "M" | "LIKE & SHARE FOR MORE" |
+| R5-10 | 00:00–00:07,5 | Visão geral das 6 primeiras amostras | Ritmo de cenas |
+| R5-11 | 00:08–00:24 | Visão geral das 12 amostras restantes | Ritmo de cenas |
+
+### 2. Estrutura e composição
+
+**Reel (formato vertical):** coluna única centralizada. Legenda em caixa alta, no máximo 2 linhas, alternando base → topo → base → topo a cada cena. O produto fica no terço central. Cada cena dura ≈ 3,5–4 s.
+
+**App dentro dos mockups:**
+- **Navegação:** sidebar esquerda (≈ 15% da largura da tela, ≈ estimado) com logo, itens de ícone+texto, item ativo com fundo um degrau acima e, na pilha, marca turquesa à esquerda. Grupo utilitário (Rewards / Help center / Settings) separado no rodapé. Topbar com setas voltar/avançar, busca, ícones e pílula de usuário.
+- **Cabeçalho de página:** breadcrumb + saudação ("Hi, Ismail") ou título, chip de data "Today 11/2/2024" e botões de ação turquesa (um preenchido, outro em contorno).
+- **Grade:**
+  - Wallet: 2 colunas assimétricas (≈ 60/40, ≈ estimado). Esquerda: Total Balance e Top earners. Direita: Top spenders e Top recipients.
+  - Dashboard: 3 colunas na linha 1 (Balance, Activity, Quick links) e Goals / My cards / Recent transactions embaixo.
+- **Área principal × apoio:** o gráfico ou número-herói é o principal; listas e atalhos ficam na coluna de apoio.
+- **Cards de mesma altura:** sim, por linha (Wallet e Budget).
+- **Cards aninhados:** sim, 2 níveis (Income/Expense dentro de Balance; os 4 mini-cards de Top spenders; pílulas de ranking).
+- **Densidade:** média-alta; o espaço entre cards é pequeno.
+
+### 3. Paleta
+
+| Papel | Hex | Exato ou ≈ estimado | Onde |
+|---|---|---|---|
+| Fundo (cantos) | #09090B / #060606 | Exato (pixel, ±4) | Vinheta do reel |
+| Fundo (topo / atrás do produto) | #121214 → #1D1D21 | Exato | Gradiente radial |
+| Superfície de card/tela | #1D1D1D / #262626 | Exato, mas mistura reflexo do mockup | Telas do app |
+| Superfícies profundas | #151517 / #0F0F11 / #0D0D0D | Exato | Budget, CTA |
+| Borda / trilho de barra | #343434 / #464647 | Exato | Linhas de card, trilhos |
+| Texto secundário | #575758 / #676767 / #888888 | Exato | Rótulos pequenos |
+| Texto primário | #FBFBFD / #F7F7F8 | Exato | Títulos, legendas |
+| Texto atenuado | #C7C7C9 | Exato | Pílula "Meet" |
+| Acento turquesa | #04CACB (logo #00C3C4, barra #06CBCB) | Exato | Gráfico de área, barras, botões, logo |
+| Turquesa claro | #B5EDEC | Exato | 1ª barra do ranking |
+| Turquesa escuro (tint) | #265758 / #153637 / #182527 | Exato | Barras finais do ranking, chips, tiles |
+| Coral | #FF7B82 | Exato (pizza) | Pizza; barras vermelhas do Activity ≈ estimado |
+| Amarelo | #FEC955 | Exato | Pizza, tampas de barra |
+| Lavanda→violeta | hex não amostrado | ≈ estimado | Barras Top earners, tile violeta |
+| Cartão bancário azul→ciano | hex não amostrado | ≈ estimado | My cards |
+| Logo "M" final | branco | ≈ estimado (não amostrado) | Cartão final |
+
+- **Proporção:** ≈ 90% neutros escuros. O turquesa ocupa 8% da região do Wallet, 3,4% do Budget e 1,2% da pilha (medido). Coral 1,2% e amarelo 0,5% no Budget.
+- **Tema:** escuro.
+- **Gradiente / vidro / brilho / textura:**
+  - vinheta radial no fundo;
+  - brilho diagonal "de vidro" sobre os cards (reflexo do mockup, visível em 13,4 s);
+  - preenchimento do gráfico de área com borda esmaecida;
+  - barras com gradiente (lavanda→violeta; turquesa claro→escuro);
+  - granulação sutil no fundo (≈ estimado; a compressão pode simulá-la).
+
+### 4. Tipografia
+- Sans geométrica arredondada, parecida com Poppins (≈ estimado). Mesma família no reel e na UI.
+- Legendas em caixa alta, peso médio, centralizadas, ≈ 76% da largura do quadro na linha mais longa (medido). Wordmark FRIEDA em caixa alta, grande, peso médio.
+- Número-herói ("$ 338,654"): peso regular, ≈ 3× a altura do rótulo "Total Balance"; símbolo "$" menor e cinza (≈ estimado).
+- Rótulos de gráfico em chips pequenos sobre as barras ("$25,6k"); os demais textos da UI são "não visível" fora do push-in.
+
+### 5. Forma e profundidade
+- **Raios (≈ estimado, app a 1440 px):** cards ≈ 12–16 px; botões ≈ 8 px; pílulas, chips e barras de progresso totalmente arredondados; topo das barras verticais ≈ 4–6 px.
+- **Bordas:** hairline cinza (#343434 – #464647); a pílula "Meet" e a pílula de URL são só contorno.
+- **Sombras:** não visíveis como drop-shadow. A profundidade vem de degraus de cinza, do reflexo e do mockup (corpo preto com sombra suave no chão).
+- **Ícones:** contorno fino, dentro de tiles quadrados arredondados com fundo tingido do mesmo matiz (turquesa escuro, coral, amarelo, violeta). Avatares ilustrados em círculo. Anéis finos (donut) com percentual no centro.
+
+### 6. Componentes característicos
+
+| Componente | Print | Anatomia | Estados vistos | Por que é marcante |
+|---|---|---|---|---|
+| Total Balance | R5-05 | Título + menu "…", número-herói, chip delta "+2%", gráfico de área turquesa com meses no eixo | Único estado | Hierarquia de um número só e área sólida de acento |
+| Top spenders | R5-05 | 4 mini-cards com anel de % (coral, violeta, amarelo, turquesa) + rótulo + valor | Único estado | Resumo em 4 pílulas sem tabela |
+| Top recipients | R5-05, R5-06 | Avatar + barra horizontal arredondada com valor; luminosidade cai do claro ao escuro por posição | Ranking de 5 | Ordem por gradiente do mesmo matiz |
+| Top earners | R5-05, R5-06 | Barras verticais lavanda→violeta com chip de valor flutuante | Primeira barra mais clara | Sem eixo Y; valor no próprio chip |
+| Card budget | R5-03 | Barra turquesa grossa com trilho escuro, "$5,654" grande, chip de saldo | Único estado | Progresso lido de relance |
+| My cards | R5-01, R5-03 | Cartões com gradiente (coral, azul→ciano, violeta) + pontos de paginação + 5 atalhos em tiles | Ponto ativo | Cor concentrada em um carrossel pequeno |
+| Budget this month | R5-07 | Título, "$16,654 /$20,000", barra turquesa preenchida ≈ 85%, chip "$3,346 left" | Único estado | Realizado e restante juntos |
+| Spending (pizza + legenda) | R5-07 | Pizza coral/amarela/turquesa/violeta + lista com tile de ícone, valor e categoria | Único estado | Legenda como lista com ícone |
+| Budget history | R5-07 | Barras turquesa com tampas amarela ("Alarming") e coral ("Over budget") + legenda de 3 níveis | 3 níveis de estado | Estado codificado na própria barra |
+| Documents grid | R5-03, R5-04 | Grade 3 colunas, miniatura branca, título e tamanho | Único estado | Miniaturas claras contra o fundo escuro |
+| Sidebar + topbar | R5-05 | Itens de contorno, ativo com fundo mais claro; busca; chips de data e botões turquesa | Ativo × inativo | Casca limpa e consistente |
+
+### 7. Animações
+
+Resolução de medição: 0,2 s, então durações são ≈ estimado.
+
+| # | Print/GIF | Gatilho | O que se move | Duração ≈ ms | Curva | Atraso/escalonamento | Propósito |
+|---|---|---|---|---|---|---|---|
+| 1 | R5-01 | Início (0 s) | Monitor inclinado e esmaecido se endireita; pílula, logo e títulos aparecem | ≈ 1200–1400 | ease-out ≈ estimado | Pílula aparece primeiro (só ela em 0,1 s); resto até 0,6 s | Apresentar o produto |
+| 2 | R5-02 | ≈ 3,0 s | Conteúdo some para o fundo vazio (pico em 3,8 s) | ≈ 800 | ease-in ≈ estimado | — | Troca de assunto |
+| 3 | R5-02/03 | ≈ 3,8 s | Pilha de telas entra compacta + legenda | ≈ 800 | não medido | — | Mostrar variedade de telas |
+| 4 | R5-03 | 4,0–6,6 s | Camadas da pilha se afastam e ampliam | ≈ 2600 | quase linear | Contínuo | Sugerir profundidade e quantidade |
+| 5 | R5-03 | ≈ 6,8 s | Dissolve da pilha para laptop com Documents (pico em 7,8 s) | ≈ 1200 | não medido | — | Troca de cena |
+| 6 | R5-03/04 | 8,4–10,2 s | Deriva lenta do laptop | ≈ 1800 | quase linear | — | Evitar imagem estática |
+| 7 | R5-04 | ≈ 10,2 s | Dissolve de Documents para Wallet (pico em 11,0 s) | ≈ 1400 | não medido | — | Troca de cena |
+| 8 | R5-05 | 12,2 s | **Push-in** na tela Wallet: zoom + pan até cortar a borda direita (pico de movimento em 12,8 s) | ≈ 1400 | ease-out ≈ estimado (pico no início) | — | Mostrar a UI legível |
+| 9 | R5-06 | 14,0–15,2 s | Pan continua e dissolve para o fundo (pico em 14,6 s) | ≈ 1200 | não medido | — | Saída da cena |
+| 10 | R5-06/07 | ≈ 15,0 s | Budget entra em perspectiva e assenta | ≈ 800 | ease-out ≈ estimado | — | Entrada |
+| 11 | R5-07 | 16,0–17,8 s | Balanço lento da perspectiva do Budget | ≈ 1800 | ease-in-out ≈ estimado | Movimento abaixo do limiar de detecção | Dar vida à tela |
+| 12 | R5-08 | ≈ 17,6 s | Dissolve para logo + laptop + celular (pico em 18,2 s); título em meia opacidade antes do branco | ≈ 1200 | não medido | — | Fechamento |
+| 13 | R5-08 | até ≈ 19,6 s | Pílula de URL surge em fade (instante exato não medido) | ≈ 1000 ≈ estimado | não medido | Depois do título | Chamada para ação |
+| 14 | R5-09 | ≈ 21,2 s | Saída para o cartão com logo "M" (pico em 21,8 s; M a ≈ 25% de opacidade) | ≈ 600 | não medido | — | Encerramento |
+
+- **Momento-assinatura:** o push-in do Wallet (12,2–13,6 s). A câmera entra na tela e mostra a UI inteira em tamanho legível, enquanto o resto do reel exibe mockups pequenos.
+- **Contagem de números:** não. "$ 338,654" é idêntico em 12,4, 12,8, 13,4 e 14,2 s.
+- **Transições de tela:** sim, dissolve passando pelo escuro a cada ≈ 3,5–4 s.
+- **Reordenação de listas:** não.
+
+### 8. Regras de design inferidas
+1. Fundo quase preto (#09090B–#121214) com vinheta radial; cards um degrau acima (#1D1D1D–#262626). Nunca preto puro nem cinza médio.
+2. Um único acento saturado (turquesa ≈ #04CACB) para dado principal, botão e estado ativo. Coral, amarelo e violeta só em categoria ou estado.
+3. Ranking com gradiente de luminosidade do mesmo matiz (claro→escuro), não com cores diferentes.
+4. Número-herói grande, peso regular, símbolo da moeda menor e cinza, chip de variação em turquesa escuro.
+5. Grade de 2 colunas assimétricas (≈ 60/40), cards de mesma altura por linha, mini-cards aninhados.
+6. Orçamento em 3 níveis (seguro = turquesa, alerta = amarelo, estourou = coral), codificado em tampas arredondadas nas barras e explicado numa legenda.
+7. Valor em chip flutuante sobre a barra, sem eixo Y.
+8. Cabeçalho de página fixo: breadcrumb + saudação/título + chip de data + 2 botões (um preenchido, um em contorno).
+9. Ícones de contorno fino dentro de tiles com fundo tingido do matiz.
+10. Sidebar com item ativo em fundo mais claro e grupo utilitário (ajuda, configurações) separado no rodapé.
+11. No reel: uma mensagem por cena, legenda em caixa alta de até 2 linhas, alternando topo e base; cenas de ≈ 3,5–4 s.
+12. Dissolve passando pelo escuro entre cenas; um único push-in na cena de maior valor.
+
+### 9. Para o nosso CRM
+
+**ADAPTAR**
+- **Meu dia:** cabeçalho "saudação + data + 2 botões de ação" e 4 mini-cards com anel de % (contatos do dia, reuniões, tarefas, pendências), no padrão do Top spenders.
+- **Aportes:** barra de progresso "previsto × realizado + chip de restante" (Budget this month) e histórico mensal em barras empilhadas com tampas de estado (no prazo / atenção / atrasado).
+- **Ficha do cliente:** card-herói com patrimônio grande + chip de variação + gráfico de área (Total Balance); grade de documentos com miniatura, nome e tamanho (Documents).
+- **Lista de clientes:** ranking de clientes por patrimônio com barra em gradiente turquesa claro→escuro (Top recipients), e lista agrupada por dia com tile de ícone + valor à direita para o histórico de interações (Recent transactions).
+- **Funil:** barras verticais por etapa com chip de valor flutuante e gradiente por posição (Top earners).
+- **Agenda:** só o chip de data do cabeçalho ("Today 11/2/2024"); o reel não mostra calendário ("não visível").
+- **Régua de relacionamento 12-4-1:** barras empilhadas por mês com tampas de 3 estados e legenda (Budget history).
+- **Configurações:** só o padrão de grupo utilitário no rodapé da sidebar; a tela de configurações não aparece ("não visível").
+
+**EVITAR**
+- Texto secundário #575758 sobre #1D1D1D: contraste calculado ≈ 2,3:1, abaixo de 4,5:1.
+- Mockups inclinados em perspectiva e brilho de reflexo: recurso de vitrine, não de uso diário.
+- Avatares ilustrados coloridos e pizza de 4 cores: destoam de um produto de assessoria de investimento; preferir barras.
+- Tipografia minúscula: a UI só ficou legível no push-in.
+
+**Gesto-assinatura:** ao abrir a ficha do cliente, o card de patrimônio ocupa o centro por ≈ 1,4 s (zoom-in ease-out) e depois assenta na grade com os demais cards.
+
+## Comparativo (R1–R5)
+
+| | R1 Pitchlark | R2 Crextio | R3 Ventus | R4 Invelo | R5 Frieda |
+|---|---|---|---|---|---|
+| Tema | Claro com ilhas escuras | Gradiente creme | Escuro | Claro cinza-azulado (#E8EAEC) | Escuro quase preto (#09090B–#262626) |
+| Navegação | Sidebar ≈ 245 px | Top bar em cápsula de pílulas | Rail circular + cápsula | Barra superior em cápsula | Sidebar esquerda + topbar com busca |
+| Grade | 12 col; 3 colunas de trabalho | 4 col iguais; 8/4 | 12 col; 4/8 | Cards em masonry (aprovações) | 2 colunas ≈ 60/40, altura igual por linha, cards aninhados |
+| Acento | Laranja #F45A3A | Amarelo #FFD869 + grafite | Lima #DEF170 | Laranja #EB6329 + marinho #131A23 | Turquesa #04CACB |
+| Raio típico | Card ≈ 20 px | Card ≈ 24–28 px | Card ≈ 20 px | Card ≈ 24 px | ≈ 12–16 px; pílulas totalmente arredondadas |
+| Densidade | Alta | Baixa/média | Alta | Média | Média-alta |
+| Momento principal de animação | Reordenação do leaderboard | Check do onboarding | Gráfico desenhando + números | Contagem de números; "Approve" recompondo a masonry | Push-in na tela Wallet (12,2–13,6 s) |
+| Melhor encaixe no nosso CRM | Meu dia, Agenda, Régua | Navegação, Lista → Ficha, Funil | Aportes e Ficha | Meu dia, Aportes, Agenda, Régua 12-4-1 | Ficha do cliente, Aportes e Funil |
+
+---
+
+## Arquivos desta rodada (72)
 
 Imagens em `referencias/prints/`. Plataforma de todas: app desktop (web app gravado em ≈ 1440 px). Segmento GER = sem segmento próprio (RH).
 
@@ -636,3 +810,14 @@ Imagens em `referencias/prints/`. Plataforma de todas: app desktop (web app grav
 | `11_invelo_R4-17.jpg` | Invelo — faturas, aprovações e recebíveis | @_code_and_chill_ | app desktop | FIN | Calendar: dia 15, "Remind" (00:09.2–00:11.8): Painel lateral troca, contador 1→2 |
 | `11_invelo_R4-18.jpg` | Invelo — faturas, aprovações e recebíveis | @_code_and_chill_ | app desktop | FIN | Calendar → Invoices (00:12.6–00:14.8): Valores contando, barra crescendo, chip "Drafts" |
 | `11_invelo_R4-19.jpg` | Invelo — faturas, aprovações e recebíveis | @_code_and_chill_ | app desktop | FIN | Quadros de altura inteira (00:00–00:07 (6 quadros)): Mostra a página alta, sem recorte |
+| `11_frieda_R5-01.jpg` | Frieda — template de dashboard financeiro escuro | @themesbahlab | app desktop | FIN | Abertura: pílula "Meet", logo FRIEDA, monitor com Dashboard (00:00,1–00:01,5): Monitor entra inclinado e esmaecido e se endireita; hierarquia pílula → logo → subtítulo → produto |
+| `11_frieda_R5-02.jpg` | Frieda — template de dashboard financeiro escuro | @themesbahlab | app desktop | FIN | Saída do monitor, fundo vazio e entrada da pilha de telas (00:03,2–00:04,6): Dissolve passando pelo fundo escuro (3,8 s); legenda "BUILT FOR FINANCE SAAS TEAMS" embaixo |
+| `11_frieda_R5-03.jpg` | Frieda — template de dashboard financeiro escuro | @themesbahlab | app desktop | FIN | Pilha de telas (Analytics, My cards) ampliada e depois laptop com Documents (00:06,0–00:07,8): Camadas mais espalhadas que em 4,6 s; legenda troca de base para topo |
+| `11_frieda_R5-04.jpg` | Frieda — template de dashboard financeiro escuro | @themesbahlab | app desktop | FIN | Documents dissolvendo para Wallet (00:10,6–00:11,4): Mistura das duas cenas em 11,0 s |
+| `11_frieda_R5-05.jpg` | Frieda — template de dashboard financeiro escuro | @themesbahlab | app desktop | FIN | Wallet em push-in (recorte da UI) (00:12,4–00:13,4): Total Balance, Top spenders, Top earners, Top recipients; ponto de legibilidade máxima |
+| `11_frieda_R5-06.jpg` | Frieda — template de dashboard financeiro escuro | @themesbahlab | app desktop | FIN | Fim do pan no Wallet, dissolve, entrada do Budget com legenda nova (00:14,2–00:15,0): Saída em 14,6 s; Budget já em perspectiva em 15,0 s |
+| `11_frieda_R5-07.jpg` | Frieda — template de dashboard financeiro escuro | @themesbahlab | app desktop | FIN | Budget (barra mensal, pizza, histórico empilhado) (00:16,0–00:17,8): Balanço lento de perspectiva entre os três frames |
+| `11_frieda_R5-08.jpg` | Frieda — template de dashboard financeiro escuro | @themesbahlab | app desktop | FIN | Budget → laptop+celular, logo, "DOWNLOAD TODAY FOR FREE", pílula de URL (00:18,0–00:20,0): Título em cinza (meia opacidade) em 18,3 s e branco em 20,0 s |
+| `11_frieda_R5-09.jpg` | Frieda — template de dashboard financeiro escuro | @themesbahlab | app desktop | FIN | Dissolve para o cartão final com logo "M" (00:21,6–00:22,2): "LIKE & SHARE FOR MORE" |
+| `11_frieda_R5-10.jpg` | Frieda — template de dashboard financeiro escuro | @themesbahlab | app desktop | FIN | Visão geral das 6 primeiras amostras (00:00–00:07,5): Ritmo de cenas |
+| `11_frieda_R5-11.jpg` | Frieda — template de dashboard financeiro escuro | @themesbahlab | app desktop | FIN | Visão geral das 12 amostras restantes (00:08–00:24): Ritmo de cenas |

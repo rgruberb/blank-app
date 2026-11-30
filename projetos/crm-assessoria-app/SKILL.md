@@ -1,6 +1,6 @@
 ---
 name: crm-assessoria-app
-description: 'Skill exclusiva do CRM para assessoria de investimentos (web app de desktop): telas Meu dia, Aportes, Lista de clientes, Ficha do cliente, Funil, Agenda, Régua 12-4-1 e Configurações. Reúne as sugestões de layout, componentes e motion tiradas de 4 apps de referência (Pitchlark, Crextio, Ventus, Invelo; rodada 11), o que evitar para manter um tom financeiro sóbrio, e as decisões que ainda faltam tomar. Indica qual skill geral abrir em cada caso. Use quando a tarefa for neste CRM: criar ou revisar tela, navegação, ficha do cliente, registro de aporte, funil, agenda, régua de contato, toast com desfazer ou "auditar o CRM de assessoria".'
+description: 'Skill exclusiva do CRM para assessoria de investimentos (web app de desktop): telas Meu dia, Aportes, Lista de clientes, Ficha do cliente, Funil, Agenda, Régua 12-4-1 e Configurações. Reúne as sugestões de layout, componentes e motion tiradas de 5 apps de referência (Pitchlark, Crextio, Ventus, Invelo, Frieda; rodada 11), o que evitar para manter um tom financeiro sóbrio, e as decisões que ainda faltam tomar. Indica qual skill geral abrir em cada caso. Use quando a tarefa for neste CRM: criar ou revisar tela, navegação, ficha do cliente, registro de aporte, funil, agenda, régua de contato, toast com desfazer ou "auditar o CRM de assessoria".'
 ---
 
 # CRM para assessoria de investimentos
@@ -27,7 +27,12 @@ divergirem, use a regra **mais conservadora**.
 | Funil | barra empilhada por etapa; "Mover para…" em modal curto com chips de etapa; soma e nº por etapa | Crextio Hiring, Invelo aging | `CMP-CRM-03`, `CMP-CRM-06` |
 | Agenda | calendário semanal ou mensal + agenda do dia; estado vazio com frase útil; horários no fuso do cliente | Crextio Calendar, Invelo Calendar, Pitchlark modal | `CMP-CRM-19` |
 | Régua 12-4-1 | etapas ordenadas como stepper (modelo Rascunho → Enviada → Vista → Paga); heatmap cliente × etapa | Invelo fatura, Pitchlark heatmap | `CMP-FIN-16`, `dashboard-ui` |
+| Ficha do cliente (R5) | card-herói de patrimônio (número grande, moeda menor, chip de variação, gráfico de área); grade de documentos com miniatura, nome e tamanho | Frieda Wallet e Documents | `dashboard-ui` `layout-patterns.md` §13 |
+| Aportes (R5) | previsto × realizado com chip de restante; histórico mensal com estado na tampa da barra (no prazo / atenção / atrasado) | Frieda Budget | `CMP-FIN-19`, `CMP-FIN-20` |
+| Lista de clientes, Funil (R5) | ranking por patrimônio com barras do mesmo matiz, do claro ao escuro; barras por etapa com valor em chip, sem eixo Y | Frieda Top recipients e Top earners | `dashboard-ui` `layout-patterns.md` §13 |
 | Qualquer registro | toast com **Desfazer** | Pitchlark, Invelo | `desktop-app-ui` (toasts) |
+
+**Sugestão da R5 para a ficha:** ao abrir, o card de patrimônio aparece primeiro e os outros cards entram depois, sem contar números (`segmento-financeiro` §4).
 
 **Gesto do produto (sugestão):** ao registrar um aporte ou agendar, a linha entra ou desliza para a nova posição
 (≈ 200–250 ms, sem contar números) e aparece um toast com "Desfazer".
@@ -40,13 +45,14 @@ divergirem, use a regra **mais conservadora**.
 - Tiles pastel grandes, que brigam com as cores de status.
 - Nota de saúde gamificada (ex.: "81/100") e sparklines decorativas.
 - Números grandes em peso 300: valor financeiro pede peso 500–600 e `tabular-nums`.
+- Texto secundário de baixo contraste (Frieda: `#575758` sobre `#1D1D1D`, ≈ 2,3:1); mockups em perspectiva; pizza de 4 cores.
 
 ## Decisões em aberto
 | # | Pergunta | Opções vistas | O que a skill geral diz |
 |---|---|---|---|
 | A1 | Navegação | top bar com 8 pílulas com rótulo (Crextio); cápsula de ícones em que só o ativo mostra o rótulo (Invelo); sidebar larga com contadores (Pitchlark) | `desktop-app-ui` §1: top bar só se as áreas forem planas e couberem a 1280px; **só ícones até ~6 áreas**. Com 8 áreas, pílulas com rótulo ou sidebar |
 | A2 | Cor de ação | os 4 apps usam laranja, amarelo ou lime; os relatórios pedem algo mais sóbrio | `segmento-financeiro`: branco + 1 cor de marca; verde e vermelho só para variação e status |
-| A3 | Tema | claro com ilhas escuras (R1, R4) ou escuro (R3) | `segmento-financeiro` `TPL-FIN-01/02` (claro) ou `TPL-FIN-05` (escuro de investimento) |
+| A3 | Tema | claro com ilhas escuras (R1, R4) ou escuro (R3, R5) | `segmento-financeiro` `TPL-FIN-01/02` (claro) ou `TPL-FIN-05` (escuro de investimento) |
 
 ## Fontes
 - Relatório completo (paleta medida, tipografia, raios, tempos de animação, comparativo): `docs/achados/rodada-11.md`

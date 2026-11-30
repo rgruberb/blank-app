@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T19:41:16Z",
+ "generated_at": "2026-11-30T21:51:34Z",
  "theme_skills": [
   "design-direction",
   "dashboard-ui",
@@ -16,11 +16,11 @@
    "code": "FIN",
    "name": "Financeiro",
    "skill": "segmento-financeiro",
-   "count": 57,
+   "count": 60,
    "counts": {
     "templates": 5,
-    "components": 18,
-    "references": 34
+    "components": 20,
+    "references": 35
    },
    "rules": {
     "priority": "1. Skill de app específico (se o projeto tiver uma) > 2. segmento (esta) > 3. plataforma (`website-ui`, `desktop-app-ui`, `mobile-app-ui`) > 4. tema (`design-direction`, `ui-motion`, `ux-patterns`, `dashboard-ui`) > 5. skills de terceiros (`ext-*`: só implementação, com os valores das skills acima). Esta skill decide cor, tom, números, o que não animar e o que a regulação exige; layout, alvos e breakpoints vêm da plataforma.",
@@ -28,7 +28,7 @@
     "palette": "1. Paleta — fundo branco/quase branco, texto quase preto, UMA cor de marca para ação. Medidos (10B): - Evite (inferência): verde/vermelho puros como único sinal de ganho/perda; cor de marca saturada como fundo de área cheia de números; CTA vermelho igual à cor de alerta. Marca verde? Diferencie do verde semântico (`../dashboard-ui/references/layout-patterns.md` §8). - Hex são de páginas de marketing; o produto logado pode diferir (não medido).",
     "typography": "2. Tipografia e números. Sans neutra/geométrica, com display próprio para títulos e neutra para texto (Inter em Wise, Revolut e Inter; famílias próprias em Nubank, Stripe `sohne-var`, Itaú). Pares sugeridos em `design-direction/references/typography-pairing.md`. - `font-variant-numeric: tabular-nums` em todo valor em coluna ou que muda; KPI em uma linha (`white-space: nowrap`) e ≤ ~30px no celular (`10A_Deq_kvJBI3g_1.jpg`: \"€5.3M\" quebrava em 48px). Uso de tabular nos produtos medidos: não verificado. - Corpo mínimo 16px no mobile (inferência). Valores alinhados à direita em tabela (`desktop-app-ui` regra 4).",
     "density": "3. Densidade. Média-baixa no varejo (uma ação por tela: Nubank, Wise, Revolut); média-alta em painel de negócio (Stripe Dashboard: listas, filtros, detalhe de objeto). Stripe Apps limita personalização de cor para manter contraste (docs ✅).",
-    "motion": "4. Motion. Aceitável: transição curta de estado, confirmação de sucesso, carregamento de saldo (tokens em `ui-motion`). Nunca animar (inferência): valor monetário contando na tela de confirmação, botão de confirmar que se move, aviso de custo/risco. Evite também valor monetário contando ao entrar na tela (saldo, total em aberto, KPI): os demos da rodada 11 levam de 0,6 a 1,5 s para mostrar o número final (`11_ventus_R3-08`, `11_invelo_R4-18`). Troque o valor direto ou com cross-fade ≤ 200 ms (`ui-motion` `micro-interactions.md` §19). Contador ao vivo só em marketing e rotulado (Ramp, `10C_FIN_ramp_…`). Durações…",
+    "motion": "4. Motion. Perfil de animação sugerido: Baixo (`ui-motion/references/animation-profiles.md`). Aceitável: transição curta de estado, confirmação de sucesso, carregamento de saldo (tokens em `ui-motion`). Nunca animar (inferência): valor monetário contando na tela de confirmação, botão de confirmar que se move, aviso de custo/risco. Evite também valor monetário contando ao entrar na tela (saldo, total em aberto, KPI): os demos da rodada 11 levam de 0,6 a 1,5 s para mostrar o número final (`11_ventus_R3-08`, `11_invelo_R4-18`). Troque o valor direto ou com cross-fade ≤ 200 ms (`ui-motion` `micro-interactions.md`…",
     "never_animate": "valor monetário contando na tela de confirmação, botão de confirmar que se move, aviso de custo/risco. Evite também valor monetário contando ao entrar na tela (saldo, total em aberto, KPI): os demos da rodada 11 levam de 0,6 a 1,5 s para mostrar o número final (`11_ventus_R3-08`, `11_invelo_R4-18`). Troque o valor…",
     "data": "5. Dados, números e precisão. - R$ com separador brasileiro e sempre 2 casas; moeda estrangeira com código explícito (USD, EUR) e, se houver conversão, original e convertida lado a lado (Stripe Invoicing `€29,99 | $31,88`). - Crédito: taxa % a.m. e % a.a. + CET % a.a. antes do botão principal. - Rentabilidade: data da cota, período (mín. 12 meses para avaliar, exemplo Sicredi), \"líquida de taxas, não de impostos\" quando for o caso e \"rentabilidade passada não representa garantia de rentabilidade futura\". - Toda variação com sinal (+/−) além da cor; todo número com data/fonte; \"taxa variável\" sempre rotulada…",
     "trust": "6. Confiança. Bloco de segurança visível (Nubank \"Segurança é prioridade\", \"Me roubaram\"); faixa de 3 provas — volume, regulador com link, suporte 24/7 (Wise); selos só se verificáveis e de direito do produto (Monzo: prêmio + proteção de depósito); número de clientes (Nubank \"130 milhões\"). FGC \"onde couber\" é inferência.",
@@ -60,7 +60,7 @@
     "palette": "1. Paleta — neutros frios em quase todo o espaço; cor só para ação e estado. Medidos (10B): - Evite (inferência): fundo saturado em tabela; verde/vermelho como único diferenciador de status. Azul Salesforce: não medido. Hex de marketing podem diferir do produto logado.",
     "typography": "2. Tipografia. Inter domina (Attio `Inter`/`Inter Display`, Linear `Inter Variable`, Pipedrive `Inter` + `Haffer`; HubSpot `HubSpot Sans` + `HubSpot Serif`) + mono para IDs e códigos (`JetBrains Mono`, `Berkeley Mono`). - Corpo 16px (escala geral de app, decisão do projeto). Linha de tabela densa 13–14px, alinhada às células do `desktop-app-ui` (decisão do usuário, por legibilidade em uso prolongado), com modo compacto opcional de 12px (densidade compacta/confortável escolhida pelo usuário; 12px é o piso). Escala 1,2 (`desktop-app-ui` regra 3). `tabular-nums` em valores, contagens e datas em coluna; valores…",
     "density": "3. Densidade: alta. Muitos registros por sessão; trocar de contexto custa (inferência). Salesforce SLDS 2: UI flexível com temas e caminho para dark mode (✅). Abrir registro sem perder o contexto (painel lateral, não página nova) (`desktop-app-ui/references/desktop-patterns.md` §7; NN/g data-tables em `ux-patterns`).",
-    "motion": "4. Motion. Aceitável: arrastar cartão no kanban, abrir painel lateral, destacar linha atualizada (tokens de `ui-motion`: painel 350 ms, reorder com lift 105%). Nunca animar (inferência): reordenar linhas enquanto o usuário lê; contadores do pipeline ao filtrar; nada que atrase atalho de teclado. Durações nos produtos: não verificado.",
+    "motion": "4. Motion. Perfil de animação sugerido: Médio (`ui-motion/references/animation-profiles.md`). Aceitável: arrastar cartão no kanban, abrir painel lateral, destacar linha atualizada (tokens de `ui-motion`: painel 350 ms, reorder com lift 105%). Nunca animar (inferência): reordenar linhas enquanto o usuário lê; contadores do pipeline ao filtrar; nada que atrase atalho de teclado. Durações nos produtos: não verificado.",
     "never_animate": "reordenar linhas enquanto o usuário lê; contadores do pipeline ao filtrar; nada que atrase atalho de teclado. Durações nos produtos: não verificado.",
     "data": "5. Dados e números. - Valor de negócio em moeda local; soma por etapa + nº de negócios no cabeçalho da coluna (Pipedrive: \"$14,400 · 3 deals\"; total do funil \"$51,300 · 10 deals\"); probabilidade % e data prevista de fechamento. - Datas relativas (\"há 3 dias\") com data completa no hover; abreviação (R$ 1,2 mi) só com valor exato acessível (inferência). - Toda métrica de relatório com período e \"atualizado em\" (inferência). KPI com variação com sinal (Conceptzilla \"42 ↗12%\").",
     "trust": "6. Confiança e histórico. Linha do tempo de atividades no contato; \"ver histórico de propriedade/associação\" (menu do card HubSpot); exclusão em massa com desfazer; quem alterou o quê (inferência). No site: linha de confiança sob o CTA (nota de avaliação, \"sem cartão\", SOC 2 & GDPR — Pipedrive) e selo de prêmio (G2, HubSpot).",
@@ -91,7 +91,7 @@
     "palette": "Paleta (hex medidos com `getComputedStyle` em páginas públicas, 10B; produto logado não medido) - Meta Ads Manager: azul `#0064E0`; fundos `#FFFFFF` `#F1F4F7` `#F5F6F6`; texto `#1C1E21` `#1C2B33` `#465A69`. - Google Ads: azul `#1A73E8`; fundos `#F8F9FA` `#F8FAFD` `#E8F0FE`; texto `#202124` `#3C4043` `#5F6368`. - Awwwards (vitrine de agências): `#222222` `#F8F8F8` `#EDEDED`; destaque `#FFF083`; `#B42625`. - Padrão: azul + neutros claros na ferramenta. Evitar (inferência): paleta de UI saturada que brigue com o…",
     "typography": "Tipografia - Meta `Optimistic VF`; Google `Google Sans`/`Google Sans Text`; Awwwards `Inter Tight`. Tabular e mínimo: não verificados nos produtos. - Valor de KPI: uma linha, `tabular-nums`, `white-space: nowrap`, ~30px no máximo em card estreito; a 48px o valor quebra (10A `Deq_kvJBI3g`, \"One line, capped size\"). - Site/peça: escala 1,25 (16/20/25/31,25≈32), linha de 45–75 caracteres (10A `DfzcornCO73`, `DgOzQOLk5m9`).",
     "density": "Densidade - Alta na ferramenta (muitas campanhas, colunas, métricas); baixa no criativo (uma mensagem por peça). O gestor compara linhas; o anúncio é lido em segundos (inferência, 10B).",
-    "motion": "Motion - Aceitável: prévia animada de anúncio, vídeo e carrossel (são o produto); transição de painel. A Meta recomenda \"movimento e som\" em anúncio de vídeo (Ads Guide). - Nunca animar (inferência): números de gasto/orçamento enquanto o usuário edita; botão de publicar. - Reel/carrossel: ≤ 6 palavras por tela, ~1,2 s cada (`ui-motion/references/motion-for-social-video.md`).",
+    "motion": "Motion - Perfil de animação sugerido: Alto (`ui-motion/references/animation-profiles.md`) no site e no criativo (grupo Vitrine) e Médio na ferramenta (gerenciador, painel de campanhas; grupo Trabalho). São sugestões: o usuário pode escolher qualquer nível para cada grupo. - Aceitável: prévia animada de anúncio, vídeo e carrossel (são o produto); transição de painel. A Meta recomenda \"movimento e som\" em anúncio de vídeo (Ads Guide). - Nunca animar (inferência): números de gasto/orçamento enquanto o usuário edita; botão de publicar. - Reel/carrossel: ≤ 6 palavras por tela, ~1,2 s cada…",
     "never_animate": "números de gasto/orçamento enquanto o usuário edita; botão de publicar.",
     "data": "Dados e números - Meta, imagem no Feed: JPG/PNG, 4:5, 1440×1800 px, texto principal 50–150 caracteres, título 27, máx. 30 MB, mín. 600×750 em 4:5, tolerância de proporção 3%. Carrossel: até 10 cards. Outros posicionamentos e Google: não verificados. - Métrica isolada engana: custo por lead baixo com gancho/retenção ruins (Medium, secundária) → qualidade ao lado do custo. - Moeda e período explícitos; variação vs. período anterior; atribuição e janela rotuladas (inferência). - Confira coerência: no conceito Nebula, \"Spend $12,845 of $5,000 budget\" e \"Raos 48.7K\" (observação nossa da imagem) — dado de mock…",
     "trust": "Confiança - Anunciante: transparência de gasto e de atribuição. Público: anúncio identificável. - Prova social com número e origem: \"33.000+ reviews\" + Capterra/TrustRadius/G2 (Mailchimp); \"375.227 criadores, marcas e agências\" (Buffer).",
@@ -116,12 +116,12 @@
     "references": 24
    },
    "rules": {
-    "priority": "skill de app específico (ex.: `marca-pessoal-app`) > segmento (esta) > plataforma > tema > terceiros (`ext-*`). Esta skill só sobrepõe o que diz explicitamente (paleta da pessoa, tom, densidade baixa, regulação); no resto valem plataforma e tema. Motion \"tolerante\" não sobrepõe o limite de 1 momento animado por página de `website-ui`/`ui-motion`: a tolerância é de *estilo* (hover e microinterações com personalidade, easing mais expressivo), não de quantidade.",
+    "priority": "skill de app específico (ex.: `marca-pessoal-app`) > segmento (esta) > plataforma > tema > terceiros (`ext-*`). Esta skill só sobrepõe o que diz explicitamente (paleta da pessoa, tom, densidade baixa, regulação); no resto valem plataforma e tema. Perfil de animação sugerido: Alto (`ui-motion/references/animation-profiles.md`): até 3 momentos por página em site, portfólio e link na bio (grupo Vitrine); no app de gestão (grupo Trabalho), o sugerido é Médio. São sugestões: o usuário pode escolher…",
     "tone": "Autoral, expressivo, direto, humano, memorável. O dono quer identidade própria; o visitante quer entender quem é a pessoa em segundos (10B). - Duas escolas (Behance, via busca): personalidade forte (logo manuscrito para ser lembrada pelo nome) × minimalismo que comunica o que faz e mostra o processo. Escolha uma; não misture (inferência). - A paleta é da pessoa; a plataforma é moldura (inferência, 10B).",
     "palette": "Paleta (hex medidos com `getComputedStyle`, 10B) - Linktree: `#FFFFFF`, texto `#1E2330`, lilás `#E9C0E9`, lima `#D2E823`, `#ECFEF2`, `#676B5F`. - Framer Marketplace: fundos `#1F1F1F` `#111111` `#FFFFFF`; texto `#FFFFFF` `#999999`; azul `#0099FF`. - Vitrine autoral (Awwwards): `#222222` `#F8F8F8` + 1 destaque `#FFF083`. - Lilás e lima pedem texto escuro `#1E2330` (contraste não calculado na fonte → calcule; alvo 4,5:1). - Evitar (inferência): moldura colorida que compita com a identidade; mais de 1 acento (2 bases…",
     "typography": "Tipografia - Linktree `Linksans` (própria); Framer `Inter` (+ `walsheim`); Behance cita `sofia pro`. Mínimos: não verificados. - Nome da pessoa como display grande (Awwwards \"DANIEL NEATH · PRODUCT DESIGN PORTFOLIO\"; capa Nomey). - Site: escala 1,25 (16/20/25/32), linha 45–75 caracteres, raio interno = externo − padding (10A `DfzcornCO73`, `DgOzQOLk5m9`). Fonte open source com acentos PT verificados; licença de embed lida na foundry (9C).",
     "density": "Densidade - Baixa: uma pessoa, uma mensagem, poucos blocos; o trabalho é o foco e a formatação simples para navegar e contatar (Behance blog, via busca). Link na bio: botões principais primeiro, sem dezenas sem hierarquia.",
-    "motion": "Motion - O segmento mais tolerante no estilo: microinterações, transição de portfólio, hover (10B). Quantidade: continua 1 momento expressivo por página (ver Prioridade). Transição grade→case expressiva (shared element, morph, card→página) conta como o momento: com ela, o hero do case/portfólio fica estático (ou o hero anima e a transição é fade/slide padrão, que não conta). Reveal discreto de seção (≤ 8px, ≤ 400 ms, sem stagger) não conta. - Nunca (inferência, 10B): animar o botão de contato/CTA principal; atrasar o carregamento do link na bio; ignorar `prefers-reduced-motion`. - Scroll: \"Motion should follow…",
+    "motion": "Motion - O segmento mais tolerante no estilo: microinterações, transição de portfólio, hover (10B). Quantidade: a do perfil (sugerido Alto: até 3 momentos; no Médio, 1 por página). Transição grade→case expressiva (shared element, morph, card→página) conta como o momento: com ela, o hero do case/portfólio fica estático (ou o hero anima e a transição é fade/slide padrão, que não conta). Reveal discreto de seção (≤ 8px, ≤ 400 ms, sem stagger) não conta. - Nunca (inferência, 10B): animar o botão de contato/CTA principal; atrasar o carregamento do link na bio; ignorar `prefers-reduced-motion`. - Scroll: \"Motion…",
     "data": "Dados e números - Prova social com número e data (inferência): \"70M+\" Linktree, \"10M+ creators\" Beacons. Seguidores/clientes só reais. Métricas do creator: período nomeado e `tabular-nums` (`dashboard-ui`).",
     "trust": "Confiança - Logos de clientes, depoimentos reais com origem, trabalho recente com data, contato visível (10B §8). Estudo NN/g específico de marca pessoal: não verificado.",
     "regulation": "Regulação (resumo; `references/regulacao.md`, não é aconselhamento jurídico) - LGPD arts. 6º, 8º, 9º, 18: formulário de contato/newsletter e analytics com aviso claro e consentimento destacado; direitos do titular. - CONAR art. 28 / CDC art. 36: post e link patrocinado identificados (aplicação ao creator = inferência). - CDC art. 37 §1º: depoimento e número de prova social reais (inferência). - Direito de imagem/autoral (foto de terceiros, trabalho de cliente no portfólio): norma não lida — lacuna.",
@@ -720,7 +720,7 @@
     "REF-0154",
     "REF-0121",
     "REF-0042",
-    "REF-0189"
+    "REF-0190"
    ],
    "tags": [
     "#00B38C",
@@ -3419,7 +3419,7 @@
     "11_invelo_R4-18.jpg"
    ],
    "source_file": ".claude/skills/segmento-financeiro/references/componentes.md",
-   "date_added": "2026-11-27T22:19:19Z",
+   "date_added": "2026-11-30T19:41:48Z",
    "screens": [],
    "ref_codes": [
     "REF-0187"
@@ -3457,7 +3457,7 @@
     "11_invelo_R4-12.jpg"
    ],
    "source_file": ".claude/skills/segmento-financeiro/references/componentes.md",
-   "date_added": "2026-11-27T22:19:19Z",
+   "date_added": "2026-11-30T19:41:48Z",
    "screens": [
     "lista/tabela"
    ],
@@ -3498,7 +3498,7 @@
     "11_ventus_R3-05.jpg"
    ],
    "source_file": ".claude/skills/segmento-financeiro/references/componentes.md",
-   "date_added": "2026-11-27T22:19:19Z",
+   "date_added": "2026-11-30T19:41:48Z",
    "screens": [
     "lista/tabela",
     "formulário"
@@ -3536,31 +3536,109 @@
    "anatomy": "",
    "states": "aguardando, saindo (após decidir), decidido (vai para a aba \"Decididos\").",
    "rules": "acima dos cards, chips de filtro com contagem que desce na hora ao decidir; o card sai e os vizinhos se reacomodam (≈ 500 ms, `ui-motion` §19); decisão com desfazer (inferência).",
-   "refs": "`11_invelo_R4-05.jpg` (Approvals em masonry de 3 colunas). --- ### Estado vazio de pagamento (variação, sem código próprio) Cartão de destaque \"Adicionar método de pagamento\" com ilustração e um botão, acima da tabela de faturas (`10C_FIN_dribbble-flexy_faturamento-seguro-tablet_1.jpg`, `payment-promo-card`, `invoice-table`). Use ilustração própria.",
+   "refs": "`11_invelo_R4-05.jpg` (Approvals em masonry de 3 colunas).",
    "ref_images": [
-    "11_invelo_R4-05.jpg",
-    "10C_FIN_dribbble-flexy_faturamento-seguro-tablet_1.jpg"
+    "11_invelo_R4-05.jpg"
    ],
    "source_file": ".claude/skills/segmento-financeiro/references/componentes.md",
-   "date_added": "2026-11-27T22:19:19Z",
+   "date_added": "2026-11-30T19:41:48Z",
    "screens": [],
    "ref_codes": [
-    "REF-0187",
-    "REF-0153"
+    "REF-0187"
    ],
    "ref_related": [
     "REF-0080",
+    "REF-0190",
     "REF-0189",
     "REF-0121",
     "REF-0081",
-    "REF-0067",
-    "REF-0062"
+    "REF-0067"
    ],
    "tags": [
     "FIN",
     "componente",
     "desktop",
     "layout"
+   ]
+  },
+  {
+   "type": "component",
+   "code": "CMP-FIN-19",
+   "name": "Orçamento previsto × realizado com restante",
+   "segment": "FIN",
+   "category": "formulário",
+   "platforms": [
+    "mobile",
+    "desktop"
+   ],
+   "description": "título → valor realizado grande \"/ total previsto\" menor → barra grossa de progresso com trilho escuro → chip \"restam R$ X\" ao lado.",
+   "anatomy": "",
+   "states": "dentro do previsto (cor de ação), perto do teto (atenção, com texto), estourou (erro, com o valor que passou em texto).",
+   "rules": "realizado e restante sempre em texto além da barra; `tabular-nums`; a cor muda só perto do teto (como `CMP-FIN-12`; inferência).",
+   "refs": "`11_frieda_R5-07.jpg` (Budget this month: \"$16,654 / $20,000\", chip \"$3,346 left\").",
+   "ref_images": [
+    "11_frieda_R5-07.jpg"
+   ],
+   "source_file": ".claude/skills/segmento-financeiro/references/componentes.md",
+   "date_added": "2026-11-27T22:19:19Z",
+   "screens": [],
+   "ref_codes": [
+    "REF-0190"
+   ],
+   "ref_related": [
+    "REF-0040",
+    "REF-0160",
+    "REF-0107",
+    "REF-0025",
+    "REF-0039",
+    "REF-0182"
+   ],
+   "tags": [
+    "FIN",
+    "componente",
+    "desktop",
+    "formulário",
+    "mobile"
+   ]
+  },
+  {
+   "type": "component",
+   "code": "CMP-FIN-20",
+   "name": "Histórico com estado em 3 níveis",
+   "segment": "FIN",
+   "category": "feedback",
+   "platforms": [
+    "desktop"
+   ],
+   "description": "barras por mês na cor de ação → tampa arredondada colorida no topo de cada barra que passou de um limite (amarelo = atenção, coral = estourou) → legenda de 3 níveis com texto (dentro / atenção / estourou).",
+   "anatomy": "",
+   "states": "os 3 níveis; mês corrente em andamento (contorno ou hachura).",
+   "rules": "o estado vem também em texto (legenda e tooltip), não só na cor; cores de estado ≠ cor de ação; em produto financeiro, a barra não cresce animada ao entrar (§4 do `SKILL.md`). Valor da barra em chip sobre ela, sem eixo Y, quando forem poucas barras (inferência).",
+   "refs": "`11_frieda_R5-07.jpg` (Budget history: tampas \"Alarming\" e \"Over budget\"). --- ### Estado vazio de pagamento (variação, sem código próprio) Cartão de destaque \"Adicionar método de pagamento\" com ilustração e um botão, acima da tabela de faturas (`10C_FIN_dribbble-flexy_faturamento-seguro-tablet_1.jpg`, `payment-promo-card`, `invoice-table`). Use ilustração…",
+   "ref_images": [
+    "11_frieda_R5-07.jpg",
+    "10C_FIN_dribbble-flexy_faturamento-seguro-tablet_1.jpg"
+   ],
+   "source_file": ".claude/skills/segmento-financeiro/references/componentes.md",
+   "date_added": "2026-11-27T22:19:19Z",
+   "screens": [],
+   "ref_codes": [
+    "REF-0190",
+    "REF-0153"
+   ],
+   "ref_related": [
+    "REF-0044",
+    "REF-0039",
+    "REF-0040",
+    "REF-0187",
+    "REF-0189",
+    "REF-0121"
+   ],
+   "tags": [
+    "FIN",
+    "componente",
+    "desktop",
+    "feedback"
    ]
   },
   {
@@ -4284,7 +4362,7 @@
     "11_pitchlark_R1-06.jpg"
    ],
    "source_file": ".claude/skills/segmento-crm/references/componentes.md",
-   "date_added": "2026-11-27T22:21:55Z",
+   "date_added": "2026-11-30T19:41:48Z",
    "screens": [
     "dashboard",
     "lista/tabela",
@@ -4330,7 +4408,7 @@
     "11_pitchlark_R1-11.jpg"
    ],
    "source_file": ".claude/skills/segmento-crm/references/componentes.md",
-   "date_added": "2026-11-27T22:21:55Z",
+   "date_added": "2026-11-30T19:41:48Z",
    "screens": [],
    "ref_codes": [
     "REF-0188"
@@ -4369,7 +4447,7 @@
     "11_pitchlark_R1-07.jpg"
    ],
    "source_file": ".claude/skills/segmento-crm/references/componentes.md",
-   "date_added": "2026-11-27T22:21:55Z",
+   "date_added": "2026-11-30T19:41:48Z",
    "screens": [
     "detalhe"
    ],
@@ -18256,7 +18334,7 @@
     "segmento-financeiro"
    ],
    "cited_by": [
-    "CMP-FIN-18"
+    "CMP-FIN-20"
    ]
   },
   {
@@ -20724,6 +20802,102 @@
    ],
    "cited_by": [
     "CMP-FIN-17"
+   ]
+  },
+  {
+   "type": "reference",
+   "kind": "print",
+   "id_post": "11_frieda",
+   "name": "Frieda — template de dashboard financeiro escuro",
+   "author": "@themesbahlab",
+   "author_name": "",
+   "url": "",
+   "what": "Wallet em push-in (recorte da UI) (00:12,4–00:13,4): Total Balance, Top spenders, Top earners, Top recipients; ponto de legibilidade máxima",
+   "when": "Dashboard escuro com 1 acento; grade de documentos com miniatura clara (`layout-patterns.md` §13)",
+   "caption": "",
+   "segment": "FIN",
+   "segments": [
+    "FIN"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [
+    "dashboard-ui",
+    "segmento-financeiro"
+   ],
+   "date_added": "2026-11-30T21:48:40Z",
+   "date_source": "upload",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "11_frieda_R5-05.jpg",
+    "11_frieda_R5-01.jpg",
+    "11_frieda_R5-02.jpg",
+    "11_frieda_R5-03.jpg",
+    "11_frieda_R5-04.jpg",
+    "11_frieda_R5-06.jpg",
+    "11_frieda_R5-07.jpg",
+    "11_frieda_R5-08.jpg",
+    "11_frieda_R5-09.jpg",
+    "11_frieda_R5-10.jpg",
+    "11_frieda_R5-11.jpg"
+   ],
+   "image": "referencias/prints/11_frieda_R5-05.jpg",
+   "doc": "",
+   "skill_images": [
+    ".claude/skills/dashboard-ui/assets/visual-refs/11_frieda_R5-03.jpg",
+    ".claude/skills/segmento-financeiro/assets/visual-refs/11_frieda_R5-05.jpg",
+    ".claude/skills/segmento-financeiro/assets/visual-refs/11_frieda_R5-07.jpg"
+   ],
+   "screens": [
+    "dashboard"
+   ],
+   "code": "REF-0190",
+   "media": [
+    {
+     "src": "media/REF-0190/1.jpg",
+     "w": 1456,
+     "h": 836,
+     "t": null
+    },
+    {
+     "src": "media/REF-0190/2.jpg",
+     "w": 1456,
+     "h": 836,
+     "t": null
+    },
+    {
+     "src": "media/REF-0190/3.jpg",
+     "w": 1456,
+     "h": 836,
+     "t": null
+    },
+    {
+     "src": "media/REF-0190/4.jpg",
+     "w": 1456,
+     "h": 836,
+     "t": null
+    }
+   ],
+   "thumb": "media/REF-0190/1.jpg",
+   "thumb_w": 1456,
+   "thumb_h": 836,
+   "loop": null,
+   "tags": [
+    "@themesbahlab",
+    "FIN",
+    "dark mode",
+    "dashboard",
+    "dashboard-ui",
+    "desktop",
+    "print",
+    "referência",
+    "segmento-financeiro"
+   ],
+   "cited_by": [
+    "CMP-FIN-19",
+    "CMP-FIN-20"
    ]
   }
  ]
