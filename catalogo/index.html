@@ -224,9 +224,11 @@ main { min-width: 0; }
 .modal-h h2 { margin: 0; font: 700 22px/1.1 var(--font-display); letter-spacing: -.02em; }
 .modal-b { padding: 14px 20px; display: grid; gap: 10px; min-height: 0; overflow: auto; }
 [hidden] { display: none !important; }
+.kit-sel-l { font-size: 13px; font-weight: 600; display: flex; gap: 6px; align-items: baseline; flex-wrap: wrap; }
+.kit-sel-l small { font-weight: 400; color: var(--ink-2); font-size: 12px; }
 .kit-sel { width: 100%; min-height: 36px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); color: inherit; padding: 6px 10px; font: inherit; font-size: 13.5px; }
 .mlevel { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
-.mlevel-l { font-size: 13px; font-weight: 600; }
+.mlevel-l { font-size: 13px; font-weight: 600; min-width: 140px; }
 .mlevel-h { color: var(--ink-2); font-size: 12.5px; flex-basis: 100%; }
 .modal-b textarea { width: 100%; min-height: 50vh; border: 1px solid var(--line); border-radius: 8px; background: var(--sunk); padding: 12px; font: 12.5px/1.55 var(--font-mono); resize: vertical; }
 .modal-f { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; padding: 12px 20px 16px; border-top: 1px solid var(--line-2); }
@@ -583,8 +585,17 @@ a.btn { text-decoration: none; color: var(--ink); }
       <div id="kitRef" style="display:grid;gap:6px"></div>
     </div>
     <div class="kit-sec">
-      <h2><label for="kitMotion">Nível de animação</label></h2>
-      <select id="kitMotion" class="kit-sel">
+      <h2>Nível de animação</h2>
+      <label class="kit-sel-l" for="kitMotionV">Vitrine <small>site, landing, portfólio, onboarding</small></label>
+      <select id="kitMotionV" class="kit-sel" data-mgroup="v">
+        <option value="">Sugerido pelo segmento</option>
+        <option value="baixo">Baixo: só feedback funcional</option>
+        <option value="medio">Médio: 1 momento por página</option>
+        <option value="alto">Alto: até 3 momentos por página</option>
+        <option value="muito-alto">Muito alto: estilo vitrine</option>
+      </select>
+      <label class="kit-sel-l" for="kitMotionT">Trabalho <small>tabela, formulário, painel, settings</small></label>
+      <select id="kitMotionT" class="kit-sel" data-mgroup="t">
         <option value="">Sugerido pelo segmento</option>
         <option value="baixo">Baixo: só feedback funcional</option>
         <option value="medio">Médio: 1 momento por página</option>
@@ -625,10 +636,14 @@ a.btn { text-decoration: none; color: var(--ink); }
     </div>
     <div class="modal-b">
       <p style="margin:0;color:var(--ink-2)">Cole na raiz do projeto como <code>CLAUDE.md</code> (ou no início da conversa). O texto é editável e selecionável.</p>
-      <div class="mlevel" id="mlevelRow">
-        <span class="mlevel-l" id="mlevelLbl">Nível de animação</span>
-        <div class="seg-ctl" role="group" aria-labelledby="mlevelLbl" id="mlevel">
-          <button type="button" data-mlevel="">Sugerido</button><button type="button" data-mlevel="baixo">Baixo</button><button type="button" data-mlevel="medio">Médio</button><button type="button" data-mlevel="alto">Alto</button><button type="button" data-mlevel="muito-alto">Muito alto</button>
+      <div id="mlevelRow" style="display:grid;gap:8px">
+        <div class="mlevel">
+          <span class="mlevel-l" id="mlevelLblV">Animação · Vitrine</span>
+          <div class="seg-ctl" role="group" aria-labelledby="mlevelLblV"><button type="button" data-mgroup="v" data-mlevel="">Sugerido</button><button type="button" data-mgroup="v" data-mlevel="baixo">Baixo</button><button type="button" data-mgroup="v" data-mlevel="medio">Médio</button><button type="button" data-mgroup="v" data-mlevel="alto">Alto</button><button type="button" data-mgroup="v" data-mlevel="muito-alto">Muito alto</button></div>
+        </div>
+        <div class="mlevel">
+          <span class="mlevel-l" id="mlevelLblT">Animação · Trabalho</span>
+          <div class="seg-ctl" role="group" aria-labelledby="mlevelLblT"><button type="button" data-mgroup="t" data-mlevel="">Sugerido</button><button type="button" data-mgroup="t" data-mlevel="baixo">Baixo</button><button type="button" data-mgroup="t" data-mlevel="medio">Médio</button><button type="button" data-mgroup="t" data-mlevel="alto">Alto</button><button type="button" data-mgroup="t" data-mlevel="muito-alto">Muito alto</button></div>
         </div>
         <small class="mlevel-h" id="mlevelHint"></small>
       </div>
@@ -702,15 +717,15 @@ a.btn { text-decoration: none; color: var(--ink); }
   };
 
   var D = null, ALL = {}, segRules = {}, segTpl = {}, LIST = [], INSP = [], inspShown = false;
-  var S = { tab: "templates", seg: "", screen: "", cat: "", kind: "", plats: ["mobile", "desktop", "website"], sort: "recent", q: "", motion: "", kit: { tpl: null, cmps: [], refs: [] } };
+  var S = { tab: "templates", seg: "", screen: "", cat: "", kind: "", plats: ["mobile", "desktop", "website"], sort: "recent", q: "", motion: "", motionV: "", motionT: "", kit: { tpl: null, cmps: [], refs: [] } };
   var drawerReturn = null, drawerPv = null;
 
   function $(id) { return document.getElementById(id); }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function md(s) { return esc(s).replace(/`([^`]+)`/g, "<code>$1</code>"); }
   function norm(s) { return String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); }
-  function load() { try { var v = JSON.parse(localStorage.getItem(LS_KEY) || "null"); if (v && typeof v === "object") { ["tab", "seg", "screen", "cat", "kind", "sort", "motion"].forEach(function (k) { if (typeof v[k] === "string") S[k] = v[k]; }); if (Array.isArray(v.plats) && v.plats.length) S.plats = v.plats; if (v.kit && typeof v.kit === "object") S.kit = { tpl: v.kit.tpl || null, cmps: v.kit.cmps || [], refs: v.kit.refs || [] }; } } catch (e) { } }
-  function save() { try { localStorage.setItem(LS_KEY, JSON.stringify({ tab: S.tab, seg: S.seg, screen: S.screen, cat: S.cat, kind: S.kind, plats: S.plats, sort: S.sort, motion: S.motion, kit: S.kit })); } catch (e) { } }
+  function load() { try { var v = JSON.parse(localStorage.getItem(LS_KEY) || "null"); if (v && typeof v === "object") { ["tab", "seg", "screen", "cat", "kind", "sort", "motion", "motionV", "motionT"].forEach(function (k) { if (typeof v[k] === "string") S[k] = v[k]; }); if (S.motion && !S.motionV && !S.motionT) { S.motionV = S.motionT = S.motion; } S.motion = ""; if (Array.isArray(v.plats) && v.plats.length) S.plats = v.plats; if (v.kit && typeof v.kit === "object") S.kit = { tpl: v.kit.tpl || null, cmps: v.kit.cmps || [], refs: v.kit.refs || [] }; } } catch (e) { } }
+  function save() { try { localStorage.setItem(LS_KEY, JSON.stringify({ tab: S.tab, seg: S.seg, screen: S.screen, cat: S.cat, kind: S.kind, plats: S.plats, sort: S.sort, motionV: S.motionV, motionT: S.motionT, kit: S.kit })); } catch (e) { } }
   var toastT = null;
   function toast(msg) { var t = $("toast"); t.textContent = msg; t.hidden = false; clearTimeout(toastT); toastT = setTimeout(function () { t.hidden = true; }, 2200); }
   function copyText(text, onOk, onFail) {
@@ -1167,36 +1182,44 @@ a.btn { text-decoration: none; color: var(--ink); }
       "1 reveal discreto por seção: opacidade + deslocamento até 8px, até 400 ms, uma vez, sem cascata (não conta como momento).",
       "1 momento animado por página: a entrada do hero OU um momento no CTA/seção, nunca os dois (até 700 ms).",
       "Cascata (stagger 70–100 ms) ou transição expressiva (card→página) só se for O momento da página."] },
-    "alto": { name: "Alto", short: "até 3 momentos por página em site, landing, portfólio e onboarding", rules: [
+    "alto": { name: "Alto", short: "até 3 momentos por página", rules: [
       "Tudo do Médio, com até 3 momentos animados por página.",
       "Permitidos: galeria em cascata (stagger 70–100 ms), 1 transição expressiva (card→página, shared element), números de KPI contando uma vez (< 1 s), 1 seção com scroll pin/scrub, 1 efeito de cursor (com equivalente no toque ou nada no mobile).",
       "WebGL/3D/vídeo de fundo: no máximo 1 por página."] },
-    "muito-alto": { name: "Muito alto", short: "estilo vitrine, em site, landing, portfólio e onboarding", rules: [
+    "muito-alto": { name: "Muito alto", short: "estilo vitrine, sem teto fixo (1 momento por seção)", rules: [
       "Tudo do Alto, sem teto fixo de momentos: no máximo 1 por seção.",
       "Narrativa com scroll pin/scrub em várias seções (o scroll do usuário manda; parou de rolar, para).",
       "Transição expressiva em toda navegação principal; efeitos de cursor com equivalente no toque ou nada no mobile.",
       "WebGL/3D/vídeo de fundo: no máximo 1 por página."] }
   };
-  var MOTION_BY_SEG = { FIN: "baixo", JUR: "baixo", SAU: "baixo", CRM: "medio", PUB: "alto", MPE: "alto", GER: "medio" };
+  // Sugerido por segmento: [Vitrine, Trabalho] (espelho de animation-profiles.md). Só o padrão; o usuário escolhe qualquer nível.
+  var MOTION_BY_SEG = { FIN: ["baixo", "baixo"], JUR: ["baixo", "baixo"], SAU: ["baixo", "baixo"], CRM: ["medio", "medio"], PUB: ["alto", "medio"], MPE: ["alto", "medio"], GER: ["medio", "medio"] };
+  var MGROUPS = { v: { name: "Vitrine", screens: "site, landing, portfólio, link na bio, onboarding, página de campanha", key: "motionV", idx: 0 },
+                  t: { name: "Trabalho", screens: "tabela, formulário, painel, dashboard, settings, checkout, telas de uso diário", key: "motionT", idx: 1 } };
   function kitSegment() {
     var k = S.kit, tpl = k.tpl ? ALL[k.tpl] : null, cmps = k.cmps.map(function (c) { return ALL[c]; }), refs = k.refs.map(function (c) { return ALL[c]; });
     return tpl ? tpl.segment : cmps.length ? cmps[0].segment : refs.length ? (refs[0].segments.filter(function (s) { return s !== "GER"; })[0] || "GER") : "GER";
   }
-  // Escolha do kit, independente do segmento; vazia = sugerido pelo segmento.
-  function motionChosen() { return !!MOTION_LEVELS[S.motion]; }
-  function motionLevel(seg) { return motionChosen() ? S.motion : (MOTION_BY_SEG[seg] || "medio"); }
-  function setMotion(v) { S.motion = MOTION_LEVELS[v] ? v : ""; save(); renderMotionCtl(); if (!$("modal").hidden && !$("mlevelRow").hidden) { $("promptText").value = buildPrompt(); $("copyMsg").textContent = ""; } }
+  // Escolha do kit por grupo de tela, independente do segmento; vazia = sugerido pelo segmento.
+  function motionSug(seg, g) { return (MOTION_BY_SEG[seg] || MOTION_BY_SEG.GER)[MGROUPS[g].idx]; }
+  function motionChosen(g) { return !!MOTION_LEVELS[S[MGROUPS[g].key]]; }
+  function motionLevel(seg, g) { return motionChosen(g) ? S[MGROUPS[g].key] : motionSug(seg, g); }
+  function setMotion(g, v) { S[MGROUPS[g].key] = MOTION_LEVELS[v] ? v : ""; save(); renderMotionCtl(); if (!$("modal").hidden && !$("mlevelRow").hidden) { $("promptText").value = buildPrompt(); $("copyMsg").textContent = ""; } }
   function renderMotionCtl() {
-    var seg = kitSegment(), sug = MOTION_BY_SEG[seg] || "medio", cur = motionLevel(seg);
-    Array.prototype.forEach.call(document.querySelectorAll("[data-mlevel]"), function (b) {
-      var v = b.dataset.mlevel;
-      b.setAttribute("aria-pressed", (v === "" ? !motionChosen() : motionChosen() && v === S.motion) ? "true" : "false");
-      b.textContent = v === "" ? "Sugerido (" + MOTION_LEVELS[sug].name + ")" : MOTION_LEVELS[v].name;
+    var seg = kitSegment();
+    Array.prototype.forEach.call(document.querySelectorAll("button[data-mlevel]"), function (b) {
+      var g = b.dataset.mgroup, v = b.dataset.mlevel, ch = motionChosen(g);
+      b.setAttribute("aria-pressed", (v === "" ? !ch : ch && v === S[MGROUPS[g].key]) ? "true" : "false");
+      if (v === "") b.textContent = "Sugerido (" + MOTION_LEVELS[motionSug(seg, g)].name + ")";
     });
-    var hint = MOTION_LEVELS[cur].name + ": " + MOTION_LEVELS[cur].short + "." + (motionChosen() ? " Escolhido por você; vale para qualquer segmento." : " Sugerido para " + segName(seg) + ".");
+    ["v", "t"].forEach(function (g) {
+      var sel = $(g === "v" ? "kitMotionV" : "kitMotionT");
+      sel.value = S[MGROUPS[g].key];
+      sel.options[0].textContent = "Sugerido pelo segmento (" + MOTION_LEVELS[motionSug(seg, g)].name + ")";
+    });
+    var hint = ["v", "t"].map(function (g) { var l = motionLevel(seg, g); return MGROUPS[g].name + ": " + MOTION_LEVELS[l].name + (motionChosen(g) ? " (escolhido)" : " (sugerido)"); }).join(" · ");
+    hint += ". Sugerido para " + segName(seg) + "; qualquer nível vale em qualquer grupo.";
     $("mlevelHint").textContent = hint + " Trocar o nível refaz o texto abaixo.";
-    $("kitMotion").value = S.motion;
-    $("kitMotion").options[0].textContent = "Sugerido pelo segmento (" + MOTION_LEVELS[sug].name + ")";
     $("kitMotionHint").textContent = hint;
   }
 
@@ -1266,16 +1289,20 @@ a.btn { text-decoration: none; color: var(--ink); }
       });
       L.push("");
     }
-    var ml = motionLevel(seg), MLv = MOTION_LEVELS[ml];
-    L.push("## Animação — perfil " + MLv.name);
-    L.push("Perfil " + (motionChosen() ? "escolhido pelo usuário, independente do segmento" : "sugerido para o segmento " + seg) + ". Definição completa em `.claude/skills/ui-motion/references/animation-profiles.md`.");
-    MLv.rules.forEach(function (x) { L.push("- " + x); });
-    if (ml === "alto" || ml === "muito-alto") L.push("- **Teto em telas de trabalho:** em tabela, formulário, painel, dashboard, settings e checkout, o máximo é o perfil Médio. O perfil " + MLv.name + " vale em site, landing, portfólio e onboarding.");
-    L.push("- **Em qualquer perfil:** nada dos itens de \"Nunca animar\" do segmento; `prefers-reduced-motion` troca deslocamento, escala e scrub por fade curto (até 150 ms) ou nada; só `transform` e `opacity`; tokens de duração da `ui-motion`.", "");
+    L.push("## Animação");
+    L.push("Perfis por grupo de tela. Definição completa em `.claude/skills/ui-motion/references/animation-profiles.md`.", "");
+    ["v", "t"].forEach(function (g) {
+      var ml = motionLevel(seg, g), MLv = MOTION_LEVELS[ml];
+      L.push("### " + MGROUPS[g].name + " — perfil " + MLv.name);
+      L.push("Telas: " + MGROUPS[g].screens + ". Perfil " + (motionChosen(g) ? "escolhido pelo usuário" : "sugerido para o segmento " + seg) + ".");
+      MLv.rules.forEach(function (x) { L.push("- " + x); });
+      L.push("");
+    });
+    L.push("**Em qualquer perfil:** nada dos itens de \"Nunca animar\" do segmento; `prefers-reduced-motion` troca deslocamento, escala e scrub por fade curto (até 150 ms) ou nada; só `transform` e `opacity`; tokens de duração da `ui-motion`.", "");
     L.push("## Como trabalhar");
     L.push("1. Leia a skill do segmento e declare os tokens acima como CSS custom properties antes de escrever componentes.");
     L.push("2. Construa as telas de " + plats.map(function (p) { return PLAT_NAMES[p]; }).join(", ") + " seguindo a skill de cada plataforma (alvos 44pt/48dp no mobile, 24px na web, foco visível).");
-    L.push("3. Anime conforme o perfil " + MLv.name + " acima, nunca nos itens de \"Nunca animar\"; respeite `prefers-reduced-motion`.");
+    L.push("3. Anime conforme o perfil de cada grupo de tela acima (" + ["v", "t"].map(function (g) { return MGROUPS[g].name + ": " + MOTION_LEVELS[motionLevel(seg, g)].name; }).join(", ") + "), nunca nos itens de \"Nunca animar\"; respeite `prefers-reduced-motion`.");
     L.push("4. Confira contraste (4,5:1 texto, 3:1 ícones e bordas), dark mode coerente e a regulação do segmento antes de entregar.");
     return L.join("\n");
   }
@@ -1316,7 +1343,7 @@ a.btn { text-decoration: none; color: var(--ink); }
     var d = t.dataset;
     if (d.lb) { $("results").hidden = true; openLB(d.lb, ctxList(d.ctx, d.lb)); return; }
     if (d.slide) { LB.slide = +d.slide; renderLB(); return; }
-    if (d.mlevel !== undefined) { setMotion(d.mlevel); return; }
+    if (d.mlevel !== undefined && d.mgroup) { setMotion(d.mgroup, d.mlevel); return; }
     if (d.add) { toggleKit(d.add); return; }
     if (d.open) { $("results").hidden = true; if (!$("lb").hidden && ALL[d.open] && ALL[d.open].type !== "reference") closeLB(); openDrawer(d.open); return; }
     if (d.rm) { toggleKit(d.rm); return; }
@@ -1390,7 +1417,8 @@ a.btn { text-decoration: none; color: var(--ink); }
   $("drClose").addEventListener("click", closeDrawer);
   $("mdClose").addEventListener("click", closeModal);
   $("scrim").addEventListener("click", function () { if (!$("modal").hidden) closeModal(); else if (!$("drawer").hidden) closeDrawer(); else closeSheets(); });
-  $("kitMotion").addEventListener("change", function () { setMotion(this.value); });
+  $("kitMotionV").addEventListener("change", function () { setMotion("v", this.value); });
+  $("kitMotionT").addEventListener("change", function () { setMotion("t", this.value); });
   $("genPrompt").addEventListener("click", function () { $("mdTitle").textContent = "CLAUDE.md do kit"; openPrompt(); });
   $("kitBarGen").addEventListener("click", function () { $("mdTitle").textContent = "CLAUDE.md do kit"; openPrompt(); });
   $("kitClear").addEventListener("click", function () { S.kit = { tpl: null, cmps: [], refs: [] }; save(); render(); toast("Kit esvaziado"); });

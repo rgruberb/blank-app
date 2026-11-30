@@ -1,23 +1,29 @@
 # Perfis de animação: Baixo, Médio, Alto, Muito alto
 
-Decisão do usuário (30/11/2026): a **quantidade** de animação é escolhida por perfil. O padrão das skills é o **Médio**
-(a regra "1 momento animado por página"). Os outros perfis só valem quando forem escolhidos: no "Gerar prompt" do
-Catálogo de Design, numa conversa ("use o perfil Alto") ou numa skill de app específico.
+Decisão do usuário (30/11/2026): a **quantidade** de animação é escolhida por perfil, **separadamente para 2 grupos de
+tela**. Nenhum perfil é proibido em nenhum grupo: o usuário pode escolher qualquer nível para qualquer grupo. Sem
+escolha, vale o perfil sugerido do segmento para aquele grupo. O padrão geral das skills é o **Médio** (a regra
+"1 momento animado por página").
+
+## Os 2 grupos de tela
+| Grupo | Telas | Natureza |
+|---|---|---|
+| **Vitrine** | site, landing, portfólio, link na bio, onboarding, página de campanha | primeira impressão; a pessoa vê poucas vezes |
+| **Trabalho** | tabela, formulário, painel, dashboard, settings, checkout, telas de uso diário do app | uso repetido; o movimento vira atrito se exagerar (`scroll-and-screen-transitions.md` §2) |
 
 ## Qual perfil vale
-1. **O perfil que o usuário escolheu** (catálogo, conversa, CLAUDE.md ou skill de app).
-2. Sem escolha, vale o **perfil sugerido do segmento**:
+1. **O perfil que o usuário escolheu para o grupo** (catálogo, conversa, CLAUDE.md ou skill de app). Vale como foi
+   escolhido, inclusive Alto ou Muito alto em telas de trabalho.
+2. Sem escolha, vale o **perfil sugerido do segmento** para o grupo (recomendação, não limite):
 
-| Segmento | Perfil sugerido | Por quê |
-|---|---|---|
-| Financeiro (FIN), Jurídico (JUR), Saúde (SAU) | **Baixo** | confiança, leitura e precisão; motion mínimo nas três skills |
-| CRM | **Médio** | ferramenta densa de uso diário, com site de produto |
-| Publicidade (PUB), Marca pessoal (MPE) | **Alto** | vitrine, criativo e personalidade |
-| Sem segmento | **Médio** | padrão das skills |
+| Segmento | Vitrine | Trabalho | Por quê |
+|---|---|---|---|
+| Financeiro (FIN), Jurídico (JUR), Saúde (SAU) | **Baixo** | **Baixo** | confiança, leitura e precisão; motion mínimo nas três skills |
+| CRM | **Médio** | **Médio** | ferramenta densa de uso diário, com site de produto |
+| Publicidade (PUB), Marca pessoal (MPE) | **Alto** | **Médio** | vitrine, criativo e personalidade; a ferramenta e o painel são uso diário |
+| Sem segmento | **Médio** | **Médio** | padrão das skills |
 
-3. **Teto em telas de trabalho:** Alto e Muito alto valem só em **site, landing, portfólio e onboarding**. Em telas de uso
-   repetido (tabela, formulário, painel, dashboard, settings, checkout), o máximo é **Médio**, seja qual for o perfil
-   (`scroll-and-screen-transitions.md` §2).
+3. Se o usuário der **um perfil só** ("use o perfil Alto"), ele vale para os dois grupos.
 
 ## Os 4 perfis
 Cada perfil inclui tudo o que o anterior permite.
@@ -45,6 +51,6 @@ Cada perfil inclui tudo o que o anterior permite.
 - **Performance**: só `transform` e `opacity`; 60 fps em celular médio; WebGL/vídeo ≤ 1 por página.
 
 ## Como pedir
-- Numa conversa: "use o **perfil Alto** de animação" (ou Baixo, Médio, Muito alto).
-- No Catálogo de Design: escolha o nível no kit ("Nível de animação") ou no "Gerar prompt". A escolha vale para qualquer segmento, até você voltar para "Sugerido". O CLAUDE.md sai com a seção "Animação — perfil X".
-- Numa skill de app: registre o perfil como decisão (ex.: "Perfil de animação: Baixo no painel, Alto no site").
+- Numa conversa: "use o **perfil Alto** de animação" (vale para os dois grupos) ou "vitrine Alto, trabalho Baixo".
+- No Catálogo de Design: no kit ("Nível de animação") ou no "Gerar prompt", há um seletor para **Vitrine** e outro para **Trabalho**. Os dois começam no sugerido do segmento; a escolha vale para qualquer segmento, até você voltar para "Sugerido". O CLAUDE.md sai com a seção "Animação" com o perfil de cada grupo.
+- Numa skill de app: registre o perfil de cada grupo como decisão (ex.: "Vitrine: Alto; Trabalho: Baixo").
