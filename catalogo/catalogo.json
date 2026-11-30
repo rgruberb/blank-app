@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T23:27:37Z",
+ "generated_at": "2026-11-30T23:30:45Z",
  "theme_skills": [
   "design-direction",
   "dashboard-ui",
@@ -224,8 +224,8 @@
    "font_body": "Arial",
    "font_mono": null,
    "scale": {
-    "ratio": 1.2,
-    "body": 19
+    "body": 16,
+    "note": "16 (19 na leitura longa e no paciente)"
    },
    "radius": 2,
    "pill": false,
@@ -284,8 +284,8 @@
    "font_body": "Inter",
    "font_mono": null,
    "scale": {
-    "ratio": 1.25,
-    "body": 16
+    "body": 16,
+    "note": "16"
    },
    "radius": 14,
    "pill": true,
@@ -353,8 +353,8 @@
    "font_body": "Inter",
    "font_mono": null,
    "scale": {
-    "ratio": 1.25,
-    "body": 16
+    "body": 16,
+    "note": "16"
    },
    "radius": 10,
    "pill": true,
@@ -409,8 +409,8 @@
    "font_body": "Inter",
    "font_mono": "JetBrains Mono",
    "scale": {
-    "ratio": 1.2,
-    "body": 14
+    "body": 16,
+    "note": "16 (13–14 na tabela)"
    },
    "radius": 8,
    "pill": false,
@@ -478,8 +478,8 @@
    "font_body": "Inter",
    "font_mono": "JetBrains Mono",
    "scale": {
-    "ratio": 1.2,
-    "body": 14
+    "body": 16,
+    "note": "16 (13–14 na tabela)"
    },
    "radius": 6,
    "pill": false,
@@ -549,8 +549,8 @@
    "font_body": "Inter",
    "font_mono": null,
    "scale": {
-    "ratio": 1.2,
-    "body": 15
+    "body": 16,
+    "note": "16"
    },
    "radius": 12,
    "pill": true,
@@ -612,8 +612,8 @@
    "font_body": "Inter",
    "font_mono": null,
    "scale": {
-    "ratio": 1.333,
-    "body": 18
+    "body": 16,
+    "note": "16 (18 na leitura longa)"
    },
    "radius": 0,
    "pill": false,
@@ -671,8 +671,8 @@
    "font_body": "Inter",
    "font_mono": null,
    "scale": {
-    "ratio": 1.25,
-    "body": 16
+    "body": 16,
+    "note": "16"
    },
    "radius": 18,
    "pill": true,

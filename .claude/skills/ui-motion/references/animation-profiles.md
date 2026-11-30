@@ -23,7 +23,8 @@ escolha, vale o perfil sugerido do segmento para aquele grupo. O padrão geral d
 | Publicidade (PUB), Marca pessoal (MPE) | **Alto** | **Médio** | vitrine, criativo e personalidade; a ferramenta e o painel são uso diário |
 | Sem segmento | **Médio** | **Médio** | padrão das skills |
 
-3. Se o usuário der **um perfil só** ("use o perfil Alto"), ele vale para os dois grupos.
+3. Sem segmento, vale a sugestão do **estilo** (`design-direction/references/estilos.md`, coluna Animação); sem estilo, Médio.
+4. Se o usuário der **um perfil só** ("use o perfil Alto"), ele vale para os dois grupos.
 
 ## Os 4 perfis
 Cada perfil inclui tudo o que o anterior permite.

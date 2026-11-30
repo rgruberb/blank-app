@@ -1201,14 +1201,14 @@ def parse_styles(templates):
                 for rc in tt.get("ref_codes", []):
                     if rc not in refs:
                         refs.append(rc)
-            ratio, body = (re.findall(r"[\d,]+", g["escala"]) + ["1,2", "16"])[:2]
+            body = int((re.findall(r"\d+", g["corpo"]) or ["16"])[0])
             mv = [x.strip().lower() for x in g["animação"].split("/")]
             mkey = {"baixo": "baixo", "médio": "medio", "alto": "alto", "muito alto": "muito-alto"}
             out.append({
                 "code": clean(g["código"]), "type": "style", "name": clean(g["estilo"]), "theme": clean(g["tema"]),
                 "font_display": clean(g["fonte de título"]), "font_body": clean(g["fonte de texto"]),
                 "font_mono": None if clean(g["mono"]) in ("—", "-", "") else clean(g["mono"]),
-                "scale": {"ratio": float(ratio.replace(",", ".")), "body": int(body)},
+                "scale": {"body": body, "note": clean(g["corpo"])},
                 "radius": int(re.findall(r"\d+", g["raio"])[0]), "pill": "pílula" in g["cta"],
                 "shadow": clean(g["sombra"]), "density": DENS.get(clean(g["densidade"]), "regular"),
                 "density_label": clean(g["densidade"]), "nav": clean(g["navegação"]), "display": clean(g["título"]),
