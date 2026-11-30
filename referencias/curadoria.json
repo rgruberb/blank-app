@@ -1,5 +1,5 @@
 {
- "_sobre": "Curadoria do catálogo (30/11/2026). 'descartada' = cortada ou sem design; 'regra' = conteúdo que é regra de UI/UX (a regra está na skill indicada). As duas classes saem da aba Referências do catálogo; os arquivos continuam em referencias/. Para voltar uma referência, apague a linha.",
+ "_sobre": "Curadoria do catálogo (30/11/2026). 'descartada' = cortada ou sem design; 'regra' = conteúdo que é regra de UI/UX (a regra está na skill indicada); 'paleta' = post só de paleta (está na aba Paletas do catálogo). As duas classes saem da aba Referências do catálogo; os arquivos continuam em referencias/. Para voltar uma referência, apague a linha.",
  "itens": {
   "DfFBFpXDZLv": {
    "classe": "descartada",
@@ -318,6 +318,18 @@
    "motivo": "correções de layout mobile (ux-patterns)",
    "codigo": "REF-0142",
    "nome": "5 correções de layout para celular de 375 px (UX Engine 2"
+  },
+  "DfEmKLLFEDi": {
+   "classe": "paleta",
+   "motivo": "carrossel só de paletas (rampas de 6 tons); está na aba Paletas (PAL-019 a PAL-033)",
+   "codigo": "REF-0075",
+   "nome": "anuncia 9 paletas premium para projetos de UI"
+  },
+  "DfUnwyQGCTA": {
+   "classe": "paleta",
+   "motivo": "carrossel só de paletas (rampas de 6 tons); está na aba Paletas (PAL-019 a PAL-033)",
+   "codigo": "REF-0078",
+   "nome": "anuncia 8 paletas incríveis para UI"
   }
  }
 }
