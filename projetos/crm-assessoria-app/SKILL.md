@@ -52,7 +52,7 @@ divergirem, use a regra **mais conservadora**.
 |---|---|---|---|
 | A1 | Navegação | top bar com 8 pílulas com rótulo (Crextio); cápsula de ícones em que só o ativo mostra o rótulo (Invelo); sidebar larga com contadores (Pitchlark) | `desktop-app-ui` §1: top bar só se as áreas forem planas e couberem a 1280px; **só ícones até ~6 áreas**. Com 8 áreas, pílulas com rótulo ou sidebar |
 | A2 | Cor de ação | os 4 apps usam laranja, amarelo ou lime; os relatórios pedem algo mais sóbrio | `segmento-financeiro`: branco + 1 cor de marca; verde e vermelho só para variação e status |
-| A3 | Tema | claro com ilhas escuras (R1, R4) ou escuro (R3, R5) | `segmento-financeiro` `TPL-FIN-01/02` (claro) ou `TPL-FIN-05` (escuro de investimento) |
+| A3 | Tema | claro com ilhas escuras (R1, R4) ou escuro (R3, R5) | `segmento-financeiro` `TPL-FIN-01/02` (claro) ou `TPL-FIN-05` (escuro de investimento); no Catálogo: estilos STY-01/02 ou STY-04 com as paletas PAL-041/042 ou PAL-045 |
 
 ## Fontes
 - Relatório completo (paleta medida, tipografia, raios, tempos de animação, comparativo): `docs/achados/rodada-11.md`

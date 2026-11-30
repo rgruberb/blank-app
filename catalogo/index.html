@@ -1074,9 +1074,9 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
     var L = [":root {", "  /* " + s.code + " · " + s.name + ": forma (as cores vêm da paleta) */",
       "  --font-display: " + famCss(s.font_display).replace(/'/g, '"') + ";", "  --font-body: " + famCss(s.font_body).replace(/'/g, '"') + ";",
       "  --font-mono: " + (s.font_mono ? '"' + s.font_mono + '", ui-monospace, monospace' : "ui-monospace, monospace") + ";",
-      "  --text-base: " + s.scale.body + "px;", "  --scale-ratio: " + s.scale.ratio + ";",
+      "  --text-base: " + s.scale.body + "px;", "  --scale-ratio: " + (S.plats[0] === "website" ? "1.25; /* site */" : "1.2; /* app e painel */"),
       "  --radius: " + s.radius + "px;", "  --radius-cta: " + (s.pill ? "999px" : s.radius + "px") + ";",
-      "  --shadow-card: " + SHADOWS[s.shadow] + "; /* " + s.shadow + (s.shadow === "borda" ? ": 1px solid var(--color-border)" : s.shadow === "tom" ? ": elevação por tom de superfície" : "") + " */",
+      "  --shadow-card: " + (S.plats[0] === "desktop" && s.shadow === "suave" ? "none; /* app de desktop: sombra só no que flutua (desktop-app-ui) */" : SHADOWS[s.shadow] + "; /* " + s.shadow + (s.shadow === "borda" ? ": 1px solid var(--color-border)" : s.shadow === "tom" ? ": elevação por tom de superfície" : "") + " */"),
       "  --space: " + (d[0] * 2) + "px; /* densidade " + s.density_label + " */", "  --row-height: " + (s.density === "compact" ? 38 : s.density === "airy" ? 52 : 44) + "px;", "}"];
     return L.join("\n");
   }
@@ -1414,7 +1414,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
       if (!drawerPv || !keep) drawerPv = S.plats[0] || "desktop";
       b += '<div class="dsec"><div class="seg-ctl pvtabs" role="group" aria-label="Prévia">' + ["mobile", "desktop", "website"].map(function (p) { return '<button type="button" id="dpv-' + p + '" data-dpv="' + p + '" aria-pressed="' + (drawerPv === p) + '">' + PLAT_NAMES[p] + '</button>'; }).join("") + '</div><div class="pvbig sty-big">' + stylePreview(it, drawerPv) + '</div>' +
         '<p style="color:var(--ink-2);font-size:12.5px;margin:8px 0 0">' + (S.kit.pal ? "Cores da paleta do kit (" + S.kit.pal + ")." : "Cores neutras: escolha uma paleta para ver este estilo com ela.") + '</p></div>';
-      b += '<div class="dsec"><h3>Forma</h3><dl class="kv"><dt>Quando usar</dt><dd>' + md(it.when) + '</dd><dt>Tema sugerido</dt><dd>' + esc(it.theme) + '</dd><dt>Tipografia</dt><dd>' + esc(it.font_display) + ' (títulos) · ' + esc(it.font_body) + ' (texto)' + (it.font_mono ? ' · ' + esc(it.font_mono) + ' (números)' : "") + '</dd><dt>Escala</dt><dd>' + String(it.scale.ratio).replace(".", ",") + ' · corpo ' + it.scale.body + 'px · título ' + esc(it.display) + '</dd><dt>Raio</dt><dd>' + it.radius + 'px · CTA ' + (it.pill ? "em pílula" : "com o mesmo raio") + '</dd><dt>Sombra</dt><dd>' + esc(it.shadow) + '</dd><dt>Densidade</dt><dd>' + esc(it.density_label) + '</dd><dt>Navegação</dt><dd>' + esc(it.nav) + '</dd><dt>Animação sugerida</dt><dd>' + esc(it.motion_label) + ' (Vitrine / Trabalho)</dd><dt>Segmentos</dt><dd>' + esc(it.segments.map(segName).join(", ")) + '</dd><dt>Equivale a</dt><dd>' + esc(it.templates.join(", ")) + '</dd></dl>' +
+      b += '<div class="dsec"><h3>Forma</h3><dl class="kv"><dt>Quando usar</dt><dd>' + md(it.when) + '</dd><dt>Tema sugerido</dt><dd>' + esc(it.theme) + '</dd><dt>Tipografia</dt><dd>' + esc(it.font_display) + ' (títulos) · ' + esc(it.font_body) + ' (texto)' + (it.font_mono ? ' · ' + esc(it.font_mono) + ' (números)' : "") + '</dd><dt>Escala</dt><dd>' + "1,25 em site · 1,2 em app · corpo " + esc(it.scale.note) + 'px · título ' + esc(it.display) + '</dd><dt>Raio</dt><dd>' + it.radius + 'px · CTA ' + (it.pill ? "em pílula" : "com o mesmo raio") + '</dd><dt>Sombra</dt><dd>' + esc(it.shadow) + '</dd><dt>Densidade</dt><dd>' + esc(it.density_label) + '</dd><dt>Navegação</dt><dd>' + esc(it.nav) + '</dd><dt>Animação sugerida</dt><dd>' + esc(it.motion_label) + ' (Vitrine / Trabalho)</dd><dt>Segmentos</dt><dd>' + esc(it.segments.map(segName).join(", ")) + '</dd><dt>Equivale a</dt><dd>' + esc(it.templates.join(", ")) + '</dd></dl>' +
         '<p style="margin:10px 0 0"><button class="btn sm" type="button" data-copysty="' + code + '">Copiar tokens CSS</button></p></div>';
       b += refGallery(it);
     } else if (it.type === "palette") {
@@ -1606,12 +1606,12 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
     L.push("skill de app específico > segmento (`" + (skill || "—") + "`) > plataforma (" + platSkills.map(function (s) { return "`" + s + "`"; }).join(", ") + ") > tema (" + theme.join(", ") + ") > skills de terceiros (`ext-*`). Em conflito, vale a camada mais alta; o segmento só sobrepõe o que diz explicitamente.", "");
     if (sty) {
       L.push("## Estilo " + sty.code + " · " + sty.name + " (forma)");
-      L.push("O estilo define a forma; as cores vêm da paleta abaixo" + (k.pal ? "." : " (nenhuma escolhida: use a paleta da marca ou as regras de paleta do segmento).") + " Definição em `.claude/skills/design-direction/references/estilos.md`.");
+      L.push("O estilo é tema (`design-direction`): plataforma e segmento valem sobre ele. Define a forma; as cores vêm da paleta abaixo" + (k.pal ? "." : " (nenhuma escolhida: use a paleta da marca ou as regras de paleta do segmento).") + " Definição em `.claude/skills/design-direction/references/estilos.md`.");
       L.push("- Quando usar: " + sty.when);
       L.push("- Tema sugerido: " + sty.theme + " · Navegação: " + sty.nav + " · Título: " + sty.display);
-      L.push("- Tipografia: " + sty.font_display + " nos títulos, " + sty.font_body + " no texto" + (sty.font_mono ? ", " + sty.font_mono + " em números e códigos" : "") + "; escala " + String(sty.scale.ratio).replace(".", ",") + " com corpo " + sty.scale.body + "px");
+      L.push("- Tipografia: " + sty.font_display + " nos títulos, " + sty.font_body + " no texto" + (sty.font_mono ? ", " + sty.font_mono + " em números e códigos" : "") + "; escala " + (plats[0] === "website" ? "1,25 (site)" : "1,2 (app e painel)") + ", corpo " + sty.scale.note + "px (regra da plataforma; exceções de segmento valem)");
       L.push("- Raio " + sty.radius + "px · CTA " + (sty.pill ? "em pílula" : "com o mesmo raio") + " · Sombra: " + sty.shadow + " · Densidade: " + sty.density_label);
-      L.push("- Animação sugerida pelo estilo: " + sty.motion_label + " (Vitrine / Trabalho); o nível escolhido no kit, abaixo, vale sobre esta sugestão.");
+      L.push("- Animação sugerida pelo estilo: " + sty.motion_label + " (Vitrine / Trabalho), só quando não há segmento; o nível da seção Animação, abaixo, é o que vale.");
       L.push("- Equivale aos templates " + sty.templates.join(", ") + " das skills de segmento (fontes reais das marcas estão lá).");
       L.push("", "```css", styCss(sty), "```", "");
     } else {
