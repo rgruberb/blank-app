@@ -27,6 +27,12 @@ Relatório completo, com paleta medida e tempos de animação, em `docs/achados/
 | `11_pitchlark_R1-07.jpg` |  | Reuniões: calendário, funil, heatmap, ranking | app desktop | Pitchlark (@buildindex.dev) | reel | topo 7/5 (semana + donut do pipeline); base 4/4/4 (heatmap pessoa × etapa, ranking com abas, entregabilidade); evento novo contornado | heatmap pessoa × etapa para cadência; ranking `CMP-CRM-18`; horário marcado `CMP-CRM-19` | 30/11/2026 |
 | `11_pitchlark_R1-11.jpg` |  | Ranking reordenando ao trocar o critério | app desktop | Pitchlark (@buildindex.dev) | reel | prancha de quadros 7,10–7,60 s: pílula da aba desliza, linhas trocam de posição em ≈ 280 ms, barras mudam de largura | reordenar só após o clique, FLIP ≤ 280 ms, números trocam direto (`CMP-CRM-18`) | 30/11/2026 |
 
+## Imagens da rodada 12 (01/12/2026)
+
+| arquivo | código REF sugerido | nome | plataforma | produto/autor | URL | o que observar | como adaptar sem copiar | data |
+|---|---|---|---|---|---|---|---|---|
+| `DgaZrYdzt1B.jpg` |  | Funil e etapas do pipeline em vidro (Glassy V58) | app desktop | @code.xr | https://www.instagram.com/reel/DgaZrYdzt1B/ | navegação em pílulas no topo; funil de conversão em barras horizontais; "Sales Cycle Velocity 34,8"; colunas de etapas com cards | funil em barras horizontais + KPI de ciclo de venda ao lado; vidro só sobre fundo rico e com contraste conferido (`dashboard-ui` `glassmorphism.md`) | 01/12/2026 |
+
 ## Imagens em outras skills
 Caminhos relativos a esta pasta `references/`. Descrição completa no `visual-index.md` da skill dona.
 | arquivo | skill | o que serve ao CRM |

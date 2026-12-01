@@ -179,3 +179,18 @@ abrir o código de serviço que o use em rede.
 
 Padrão de slide reaproveitável dos dois carrosséis (complemento): cada card responde **"o que faz / o que vem pronto /
 por que importa"** com a prova (estrelas, comando) e a promessa em uma frase.
+
+## Rodada 12: pedir estilo pelo nome e fluxo rascunho → HTML
+- **Nome do estilo + uma frase que o descreve** (`Df-eTewjqrR`, @rodrigotadewald): "dashboard bonito e moderno" leva a
+  IA à média (fundo cinza, roxo, cards brancos); o mesmo prompt rodado 3 vezes deu 3 dashboards iguais. Fórmula: "Crie
+  um dashboard de vendas no estilo <nome>: <frase com fundo, cores e sombras>". Exemplos da fonte: Skeuomorphism
+  (couro costurado, botões de metal), Blueprint (azul de cianotipia, linhas brancas, grade milimetrada), Neo-Brutalism
+  (creme, borda preta grossa, sombra preta dura). Só o nome às vezes não basta. No catálogo, os estilos `STY-*`
+  (`estilos.md`) já trazem essa frase.
+- **Catálogo de nomes de estilo** (`DfnTSm2lZBL`, @uiuxmanuel): Liquid Glass, Bento Grid, Spatial, Claymorphism,
+  Neumorphism, Glassmorphism, Skeuomorphism, Minimalism, Maximalism (um exemplo de tela por estilo).
+- **Fluxo rascunho → wireframe → referência → image-to-image → 3D → HTML** (`DfiTf5CDU2o`, @rodrigotadewald): estrutura
+  em wireframe cinza antes de cor; referência fora da web (pôster, capa, foto) para dar identidade; gerar várias versões
+  e escolher; recriar em HTML camada por camada no fim. Skills do autor em https://github.com/rtadewald/skills (não
+  instaladas). Há uma skill da sua conta com esse fluxo: `rascunho-para-html-com-ia`.
+- **Dar referências reais ao agente** (Mobbin, galerias, `DgCfkfij01Y`, `DgE2u_KjiC_`): reforça "mostrar, não descrever".

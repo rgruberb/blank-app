@@ -19,6 +19,14 @@ A coluna "código REF" fica vazia para ser preenchida (`REF-SAU-NN`).
 | `10C_SAU_dribbble-ronas-it_telemedicina-agenda-mobile_1.jpg` | | Agendamento de consulta em app mobile | app mobile (conceito) | Ronas IT (Dribbble) | https://dribbble.com/shots/27480866-Healthcare-Mobile-Telemedicine-App | faixa de dias, horários em pílula, sintomas em chips, "Book now", card "Upcoming" com Cancel/Reschedule, "Visits history", tab bar de 4 | fluxo dia → horário → sintomas → confirmar; ações no próprio card; ajustar contraste (texto sobre verde-oliva escuro) e tamanho | não verificado |
 | `10A_DgAqhGGDBws_1.jpg` | | Portal de clínica de fisioterapia (guias de convênio) | website / web app | @nuvio.on | https://www.instagram.com/reel/DgAqhGGDBws/ | frame inicial: sobretítulo "Convênios · Autorizações · Agenda", dashboard em vidro com KPIs e anel 0%, painel de código; legenda: guias por vencimento com valor em risco e encaixe sugerido | lista de guias por vencimento com R$ em risco e ação na linha; sem copiar o vidro/código | ~6 dias antes da captura (Instagram "6d") |
 
+## Imagens da rodada 12 (01/12/2026; relatório em `docs/achados/rodada-12.md`)
+
+| arquivo | código REF sugerido | nome | plataforma | produto/autor | URL | o que observar | como adaptar sem copiar | data |
+|---|---|---|---|---|---|---|---|---|
+| `DgaSd-PT3g4.jpg` |  | Prontuário de endocrinologia com linha do tempo | app desktop | Kurato (@_code_and_chill_) | https://www.instagram.com/reel/DgaSd-PT3g4/ | cabeçalho do paciente com métricas; linha do tempo horizontal por mês com cards de glicose, sintomas e prescrições; tela de visitas com calendário | dado clínico em linha do tempo por mês, um card por tipo de dado; nada animado em exame ou dose (§ "nunca animar") | 01/12/2026 |
+| `DfpKmgUtJcE_1.jpg` |  | App de fitness com metas e zona cardíaca | app mobile | @flutteryourway | https://www.instagram.com/p/DfpKmgUtJcE/ | card de marco atingido com barra de distância; abas de período; card escuro com anel "Heart rate zone 72%" | card escuro com anel e número visível sobre fundo claro; período em abas | 12/11/2026 |
+| `DgFmNWaitX9_1.jpg` |  | Rastreador de sono | app mobile | Iconly Pro (@iconlypro) | https://www.instagram.com/p/DgFmNWaitX9/ | "7h 43m" grande sobre degradê; qualidade 53%; cartão branco de detalhe; botão preto "View Sleep Report" | número principal grande e um cartão de detalhe; ícones de linha uniformes | 23/11/2026 |
+
 ## Imagens em outras skills
 
 Caminhos relativos a esta pasta `references/` (conferidos por script em 27/11/2026).

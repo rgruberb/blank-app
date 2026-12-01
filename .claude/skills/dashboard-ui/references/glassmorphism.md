@@ -165,3 +165,13 @@ formulário entram. Com Framer Motion (complemento): `AnimatePresence mode="wait
 - Blur entre 12 e 28px; acima disso perde a leitura do fundo e pesa na GPU.
 - Não empilhe muitos níveis de `backdrop-filter` (complemento: custo de performance em telas grandes).
 - Ofereça modo opaco (Clear / Tinted / Off) em apps de uso diário, como o app de tasks faz.
+
+## Rodada 12: números do glass card no Figma e novos exemplos
+- **Apple-style glass card** (`DgK47y-Ccii`, @figma.tutors): raio **32px**, preenchimento branco **10–20%**, desfoque de
+  camada **40–80** (no Figma; em CSS, `backdrop-filter: blur()` de ~20–40px dá efeito parecido, inferência), traço sutil;
+  espaçamento de **8px** no banking card. Confira o contraste do texto sobre o vidro (4,5:1).
+- **Glassy Dashboard V58 e V5** (`DgaZrYdzt1B`, `De_78COzoPO`, @code.xr): mesma série da V7/V8; vidro claro sobre foto
+  de sala, navegação em pílulas no topo. A legenda da V58 fala em "azul escuro e neon", mas o vídeo mostra vidro claro.
+- **Admin V25** (`DgWz7i7TRuV`): dock lateral flutuante de ícones em vez de barra lateral fixa, sobre fundo escuro.
+- **Domus** (`DgAZMSyl7H4`, @dailywebdesign por @sogaso): vidro verde-oliva sobre bege com render 3D da casa como herói.
+- **Pinea** (`DgXft7lEbL0`, @felvrabr): liquid glass em app de celular sobre foto aérea de floresta.
