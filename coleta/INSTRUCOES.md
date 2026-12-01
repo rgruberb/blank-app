@@ -31,3 +31,13 @@ Não manda notificação. Este arquivo é a referência das regras; a tarefa lev
 
 Nominatim (OpenStreetMap), 1 pedido por segundo, User-Agent genérico. Sem rua no anúncio,
 fica sem lat/lon e o app desenha o ponto perto do centro do bairro (pontilhado).
+
+## Imobiliárias testadas (01/12/2026)
+
+| Imobiliária | Acesso | Aluguéis na Zona Sul | Leitor |
+|---|---|---|---|
+| CEMA (cemaimobiliaria.com.br) | Abre; dados organizados (schema.org) | ~51 (33 em São Conrado, 11 Flamengo, 6 Botafogo, 1 Urca) | `coleta/cema.py` |
+| Sérgio Castro (sergiocastro.com.br) | Página pública montada por JavaScript; precisa navegador | 15 de 45 no Rio, poucos de 1–2 qtos | a fazer (Playwright) |
+| Lopes (lopes.com.br) | Abre; JSON na página | ~5, só 1 de 1–2 qtos | `coleta/lopes.py` |
+| APSA, Patrimóvel, Judice & Araujo, Block | Abrem, mas sem busca de aluguel útil na Zona Sul | — | — |
+| Okre, OLX, Imovelweb, Nestoria, Trovit | Bloqueiam acesso automático | — | — |
