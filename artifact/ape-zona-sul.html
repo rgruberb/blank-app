@@ -251,7 +251,7 @@ const quandoFoi = iso => {
   if (d.toDateString() === ontem.toDateString()) return "ontem às " + h;
   return "em " + dataCurta(iso);
 };
-const siteDe = url => { try { const h = new URL(url).hostname; return h.includes("quintoandar") ? "QuintoAndar" : h.includes("zap") ? "ZAP Imóveis" : h.includes("vivareal") ? "VivaReal" : h.includes("olx") ? "OLX" : h.includes("imovelweb") ? "Imovelweb" : h.replace(/^www\./, ""); } catch { return "Anúncio"; } };
+const siteDe = url => { try { const h = new URL(url).hostname; return h.includes("quintoandar") ? "QuintoAndar" : h.includes("zap") ? "ZAP Imóveis" : h.includes("vivareal") ? "VivaReal" : h.includes("olx") ? "OLX" : h.includes("imovelweb") ? "Imovelweb" : h.includes("facebook") || h.includes("fb.") ? "Facebook" : h.includes("instagram") ? "Instagram" : h.includes("whatsapp") || h.includes("wa.me") ? "WhatsApp" : h.includes("cemaimobiliaria") ? "CEMA" : h.includes("lopes.com") ? "Lopes" : h.includes("sergiocastro") ? "Sérgio Castro" : h.replace(/^www\./, ""); } catch { return "Anúncio"; } };
 
 // ------------------------------------------------------------ custos
 function custoMensal(a) {
@@ -289,6 +289,7 @@ const state = {
   tab: "lista", aptos: [], filtros: { ...FILTROS_PADRAO }, coleta: null, carregado: false, avisoLento: false,
   ver: "abertos", ordem: "novos", store: "local", editando: null, aberto: null,
   mapa: { sel: null, vb: null },
+  sample: undefined, sampleImagens: false,
 };
 // Compatibilidade com o formato antigo (status) e com links únicos
 function norm(d) {
@@ -543,7 +544,15 @@ function viewForm() {
   const v = k => esc(a[k] ?? "");
   const num = k => a[k] ? esc(a[k]) : "";
   return `<h2 class="view-title">${state.editando ? "Editar apartamento" : "Adicionar à mão"}</h2>
-  <p class="lede">Para um anúncio que você achou fora dos alertas. O app soma tudo e mostra se cabe no orçamento.</p>
+  ${state.editando ? "" : `<section class="panel" id="colar-panel"${state.sample === null ? " hidden" : ""}>
+    <h3>Colar anúncio</h3>
+    <p class="hint" style="margin:0;font-size:13px">Copie o texto de um post do Facebook, Instagram, WhatsApp ou de qualquer site e cole aqui. Se o anúncio for uma imagem, anexe um print. O Claude preenche o formulário abaixo para você conferir antes de salvar.</p>
+    <label class="field">Texto ou link do anúncio<textarea id="colar-texto" placeholder="Ex.: Alugo 2 quartos na Rua Bambina, Botafogo, 70 m², R$ 3.800 + condomínio R$ 900…"></textarea></label>
+    <label class="field" id="colar-img-campo"${state.sampleImagens ? "" : " hidden"}>Print do anúncio (opcional)<input type="file" id="colar-img" accept="image/jpeg,image/png,image/webp"></label>
+    <div class="row-btns"><button class="btn primary" type="button" data-act="ler-anuncio" id="btn-ler">Ler anúncio</button></div>
+    <div class="hint" id="colar-status" role="status"></div>
+  </section>`}
+  <p class="lede">${state.editando ? "" : "Ou preencha à mão. "}O app soma tudo e mostra se cabe no orçamento.</p>
   <form id="form-apto" class="panel" novalidate>
     <label class="field">Título *<input id="f-titulo" name="titulo" required value="${v("titulo")}" placeholder="Ex.: 2 qts reformado perto da praia"></label>
     <label class="field">Link do anúncio<input id="f-link" name="link" type="url" inputmode="url" value="${esc(a.links?.[0]?.url || "")}" placeholder="https://"></label>
@@ -735,6 +744,64 @@ function ligarMapa() {
   }, { passive: false });
 }
 
+// ------------------------------------------------------------ colar anúncio (o Claude extrai os dados)
+async function iniciarSample() {
+  let s = null;
+  try { s = window.claude?.use ? await window.claude.use("sample") : null; } catch { s = null; }
+  state.sample = s;
+  if (s) { try { state.sampleImagens = !!(await s.limits())?.images; } catch { state.sampleImagens = false; } }
+  const painel = document.getElementById("colar-panel"); if (painel) painel.hidden = !s;
+  const campo = document.getElementById("colar-img-campo"); if (campo) campo.hidden = !state.sampleImagens;
+}
+const MSG_SAMPLE = {
+  not_granted: "Você não permitiu que o app use o Claude. Preencha o formulário à mão.",
+  sampling_disabled: "O Claude não está disponível nesta conta. Preencha o formulário à mão.",
+  rate_limited: "Muitos pedidos seguidos ou limite de uso atingido. Tente de novo daqui a pouco.",
+  image_rejected: "Não consegui abrir essa imagem. Tente outro print (JPG ou PNG).",
+  invalid_json: "Não consegui entender a resposta. Toque em Ler anúncio de novo.",
+  refused: "O Claude não conseguiu ler esse conteúdo. Preencha à mão.",
+};
+async function lerAnuncio() {
+  const st = document.getElementById("colar-status"), btn = document.getElementById("btn-ler");
+  const texto = (document.getElementById("colar-texto")?.value || "").trim();
+  const img = document.getElementById("colar-img")?.files?.[0];
+  if (!texto && !img) { st.textContent = "Cole o texto do anúncio ou anexe um print."; return; }
+  if (!state.sample) { st.textContent = "A leitura automática não está disponível aqui. Preencha à mão."; return; }
+  const linkNoTexto = (texto.match(/https?:\/\/\S+/) || [])[0] || "";
+  const prompt = `Extraia os dados de um anúncio de ALUGUEL de imóvel no Rio de Janeiro. ${img ? "O anúncio está na imagem anexa" + (texto ? " e no texto abaixo." : ".") : "O anúncio está no texto abaixo."}
+Responda só com um objeto JSON com exatamente estes campos (use null quando o anúncio não informar):
+{"titulo": "resumo curto, ex.: 2 qts reformado na Rua Bambina", "bairro": "um destes nomes exatos, ou o nome do bairro se for outro: ${NOMES_BAIRROS.join(", ")}", "zona_sul": true/false (o bairro é um dos da lista?), "endereco": "rua e número se houver", "quartos": número, "area_m2": número, "aluguel": número em reais por mês, "condominio": número por mês, "iptu_anual": número por ano (se o anúncio der IPTU mensal, multiplique por 12), "seguro_incendio_anual": número por ano, "vaga": true/false/null, "aceita_pet": true/false/null, "mobiliado": true/false/null, "perto_metro": true/false/null, "link": "URL do anúncio se aparecer", "aviso": "uma frase se algo estiver ambíguo, senão null"}
+Valores em número puro, sem R$ nem pontos de milhar. Se for venda e não aluguel, diga isso em "aviso".
+${texto ? "\nTEXTO DO ANÚNCIO:\n" + texto.slice(0, 8000) : ""}`;
+  btn.disabled = true; st.textContent = "Lendo o anúncio…";
+  try {
+    const opts = { modelTier: "quick" };
+    if (img) opts.images = [img];
+    const d = await state.sample.json(prompt, opts);
+    if (!d || typeof d !== "object") throw { code: "invalid_json" };
+    preencherForm({ ...d, link: d.link || linkNoTexto });
+    const avisos = [];
+    if (d.zona_sul === false || (d.bairro && !NOMES_BAIRROS.includes(d.bairro))) avisos.push(`O bairro informado (${d.bairro || "não identificado"}) não está na sua lista da Zona Sul.`);
+    if (!n(d.aluguel)) avisos.push("Não achei o valor do aluguel.");
+    if (d.aviso) avisos.push(d.aviso);
+    st.textContent = "Pronto. Confira os campos abaixo e toque em Salvar." + (avisos.length ? " Atenção: " + avisos.join(" ") : "");
+    document.getElementById("form-apto")?.scrollIntoView({ behavior: "smooth", block: "start" });
+  } catch (e) {
+    st.textContent = MSG_SAMPLE[e?.code] || (e?.code === "cancelled" ? "" : "Não consegui ler agora. Tente de novo ou preencha à mão.");
+    if (["not_granted", "sampling_disabled", "not_declared", "capability_disabled", "capability_removed"].includes(e?.code)) { state.sample = null; }
+  } finally { btn.disabled = false; }
+}
+function preencherForm(d) {
+  const set = (id, v) => { const el = document.getElementById(id); if (el && v !== null && v !== undefined && v !== "") el.value = v; };
+  set("f-titulo", d.titulo); set("f-link", d.link); set("f-endereco", d.endereco);
+  if (NOMES_BAIRROS.includes(d.bairro)) set("f-bairro", d.bairro);
+  if ([1, 2].includes(n(d.quartos))) set("f-quartos", String(n(d.quartos)));
+  set("f-area", n(d.area_m2) || ""); set("f-aluguel", n(d.aluguel) || ""); set("f-cond", n(d.condominio) || "");
+  set("f-iptu", n(d.iptu_anual) || ""); set("f-seguro", n(d.seguro_incendio_anual) || "");
+  for (const [k] of EXIGENCIAS) { const el = document.getElementById("f-" + k); if (el && typeof d[k] === "boolean") el.checked = d[k]; }
+  atualizarPreviaTotal();
+}
+
 // ------------------------------------------------------------ eventos
 function irPara(tab) {
   if (tab !== "novo") state.editando = null;
@@ -764,6 +831,7 @@ $view.addEventListener("click", e => {
   if (t.dataset.go) return irPara(t.dataset.go);
   if (t.dataset.ver) { state.ver = t.dataset.ver; return render(); }
   if (t.dataset.zoom !== undefined) { zoomEm(+t.dataset.zoom); return render(); }
+  if (t.dataset.act === "ler-anuncio") return lerAnuncio();
   if (t.dataset.act === "ordem") { state.ordem = state.ordem === "preco" ? "novos" : "preco"; return render(); }
   if (t.dataset.quarto) { const q = +t.dataset.quarto; f.quartos = f.quartos.includes(q) ? f.quartos.filter(x => x !== q) : [...f.quartos, q].sort(); }
   else if (t.dataset.bairro) { const b = t.dataset.bairro; f.bairros = f.bairros.includes(b) ? f.bairros.filter(x => x !== b) : NOMES_BAIRROS.filter(x => x === b || f.bairros.includes(x)); }
@@ -827,5 +895,6 @@ document.addEventListener("keydown", e => { if (e.key === "Escape" && !$sheet.hi
 
 render();
 iniciarDb();
+iniciarSample();
 })();
 </script>

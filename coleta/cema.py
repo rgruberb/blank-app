@@ -31,7 +31,9 @@ def links_do_bairro(slug, max_paginas=5, pausa=2.0):
         time.sleep(pausa)
         if not novos or f"page={pag + 1}" not in s:
             break
-    return [SITE + u for u in vistos if u.split("/")[2].split("-para-")[0] in TIPOS_OK]
+    # a busca de um bairro sem imóveis devolve imóveis de outros bairros: confira o bairro no endereço
+    return [SITE + u for u in vistos
+            if u.split("/")[2].split("-para-")[0] in TIPOS_OK and f"-para-alugar-{slug}-rio-de-janeiro" in u]
 
 
 def _reais(txt):
@@ -84,6 +86,34 @@ def buscar(bairro, slug, pausa=2.0):
     saida = []
     for url in links_do_bairro(slug, pausa=pausa):
         a = ler_anuncio(url, bairro)
+        time.sleep(pausa)
+        if a and a["quartos"] in (1, 2) and a["aluguel"] > 0:
+            saida.append(a)
+    return saida
+
+
+ZONA_SUL = {"botafogo": "Botafogo", "catete": "Catete", "copacabana": "Copacabana", "cosme-velho": "Cosme Velho",
+            "flamengo": "Flamengo", "gavea": "Gávea", "gloria": "Glória", "humaita": "Humaitá", "ipanema": "Ipanema",
+            "jardim-botanico": "Jardim Botânico", "lagoa": "Lagoa", "laranjeiras": "Laranjeiras", "leblon": "Leblon",
+            "leme": "Leme", "sao-conrado": "São Conrado", "urca": "Urca"}
+
+
+def buscar_zona_sul(max_paginas=15, pausa=2.0):
+    """Lê a lista de todos os aluguéis da CEMA no Rio e fica com os de 1–2 quartos na Zona Sul."""
+    links = []
+    for pag in range(1, max_paginas + 1):
+        s = baixar(f"{SITE}/imoveis/aluguel/rj/rio-de-janeiro" + (f"?page={pag}" if pag > 1 else ""))
+        novos = [u for u in dict.fromkeys(re.findall(r'href="(/imovel/[a-z-]+-para-alugar-[^"]+)"', s)) if u not in links]
+        links += novos
+        time.sleep(pausa)
+        if not novos:
+            break
+    saida = []
+    for u in links:
+        m = re.match(r"/imovel/([a-z]+)-para-alugar-([a-z-]+)-rio-de-janeiro/", u)
+        if not m or m.group(1) not in TIPOS_OK or m.group(2) not in ZONA_SUL:
+            continue
+        a = ler_anuncio(SITE + u, ZONA_SUL[m.group(2)])
         time.sleep(pausa)
         if a and a["quartos"] in (1, 2) and a["aluguel"] > 0:
             saida.append(a)
