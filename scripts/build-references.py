@@ -88,6 +88,9 @@ FOLDER_UPLOAD = {"nova/jpg9": "7d77a0e8-Nova_rodada.zip", "r10/jpg": "dd00b13e-p
                  "r11/jpg": "3e636834-prints.zip",
                  "r12/jpg": "e3106a33-rodada-12.md"}
 
+# Rodadas cujo relatório vale como data de envio antes dos visual-index das skills (a partir da 12).
+ROUND_DOCS_FIRST = {"docs/achados/rodada-12.md"}
+
 # Capa de referências com vários frames (a 1ª imagem é a que aparece no catálogo).
 COVER = {"11_pitchlark_R1-07", "11_crextio_R2-03", "11_ventus_R3-06", "11_invelo_R4-03", "11_frieda_R5-05"}
 # Zip de origem por referência, quando difere do da pasta (data de envio = upload do zip).
@@ -681,7 +684,11 @@ def main():
                     cands.append(v)
         if cands:
             return min(cands), "git"
-        d = first_text_date(pid or names[0], doc_dates)
+        # 1º o relatório da rodada (docs/achados), que entra na repo quando a rodada chega; os visual-index das
+        # skills são mais antigos que muitas imagens que passam a citar.
+        d = first_text_date(pid or names[0], [x for x in doc_dates if x[0] in ROUND_DOCS_FIRST])
+        if not d or d == "9999":
+            d = first_text_date(pid or names[0], doc_dates)
         if d and d != "9999":
             return d, "git-doc"
         return None, None

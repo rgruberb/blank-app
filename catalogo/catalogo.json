@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T23:30:45Z",
+ "generated_at": "2026-12-01T18:40:23Z",
  "theme_skills": [
   "design-direction",
   "dashboard-ui",
@@ -16,11 +16,11 @@
    "code": "FIN",
    "name": "Financeiro",
    "skill": "segmento-financeiro",
-   "count": 54,
+   "count": 59,
    "counts": {
     "templates": 5,
     "components": 20,
-    "references": 29
+    "references": 34
    },
    "rules": {
     "priority": "1. Skill de app específico (se o projeto tiver uma) > 2. segmento (esta) > 3. plataforma (`website-ui`, `desktop-app-ui`, `mobile-app-ui`) > 4. tema (`design-direction`, `ui-motion`, `ux-patterns`, `dashboard-ui`) > 5. skills de terceiros (`ext-*`: só implementação, com os valores das skills acima). Esta skill decide cor, tom, números, o que não animar e o que a regulação exige; layout, alvos e breakpoints vêm da plataforma.",
@@ -48,11 +48,11 @@
    "code": "CRM",
    "name": "CRM",
    "skill": "segmento-crm",
-   "count": 45,
+   "count": 46,
    "counts": {
     "templates": 4,
     "components": 19,
-    "references": 22
+    "references": 23
    },
    "rules": {
     "priority": "1. Skill de app específico (se houver) > 2. segmento (esta) > 3. plataforma (`desktop-app-ui`, `mobile-app-ui`, `website-ui`) > 4. tema (`dashboard-ui`, `ux-patterns`, `ui-motion`, `design-direction`) > 5. skills de terceiros (`ext-*`: só implementação, com os valores acima). Esta skill decide cor, densidade, números do funil, o que não animar e o que a LGPD pede; shell, breakpoints e teclado vêm de `desktop-app-ui`. Densidade alta não reduz alvos: no mobile continuam 44pt/48dp com 8px entre…",
@@ -109,11 +109,11 @@
    "code": "MPE",
    "name": "Marca pessoal",
    "skill": "segmento-marca-pessoal",
-   "count": 31,
+   "count": 32,
    "counts": {
     "templates": 5,
     "components": 12,
-    "references": 14
+    "references": 15
    },
    "rules": {
     "priority": "skill de app específico (ex.: `marca-pessoal-app`) > segmento (esta) > plataforma > tema > terceiros (`ext-*`). Esta skill só sobrepõe o que diz explicitamente (paleta da pessoa, tom, densidade baixa, regulação); no resto valem plataforma e tema. Perfil de animação sugerido: Alto (`ui-motion/references/animation-profiles.md`): até 3 momentos por página em site, portfólio e link na bio (grupo Vitrine); no app de gestão (grupo Trabalho), o sugerido é Médio. São sugestões: o usuário pode escolher…",
@@ -139,11 +139,11 @@
    "code": "SAU",
    "name": "Saúde",
    "skill": "segmento-saude",
-   "count": 31,
+   "count": 34,
    "counts": {
     "templates": 4,
     "components": 13,
-    "references": 14
+    "references": 17
    },
    "rules": {
     "priority": "skill de app específico > segmento (esta) > plataforma > tema > skills de terceiros (`ext-*`). Esta skill só sobrepõe o que diz explicitamente; no resto valem plataforma e tema. Sobreposições explícitas: - Corpo 19px a partir de 641px (tablet e desktop) e 16px abaixo (celular) nas telas do paciente/público leigo, site ou app: sobrepõe o corpo 16 da escala geral (`ux-patterns` \"Alvos e tipografia\") porque o NHS usa parágrafo 19px em tela grande e 16px em tela pequena, e o tablet do NHS começa em…",
@@ -202,11 +202,11 @@
    "code": "GER",
    "name": "Geral",
    "skill": null,
-   "count": 45,
+   "count": 61,
    "counts": {
     "templates": 0,
     "components": 0,
-    "references": 45
+    "references": 61
    },
    "rules": {
     "tone": "Referências gerais das skills de tema e plataforma (design-direction, dashboard-ui, ui-motion, ux-patterns, mobile-app-ui, desktop-app-ui, website-ui). Valem para qualquer segmento, abaixo das regras do segmento."
@@ -892,7 +892,7 @@
     "REF-0154",
     "REF-0028",
     "REF-0042",
-    "REF-0062"
+    "REF-0206"
    ],
    "tags": [
     "FIN",
@@ -929,9 +929,9 @@
     "REF-0088",
     "REF-0081",
     "REF-0069",
+    "REF-0212",
     "REF-0152",
-    "REF-0028",
-    "REF-0042"
+    "REF-0028"
    ],
    "tags": [
     "FIN",
@@ -966,12 +966,12 @@
    ],
    "ref_codes": [],
    "ref_related": [
+    "REF-0200",
     "REF-0040",
     "REF-0160",
     "REF-0107",
     "REF-0182",
-    "REF-0044",
-    "REF-0067"
+    "REF-0044"
    ],
    "tags": [
     "FIN",
@@ -1008,12 +1008,12 @@
     "REF-0160"
    ],
    "ref_related": [
+    "REF-0200",
     "REF-0080",
+    "REF-0215",
     "REF-0156",
     "REF-0161",
-    "REF-0162",
-    "REF-0182",
-    "REF-0107"
+    "REF-0162"
    ],
    "tags": [
     "FIN",
@@ -1046,12 +1046,12 @@
    "screens": [],
    "ref_codes": [],
    "ref_related": [
+    "REF-0200",
     "REF-0080",
+    "REF-0215",
     "REF-0156",
     "REF-0160",
-    "REF-0161",
-    "REF-0162",
-    "REF-0182"
+    "REF-0161"
    ],
    "tags": [
     "FIN",
@@ -1084,12 +1084,12 @@
    "screens": [],
    "ref_codes": [],
    "ref_related": [
+    "REF-0200",
     "REF-0080",
+    "REF-0215",
     "REF-0156",
     "REF-0160",
-    "REF-0161",
-    "REF-0162",
-    "REF-0182"
+    "REF-0161"
    ],
    "tags": [
     "FIN",
@@ -1126,10 +1126,10 @@
    "ref_related": [
     "REF-0044",
     "REF-0081",
-    "REF-0154",
-    "REF-0080",
-    "REF-0067",
-    "REF-0062"
+    "REF-0206",
+    "REF-0212",
+    "REF-0226",
+    "REF-0154"
    ],
    "tags": [
     "FIN",
@@ -1171,11 +1171,11 @@
    ],
    "ref_related": [
     "REF-0069",
+    "REF-0212",
     "REF-0081",
     "REF-0028",
     "REF-0042",
-    "REF-0152",
-    "REF-0088"
+    "REF-0152"
    ],
    "tags": [
     "FIN",
@@ -1217,12 +1217,12 @@
     "REF-0156"
    ],
    "ref_related": [
+    "REF-0215",
     "REF-0162",
     "REF-0080",
+    "REF-0200",
     "REF-0160",
-    "REF-0182",
-    "REF-0107",
-    "REF-0040"
+    "REF-0182"
    ],
    "tags": [
     "FIN",
@@ -1258,12 +1258,12 @@
     "REF-0155"
    ],
    "ref_related": [
+    "REF-0200",
     "REF-0080",
+    "REF-0215",
     "REF-0156",
     "REF-0160",
-    "REF-0161",
-    "REF-0162",
-    "REF-0182"
+    "REF-0161"
    ],
    "tags": [
     "FIN",
@@ -1305,10 +1305,10 @@
    "ref_related": [
     "REF-0040",
     "REF-0107",
+    "REF-0200",
     "REF-0182",
     "REF-0081",
-    "REF-0067",
-    "REF-0062"
+    "REF-0206"
    ],
    "tags": [
     "FIN",
@@ -1349,7 +1349,7 @@
     "REF-0081",
     "REF-0028",
     "REF-0042",
-    "REF-0080"
+    "REF-0206"
    ],
    "tags": [
     "FIN",
@@ -1389,9 +1389,9 @@
     "REF-0160",
     "REF-0107",
     "REF-0040",
+    "REF-0200",
     "REF-0182",
-    "REF-0081",
-    "REF-0067"
+    "REF-0081"
    ],
    "tags": [
     "FIN",
@@ -1431,9 +1431,9 @@
     "REF-0028",
     "REF-0042",
     "REF-0081",
+    "REF-0226",
     "REF-0067",
-    "REF-0154",
-    "REF-0044"
+    "REF-0154"
    ],
    "tags": [
     "FIN",
@@ -1473,7 +1473,7 @@
     "REF-0028",
     "REF-0042",
     "REF-0044",
-    "REF-0154"
+    "REF-0206"
    ],
    "tags": [
     "FIN",
@@ -1554,8 +1554,8 @@
     "REF-0028",
     "REF-0042",
     "REF-0067",
-    "REF-0069",
-    "REF-0044"
+    "REF-0200",
+    "REF-0069"
    ],
    "tags": [
     "FIN",
@@ -1591,11 +1591,11 @@
    ],
    "ref_related": [
     "REF-0080",
+    "REF-0206",
     "REF-0190",
     "REF-0189",
     "REF-0081",
-    "REF-0067",
-    "REF-0062"
+    "REF-0067"
    ],
    "tags": [
     "FIN",
@@ -1632,9 +1632,9 @@
     "REF-0040",
     "REF-0160",
     "REF-0107",
+    "REF-0200",
     "REF-0182",
-    "REF-0081",
-    "REF-0067"
+    "REF-0081"
    ],
    "tags": [
     "FIN",
@@ -1671,11 +1671,11 @@
    ],
    "ref_related": [
     "REF-0044",
+    "REF-0200",
     "REF-0040",
-    "REF-0187",
-    "REF-0189",
-    "REF-0080",
-    "REF-0081"
+    "REF-0206",
+    "REF-0226",
+    "REF-0187"
    ],
    "tags": [
     "FIN",
@@ -1945,11 +1945,11 @@
    ],
    "ref_related": [
     "REF-0149",
+    "REF-0236",
     "REF-0057",
     "REF-0145",
     "REF-0188",
-    "REF-0148",
-    "REF-0151"
+    "REF-0148"
    ],
    "tags": [
     "CRM",
@@ -2166,7 +2166,7 @@
     "REF-0035",
     "REF-0091",
     "REF-0149",
-    "REF-0057"
+    "REF-0236"
    ],
    "tags": [
     "CRM",
@@ -2291,8 +2291,8 @@
     "REF-0139",
     "REF-0035",
     "REF-0145",
-    "REF-0146",
-    "REF-0150"
+    "REF-0236",
+    "REF-0146"
    ],
    "tags": [
     "CRM",
@@ -2462,7 +2462,7 @@
     "REF-0035",
     "REF-0147",
     "REF-0113",
-    "REF-0145"
+    "REF-0236"
    ],
    "tags": [
     "CRM",
@@ -3091,7 +3091,7 @@
     "REF-0092",
     "REF-0131",
     "REF-0002",
-    "REF-0168"
+    "REF-0200"
    ],
    "tags": [
     "MPE",
@@ -3126,12 +3126,12 @@
     "REF-0168"
    ],
    "ref_related": [
+    "REF-0200",
     "REF-0131",
     "REF-0092",
     "REF-0081",
     "REF-0002",
-    "REF-0169",
-    "REF-0170"
+    "REF-0169"
    ],
    "tags": [
     "MPE",
@@ -3243,9 +3243,9 @@
     "REF-0081",
     "REF-0002",
     "REF-0168",
+    "REF-0200",
     "REF-0170",
-    "REF-0072",
-    "REF-0130"
+    "REF-0072"
    ],
    "tags": [
     "MPE",
@@ -3316,9 +3316,9 @@
     "REF-0170",
     "REF-0072",
     "REF-0002",
+    "REF-0200",
     "REF-0168",
-    "REF-0184",
-    "REF-0169"
+    "REF-0184"
    ],
    "tags": [
     "MPE",
@@ -3356,11 +3356,11 @@
    ],
    "ref_related": [
     "REF-0168",
+    "REF-0200",
     "REF-0081",
     "REF-0002",
     "REF-0092",
-    "REF-0131",
-    "REF-0083"
+    "REF-0131"
    ],
    "tags": [
     "MPE",
@@ -3393,12 +3393,12 @@
    "screens": [],
    "ref_codes": [],
    "ref_related": [
+    "REF-0200",
     "REF-0170",
     "REF-0072",
     "REF-0002",
     "REF-0168",
-    "REF-0184",
-    "REF-0092"
+    "REF-0184"
    ],
    "tags": [
     "MPE",
@@ -3476,12 +3476,12 @@
     "REF-0171"
    ],
    "ref_related": [
+    "REF-0200",
     "REF-0168",
     "REF-0002",
     "REF-0130",
     "REF-0092",
-    "REF-0081",
-    "REF-0170"
+    "REF-0081"
    ],
    "tags": [
     "MPE",
@@ -3524,7 +3524,7 @@
     "REF-0092",
     "REF-0179",
     "REF-0055",
-    "REF-0177"
+    "REF-0235"
    ],
    "tags": [
     "SAU",
@@ -3779,10 +3779,10 @@
    "ref_related": [
     "REF-0077",
     "REF-0035",
+    "REF-0235",
     "REF-0079",
     "REF-0055",
-    "REF-0092",
-    "REF-0087"
+    "REF-0092"
    ],
    "tags": [
     "SAU",
@@ -3859,10 +3859,10 @@
    "ref_related": [
     "REF-0077",
     "REF-0035",
+    "REF-0235",
     "REF-0079",
     "REF-0055",
-    "REF-0092",
-    "REF-0087"
+    "REF-0092"
    ],
    "tags": [
     "SAU",
@@ -3903,8 +3903,8 @@
     "REF-0035",
     "REF-0092",
     "REF-0179",
-    "REF-0177",
-    "REF-0178"
+    "REF-0235",
+    "REF-0177"
    ],
    "tags": [
     "SAU",
@@ -3947,9 +3947,9 @@
     "REF-0055",
     "REF-0092",
     "REF-0077",
+    "REF-0235",
     "REF-0179",
-    "REF-0079",
-    "REF-0087"
+    "REF-0079"
    ],
    "tags": [
     "SAU",
@@ -3992,8 +3992,8 @@
     "REF-0087",
     "REF-0077",
     "REF-0035",
-    "REF-0177",
-    "REF-0178"
+    "REF-0203",
+    "REF-0210"
    ],
    "tags": [
     "SAU",
@@ -4034,10 +4034,10 @@
    "ref_related": [
     "REF-0077",
     "REF-0035",
+    "REF-0235",
     "REF-0055",
     "REF-0092",
-    "REF-0087",
-    "REF-0177"
+    "REF-0087"
    ],
    "tags": [
     "SAU",
@@ -14385,6 +14385,2104 @@
     "CMP-FIN-19",
     "CMP-FIN-20"
    ]
+  },
+  {
+   "type": "reference",
+   "kind": "reel",
+   "id_post": "DdgPH-poGbJ",
+   "name": "These orb animations are everywhere right now — and somebody just…",
+   "author": "@adilet.fndr",
+   "author_name": "Adilet",
+   "url": "https://www.instagram.com/reel/DdgPH-poGbJ/",
+   "what": "orbes pontilhados de espera com o nome da etapa; tamanhos 64 e 20px",
+   "when": "Loader que diz o que está acontecendo (`loaders-and-refresh.md`)",
+   "caption": "These orb animations are everywhere right now — and somebody just open-sourced them 🔮 It’s called Thinking Orbs: nine dotted orbs, one for each state your product goes through — working, searching, solving, listening, connecting, weaving, composing, breathing, shaping. Why I keep reaching for them: → they replace the generic spinner in any “waiting” state and actually say what’s happening → two tuned sizes (64 for chat, 20 for inline text), auto light/dark from your page → plain 2D canvas — no WebGL, no filters — so nothing slows a page down → respect prefers-reduced-motion out of the box…",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "mobile"
+   ],
+   "skills": [
+    "ui-motion"
+   ],
+   "date_added": "2026-12-01T18:30:14Z",
+   "date_source": "git-doc",
+   "date_origin": "2026-09-20T09:14:07Z",
+   "duration": 31.9,
+   "aliases": [
+    "DdgPH-poGbJ.jpg"
+   ],
+   "image": "referencias/reels/DdgPH-poGbJ/frame-1.jpg",
+   "doc": "",
+   "skill_images": [
+    ".claude/skills/ui-motion/assets/visual-refs/DdgPH-poGbJ.jpg"
+   ],
+   "screens": [
+    "motion"
+   ],
+   "code": "REF-0192",
+   "media": [
+    {
+     "src": "media/REF-0192/1.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": 6.25
+    },
+    {
+     "src": "media/REF-0192/2.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": 10.25
+    },
+    {
+     "src": "media/REF-0192/3.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": 22.25
+    },
+    {
+     "src": "media/REF-0192/4.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": 27.75
+    }
+   ],
+   "thumb": "media/REF-0192/1.jpg",
+   "thumb_w": 1080,
+   "thumb_h": 1920,
+   "loop": {
+    "src": "media/REF-0192/loop.webp",
+    "w": 540,
+    "h": 960,
+    "dur": 4.0
+   },
+   "tags": [
+    "@adilet.fndr",
+    "GER",
+    "dark mode",
+    "micro-interação",
+    "mobile",
+    "motion",
+    "reel",
+    "referência",
+    "ui-motion"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "reel",
+   "id_post": "De_78COzoPO",
+   "name": "Glasssy Dashboard V5 Modern & Premium UI ✨ A sleek glassmorphism…",
+   "author": "@code.xr",
+   "author_name": "Arastoo",
+   "url": "https://www.instagram.com/reel/De_78COzoPO/",
+   "what": "janela de dashboard de vidro azul-acinzentado sobre foto de sala ao pôr do sol",
+   "when": "Série glass (V5, V7, V8, V58)",
+   "caption": "Glasssy Dashboard V5 Modern & Premium UI ✨ A sleek glassmorphism dashboard featuring elegant translucent cards, modern analytics, smooth charts, and a clean blue-and-white design for a premium user experience. 🚀 💎 Premium Glassmorphism UI 📊 Modern Analytics & Data Visualization 📱 Fully Responsive Design ⚛️ React.js | Tailwind CSS | Redux Toolkit #webdevelopment #reactjs #frontend #javascript #css",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [
+    "dashboard-ui"
+   ],
+   "date_added": "2026-12-01T18:30:14Z",
+   "date_source": "git-doc",
+   "date_origin": "2026-10-27T13:13:54Z",
+   "duration": 5.7,
+   "aliases": [
+    "De_78COzoPO.jpg"
+   ],
+   "image": "referencias/reels/De_78COzoPO/frame-1.jpg",
+   "doc": "",
+   "skill_images": [
+    ".claude/skills/dashboard-ui/assets/visual-refs/De_78COzoPO.jpg"
+   ],
+   "screens": [
+    "dashboard"
+   ],
+   "code": "REF-0193",
+   "media": [
+    {
+     "src": "media/REF-0193/1.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": 0.75
+    },
+    {
+     "src": "media/REF-0193/2.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": 3.75
+    },
+    {
+     "src": "media/REF-0193/3.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": 4.75
+    }
+   ],
+   "thumb": "media/REF-0193/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 1138,
+   "loop": {
+    "src": "media/REF-0193/loop.webp",
+    "w": 540,
+    "h": 960,
+    "dur": 4.0
+   },
+   "tags": [
+    "@code.xr",
+    "GER",
+    "dashboard",
+    "dashboard-ui",
+    "desktop",
+    "glassmorphism",
+    "gráfico",
+    "reel",
+    "referência"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "reel",
+   "id_post": "Df9xVKTMLA4",
+   "name": "Turn by turn, lit up in orange 🧭🔥 💬 Comment “TURN” for the file",
+   "author": "@himco.design",
+   "author_name": "Him&Co",
+   "url": "https://www.instagram.com/reel/Df9xVKTMLA4/",
+   "what": "widget de navegação curva a curva: card grafite, via com brilho laranja, distância",
+   "when": "Um acento quente num widget escuro",
+   "caption": "Turn by turn, lit up in orange 🧭🔥 💬 Comment “TURN” for the file. #figmamotion #motiondesign #uianimation #figma #figmadesign #navigationui #navigation #mapsapp #glowdesign #darkui #widgetdesign #appdesign #uidesign #uxdesign #microinteractions #animation #motiongraphics #designinspiration #figmacommunity #interactiondesign #visualdesign #designdaily #uimotion #prototype #madewithfigma🌶️🔥🚀",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "mobile"
+   ],
+   "skills": [
+    "ux-patterns"
+   ],
+   "date_added": "2026-12-01T18:30:14Z",
+   "date_source": "git-doc",
+   "date_origin": "2026-11-20T13:33:02Z",
+   "duration": 10.0,
+   "aliases": [
+    "Df9xVKTMLA4.jpg"
+   ],
+   "image": "referencias/reels/Df9xVKTMLA4/frame-1.jpg",
+   "doc": "",
+   "skill_images": [
+    ".claude/skills/ux-patterns/assets/visual-refs/Df9xVKTMLA4.jpg"
+   ],
+   "screens": [
+    "formulário",
+    "motion"
+   ],
+   "code": "REF-0197",
+   "media": [
+    {
+     "src": "media/REF-0197/1.jpg",
+     "w": 1078,
+     "h": 1348,
+     "t": 1.25
+    },
+    {
+     "src": "media/REF-0197/2.jpg",
+     "w": 1078,
+     "h": 1348,
+     "t": 4.25
+    },
+    {
+     "src": "media/REF-0197/3.jpg",
+     "w": 1078,
+     "h": 1348,
+     "t": 6.25
+    }
+   ],
+   "thumb": "media/REF-0197/1.jpg",
+   "thumb_w": 1078,
+   "thumb_h": 1348,
+   "loop": {
+    "src": "media/REF-0197/loop.webp",
+    "w": 540,
+    "h": 676,
+    "dur": 4.0
+   },
+   "tags": [
+    "@himco.design",
+    "GER",
+    "dark mode",
+    "formulário",
+    "gráfico",
+    "login",
+    "micro-interação",
+    "mobile",
+    "motion",
+    "reel",
+    "referência",
+    "ux-patterns"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "DfM_ubKmeEJ",
+   "name": "App mobile de automóveis de luxo (chat, reserva de visita)",
+   "author": "@juicelab.uiux",
+   "author_name": "",
+   "url": "https://www.instagram.com/p/DfM_ubKmeEJ/",
+   "what": "Três telas do app de automóveis de luxo (slide1)",
+   "when": "Fluxo descoberta → comparação → reserva; escuro com poucos acentos",
+   "caption": "luxo é ter as opções certas sem esforço; encontrar o carro ideal, comparar veículos premium e agendar visita privada num fluxo único; Juice Lab.",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "mobile"
+   ],
+   "skills": [
+    "ux-patterns"
+   ],
+   "date_added": "2026-12-01T18:30:14Z",
+   "date_source": "git-doc",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "12_DfM_ubKmeEJ_1.jpg",
+    "12_DfM_ubKmeEJ_2.jpg",
+    "12_DfM_ubKmeEJ_3.jpg",
+    "12_DfM_ubKmeEJ_4.jpg",
+    "12_DfM_ubKmeEJ_5.jpg",
+    "DfM_ubKmeEJ_1.jpg"
+   ],
+   "image": "referencias/prints/12_DfM_ubKmeEJ_1.jpg",
+   "doc": "docs/achados/rodada-12.md",
+   "skill_images": [
+    ".claude/skills/ux-patterns/assets/visual-refs/DfM_ubKmeEJ_1.jpg"
+   ],
+   "screens": [],
+   "code": "REF-0199",
+   "media": [
+    {
+     "src": "media/REF-0199/1.jpg",
+     "w": 3276,
+     "h": 4095,
+     "t": null
+    },
+    {
+     "src": "media/REF-0199/2.jpg",
+     "w": 3276,
+     "h": 4095,
+     "t": null
+    },
+    {
+     "src": "media/REF-0199/3.jpg",
+     "w": 3276,
+     "h": 4095,
+     "t": null
+    },
+    {
+     "src": "media/REF-0199/4.jpg",
+     "w": 3276,
+     "h": 4095,
+     "t": null
+    }
+   ],
+   "thumb": "media/REF-0199/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 800,
+   "loop": null,
+   "tags": [
+    "@juicelab.uiux",
+    "GER",
+    "carrossel",
+    "mobile",
+    "referência",
+    "ux-patterns"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "reel",
+   "id_post": "DfcPYMcjdp3",
+   "name": "Progress Steps Part 1 — six classic step indicators for checkout flows",
+   "author": "@ui_motion_prompts",
+   "author_name": "U I  ×  motion_prompts",
+   "url": "https://www.instagram.com/reel/DfcPYMcjdp3/",
+   "what": "6 indicadores de etapas para checkout (números, barra segmentada, ícones, trilha, setas, anel)",
+   "when": "Escolher o indicador de progresso (`ui-motion` `loaders-and-refresh.md`)",
+   "caption": "Progress Steps Part 1 — six classic step indicators for checkout flows. Which one would you use? Comment the number 👇 ステップ表示の演出 その1。あなたのアプリならどれ？番号で教えてください。 Free prompts → link in bio #uidesign #microinteractions #uxdesign #vibecoding #UIデザイン",
+   "segment": "FIN",
+   "segments": [
+    "FIN",
+    "MPE"
+   ],
+   "platforms": [
+    "mobile"
+   ],
+   "skills": [
+    "ux-patterns"
+   ],
+   "date_added": "2026-12-01T18:30:14Z",
+   "date_source": "git-doc",
+   "date_origin": "2026-11-07T13:01:21Z",
+   "duration": 12.0,
+   "aliases": [
+    "DfcPYMcjdp3.jpg"
+   ],
+   "image": "referencias/reels/DfcPYMcjdp3/frame-1.jpg",
+   "doc": "",
+   "skill_images": [
+    ".claude/skills/ux-patterns/assets/visual-refs/DfcPYMcjdp3.jpg"
+   ],
+   "screens": [
+    "formulário",
+    "motion"
+   ],
+   "code": "REF-0200",
+   "media": [
+    {
+     "src": "media/REF-0200/1.jpg",
+     "w": 720,
+     "h": 1280,
+     "t": 2.25
+    },
+    {
+     "src": "media/REF-0200/2.jpg",
+     "w": 720,
+     "h": 1280,
+     "t": 5.25
+    },
+    {
+     "src": "media/REF-0200/3.jpg",
+     "w": 720,
+     "h": 1280,
+     "t": 6.75
+    },
+    {
+     "src": "media/REF-0200/4.jpg",
+     "w": 720,
+     "h": 1280,
+     "t": 10.25
+    }
+   ],
+   "thumb": "media/REF-0200/1.jpg",
+   "thumb_w": 720,
+   "thumb_h": 1280,
+   "loop": {
+    "src": "media/REF-0200/loop.webp",
+    "w": 540,
+    "h": 960,
+    "dur": 4.0
+   },
+   "tags": [
+    "@ui_motion_prompts",
+    "FIN",
+    "IA",
+    "MPE",
+    "formulário",
+    "gamificação",
+    "micro-interação",
+    "mobile",
+    "motion",
+    "reel",
+    "referência",
+    "ux-patterns"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "DfnTSm2lZBL",
+   "name": "9 tipos de UI (Liquid Glass, Bento, Spatial, Clay, Neomorphism…",
+   "author": "@uiuxmanuel",
+   "author_name": "",
+   "url": "https://www.instagram.com/p/DfnTSm2lZBL/",
+   "what": "Tipos de UI (capa, Liquid Glass, Spatial) (slide1)",
+   "when": "Nomear o estilo no prompt (`claude-web-design-workflow.md`)",
+   "caption": "\"Different types of UI\" (grafia do slide: \"Diffrent\").",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "mobile",
+    "website",
+    "desktop"
+   ],
+   "skills": [
+    "design-direction"
+   ],
+   "date_added": "2026-12-01T18:30:14Z",
+   "date_source": "git-doc",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "12_DfnTSm2lZBL_1.jpg",
+    "12_DfnTSm2lZBL_10.jpg",
+    "12_DfnTSm2lZBL_2.jpg",
+    "12_DfnTSm2lZBL_3.jpg",
+    "12_DfnTSm2lZBL_4.jpg",
+    "12_DfnTSm2lZBL_5.jpg",
+    "12_DfnTSm2lZBL_6.jpg",
+    "12_DfnTSm2lZBL_7.jpg",
+    "12_DfnTSm2lZBL_8.jpg",
+    "12_DfnTSm2lZBL_9.jpg",
+    "DfnTSm2lZBL_2.jpg"
+   ],
+   "image": "referencias/prints/12_DfnTSm2lZBL_1.jpg",
+   "doc": "docs/achados/rodada-12.md",
+   "skill_images": [
+    ".claude/skills/design-direction/assets/visual-refs/DfnTSm2lZBL_2.jpg"
+   ],
+   "screens": [],
+   "code": "REF-0202",
+   "media": [
+    {
+     "src": "media/REF-0202/1.jpg",
+     "w": 1440,
+     "h": 1440,
+     "t": null
+    },
+    {
+     "src": "media/REF-0202/2.jpg",
+     "w": 1440,
+     "h": 1440,
+     "t": null
+    },
+    {
+     "src": "media/REF-0202/3.jpg",
+     "w": 1440,
+     "h": 1440,
+     "t": null
+    },
+    {
+     "src": "media/REF-0202/4.jpg",
+     "w": 1440,
+     "h": 1440,
+     "t": null
+    }
+   ],
+   "thumb": "media/REF-0202/1.jpg",
+   "thumb_w": 1440,
+   "thumb_h": 1440,
+   "loop": null,
+   "tags": [
+    "@uiuxmanuel",
+    "GER",
+    "carrossel",
+    "design-direction",
+    "desktop",
+    "glassmorphism",
+    "mobile",
+    "referência",
+    "website"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "print",
+   "id_post": "DfpKmgUtJcE",
+   "name": "App de fitness com metas e frequência cardíaca",
+   "author": "@flutteryourway",
+   "author_name": "",
+   "url": "https://www.instagram.com/p/DfpKmgUtJcE/",
+   "what": "Duas telas de app de fitness (recorte superior) (post(recorte superior))",
+   "when": "card escuro com anel e número visível sobre fundo claro; período em abas",
+   "caption": "\"Designed this fitness tracking app\".",
+   "segment": "SAU",
+   "segments": [
+    "SAU"
+   ],
+   "platforms": [
+    "mobile"
+   ],
+   "skills": [
+    "segmento-saude"
+   ],
+   "date_added": "2026-12-01T18:30:14Z",
+   "date_source": "git-doc",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "12_DfpKmgUtJcE_1.jpg",
+    "DfpKmgUtJcE_1.jpg"
+   ],
+   "image": "referencias/prints/12_DfpKmgUtJcE_1.jpg",
+   "doc": "docs/achados/rodada-12.md",
+   "skill_images": [
+    ".claude/skills/segmento-saude/assets/visual-refs/DfpKmgUtJcE_1.jpg"
+   ],
+   "screens": [],
+   "code": "REF-0203",
+   "media": [
+    {
+     "src": "media/REF-0203/1.jpg",
+     "w": 1088,
+     "h": 1344,
+     "t": null
+    }
+   ],
+   "thumb": "media/REF-0203/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 790,
+   "loop": null,
+   "tags": [
+    "@flutteryourway",
+    "SAU",
+    "gamificação",
+    "mobile",
+    "print",
+    "referência",
+    "segmento-saude"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "reel",
+   "id_post": "Dfy7T4GI8l3",
+   "name": "app de viagem em Flutter: busca, chips de categoria, cartão com foto…",
+   "author": "@zeepalm.labs",
+   "author_name": "Zee Palm Labs",
+   "url": "https://www.instagram.com/reel/Dfy7T4GI8l3/",
+   "what": "app de viagem em Flutter: busca, chips de categoria, cartão com foto grande, abas inferiores",
+   "when": "Foto como herói do cartão; chips de categoria no topo",
+   "caption": "Comment CODE for Code This Travel App UI is TOO CLEAN 🤯 #flutterdeveloper #flutter #programming #coding",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "mobile"
+   ],
+   "skills": [
+    "ux-patterns"
+   ],
+   "date_added": "2026-12-01T18:30:14Z",
+   "date_source": "git-doc",
+   "date_origin": "2026-11-16T08:29:15Z",
+   "duration": 16.0,
+   "aliases": [
+    "Dfy7T4GI8l3.jpg"
+   ],
+   "image": "referencias/reels/Dfy7T4GI8l3/frame-1.jpg",
+   "doc": "",
+   "skill_images": [
+    ".claude/skills/ux-patterns/assets/visual-refs/Dfy7T4GI8l3.jpg"
+   ],
+   "screens": [
+    "formulário"
+   ],
+   "code": "REF-0205",
+   "media": [
+    {
+     "src": "media/REF-0205/1.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": 2.25
+    },
+    {
+     "src": "media/REF-0205/2.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": 5.75
+    },
+    {
+     "src": "media/REF-0205/3.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": 9.25
+    },
+    {
+     "src": "media/REF-0205/4.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": 12.75
+    }
+   ],
+   "thumb": "media/REF-0205/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 1138,
+   "loop": {
+    "src": "media/REF-0205/loop.webp",
+    "w": 540,
+    "h": 960,
+    "dur": 4.0
+   },
+   "tags": [
+    "@zeepalm.labs",
+    "GER",
+    "formulário",
+    "mobile",
+    "reel",
+    "referência",
+    "ux-patterns"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "DgAZMSyl7H4",
+   "name": "Dashboard de casa inteligente \"Domus\" em vidro verde",
+   "author": "@dailywebdesign",
+   "author_name": "",
+   "url": "https://www.instagram.com/p/DgAZMSyl7H4/",
+   "what": "Dashboard Domus de casa inteligente (slide1)",
+   "when": "Glass com render 3D como herói (`glassmorphism.md`)",
+   "caption": "crédito a @sogaso; isca \"PROMPTS\" para guia de MVP (sem relação com o design); hashtags de UI.",
+   "segment": "FIN",
+   "segments": [
+    "FIN"
+   ],
+   "platforms": [
+    "mobile",
+    "desktop"
+   ],
+   "skills": [
+    "dashboard-ui"
+   ],
+   "date_added": "2026-12-01T18:30:14Z",
+   "date_source": "git-doc",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "12_DgAZMSyl7H4_1.jpg",
+    "12_DgAZMSyl7H4_2.jpg",
+    "12_DgAZMSyl7H4_3.jpg",
+    "12_DgAZMSyl7H4_4.jpg",
+    "12_DgAZMSyl7H4_5.jpg",
+    "12_DgAZMSyl7H4_6.jpg",
+    "DgAZMSyl7H4_1.jpg"
+   ],
+   "image": "referencias/prints/12_DgAZMSyl7H4_1.jpg",
+   "doc": "docs/achados/rodada-12.md",
+   "skill_images": [
+    ".claude/skills/dashboard-ui/assets/visual-refs/DgAZMSyl7H4_1.jpg"
+   ],
+   "screens": [
+    "dashboard"
+   ],
+   "code": "REF-0206",
+   "media": [
+    {
+     "src": "media/REF-0206/1.jpg",
+     "w": 1440,
+     "h": 1800,
+     "t": null
+    },
+    {
+     "src": "media/REF-0206/2.jpg",
+     "w": 1440,
+     "h": 1800,
+     "t": null
+    },
+    {
+     "src": "media/REF-0206/3.jpg",
+     "w": 1440,
+     "h": 1800,
+     "t": null
+    },
+    {
+     "src": "media/REF-0206/4.jpg",
+     "w": 1440,
+     "h": 1800,
+     "t": null
+    }
+   ],
+   "thumb": "media/REF-0206/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 800,
+   "loop": null,
+   "tags": [
+    "@dailywebdesign",
+    "FIN",
+    "IA",
+    "carrossel",
+    "dashboard",
+    "dashboard-ui",
+    "desktop",
+    "glassmorphism",
+    "mobile",
+    "referência"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "reel",
+   "id_post": "DgFkX4QPZLg",
+   "name": "Marketplace review management dashboard ⭐ Link : https://codeandchill",
+   "author": "@_code_and_chill_",
+   "author_name": "Code & Chill",
+   "url": "https://www.instagram.com/reel/DgFkX4QPZLg/",
+   "what": "gestão de avaliações de marketplace: barra lateral, lista longa com estrelas e painel de resposta à direita",
+   "when": "Mestre-detalhe escuro (`desktop-app-ui` §1)",
+   "caption": "Marketplace review management dashboard ⭐ Link : https://codeandchill.store/templates/raveno #dashboard #uianimation #javascript #webdesign #uıdesign",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "desktop",
+    "mobile"
+   ],
+   "skills": [
+    "dashboard-ui"
+   ],
+   "date_added": "2026-12-01T18:30:14Z",
+   "date_source": "git-doc",
+   "date_origin": "2026-11-23T14:13:36Z",
+   "duration": 8.0,
+   "aliases": [
+    "DgFkX4QPZLg.jpg"
+   ],
+   "image": "referencias/reels/DgFkX4QPZLg/frame-1.jpg",
+   "doc": "",
+   "skill_images": [
+    ".claude/skills/dashboard-ui/assets/visual-refs/DgFkX4QPZLg.jpg"
+   ],
+   "screens": [
+    "dashboard",
+    "lista/tabela",
+    "motion"
+   ],
+   "code": "REF-0209",
+   "media": [
+    {
+     "src": "media/REF-0209/1.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": 1.25
+    },
+    {
+     "src": "media/REF-0209/2.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": 3.25
+    },
+    {
+     "src": "media/REF-0209/3.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": 4.75
+    }
+   ],
+   "thumb": "media/REF-0209/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 1138,
+   "loop": {
+    "src": "media/REF-0209/loop.webp",
+    "w": 540,
+    "h": 960,
+    "dur": 4.0
+   },
+   "tags": [
+    "@_code_and_chill_",
+    "GER",
+    "dashboard",
+    "dashboard-ui",
+    "desktop",
+    "lista/tabela",
+    "mobile",
+    "motion",
+    "reel",
+    "referência",
+    "sidebar"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "DgFmNWaitX9",
+   "name": "Iconly Pro: ícones e conceitos de UI (rastreador de sono)",
+   "author": "@iconlypro",
+   "author_name": "",
+   "url": "https://www.instagram.com/p/DgFmNWaitX9/",
+   "what": "Tela Sleep do conceito Iconly (slide1)",
+   "when": "número principal grande e um cartão de detalhe; ícones de linha uniformes",
+   "caption": "ícones outline e animados e conceitos de UI; \"Explore thousands of icons\"; Iconly Pro.",
+   "segment": "SAU",
+   "segments": [
+    "SAU"
+   ],
+   "platforms": [
+    "mobile"
+   ],
+   "skills": [
+    "segmento-saude"
+   ],
+   "date_added": "2026-12-01T18:30:14Z",
+   "date_source": "git-doc",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "12_DgFmNWaitX9_1.jpg",
+    "12_DgFmNWaitX9_2.jpg",
+    "12_DgFmNWaitX9_3.jpg",
+    "12_DgFmNWaitX9_4.jpg",
+    "12_DgFmNWaitX9_5.jpg",
+    "DgFmNWaitX9_1.jpg"
+   ],
+   "image": "referencias/prints/12_DgFmNWaitX9_1.jpg",
+   "doc": "docs/achados/rodada-12.md",
+   "skill_images": [
+    ".claude/skills/segmento-saude/assets/visual-refs/DgFmNWaitX9_1.jpg"
+   ],
+   "screens": [
+    "motion"
+   ],
+   "code": "REF-0210",
+   "media": [
+    {
+     "src": "media/REF-0210/1.jpg",
+     "w": 2160,
+     "h": 2700,
+     "t": null
+    },
+    {
+     "src": "media/REF-0210/2.jpg",
+     "w": 2160,
+     "h": 2700,
+     "t": null
+    },
+    {
+     "src": "media/REF-0210/3.jpg",
+     "w": 2160,
+     "h": 2700,
+     "t": null
+    },
+    {
+     "src": "media/REF-0210/4.jpg",
+     "w": 720,
+     "h": 900,
+     "t": null
+    }
+   ],
+   "thumb": "media/REF-0210/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 800,
+   "loop": null,
+   "tags": [
+    "@iconlypro",
+    "SAU",
+    "carrossel",
+    "mobile",
+    "motion",
+    "referência",
+    "segmento-saude"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "DgK47y-Ccii",
+   "name": "5 componentes \"caros\" do Figma: glass card, stacked cards, banking…",
+   "author": "@figma.tutors",
+   "author_name": "",
+   "url": "https://www.instagram.com/p/DgK47y-Ccii/",
+   "what": "Componentes Figma (capa, glass card, banking card) (slide1)",
+   "when": "saldo grande + 2 ações + última transação, com `tabular-nums` e R$ com 2 casas",
+   "caption": "\"Save these most expensive component in Figma\"; comentar \"Magic\" para lista de 300+ componentes.",
+   "segment": "FIN",
+   "segments": [
+    "FIN"
+   ],
+   "platforms": [
+    "mobile",
+    "website"
+   ],
+   "skills": [
+    "segmento-financeiro"
+   ],
+   "date_added": "2026-12-01T18:30:14Z",
+   "date_source": "git-doc",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "12_DgK47y-Ccii_1.jpg",
+    "12_DgK47y-Ccii_2.jpg",
+    "12_DgK47y-Ccii_3.jpg",
+    "12_DgK47y-Ccii_4.jpg",
+    "12_DgK47y-Ccii_5.jpg",
+    "12_DgK47y-Ccii_6.jpg",
+    "DgK47y-Ccii_4.jpg"
+   ],
+   "image": "referencias/prints/12_DgK47y-Ccii_1.jpg",
+   "doc": "docs/achados/rodada-12.md",
+   "skill_images": [
+    ".claude/skills/segmento-financeiro/assets/visual-refs/DgK47y-Ccii_4.jpg"
+   ],
+   "screens": [
+    "lista/tabela"
+   ],
+   "code": "REF-0212",
+   "media": [
+    {
+     "src": "media/REF-0212/1.jpg",
+     "w": 1440,
+     "h": 1920,
+     "t": null
+    },
+    {
+     "src": "media/REF-0212/2.jpg",
+     "w": 1440,
+     "h": 1920,
+     "t": null
+    },
+    {
+     "src": "media/REF-0212/3.jpg",
+     "w": 1440,
+     "h": 1920,
+     "t": null
+    },
+    {
+     "src": "media/REF-0212/4.jpg",
+     "w": 1440,
+     "h": 1920,
+     "t": null
+    }
+   ],
+   "thumb": "media/REF-0212/1.jpg",
+   "thumb_w": 1440,
+   "thumb_h": 1920,
+   "loop": null,
+   "tags": [
+    "@figma.tutors",
+    "FIN",
+    "carrossel",
+    "glassmorphism",
+    "lista/tabela",
+    "mobile",
+    "referência",
+    "segmento-financeiro",
+    "website"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "reel",
+   "id_post": "DgN4mqisMGQ",
+   "name": "30 screens in 8 seconds. All of them are in the kit",
+   "author": "@ignat.designer",
+   "author_name": "IGNAT • Product & UX/UI Designer",
+   "url": "https://www.instagram.com/reel/DgN4mqisMGQ/",
+   "what": "kit de 30 telas; modal de verificação em duas etapas com código em caixas; acento verde-limão",
+   "when": "Tela de verificação e cobertura de um kit",
+   "caption": "30 screens in 8 seconds. All of them are in the kit. 30% off until Monday, code BLACKFRIDAY. dixi.agency/kit",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "mobile"
+   ],
+   "skills": [
+    "dashboard-ui"
+   ],
+   "date_added": "2026-12-01T18:30:14Z",
+   "date_source": "git-doc",
+   "date_origin": "2026-11-26T19:44:44Z",
+   "duration": 18.2,
+   "aliases": [
+    "DgN4mqisMGQ.jpg"
+   ],
+   "image": "referencias/reels/DgN4mqisMGQ/frame-1.jpg",
+   "doc": "",
+   "skill_images": [
+    ".claude/skills/dashboard-ui/assets/visual-refs/DgN4mqisMGQ.jpg"
+   ],
+   "screens": [
+    "motion",
+    "marca/cor"
+   ],
+   "code": "REF-0213",
+   "media": [
+    {
+     "src": "media/REF-0213/1.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": 0.75
+    },
+    {
+     "src": "media/REF-0213/2.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": 8.25
+    },
+    {
+     "src": "media/REF-0213/3.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": 11.25
+    },
+    {
+     "src": "media/REF-0213/4.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": 15.25
+    }
+   ],
+   "thumb": "media/REF-0213/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 1138,
+   "loop": {
+    "src": "media/REF-0213/loop.webp",
+    "w": 540,
+    "h": 960,
+    "dur": 4.0
+   },
+   "tags": [
+    "@ignat.designer",
+    "GER",
+    "dashboard-ui",
+    "marca/cor",
+    "micro-interação",
+    "mobile",
+    "motion",
+    "paleta",
+    "reel",
+    "referência"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "DgQLgdTlFBq",
+   "name": "Landing page fintech \"Payno\" com céu e celular na mão",
+   "author": "@orbixwebui",
+   "author_name": "",
+   "url": "https://www.instagram.com/p/DgQLgdTlFBq/",
+   "what": "Landing fintech Payno (hero e seções) (slide1)",
+   "when": "produto na mão + 1–2 cards flutuantes; plano recomendado destacado com texto, não só cor",
+   "caption": "nuvens, painéis azul-claros e tipografia índigo escura; celular em destaque rodeado de cards flutuantes; espaçamento consistente e contornos delicados. Slide 1 mostra o título \"Take Control of Your Stock\" e \"From Budgeting to Investing — We've Got You Covered\".",
+   "segment": "FIN",
+   "segments": [
+    "FIN"
+   ],
+   "platforms": [
+    "website"
+   ],
+   "skills": [
+    "segmento-financeiro"
+   ],
+   "date_added": "2026-12-01T18:30:14Z",
+   "date_source": "git-doc",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "12_DgQLgdTlFBq_1.jpg",
+    "12_DgQLgdTlFBq_2.jpg",
+    "12_DgQLgdTlFBq_3.jpg",
+    "12_DgQLgdTlFBq_4.jpg",
+    "12_DgQLgdTlFBq_5.jpg",
+    "12_DgQLgdTlFBq_6.jpg",
+    "12_DgQLgdTlFBq_7.jpg",
+    "12_DgQLgdTlFBq_8.jpg",
+    "12_DgQLgdTlFBq_9.jpg",
+    "DgQLgdTlFBq_1.jpg"
+   ],
+   "image": "referencias/prints/12_DgQLgdTlFBq_1.jpg",
+   "doc": "docs/achados/rodada-12.md",
+   "skill_images": [
+    ".claude/skills/segmento-financeiro/assets/visual-refs/DgQLgdTlFBq_1.jpg"
+   ],
+   "screens": [
+    "landing",
+    "marca/cor"
+   ],
+   "code": "REF-0215",
+   "media": [
+    {
+     "src": "media/REF-0215/1.jpg",
+     "w": 1080,
+     "h": 1350,
+     "t": null
+    },
+    {
+     "src": "media/REF-0215/2.jpg",
+     "w": 1080,
+     "h": 1350,
+     "t": null
+    },
+    {
+     "src": "media/REF-0215/3.jpg",
+     "w": 1080,
+     "h": 1350,
+     "t": null
+    },
+    {
+     "src": "media/REF-0215/4.jpg",
+     "w": 1080,
+     "h": 1350,
+     "t": null
+    }
+   ],
+   "thumb": "media/REF-0215/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 800,
+   "loop": null,
+   "tags": [
+    "@orbixwebui",
+    "FIN",
+    "carrossel",
+    "landing",
+    "marca/cor",
+    "mobile",
+    "referência",
+    "segmento-financeiro",
+    "tipografia",
+    "website"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "DgSbKJZEtXs",
+   "name": "App mobile de pedido de serviço por localização (mapa + agenda)",
+   "author": "@juicelab.uiux",
+   "author_name": "",
+   "url": "https://www.instagram.com/p/DgSbKJZEtXs/",
+   "what": "Três telas do app de pedido por localização (slide1)",
+   "when": "Fluxo de pedido em uma tela (`components-checklists.md` §10)",
+   "caption": "\"Finding help should feel simple\": app de pedidos de serviço por localização com interações de mapa, agendamento flexível e reserva limpa; Juice Lab.",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "mobile"
+   ],
+   "skills": [
+    "ux-patterns"
+   ],
+   "date_added": "2026-12-01T18:30:14Z",
+   "date_source": "git-doc",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "12_DgSbKJZEtXs_1.jpg",
+    "12_DgSbKJZEtXs_2.jpg",
+    "12_DgSbKJZEtXs_3.jpg",
+    "12_DgSbKJZEtXs_4.jpg",
+    "12_DgSbKJZEtXs_5.jpg",
+    "DgSbKJZEtXs_1.jpg"
+   ],
+   "image": "referencias/prints/12_DgSbKJZEtXs_1.jpg",
+   "doc": "docs/achados/rodada-12.md",
+   "skill_images": [
+    ".claude/skills/ux-patterns/assets/visual-refs/DgSbKJZEtXs_1.jpg"
+   ],
+   "screens": [
+    "formulário"
+   ],
+   "code": "REF-0219",
+   "media": [
+    {
+     "src": "media/REF-0219/1.jpg",
+     "w": 3276,
+     "h": 4095,
+     "t": null
+    },
+    {
+     "src": "media/REF-0219/2.jpg",
+     "w": 3276,
+     "h": 4095,
+     "t": null
+    },
+    {
+     "src": "media/REF-0219/3.jpg",
+     "w": 3276,
+     "h": 4095,
+     "t": null
+    },
+    {
+     "src": "media/REF-0219/4.jpg",
+     "w": 3276,
+     "h": 4095,
+     "t": null
+    }
+   ],
+   "thumb": "media/REF-0219/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 800,
+   "loop": null,
+   "tags": [
+    "@juicelab.uiux",
+    "GER",
+    "carrossel",
+    "formulário",
+    "mobile",
+    "referência",
+    "ux-patterns"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "DgVDMtekhvd",
+   "name": "App mobile de notas, tarefas e calendário em tons lavanda",
+   "author": "@shahinurstk02",
+   "author_name": "",
+   "url": "https://www.instagram.com/p/DgVDMtekhvd/",
+   "what": "Prancha com telas de notas, calendário e compartilhamento (slide1)",
+   "when": "Home com ações rápidas; tarefas ativas × novas",
+   "caption": "app para notas, tarefas, calendário e áudio no mesmo lugar; ações rápidas na home (nova nota/tarefa, progresso, câmera, calendário); busca com sugestões de IA; cadernos; tarefas separadas em ativas e novas; calendário em linha do tempo com horários, etiquetas e participantes; compartilhamento; design minimalista e calmo com cores suaves; oferta de serviço por DM.",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "mobile",
+    "website"
+   ],
+   "skills": [
+    "ux-patterns"
+   ],
+   "date_added": "2026-12-01T18:30:14Z",
+   "date_source": "git-doc",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "12_DgVDMtekhvd_1.jpg",
+    "12_DgVDMtekhvd_2.jpg",
+    "12_DgVDMtekhvd_3.jpg",
+    "12_DgVDMtekhvd_4.jpg",
+    "12_DgVDMtekhvd_5.jpg",
+    "12_DgVDMtekhvd_6.jpg",
+    "DgVDMtekhvd_1.jpg"
+   ],
+   "image": "referencias/prints/12_DgVDMtekhvd_1.jpg",
+   "doc": "docs/achados/rodada-12.md",
+   "skill_images": [
+    ".claude/skills/ux-patterns/assets/visual-refs/DgVDMtekhvd_1.jpg"
+   ],
+   "screens": [
+    "lista/tabela",
+    "formulário",
+    "marca/cor"
+   ],
+   "code": "REF-0223",
+   "media": [
+    {
+     "src": "media/REF-0223/1.jpg",
+     "w": 2160,
+     "h": 2160,
+     "t": null
+    },
+    {
+     "src": "media/REF-0223/2.jpg",
+     "w": 2160,
+     "h": 2160,
+     "t": null
+    },
+    {
+     "src": "media/REF-0223/3.jpg",
+     "w": 2160,
+     "h": 2160,
+     "t": null
+    },
+    {
+     "src": "media/REF-0223/4.jpg",
+     "w": 2160,
+     "h": 2160,
+     "t": null
+    }
+   ],
+   "thumb": "media/REF-0223/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 640,
+   "loop": null,
+   "tags": [
+    "@shahinurstk02",
+    "GER",
+    "IA",
+    "carrossel",
+    "formulário",
+    "gamificação",
+    "lista/tabela",
+    "marca/cor",
+    "mobile",
+    "paleta",
+    "referência",
+    "ux-patterns",
+    "website"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "reel",
+   "id_post": "DgWRcKeIsAP",
+   "name": "solid design looks sleek in both light and dark modes 🤌",
+   "author": "@soni.axion",
+   "author_name": "A design partner for startups, scale-ups and enterprise teams.",
+   "url": "https://www.instagram.com/reel/DgWRcKeIsAP/",
+   "what": "gráfico de runway com \"hoje\" e data final; abas de cenário (queima atual, +2 engenheiros, captar US$ 500k); folha por país; tema claro/escuro no menu de perfil",
+   "when": "simulação de cenário em abas no próprio gráfico; tema e atalhos no menu de perfil",
+   "caption": "solid design looks sleek in both light and dark modes 🤌",
+   "segment": "FIN",
+   "segments": [
+    "FIN"
+   ],
+   "platforms": [
+    "mobile",
+    "desktop"
+   ],
+   "skills": [
+    "segmento-financeiro"
+   ],
+   "date_added": "2026-12-01T18:30:14Z",
+   "date_source": "git-doc",
+   "date_origin": "2026-11-30T01:55:20Z",
+   "duration": 9.5,
+   "aliases": [
+    "DgWRcKeIsAP.jpg"
+   ],
+   "image": "referencias/reels/DgWRcKeIsAP/frame-1.jpg",
+   "doc": "",
+   "skill_images": [
+    ".claude/skills/segmento-financeiro/assets/visual-refs/DgWRcKeIsAP.jpg"
+   ],
+   "screens": [
+    "detalhe"
+   ],
+   "code": "REF-0226",
+   "media": [
+    {
+     "src": "media/REF-0226/1.jpg",
+     "w": 1080,
+     "h": 1350,
+     "t": 1.25
+    },
+    {
+     "src": "media/REF-0226/2.jpg",
+     "w": 1080,
+     "h": 1350,
+     "t": 4.25
+    },
+    {
+     "src": "media/REF-0226/3.jpg",
+     "w": 1080,
+     "h": 1350,
+     "t": 6.25
+    }
+   ],
+   "thumb": "media/REF-0226/1.jpg",
+   "thumb_w": 1080,
+   "thumb_h": 1350,
+   "loop": {
+    "src": "media/REF-0226/loop.webp",
+    "w": 540,
+    "h": 676,
+    "dur": 4.0
+   },
+   "tags": [
+    "@soni.axion",
+    "FIN",
+    "dark mode",
+    "desktop",
+    "detalhe",
+    "gráfico",
+    "mobile",
+    "reel",
+    "referência",
+    "segmento-financeiro"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "reel",
+   "id_post": "DgWz7i7TRuV",
+   "name": "A stunning and modern Admin Dashboard V25 featuring a premium…",
+   "author": "@code.xr",
+   "author_name": "Arastoo",
+   "url": "https://www.instagram.com/reel/DgWz7i7TRuV/",
+   "what": "dock lateral flutuante de ícones; três cards de métrica; painel de gráfico",
+   "when": "Alternativa à barra lateral fixa",
+   "caption": "A stunning and modern Admin Dashboard V25 featuring a premium purple-and-white theme, elegant glassmorphism effects, smooth animations, and a powerful admin interface. 🚀 👑 Admin Dashboard V25 💜 Beautiful purple accents with a clean white UI 📊 Interactive analytics and modern dashboard elements ⚛️ React.js | CSS3 | HTML5 💬 Comment “Code” to get the complete source code! 👇 #webdevelopment #reactjs #frontend #javascript #css",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [
+    "dashboard-ui"
+   ],
+   "date_added": "2026-12-01T18:30:14Z",
+   "date_source": "git-doc",
+   "date_origin": "2026-11-30T06:56:38Z",
+   "duration": 5.7,
+   "aliases": [
+    "DgWz7i7TRuV.jpg"
+   ],
+   "image": "referencias/reels/DgWz7i7TRuV/frame-1.jpg",
+   "doc": "",
+   "skill_images": [
+    ".claude/skills/dashboard-ui/assets/visual-refs/DgWz7i7TRuV.jpg"
+   ],
+   "screens": [
+    "dashboard",
+    "motion",
+    "marca/cor"
+   ],
+   "code": "REF-0227",
+   "media": [
+    {
+     "src": "media/REF-0227/1.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": 0.75
+    },
+    {
+     "src": "media/REF-0227/2.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": 2.25
+    },
+    {
+     "src": "media/REF-0227/3.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": 3.75
+    }
+   ],
+   "thumb": "media/REF-0227/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 1138,
+   "loop": {
+    "src": "media/REF-0227/loop.webp",
+    "w": 540,
+    "h": 960,
+    "dur": 4.0
+   },
+   "tags": [
+    "@code.xr",
+    "GER",
+    "dashboard",
+    "dashboard-ui",
+    "desktop",
+    "glassmorphism",
+    "gráfico",
+    "marca/cor",
+    "motion",
+    "paleta",
+    "reel",
+    "referência"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "DgXQiXSlZDe",
+   "name": "Conceito de UI da Felvra (slides 1–3 de design, 4–6 de chamada para…",
+   "author": "@felvrabr",
+   "author_name": "",
+   "url": "https://www.instagram.com/p/DgXQiXSlZDe/",
+   "what": "sem imagem legível obtida; pelo texto alternativo, slides 4–6 são chamadas (\"Clica no link da bio, e solicite seu orçamento!\").",
+   "when": "",
+   "caption": "\"Click the link in the bio to request a quote! Follow @felvrabr for more UI & UX\".",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "mobile"
+   ],
+   "skills": [],
+   "date_added": "2026-12-01T18:30:14Z",
+   "date_source": "git-doc",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "12_DgXQiXSlZDe_1.jpg",
+    "12_DgXQiXSlZDe_2.jpg",
+    "12_DgXQiXSlZDe_3.jpg",
+    "12_DgXQiXSlZDe_4.jpg",
+    "12_DgXQiXSlZDe_5.jpg",
+    "12_DgXQiXSlZDe_6.jpg"
+   ],
+   "image": "referencias/prints/12_DgXQiXSlZDe_1.jpg",
+   "doc": "docs/achados/rodada-12.md",
+   "screens": [],
+   "code": "REF-0230",
+   "media": [
+    {
+     "src": "media/REF-0230/1.jpg",
+     "w": 1080,
+     "h": 1350,
+     "t": null
+    },
+    {
+     "src": "media/REF-0230/2.jpg",
+     "w": 1080,
+     "h": 1350,
+     "t": null
+    },
+    {
+     "src": "media/REF-0230/3.jpg",
+     "w": 1080,
+     "h": 1350,
+     "t": null
+    },
+    {
+     "src": "media/REF-0230/4.jpg",
+     "w": 1080,
+     "h": 1350,
+     "t": null
+    }
+   ],
+   "thumb": "media/REF-0230/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 800,
+   "loop": null,
+   "tags": [
+    "@felvrabr",
+    "GER",
+    "carrossel",
+    "mobile",
+    "referência"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "reel",
+   "id_post": "DgXdjzSJmE4",
+   "name": "Delete animation UI: 6 ways to make removing an item feel right 🗑️…",
+   "author": "@ale.uiux",
+   "author_name": "Ale • UX/UI Design • AI",
+   "url": "https://www.instagram.com/reel/DgXdjzSJmE4/",
+   "what": "6 animações de exclusão (deslizar, dispensar, desfazer, lixeira, chip, grade)",
+   "when": "Exclusão com o vão se fechando (§20)",
+   "caption": "Delete animation UI: 6 ways to make removing an item feel right 🗑️ Swipe to delete, dismiss a notification, undo snackbar, into the trash, chip remove and grid collapse, all live on real app screens. Use swipe to delete in mail and message lists, a flick to dismiss notifications, an undo snackbar when deleting can't be confirmed first, a fly-to-trash motion to show where files went, a smooth reflow when a filter chip is removed, and a grid that closes the gap in photo galleries. Always animate the gap closing so people never lose their place. 📌 Save it for your next design system. Which…",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "mobile"
+   ],
+   "skills": [
+    "ui-motion"
+   ],
+   "date_added": "2026-12-01T18:30:14Z",
+   "date_source": "git-doc",
+   "date_origin": "2026-11-29T19:12:04Z",
+   "duration": 10.0,
+   "aliases": [
+    "DgXdjzSJmE4.jpg"
+   ],
+   "image": "referencias/reels/DgXdjzSJmE4/frame-1.jpg",
+   "doc": "",
+   "skill_images": [
+    ".claude/skills/ui-motion/assets/visual-refs/DgXdjzSJmE4.jpg"
+   ],
+   "screens": [
+    "motion"
+   ],
+   "code": "REF-0231",
+   "media": [
+    {
+     "src": "media/REF-0231/1.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": 0.75
+    },
+    {
+     "src": "media/REF-0231/2.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": 4.25
+    },
+    {
+     "src": "media/REF-0231/3.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": 6.75
+    }
+   ],
+   "thumb": "media/REF-0231/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 1138,
+   "loop": {
+    "src": "media/REF-0231/loop.webp",
+    "w": 540,
+    "h": 960,
+    "dur": 4.0
+   },
+   "tags": [
+    "@ale.uiux",
+    "GER",
+    "micro-interação",
+    "mobile",
+    "motion",
+    "reel",
+    "referência",
+    "toast",
+    "ui-motion"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "DgXft7lEbL0",
+   "name": "App mobile \"Pinea\" de busca de árvores em liquid glass",
+   "author": "@felvrabr",
+   "author_name": "",
+   "url": "https://www.instagram.com/p/DgXft7lEbL0/",
+   "what": "Capa do conceito Pinea (liquid glass) (slide1)",
+   "when": "Vidro em app de celular (`dashboard-ui` `glassmorphism.md`)",
+   "caption": "apenas chamada para orçamento (\"Click the link in the bio to request a quote!\") e \"Follow @felvrabr for more UI & UX\".",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "mobile",
+    "desktop"
+   ],
+   "skills": [
+    "ux-patterns"
+   ],
+   "date_added": "2026-12-01T18:30:14Z",
+   "date_source": "git-doc",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "12_DgXft7lEbL0_1.jpg",
+    "12_DgXft7lEbL0_2.jpg",
+    "12_DgXft7lEbL0_3.jpg",
+    "12_DgXft7lEbL0_4.jpg",
+    "12_DgXft7lEbL0_5.jpg",
+    "DgXft7lEbL0_2.jpg"
+   ],
+   "image": "referencias/prints/12_DgXft7lEbL0_1.jpg",
+   "doc": "docs/achados/rodada-12.md",
+   "skill_images": [
+    ".claude/skills/ux-patterns/assets/visual-refs/DgXft7lEbL0_2.jpg"
+   ],
+   "screens": [
+    "formulário"
+   ],
+   "code": "REF-0232",
+   "media": [
+    {
+     "src": "media/REF-0232/1.jpg",
+     "w": 1080,
+     "h": 1350,
+     "t": null
+    },
+    {
+     "src": "media/REF-0232/2.jpg",
+     "w": 1080,
+     "h": 1350,
+     "t": null
+    },
+    {
+     "src": "media/REF-0232/3.jpg",
+     "w": 1080,
+     "h": 1350,
+     "t": null
+    },
+    {
+     "src": "media/REF-0232/4.jpg",
+     "w": 1080,
+     "h": 1350,
+     "t": null
+    }
+   ],
+   "thumb": "media/REF-0232/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 800,
+   "loop": null,
+   "tags": [
+    "@felvrabr",
+    "GER",
+    "carrossel",
+    "desktop",
+    "formulário",
+    "glassmorphism",
+    "mobile",
+    "referência",
+    "ux-patterns"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "DgXpCLoEo_r",
+   "name": "Dashboard de rede de recarga de carros elétricos (Voltera) em tablet",
+   "author": "@juicelab.uiux",
+   "author_name": "",
+   "url": "https://www.instagram.com/p/DgXpCLoEo_r/",
+   "what": "Dashboard Voltera de recarga de EV em tablet (slide1)",
+   "when": "Painel de operação com foto de produto como herói",
+   "caption": "\"Voltera, a smart EV charging network dashboard\" que reúne estações, analítica de energia, desempenho ao vivo e monitoramento; criado pela Juice Lab.",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "mobile",
+    "desktop"
+   ],
+   "skills": [
+    "dashboard-ui"
+   ],
+   "date_added": "2026-12-01T18:30:14Z",
+   "date_source": "git-doc",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "12_DgXpCLoEo_r_1.jpg",
+    "12_DgXpCLoEo_r_2.jpg",
+    "12_DgXpCLoEo_r_3.jpg",
+    "12_DgXpCLoEo_r_4.jpg",
+    "12_DgXpCLoEo_r_5.jpg",
+    "12_DgXpCLoEo_r_6.jpg",
+    "12_DgXpCLoEo_r_7.jpg",
+    "DgXpCLoEo_r_3.jpg"
+   ],
+   "image": "referencias/prints/12_DgXpCLoEo_r_1.jpg",
+   "doc": "docs/achados/rodada-12.md",
+   "skill_images": [
+    ".claude/skills/dashboard-ui/assets/visual-refs/DgXpCLoEo_r_3.jpg"
+   ],
+   "screens": [
+    "dashboard"
+   ],
+   "code": "REF-0233",
+   "media": [
+    {
+     "src": "media/REF-0233/1.jpg",
+     "w": 3276,
+     "h": 4095,
+     "t": null
+    },
+    {
+     "src": "media/REF-0233/2.jpg",
+     "w": 3276,
+     "h": 4095,
+     "t": null
+    },
+    {
+     "src": "media/REF-0233/3.jpg",
+     "w": 3276,
+     "h": 4095,
+     "t": null
+    },
+    {
+     "src": "media/REF-0233/4.jpg",
+     "w": 3276,
+     "h": 4095,
+     "t": null
+    }
+   ],
+   "thumb": "media/REF-0233/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 800,
+   "loop": null,
+   "tags": [
+    "@juicelab.uiux",
+    "GER",
+    "carrossel",
+    "dashboard",
+    "dashboard-ui",
+    "desktop",
+    "mobile",
+    "referência"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "reel",
+   "id_post": "DgZ7gWltPDc",
+   "name": "Pop-up animation ideas: 8 ways to open a dialog in your app 👇 1 Scale &…",
+   "author": "@ale.uiux",
+   "author_name": "Ale • UX/UI Design • AI",
+   "url": "https://www.instagram.com/reel/DgZ7gWltPDc/",
+   "what": "8 formas de abrir um modal (scale & fade, bottom sheet, spring, zoom do toque, blur, banner, flip 3D, morph)",
+   "when": "Escolher a entrada do modal (`micro-interactions.md` §20)",
+   "caption": "Pop-up animation ideas: 8 ways to open a dialog in your app 👇 1 Scale & fade, 2 Bottom sheet, 3 Spring pop, 4 Zoom from tap, 5 Blur in, 6 Top banner, 7 3D flip, 8 Morph. Use scale & fade for calm confirmations, a bottom sheet for thumb-friendly mobile actions, a spring pop for success states and a top banner when you shouldn't block the screen. Zoom from tap and morph keep context because the modal grows out of the button, blur in focuses a permission prompt, and a 3D flip makes a reward feel earned. Keep entrances around 0.3-0.6 s with ease-out motion. 📌 Save it for your next design system.…",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "mobile"
+   ],
+   "skills": [
+    "ui-motion"
+   ],
+   "date_added": "2026-12-01T18:30:14Z",
+   "date_source": "git-doc",
+   "date_origin": "2026-12-01T12:00:57Z",
+   "duration": 12.5,
+   "aliases": [
+    "DgZ7gWltPDc.jpg"
+   ],
+   "image": "referencias/reels/DgZ7gWltPDc/frame-1.jpg",
+   "doc": "",
+   "skill_images": [
+    ".claude/skills/ui-motion/assets/visual-refs/DgZ7gWltPDc.jpg"
+   ],
+   "screens": [
+    "onboarding",
+    "motion"
+   ],
+   "code": "REF-0234",
+   "media": [
+    {
+     "src": "media/REF-0234/1.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": 0.75
+    },
+    {
+     "src": "media/REF-0234/2.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": 5.25
+    },
+    {
+     "src": "media/REF-0234/3.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": 7.75
+    },
+    {
+     "src": "media/REF-0234/4.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": 11.25
+    }
+   ],
+   "thumb": "media/REF-0234/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 1138,
+   "loop": {
+    "src": "media/REF-0234/loop.webp",
+    "w": 540,
+    "h": 960,
+    "dur": 4.0
+   },
+   "tags": [
+    "3D",
+    "@ale.uiux",
+    "GER",
+    "IA",
+    "bottom sheet",
+    "botão",
+    "micro-interação",
+    "mobile",
+    "motion",
+    "onboarding",
+    "reel",
+    "referência",
+    "ui-motion"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "reel",
+   "id_post": "DgaSd-PT3g4",
+   "name": "Endocrinology patient chart dashboard 🩺 🛒 codeandchill",
+   "author": "@_code_and_chill_",
+   "author_name": "Code & Chill",
+   "url": "https://www.instagram.com/reel/DgaSd-PT3g4/",
+   "what": "cabeçalho do paciente com métricas; linha do tempo horizontal por mês com cards de glicose, sintomas e prescrições; tela de visitas com calendário",
+   "when": "dado clínico em linha do tempo por mês, um card por tipo de dado; nada animado em exame ou dose (§ \"nunca animar\")",
+   "caption": "Endocrinology patient chart dashboard 🩺 🛒 codeandchill.store/components/kurato #dashboard #dataviz #uianimation #webdesign #Frontend",
+   "segment": "SAU",
+   "segments": [
+    "SAU"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [
+    "segmento-saude"
+   ],
+   "date_added": "2026-12-01T18:30:14Z",
+   "date_source": "git-doc",
+   "date_origin": "2026-12-01T15:22:50Z",
+   "duration": 15.1,
+   "aliases": [
+    "DgaSd-PT3g4.jpg"
+   ],
+   "image": "referencias/reels/DgaSd-PT3g4/frame-1.jpg",
+   "doc": "",
+   "skill_images": [
+    ".claude/skills/segmento-saude/assets/visual-refs/DgaSd-PT3g4.jpg"
+   ],
+   "screens": [
+    "dashboard",
+    "motion"
+   ],
+   "code": "REF-0235",
+   "media": [
+    {
+     "src": "media/REF-0235/1.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": 2.75
+    },
+    {
+     "src": "media/REF-0235/2.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": 5.25
+    },
+    {
+     "src": "media/REF-0235/3.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": 10.25
+    },
+    {
+     "src": "media/REF-0235/4.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": 12.25
+    }
+   ],
+   "thumb": "media/REF-0235/1.jpg",
+   "thumb_w": 1080,
+   "thumb_h": 1920,
+   "loop": {
+    "src": "media/REF-0235/loop.webp",
+    "w": 540,
+    "h": 960,
+    "dur": 4.0
+   },
+   "tags": [
+    "@_code_and_chill_",
+    "SAU",
+    "dashboard",
+    "desktop",
+    "gráfico",
+    "motion",
+    "reel",
+    "referência",
+    "segmento-saude"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "reel",
+   "id_post": "DgaZrYdzt1B",
+   "name": "A stunning and modern Glassy Dashboard V58 featuring a premium dark…",
+   "author": "@code.xr",
+   "author_name": "Arastoo",
+   "url": "https://www.instagram.com/reel/DgaZrYdzt1B/",
+   "what": "navegação em pílulas no topo; funil de conversão em barras horizontais; \"Sales Cycle Velocity 34,8\"; colunas de etapas com cards",
+   "when": "funil em barras horizontais + KPI de ciclo de venda ao lado; vidro só sobre fundo rico e com contraste conferido (`dashboard-ui` `glassmorphism.md`)",
+   "caption": "A stunning and modern Glassy Dashboard V58 featuring a premium dark blue glassmorphism theme, glowing neon accents, smooth animations, and a futuristic dashboard experience. 💙 💎 Glassy Dashboard V58 ✨ Beautiful transparent glass effects ⚡ Smooth interactions with a premium UI ⚛️ React.js | CSS3 | HTML5 💬 Comment “Code” to get the complete source code! 👇 #webdevelopment #reactjs #frontend #javascript #css",
+   "segment": "CRM",
+   "segments": [
+    "CRM"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [
+    "segmento-crm"
+   ],
+   "date_added": "2026-12-01T18:30:14Z",
+   "date_source": "git-doc",
+   "date_origin": "2026-12-01T16:24:19Z",
+   "duration": 5.5,
+   "aliases": [
+    "DgaZrYdzt1B.jpg"
+   ],
+   "image": "referencias/reels/DgaZrYdzt1B/frame-1.jpg",
+   "doc": "",
+   "skill_images": [
+    ".claude/skills/segmento-crm/assets/visual-refs/DgaZrYdzt1B.jpg"
+   ],
+   "screens": [
+    "dashboard",
+    "motion",
+    "marca/cor"
+   ],
+   "code": "REF-0236",
+   "media": [
+    {
+     "src": "media/REF-0236/1.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": 0.75
+    },
+    {
+     "src": "media/REF-0236/2.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": 2.75
+    },
+    {
+     "src": "media/REF-0236/3.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": 3.75
+    }
+   ],
+   "thumb": "media/REF-0236/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 1138,
+   "loop": {
+    "src": "media/REF-0236/loop.webp",
+    "w": 540,
+    "h": 960,
+    "dur": 4.0
+   },
+   "tags": [
+    "@code.xr",
+    "CRM",
+    "dark mode",
+    "dashboard",
+    "desktop",
+    "glassmorphism",
+    "gráfico",
+    "marca/cor",
+    "micro-interação",
+    "motion",
+    "paleta",
+    "reel",
+    "referência",
+    "segmento-crm"
+   ],
+   "cited_by": []
   }
  ],
  "palettes": [
@@ -20143,6 +22241,478 @@
     "segmento"
    ],
    "source_posts": []
+  },
+  {
+   "name": "Apple Modern",
+   "kind": "papéis",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#F5F5F7"
+    },
+    {
+     "role": "superfície",
+     "name": "",
+     "hex": "#FFFFFF"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#1D1D1F"
+    },
+    {
+     "role": "texto 2",
+     "name": "",
+     "hex": "#6E6E73"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#007AFF"
+    },
+    {
+     "role": "apoio",
+     "name": "",
+     "hex": "#AAAAAA"
+    }
+   ],
+   "note": "Paleta com papéis declarados pela fonte.",
+   "brand_only": false,
+   "source": "rodada 12 `DgVUDPPEysa`",
+   "source_ids": [
+    "DgVUDPPEysa"
+   ],
+   "tokens": {
+    "bg": "#F5F5F7",
+    "surface": "#FFFFFF",
+    "text": "#1D1D1F",
+    "muted": "#6E6E73",
+    "border": "#D2D2D4",
+    "dark": false,
+    "action": "#007AFF",
+    "on_action": "#111111",
+    "action_text": "#0068D9",
+    "accent2": "#AAAAAA"
+   },
+   "contrast": {
+    "text": 15.5,
+    "muted": 4.7,
+    "action": 3.7,
+    "on_action": 4.7
+   },
+   "adjusted": true,
+   "code": "PAL-068",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#F5F5F7",
+    "#FFFFFF",
+    "#1D1D1F",
+    "#6E6E73",
+    "#007AFF",
+    "#AAAAAA"
+   ],
+   "tags": [
+    "#007AFF",
+    "#1D1D1F",
+    "#6E6E73",
+    "#AAAAAA",
+    "#F5F5F7",
+    "#FFFFFF",
+    "claro",
+    "paleta",
+    "papéis"
+   ],
+   "segment": "GER",
+   "ref_codes": [],
+   "source_posts": [
+    {
+     "code": "REF-0224",
+     "url": "https://www.instagram.com/p/DgVUDPPEysa/",
+     "author": "@figma.tutors",
+     "name": "Paletas \"caras\" no Figma: Apple Modern, Vibrant Sunset, Breeze…"
+    }
+   ]
+  },
+  {
+   "name": "Vibrant Sunset",
+   "kind": "papéis",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#EADADA"
+    },
+    {
+     "role": "superfície",
+     "name": "",
+     "hex": "#F6EEEE"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#4D3A4D"
+    },
+    {
+     "role": "texto 2",
+     "name": "",
+     "hex": "#7A5F78"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#BE5CA9"
+    },
+    {
+     "role": "apoio",
+     "name": "",
+     "hex": "#D59CC5"
+    }
+   ],
+   "note": "Paleta com papéis declarados pela fonte.",
+   "brand_only": false,
+   "source": "rodada 12 `DgVUDPPEysa`",
+   "source_ids": [
+    "DgVUDPPEysa"
+   ],
+   "tokens": {
+    "bg": "#EADADA",
+    "surface": "#F6EEEE",
+    "text": "#4D3A4D",
+    "muted": "#745A72",
+    "border": "#D1C0C3",
+    "dark": false,
+    "action": "#BE5CA9",
+    "on_action": "#111111",
+    "action_text": "#8E457F",
+    "accent2": "#D59CC5"
+   },
+   "contrast": {
+    "text": 7.7,
+    "muted": 4.5,
+    "action": 2.9,
+    "on_action": 4.8
+   },
+   "adjusted": true,
+   "code": "PAL-069",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#EADADA",
+    "#F6EEEE",
+    "#4D3A4D",
+    "#7A5F78",
+    "#BE5CA9",
+    "#D59CC5"
+   ],
+   "tags": [
+    "#4D3A4D",
+    "#7A5F78",
+    "#BE5CA9",
+    "#D59CC5",
+    "#EADADA",
+    "#F6EEEE",
+    "claro",
+    "paleta",
+    "papéis"
+   ],
+   "segment": "GER",
+   "ref_codes": [],
+   "source_posts": [
+    {
+     "code": "REF-0224",
+     "url": "https://www.instagram.com/p/DgVUDPPEysa/",
+     "author": "@figma.tutors",
+     "name": "Paletas \"caras\" no Figma: Apple Modern, Vibrant Sunset, Breeze…"
+    }
+   ]
+  },
+  {
+   "name": "Breeze",
+   "kind": "papéis",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#E8F6FF"
+    },
+    {
+     "role": "superfície",
+     "name": "",
+     "hex": "#FFFFFF"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#0B3D91"
+    },
+    {
+     "role": "texto 2",
+     "name": "",
+     "hex": "#3D5F8F"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#3BA7F2"
+    },
+    {
+     "role": "apoio",
+     "name": "",
+     "hex": "#7FE7D6"
+    }
+   ],
+   "note": "Paleta com papéis declarados pela fonte.",
+   "brand_only": false,
+   "source": "rodada 12 `DgVUDPPEysa`",
+   "source_ids": [
+    "DgVUDPPEysa"
+   ],
+   "tokens": {
+    "bg": "#E8F6FF",
+    "surface": "#FFFFFF",
+    "text": "#0B3D91",
+    "muted": "#3D5F8F",
+    "border": "#C5D8ED",
+    "dark": false,
+    "action": "#3BA7F2",
+    "on_action": "#111111",
+    "action_text": "#2975A9",
+    "accent2": "#7FE7D6"
+   },
+   "contrast": {
+    "text": 9.1,
+    "muted": 5.9,
+    "action": 2.4,
+    "on_action": 7.2
+   },
+   "adjusted": true,
+   "code": "PAL-070",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#E8F6FF",
+    "#FFFFFF",
+    "#0B3D91",
+    "#3D5F8F",
+    "#3BA7F2",
+    "#7FE7D6"
+   ],
+   "tags": [
+    "#0B3D91",
+    "#3BA7F2",
+    "#3D5F8F",
+    "#7FE7D6",
+    "#E8F6FF",
+    "#FFFFFF",
+    "claro",
+    "paleta",
+    "papéis"
+   ],
+   "segment": "GER",
+   "ref_codes": [],
+   "source_posts": [
+    {
+     "code": "REF-0224",
+     "url": "https://www.instagram.com/p/DgVUDPPEysa/",
+     "author": "@figma.tutors",
+     "name": "Paletas \"caras\" no Figma: Apple Modern, Vibrant Sunset, Breeze…"
+    }
+   ]
+  },
+  {
+   "name": "Minimal",
+   "kind": "papéis",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#F8F6EE"
+    },
+    {
+     "role": "superfície",
+     "name": "",
+     "hex": "#FFFFFF"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#2E3A2F"
+    },
+    {
+     "role": "texto 2",
+     "name": "",
+     "hex": "#6B7F5B"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#C96F4F"
+    },
+    {
+     "role": "apoio",
+     "name": "",
+     "hex": "#D9C9B2"
+    }
+   ],
+   "note": "Paleta com papéis declarados pela fonte.",
+   "brand_only": false,
+   "source": "rodada 12 `DgVUDPPEysa`",
+   "source_ids": [
+    "DgVUDPPEysa"
+   ],
+   "tokens": {
+    "bg": "#F8F6EE",
+    "surface": "#FFFFFF",
+    "text": "#2E3A2F",
+    "muted": "#607252",
+    "border": "#D8D8CF",
+    "dark": false,
+    "action": "#C96F4F",
+    "on_action": "#111111",
+    "action_text": "#A1593F",
+    "accent2": "#D9C9B2"
+   },
+   "contrast": {
+    "text": 11.0,
+    "muted": 4.8,
+    "action": 3.3,
+    "on_action": 5.3
+   },
+   "adjusted": true,
+   "code": "PAL-071",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#F8F6EE",
+    "#FFFFFF",
+    "#2E3A2F",
+    "#6B7F5B",
+    "#C96F4F",
+    "#D9C9B2"
+   ],
+   "tags": [
+    "#2E3A2F",
+    "#6B7F5B",
+    "#C96F4F",
+    "#D9C9B2",
+    "#F8F6EE",
+    "#FFFFFF",
+    "claro",
+    "paleta",
+    "papéis"
+   ],
+   "segment": "GER",
+   "ref_codes": [],
+   "source_posts": [
+    {
+     "code": "REF-0224",
+     "url": "https://www.instagram.com/p/DgVUDPPEysa/",
+     "author": "@figma.tutors",
+     "name": "Paletas \"caras\" no Figma: Apple Modern, Vibrant Sunset, Breeze…"
+    }
+   ]
+  },
+  {
+   "name": "Neon",
+   "kind": "papéis",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#EDE9FE"
+    },
+    {
+     "role": "superfície",
+     "name": "",
+     "hex": "#FFFFFF"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#0F172A"
+    },
+    {
+     "role": "texto 2",
+     "name": "",
+     "hex": "#4C4F6B"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#7C3AED"
+    },
+    {
+     "role": "apoio",
+     "name": "",
+     "hex": "#22D3EE"
+    },
+    {
+     "role": "apoio",
+     "name": "",
+     "hex": "#A78BFA"
+    }
+   ],
+   "note": "Paleta com papéis declarados pela fonte.",
+   "brand_only": true,
+   "source": "rodada 12 `DgVUDPPEysa`",
+   "source_ids": [
+    "DgVUDPPEysa"
+   ],
+   "tokens": {
+    "bg": "#EDE9FE",
+    "surface": "#FFFFFF",
+    "text": "#0F172A",
+    "muted": "#4C4F6B",
+    "border": "#C9C7DC",
+    "dark": false,
+    "action": "#7C3AED",
+    "on_action": "#FFFFFF",
+    "action_text": "#7C3AED",
+    "accent2": "#22D3EE"
+   },
+   "contrast": {
+    "text": 15.0,
+    "muted": 6.7,
+    "action": 4.8,
+    "on_action": 5.7
+   },
+   "adjusted": false,
+   "code": "PAL-072",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#EDE9FE",
+    "#FFFFFF",
+    "#0F172A",
+    "#4C4F6B",
+    "#7C3AED",
+    "#22D3EE",
+    "#A78BFA"
+   ],
+   "tags": [
+    "#0F172A",
+    "#22D3EE",
+    "#4C4F6B",
+    "#7C3AED",
+    "#A78BFA",
+    "#EDE9FE",
+    "#FFFFFF",
+    "claro",
+    "paleta",
+    "papéis"
+   ],
+   "segment": "GER",
+   "ref_codes": [],
+   "source_posts": [
+    {
+     "code": "REF-0224",
+     "url": "https://www.instagram.com/p/DgVUDPPEysa/",
+     "author": "@figma.tutors",
+     "name": "Paletas \"caras\" no Figma: Apple Modern, Vibrant Sunset, Breeze…"
+    }
+   ]
   }
  ],
  "hidden_references": [
@@ -20685,6 +23255,195 @@
    "motivo": "página de galeria (SiteInspire, repetida)",
    "url": "https://www.siteinspire.com/websites",
    "author": "SiteInspire"
+  },
+  {
+   "code": "REF-0191",
+   "id_post": "DbI2iubT1yA",
+   "name": "Top 4 UI Libraries every vibe coder should know 💻 👨🏻‍💻",
+   "classe": "ferramenta",
+   "motivo": "lista de bibliotecas de UI sem nomes legíveis",
+   "url": "https://www.instagram.com/reel/DbI2iubT1yA/",
+   "author": "@kevin.snippet"
+  },
+  {
+   "code": "REF-0194",
+   "id_post": "Df-eTewjqrR",
+   "name": "Comenta ESTILO que eu te mando o guia completo com as 30 palavras 👇…",
+   "classe": "regra",
+   "motivo": "pedir estilo pelo nome + frase (design-direction, claude-web-design-workflow.md)",
+   "url": "https://www.instagram.com/reel/Df-eTewjqrR/",
+   "author": "@rodrigotadewald"
+  },
+  {
+   "code": "REF-0195",
+   "id_post": "Df2Ppf2DMQF",
+   "name": "Ferramentas para devs em 2026 (Neon, Cue, Beautiful UI, Neuform, UI…",
+   "classe": "ferramenta",
+   "motivo": "ferramentas para devs (ui-motion react-bits.md)",
+   "url": "https://www.instagram.com/p/Df2Ppf2DMQF/",
+   "author": "@suraj.dsgn"
+  },
+  {
+   "code": "REF-0196",
+   "id_post": "Df7ehKURrLy",
+   "name": "The skill that teaches Claude all of this is in my bio!",
+   "classe": "regra",
+   "motivo": "princípios de UX e animação (ui-motion §20)",
+   "url": "https://www.instagram.com/reel/Df7ehKURrLy/",
+   "author": "@bendoescareer"
+  },
+  {
+   "code": "REF-0198",
+   "id_post": "DfG-qmXJ84Y",
+   "name": "The skill library for pro designers",
+   "classe": "ferramenta",
+   "motivo": "biblioteca de skills; regra de especificar animação (ui-motion §20)",
+   "url": "https://www.instagram.com/reel/DfG-qmXJ84Y/",
+   "author": "@griffinwooldridge1"
+  },
+  {
+   "code": "REF-0201",
+   "id_post": "DfiTf5CDU2o",
+   "name": "Guia completo pra você NUNCA criar designs feios assim 👇 (anota tudo… e…",
+   "classe": "regra",
+   "motivo": "fluxo rascunho → HTML com IA (design-direction, claude-web-design-workflow.md)",
+   "url": "https://www.instagram.com/reel/DfiTf5CDU2o/",
+   "author": "@rodrigotadewald"
+  },
+  {
+   "code": "REF-0204",
+   "id_post": "DfuZApgB38D",
+   "name": "Stop using px for everything 😤 Here's what each CSS unit REALLY does 👇…",
+   "classe": "regra",
+   "motivo": "unidades CSS (ux-patterns §14)",
+   "url": "https://www.instagram.com/reel/DfuZApgB38D/",
+   "author": "@codingwithabdullah"
+  },
+  {
+   "code": "REF-0207",
+   "id_post": "DgCfkfij01Y",
+   "name": "Skills para agentes de IA desenharem em 3D, motion e canvas real (Parte…",
+   "classe": "ferramenta",
+   "motivo": "skills de 3D, vídeo e referência para agentes (ui-motion react-bits.md)",
+   "url": "https://www.instagram.com/p/DgCfkfij01Y/",
+   "author": "@thebotfather.ai"
+  },
+  {
+   "code": "REF-0208",
+   "id_post": "DgE2u_KjiC_",
+   "name": "8 sites para designers (decks, ícones, tipografia, motion)",
+   "classe": "ferramenta",
+   "motivo": "sites para designers (ui-motion react-bits.md)",
+   "url": "https://www.instagram.com/p/DgE2u_KjiC_/",
+   "author": "@noahelhadedy"
+  },
+  {
+   "code": "REF-0211",
+   "id_post": "DgIV5fSk3tP",
+   "name": "Comente \"CQTGR\" e eu te mando o link com as categorias que valem mais a…",
+   "classe": "ferramenta",
+   "motivo": "site Designeer (ui-motion react-bits.md)",
+   "url": "https://www.instagram.com/reel/DgIV5fSk3tP/",
+   "author": "@fabianocarvalhojr"
+  },
+  {
+   "code": "REF-0214",
+   "id_post": "DgPhdl4liTC",
+   "name": "7 bibliotecas para fugir do \"AI slop\" (kits, animações, design system…",
+   "classe": "ferramenta",
+   "motivo": "bibliotecas contra AI slop (ui-motion react-bits.md)",
+   "url": "https://www.instagram.com/p/DgPhdl4liTC/",
+   "author": "@ux.amish"
+  },
+  {
+   "code": "REF-0216",
+   "id_post": "DgQQryFoVfl",
+   "name": "Rounded squares and squircles aren't quite the same thing",
+   "classe": "regra",
+   "motivo": "squircle × raio comum (ux-patterns §14)",
+   "url": "https://www.instagram.com/reel/DgQQryFoVfl/",
+   "author": "@zentiogrid"
+  },
+  {
+   "code": "REF-0217",
+   "id_post": "DgQUXO3JFKJ",
+   "name": "Os dois botões têm o mesmo peso",
+   "classe": "regra",
+   "motivo": "ação principal × secundária (ux-patterns §14)",
+   "url": "https://www.instagram.com/reel/DgQUXO3JFKJ/",
+   "author": "@falandocomdaniel"
+  },
+  {
+   "code": "REF-0218",
+   "id_post": "DgR4kPmCYbk",
+   "name": "Tempos de animação de UI (100/300/500 ms, ease-out)",
+   "classe": "regra",
+   "motivo": "tempos de animação por tamanho (ui-motion micro-interactions §20)",
+   "url": "https://www.instagram.com/p/DgR4kPmCYbk/",
+   "author": "@uxbrainy"
+  },
+  {
+   "code": "REF-0220",
+   "id_post": "DgSjO30iHnG",
+   "name": "5 bibliotecas de componentes UI (Magic UI, Hero UI, COSS UI, Nextra…",
+   "classe": "ferramenta",
+   "motivo": "bibliotecas de componentes (ui-motion react-bits.md)",
+   "url": "https://www.instagram.com/p/DgSjO30iHnG/",
+   "author": "@suraj.dsgn"
+  },
+  {
+   "code": "REF-0221",
+   "id_post": "DgTFLQespZg",
+   "name": "Everyone is using the apple-design skill (not actually made by apple…",
+   "classe": "ferramenta",
+   "motivo": "skill apple-design (ui-motion §20)",
+   "url": "https://www.instagram.com/reel/DgTFLQespZg/",
+   "author": "@anthonyalxnder"
+  },
+  {
+   "code": "REF-0222",
+   "id_post": "DgUIuYshfmT",
+   "name": "Your UI designs are about to level up 🚀 Here are 3 must-have UI…",
+   "classe": "ferramenta",
+   "motivo": "lista de bibliotecas de UI (ui-motion react-bits.md)",
+   "url": "https://www.instagram.com/reel/DgUIuYshfmT/",
+   "author": "@alphenex.ai"
+  },
+  {
+   "code": "REF-0224",
+   "id_post": "DgVUDPPEysa",
+   "name": "Paletas \"caras\" no Figma: Apple Modern, Vibrant Sunset, Breeze…",
+   "classe": "paleta",
+   "motivo": "5 paletas com papéis; estão na aba Paletas (PAL-068 a PAL-072)",
+   "url": "https://www.instagram.com/p/DgVUDPPEysa/",
+   "author": "@figma.tutors"
+  },
+  {
+   "code": "REF-0225",
+   "id_post": "DgWIRkYtR2T",
+   "name": "Here are 10 UX/UI tips that make websites easier to use",
+   "classe": "regra",
+   "motivo": "10 dicas de site (ux-patterns §14)",
+   "url": "https://www.instagram.com/reel/DgWIRkYtR2T/",
+   "author": "@theecommguy"
+  },
+  {
+   "code": "REF-0228",
+   "id_post": "DgX5GxIFg6V",
+   "name": "Abas roláveis acessíveis: 5 detalhes (fade, botões, foco)",
+   "classe": "regra",
+   "motivo": "abas roláveis acessíveis (ux-patterns §14)",
+   "url": "https://www.instagram.com/p/DgX5GxIFg6V/",
+   "author": "@ariakitjs"
+  },
+  {
+   "code": "REF-0229",
+   "id_post": "DgX7LReu6JN",
+   "name": "Follow for more tips on building app flows",
+   "classe": "regra",
+   "motivo": "onboarding por convite e dicas em sequência (ux-patterns §14)",
+   "url": "https://www.instagram.com/reel/DgX7LReu6JN/",
+   "author": "@gadirlabs"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-30T23:10:33Z",
+ "gerado_em": "2026-12-01T18:39:35Z",
  "fontes": {
   "scratch": "<scratchpad da sessão>",
   "pastas": [
@@ -17,7 +17,8 @@
    "jpg-new/rodada-7",
    "nova/jpg9",
    "r10/jpg",
-   "r11/jpg"
+   "r11/jpg",
+   "r12/jpg"
   ],
   "chats": [
    "4bf5eb8d-chat.md",
@@ -10438,6 +10439,3244 @@
    },
    "fonte": "r11/jpg",
    "doc": ""
+  },
+  {
+   "id_post": "DbI2iubT1yA",
+   "tipo": "reel",
+   "autor": "@kevin.snippet",
+   "autor_nome": "kevin Developer | Coding",
+   "legenda": "Top 4 UI Libraries every vibe coder should know 💻 👨🏻‍💻",
+   "legenda_completa": "Top 4 UI Libraries every vibe coder should know 💻 👨🏻‍💻",
+   "url": "https://www.instagram.com/reel/DbI2iubT1yA/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": "2026-07-23T14:14:48Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "mobile"
+   ],
+   "o_que_mostra": "",
+   "transcricao": "",
+   "tags": [],
+   "skills": [],
+   "duracao": 47.8,
+   "arquivos": {
+    "frames": [
+     {
+      "arquivo": "reels/DbI2iubT1yA/frame-1.jpg",
+      "t": 8.75,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DbI2iubT1yA/frame-2.jpg",
+      "t": 20.75,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DbI2iubT1yA/frame-3.jpg",
+      "t": 34.75,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DbI2iubT1yA/frame-4.jpg",
+      "t": 45.75,
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "loop": {
+     "arquivo": "reels/DbI2iubT1yA/loop.webp",
+     "inicio": 18.5,
+     "duracao": 4.0,
+     "w": 540,
+     "h": 960,
+     "fps": 12,
+     "bytes": 644004
+    },
+    "imagem": "reels/DbI2iubT1yA/frame-1.jpg"
+   },
+   "fonte": "ig/vid_hd",
+   "origem_video": "ig/vid_hd/DbI2iubT1yA.mp4",
+   "video_w": 1080,
+   "video_h": 1920,
+   "curadoria": {
+    "classe": "ferramenta",
+    "motivo": "lista de bibliotecas de UI sem nomes legíveis"
+   }
+  },
+  {
+   "id_post": "DdgPH-poGbJ",
+   "tipo": "reel",
+   "autor": "@adilet.fndr",
+   "autor_nome": "Adilet",
+   "legenda": "These orb animations are everywhere right now — and somebody just open-sourced them 🔮 It’s called Thinking Orbs: nine dotted orbs, one for each state your…",
+   "legenda_completa": "These orb animations are everywhere right now — and somebody just open-sourced them 🔮 It’s called Thinking Orbs: nine dotted orbs, one for each state your product goes through — working, searching, solving, listening, connecting, weaving, composing, breathing, shaping. Why I keep reaching for them: → they replace the generic spinner in any “waiting” state and actually say what’s happening → two tuned sizes (64 for chat, 20 for inline text), auto light/dark from your page → plain 2D canvas — no WebGL, no filters — so nothing slows a page down → respect prefers-reduced-motion out of the box (static frame, still themed) → MIT — ship them in a paid product without asking anyone One npm install, one component, one prop. Comment “ORBS” and I’ll send you the repo + the guide (install, all nine states, props, licence) in your DMs. #uidesign #reactjs #frontend #aiux #opensource",
+   "url": "https://www.instagram.com/reel/DdgPH-poGbJ/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": "2026-09-20T09:14:07Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "mobile"
+   ],
+   "o_que_mostra": "orbes pontilhados de espera com o nome da etapa; tamanhos 64 e 20px",
+   "transcricao": "",
+   "tags": [
+    "dark mode",
+    "micro-interação",
+    "motion"
+   ],
+   "skills": [
+    "ui-motion"
+   ],
+   "duracao": 31.9,
+   "arquivos": {
+    "frames": [
+     {
+      "arquivo": "reels/DdgPH-poGbJ/frame-1.jpg",
+      "t": 6.25,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DdgPH-poGbJ/frame-2.jpg",
+      "t": 10.25,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DdgPH-poGbJ/frame-3.jpg",
+      "t": 22.25,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DdgPH-poGbJ/frame-4.jpg",
+      "t": 27.75,
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "loop": {
+     "arquivo": "reels/DdgPH-poGbJ/loop.webp",
+     "inicio": 15.5,
+     "duracao": 4.0,
+     "w": 540,
+     "h": 960,
+     "fps": 12,
+     "bytes": 101202
+    },
+    "imagem": "reels/DdgPH-poGbJ/frame-1.jpg"
+   },
+   "fonte": "ig/vid_hd",
+   "origem_video": "ig/vid_hd/DdgPH-poGbJ.mp4",
+   "video_w": 1080,
+   "video_h": 1920
+  },
+  {
+   "id_post": "De_78COzoPO",
+   "tipo": "reel",
+   "autor": "@code.xr",
+   "autor_nome": "Arastoo",
+   "legenda": "Glasssy Dashboard V5 Modern & Premium UI ✨ A sleek glassmorphism dashboard featuring elegant translucent cards, modern analytics, smooth charts, and a clean…",
+   "legenda_completa": "Glasssy Dashboard V5 Modern & Premium UI ✨ A sleek glassmorphism dashboard featuring elegant translucent cards, modern analytics, smooth charts, and a clean blue-and-white design for a premium user experience. 🚀 💎 Premium Glassmorphism UI 📊 Modern Analytics & Data Visualization 📱 Fully Responsive Design ⚛️ React.js | Tailwind CSS | Redux Toolkit #webdevelopment #reactjs #frontend #javascript #css",
+   "url": "https://www.instagram.com/reel/De_78COzoPO/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": "2026-10-27T13:13:54Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "janela de dashboard de vidro azul-acinzentado sobre foto de sala ao pôr do sol",
+   "transcricao": "",
+   "tags": [
+    "dashboard",
+    "glassmorphism",
+    "gráfico"
+   ],
+   "skills": [
+    "dashboard-ui"
+   ],
+   "duracao": 5.7,
+   "arquivos": {
+    "frames": [
+     {
+      "arquivo": "reels/De_78COzoPO/frame-1.jpg",
+      "t": 0.75,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/De_78COzoPO/frame-2.jpg",
+      "t": 3.75,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/De_78COzoPO/frame-3.jpg",
+      "t": 4.75,
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "loop": {
+     "arquivo": "reels/De_78COzoPO/loop.webp",
+     "inicio": 0.0,
+     "duracao": 4.0,
+     "w": 540,
+     "h": 960,
+     "fps": 12,
+     "bytes": 266370
+    },
+    "imagem": "reels/De_78COzoPO/frame-1.jpg"
+   },
+   "fonte": "ig/vid_hd",
+   "origem_video": "ig/vid_hd/De_78COzoPO.mp4",
+   "video_w": 1440,
+   "video_h": 2560
+  },
+  {
+   "id_post": "Df-eTewjqrR",
+   "tipo": "reel",
+   "autor": "@rodrigotadewald",
+   "autor_nome": "Rodrigo Tadewald",
+   "legenda": "Comenta ESTILO que eu te mando o guia completo com as 30 palavras 👇 Quando você pede \"um dashboard bonito e moderno\", a IA vai pra média: fundo cinza, roxo…",
+   "legenda_completa": "Comenta ESTILO que eu te mando o guia completo com as 30 palavras 👇 Quando você pede \"um dashboard bonito e moderno\", a IA vai pra média: fundo cinza, roxo, cards brancos e emoji em cada número. Eu rodei o mesmo prompt três vezes no Claude e saíram três dashboards praticamente iguais. O que muda o jogo é dizer o estilo pelo nome... e descrever ele numa frase. O formato que eu uso: \"Crie um dashboard de vendas no estilo <nome>: <frase descrevendo o estilo>\" Três que eu testei e funcionaram muito bem: Skeuomorphism: objetos que imitam materiais reais, couro costurado, cartões saindo da carteira, botões de metal com relevo. Blueprint: fundo azul de cianotipia, linhas brancas finas, grade milimetrada, cotas e anotações como num desenho de engenharia. Neo-Brutalism: fundo creme, cartões com borda preta grossa e sombra preta dura, cores primárias chapadas e botões que parecem apertáveis. Um detalhe que aprendi testando: só o nome do estilo às vezes não basta. Na primeira versão, o Liquid Glass saiu quase igual ao original. Quando a frase disse o fundo, as cores e as sombras exatas, aí virou. No guia estão os 30 estilos, cada um com a frase pronta e o antes e depois a partir do mesmo…",
+   "url": "https://www.instagram.com/reel/Df-eTewjqrR/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": "2026-11-20T20:06:22Z",
+   "segmentos": [
+    "FIN",
+    "CRM"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "",
+   "transcricao": "",
+   "tags": [
+    "IA",
+    "dashboard",
+    "detalhe",
+    "glassmorphism",
+    "marca/cor",
+    "paleta"
+   ],
+   "skills": [],
+   "duracao": 37.0,
+   "arquivos": {
+    "frames": [
+     {
+      "arquivo": "reels/Df-eTewjqrR/frame-1.jpg",
+      "t": 2.75,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/Df-eTewjqrR/frame-2.jpg",
+      "t": 15.75,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/Df-eTewjqrR/frame-3.jpg",
+      "t": 22.25,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/Df-eTewjqrR/frame-4.jpg",
+      "t": 30.75,
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "loop": {
+     "arquivo": "reels/Df-eTewjqrR/loop.webp",
+     "inicio": 4.5,
+     "duracao": 3.5,
+     "w": 540,
+     "h": 960,
+     "fps": 10,
+     "bytes": 712812
+    },
+    "imagem": "reels/Df-eTewjqrR/frame-1.jpg"
+   },
+   "fonte": "ig/vid_hd",
+   "origem_video": "ig/vid_hd/Df-eTewjqrR.mp4",
+   "video_w": 1080,
+   "video_h": 1920,
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "pedir estilo pelo nome + frase (design-direction, claude-web-design-workflow.md)"
+   }
+  },
+  {
+   "id_post": "Df2Ppf2DMQF",
+   "tipo": "carrossel",
+   "autor": "@suraj.dsgn",
+   "autor_nome": "",
+   "nome": "Ferramentas para devs em 2026 (Neon, Cue, Beautiful UI, Neuform, UI Skills)",
+   "legenda": "ferramentas para acelerar o fluxo de desenvolvimento; \"comente Link\" para receber todas.",
+   "legenda_completa": "ferramentas para acelerar o fluxo de desenvolvimento; \"comente Link\" para receber todas.",
+   "url": "https://www.instagram.com/p/Df2Ppf2DMQF/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": null,
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "website"
+   ],
+   "o_que_mostra": "Ferramentas para devs (capa, Neuform, UI Skills) (slide1)",
+   "tags": [],
+   "skills": [],
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/12_Df2Ppf2DMQF_1.jpg",
+      "w": 1440,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/12_Df2Ppf2DMQF_2.jpg",
+      "w": 1440,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/12_Df2Ppf2DMQF_3.jpg",
+      "w": 1440,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/12_Df2Ppf2DMQF_4.jpg",
+      "w": 1440,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/12_Df2Ppf2DMQF_5.jpg",
+      "w": 1440,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/12_Df2Ppf2DMQF_6.jpg",
+      "w": 1440,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/12_Df2Ppf2DMQF_7.jpg",
+      "w": 1440,
+      "h": 1920
+     }
+    ],
+    "imagem": "prints/12_Df2Ppf2DMQF_1.jpg"
+   },
+   "fonte": "r12/jpg",
+   "doc": "docs/achados/rodada-12.md",
+   "curadoria": {
+    "classe": "ferramenta",
+    "motivo": "ferramentas para devs (ui-motion react-bits.md)"
+   }
+  },
+  {
+   "id_post": "Df7ehKURrLy",
+   "tipo": "reel",
+   "autor": "@bendoescareer",
+   "autor_nome": "",
+   "legenda": "The skill that teaches Claude all of this is in my bio! ALL 19 Terms: - Exaggeration: Exaggerate feedback to emphasize the moment - Origin awareness: things…",
+   "legenda_completa": "The skill that teaches Claude all of this is in my bio! ALL 19 Terms: - Exaggeration: Exaggerate feedback to emphasize the moment - Origin awareness: things grow out of where the mouse is clicked/finger is tapped, not from an arbitrary center point - Staggering: bring things in one after another, not all in unison - Squash and stretch: things squish on impact and stretch in motion - Rubber banding: pull past the end and it stretches and springs back upon release - Doherty threshold: response within 400ms - Anticipation: a small wind-up/charge up signalling a UI animation - Fitts’s law: bigger, closer targets are more convenient to click/tap - Slow in, slow out: dynamic movement characteristics appear less robotic - Hick’s law: more choices = slower decisions - Follow-through: the details keep moving a beat after the main feature stops moving - Arcs: move in an arc path, not straight lines - Von Restorff effect: the one that looks different is more salient - Timing: Keep UI animations under 300ms - Interruptible motion: let people change their mind mid-animation to cancel a button press - Secondary action: a small flourish that backs up the main action - Solid drawing: give flat…",
+   "url": "https://www.instagram.com/reel/Df7ehKURrLy/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": "2026-11-19T16:10:56Z",
+   "segmentos": [
+    "JUR"
+   ],
+   "plataformas": [
+    "mobile"
+   ],
+   "o_que_mostra": "",
+   "transcricao": "",
+   "tags": [
+    "IA",
+    "botão",
+    "leis de UX",
+    "lista/tabela",
+    "micro-interação",
+    "motion"
+   ],
+   "skills": [],
+   "duracao": 21.0,
+   "arquivos": {
+    "frames": [
+     {
+      "arquivo": "reels/Df7ehKURrLy/frame-1.jpg",
+      "t": 2.75,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/Df7ehKURrLy/frame-2.jpg",
+      "t": 8.75,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/Df7ehKURrLy/frame-3.jpg",
+      "t": 12.25,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/Df7ehKURrLy/frame-4.jpg",
+      "t": 19.25,
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "loop": {
+     "arquivo": "reels/Df7ehKURrLy/loop.webp",
+     "inicio": 2.5,
+     "duracao": 4.0,
+     "w": 540,
+     "h": 960,
+     "fps": 12,
+     "bytes": 600268
+    },
+    "imagem": "reels/Df7ehKURrLy/frame-1.jpg"
+   },
+   "fonte": "ig/vid_hd",
+   "origem_video": "ig/vid_hd/Df7ehKURrLy.mp4",
+   "video_w": 1080,
+   "video_h": 1920,
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "princípios de UX e animação (ui-motion §20)"
+   }
+  },
+  {
+   "id_post": "Df9xVKTMLA4",
+   "tipo": "reel",
+   "autor": "@himco.design",
+   "autor_nome": "Him&Co",
+   "legenda": "Turn by turn, lit up in orange 🧭🔥 💬 Comment “TURN” for the file. 🌶️🔥🚀",
+   "legenda_completa": "Turn by turn, lit up in orange 🧭🔥 💬 Comment “TURN” for the file. #figmamotion #motiondesign #uianimation #figma #figmadesign #navigationui #navigation #mapsapp #glowdesign #darkui #widgetdesign #appdesign #uidesign #uxdesign #microinteractions #animation #motiongraphics #designinspiration #figmacommunity #interactiondesign #visualdesign #designdaily #uimotion #prototype #madewithfigma🌶️🔥🚀",
+   "url": "https://www.instagram.com/reel/Df9xVKTMLA4/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": "2026-11-20T13:33:02Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "mobile"
+   ],
+   "o_que_mostra": "widget de navegação curva a curva: card grafite, via com brilho laranja, distância",
+   "transcricao": "",
+   "tags": [
+    "dark mode",
+    "gráfico",
+    "login",
+    "micro-interação",
+    "motion"
+   ],
+   "skills": [
+    "ux-patterns"
+   ],
+   "duracao": 10.0,
+   "arquivos": {
+    "frames": [
+     {
+      "arquivo": "reels/Df9xVKTMLA4/frame-1.jpg",
+      "t": 1.25,
+      "w": 1078,
+      "h": 1348
+     },
+     {
+      "arquivo": "reels/Df9xVKTMLA4/frame-2.jpg",
+      "t": 4.25,
+      "w": 1078,
+      "h": 1348
+     },
+     {
+      "arquivo": "reels/Df9xVKTMLA4/frame-3.jpg",
+      "t": 6.25,
+      "w": 1078,
+      "h": 1348
+     }
+    ],
+    "loop": {
+     "arquivo": "reels/Df9xVKTMLA4/loop.webp",
+     "inicio": 2.0,
+     "duracao": 4.0,
+     "w": 540,
+     "h": 676,
+     "fps": 12,
+     "bytes": 114646
+    },
+    "imagem": "reels/Df9xVKTMLA4/frame-1.jpg"
+   },
+   "fonte": "ig/vid_hd",
+   "origem_video": "ig/vid_hd/Df9xVKTMLA4.mp4",
+   "video_w": 1078,
+   "video_h": 1348
+  },
+  {
+   "id_post": "DfG-qmXJ84Y",
+   "tipo": "reel",
+   "autor": "@griffinwooldridge1",
+   "autor_nome": "Griffin Wooldridge",
+   "legenda": "The skill library for pro designers",
+   "legenda_completa": "The skill library for pro designers",
+   "url": "https://www.instagram.com/reel/DfG-qmXJ84Y/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": "2026-10-30T06:50:05Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "mobile"
+   ],
+   "o_que_mostra": "",
+   "transcricao": "",
+   "tags": [],
+   "skills": [],
+   "duracao": 43.8,
+   "arquivos": {
+    "frames": [
+     {
+      "arquivo": "reels/DfG-qmXJ84Y/frame-1.jpg",
+      "t": 8.75,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DfG-qmXJ84Y/frame-2.jpg",
+      "t": 18.25,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DfG-qmXJ84Y/frame-3.jpg",
+      "t": 26.75,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DfG-qmXJ84Y/frame-4.jpg",
+      "t": 41.75,
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "loop": {
+     "arquivo": "reels/DfG-qmXJ84Y/loop.webp",
+     "inicio": 4.5,
+     "duracao": 4.0,
+     "w": 540,
+     "h": 960,
+     "fps": 12,
+     "bytes": 597606
+    },
+    "imagem": "reels/DfG-qmXJ84Y/frame-1.jpg"
+   },
+   "fonte": "ig/vid_hd",
+   "origem_video": "ig/vid_hd/DfG-qmXJ84Y.mp4",
+   "video_w": 1080,
+   "video_h": 1920,
+   "curadoria": {
+    "classe": "ferramenta",
+    "motivo": "biblioteca de skills; regra de especificar animação (ui-motion §20)"
+   }
+  },
+  {
+   "id_post": "DfM_ubKmeEJ",
+   "tipo": "carrossel",
+   "autor": "@juicelab.uiux",
+   "autor_nome": "",
+   "nome": "App mobile de automóveis de luxo (chat, reserva de visita)",
+   "legenda": "luxo é ter as opções certas sem esforço; encontrar o carro ideal, comparar veículos premium e agendar visita privada num fluxo único; Juice Lab.",
+   "legenda_completa": "luxo é ter as opções certas sem esforço; encontrar o carro ideal, comparar veículos premium e agendar visita privada num fluxo único; Juice Lab.",
+   "url": "https://www.instagram.com/p/DfM_ubKmeEJ/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": null,
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "mobile"
+   ],
+   "o_que_mostra": "Três telas do app de automóveis de luxo (slide1)",
+   "tags": [
+    "mobile"
+   ],
+   "skills": [
+    "ux-patterns"
+   ],
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/12_DfM_ubKmeEJ_1.jpg",
+      "w": 3276,
+      "h": 4095
+     },
+     {
+      "arquivo": "prints/12_DfM_ubKmeEJ_2.jpg",
+      "w": 3276,
+      "h": 4095
+     },
+     {
+      "arquivo": "prints/12_DfM_ubKmeEJ_3.jpg",
+      "w": 3276,
+      "h": 4095
+     },
+     {
+      "arquivo": "prints/12_DfM_ubKmeEJ_4.jpg",
+      "w": 3276,
+      "h": 4095
+     },
+     {
+      "arquivo": "prints/12_DfM_ubKmeEJ_5.jpg",
+      "w": 3276,
+      "h": 4095
+     }
+    ],
+    "imagem": "prints/12_DfM_ubKmeEJ_1.jpg"
+   },
+   "fonte": "r12/jpg",
+   "doc": "docs/achados/rodada-12.md"
+  },
+  {
+   "id_post": "DfcPYMcjdp3",
+   "tipo": "reel",
+   "autor": "@ui_motion_prompts",
+   "autor_nome": "U I  ×  motion_prompts",
+   "legenda": "Progress Steps Part 1 — six classic step indicators for checkout flows. Which one would you use? Comment the number 👇 ステップ表示の演出 その1。あなたのアプリならどれ？番号で教えてください。…",
+   "legenda_completa": "Progress Steps Part 1 — six classic step indicators for checkout flows. Which one would you use? Comment the number 👇 ステップ表示の演出 その1。あなたのアプリならどれ？番号で教えてください。 Free prompts → link in bio #uidesign #microinteractions #uxdesign #vibecoding #UIデザイン",
+   "url": "https://www.instagram.com/reel/DfcPYMcjdp3/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": "2026-11-07T13:01:21Z",
+   "segmentos": [
+    "FIN",
+    "MPE"
+   ],
+   "plataformas": [
+    "mobile"
+   ],
+   "o_que_mostra": "6 indicadores de etapas para checkout (números, barra segmentada, ícones, trilha, setas, anel)",
+   "transcricao": "",
+   "tags": [
+    "IA",
+    "formulário",
+    "gamificação",
+    "micro-interação",
+    "motion"
+   ],
+   "skills": [
+    "ux-patterns"
+   ],
+   "duracao": 12.0,
+   "arquivos": {
+    "frames": [
+     {
+      "arquivo": "reels/DfcPYMcjdp3/frame-1.jpg",
+      "t": 2.25,
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "arquivo": "reels/DfcPYMcjdp3/frame-2.jpg",
+      "t": 5.25,
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "arquivo": "reels/DfcPYMcjdp3/frame-3.jpg",
+      "t": 6.75,
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "arquivo": "reels/DfcPYMcjdp3/frame-4.jpg",
+      "t": 10.25,
+      "w": 720,
+      "h": 1280
+     }
+    ],
+    "loop": {
+     "arquivo": "reels/DfcPYMcjdp3/loop.webp",
+     "inicio": 3.0,
+     "duracao": 4.0,
+     "w": 540,
+     "h": 960,
+     "fps": 12,
+     "bytes": 239880
+    },
+    "imagem": "reels/DfcPYMcjdp3/frame-1.jpg"
+   },
+   "fonte": "ig/vid_hd",
+   "origem_video": "ig/vid_hd/DfcPYMcjdp3.mp4",
+   "video_w": 720,
+   "video_h": 1280
+  },
+  {
+   "id_post": "DfiTf5CDU2o",
+   "tipo": "reel",
+   "autor": "@rodrigotadewald",
+   "autor_nome": "Rodrigo Tadewald",
+   "legenda": "Guia completo pra você NUNCA criar designs feios assim 👇 (anota tudo… e faz exatamente o contrário) Erro 1: começar por um rascunho Antes de abrir qualquer…",
+   "legenda_completa": "Guia completo pra você NUNCA criar designs feios assim 👇 (anota tudo… e faz exatamente o contrário) Erro 1: começar por um rascunho Antes de abrir qualquer ferramenta, eu desenho a tela. Pode ser no papel mesmo… caixas, onde vai o menu, onde vai o gráfico. Péssima ideia: assim a IA já sabe exatamente o que você quer. Erro 2: transformar o rascunho em wireframe Mando a foto do rascunho pra IA e uso a minha skill draw-wireframe, que devolve um wireframe em SVG, limpinho, em tons de cinza. Pronto: a estrutura da página fica definida antes de qualquer cor… um absurdo. Erro 3: buscar referência no Pinterest Procuro designs abstratos, com uma paleta e um estilo que me chamem a atenção. Nem precisa ser um site… pode ser um pôster, uma capa de disco, uma foto. Erro 4: juntar os dois com image-to-image Jogo o wireframe + a referência num modelo de image-to-image (Nano Banana Pro, GPT Image… tanto faz) e gero várias versões. Depois escolho a mais feia, claro. Erro 5: dar vida aos elementos em 3D Se tem algum objeto na imagem que merece ganhar vida, uso um modelo de image-to-3D pra gerar o modelo 3D dele… que depois é renderizado direto na página. Erro 6: recriar tudo em HTML Por fim, a…",
+   "url": "https://www.instagram.com/reel/DfiTf5CDU2o/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": "2026-11-09T21:33:38Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "website"
+   ],
+   "o_que_mostra": "",
+   "transcricao": "",
+   "tags": [
+    "3D",
+    "IA",
+    "branding",
+    "formulário",
+    "gráfico",
+    "landing",
+    "marca/cor",
+    "paleta"
+   ],
+   "skills": [],
+   "duracao": 75.6,
+   "arquivos": {
+    "frames": [
+     {
+      "arquivo": "reels/DfiTf5CDU2o/frame-1.jpg",
+      "t": 13.75,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DfiTf5CDU2o/frame-2.jpg",
+      "t": 31.75,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DfiTf5CDU2o/frame-3.jpg",
+      "t": 45.25,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DfiTf5CDU2o/frame-4.jpg",
+      "t": 72.75,
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "loop": {
+     "arquivo": "reels/DfiTf5CDU2o/loop.webp",
+     "inicio": 30.0,
+     "duracao": 3.0,
+     "w": 540,
+     "h": 960,
+     "fps": 10,
+     "bytes": 604214
+    },
+    "imagem": "reels/DfiTf5CDU2o/frame-1.jpg"
+   },
+   "fonte": "ig/vid_hd",
+   "origem_video": "ig/vid_hd/DfiTf5CDU2o.mp4",
+   "video_w": 1080,
+   "video_h": 1920,
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "fluxo rascunho → HTML com IA (design-direction, claude-web-design-workflow.md)"
+   }
+  },
+  {
+   "id_post": "DfnTSm2lZBL",
+   "tipo": "carrossel",
+   "autor": "@uiuxmanuel",
+   "autor_nome": "",
+   "nome": "9 tipos de UI (Liquid Glass, Bento, Spatial, Clay, Neomorphism, Glassmorphism, Skeuomorphism, Minimalism, Maximalism)",
+   "legenda": "\"Different types of UI\" (grafia do slide: \"Diffrent\").",
+   "legenda_completa": "\"Different types of UI\" (grafia do slide: \"Diffrent\").",
+   "url": "https://www.instagram.com/p/DfnTSm2lZBL/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": null,
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "mobile",
+    "website"
+   ],
+   "o_que_mostra": "Tipos de UI (capa, Liquid Glass, Spatial) (slide1)",
+   "tags": [
+    "glassmorphism"
+   ],
+   "skills": [
+    "design-direction"
+   ],
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/12_DfnTSm2lZBL_1.jpg",
+      "w": 1440,
+      "h": 1440
+     },
+     {
+      "arquivo": "prints/12_DfnTSm2lZBL_10.jpg",
+      "w": 1440,
+      "h": 1440
+     },
+     {
+      "arquivo": "prints/12_DfnTSm2lZBL_2.jpg",
+      "w": 1440,
+      "h": 1440
+     },
+     {
+      "arquivo": "prints/12_DfnTSm2lZBL_3.jpg",
+      "w": 1440,
+      "h": 1440
+     },
+     {
+      "arquivo": "prints/12_DfnTSm2lZBL_4.jpg",
+      "w": 1440,
+      "h": 1440
+     },
+     {
+      "arquivo": "prints/12_DfnTSm2lZBL_5.jpg",
+      "w": 1440,
+      "h": 1440
+     },
+     {
+      "arquivo": "prints/12_DfnTSm2lZBL_6.jpg",
+      "w": 1440,
+      "h": 1440
+     },
+     {
+      "arquivo": "prints/12_DfnTSm2lZBL_7.jpg",
+      "w": 1440,
+      "h": 1440
+     },
+     {
+      "arquivo": "prints/12_DfnTSm2lZBL_8.jpg",
+      "w": 1440,
+      "h": 1440
+     },
+     {
+      "arquivo": "prints/12_DfnTSm2lZBL_9.jpg",
+      "w": 1440,
+      "h": 1440
+     }
+    ],
+    "imagem": "prints/12_DfnTSm2lZBL_1.jpg"
+   },
+   "fonte": "r12/jpg",
+   "doc": "docs/achados/rodada-12.md"
+  },
+  {
+   "id_post": "DfpKmgUtJcE",
+   "tipo": "print",
+   "autor": "@flutteryourway",
+   "autor_nome": "",
+   "nome": "App de fitness com metas e frequência cardíaca",
+   "legenda": "\"Designed this fitness tracking app\".",
+   "legenda_completa": "\"Designed this fitness tracking app\".",
+   "url": "https://www.instagram.com/p/DfpKmgUtJcE/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": null,
+   "segmentos": [
+    "SAU"
+   ],
+   "plataformas": [
+    "mobile"
+   ],
+   "o_que_mostra": "Duas telas de app de fitness (recorte superior) (post(recorte superior))",
+   "tags": [
+    "gamificação",
+    "mobile"
+   ],
+   "skills": [
+    "segmento-saude"
+   ],
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/12_DfpKmgUtJcE_1.jpg",
+      "w": 1088,
+      "h": 1344
+     }
+    ],
+    "imagem": "prints/12_DfpKmgUtJcE_1.jpg"
+   },
+   "fonte": "r12/jpg",
+   "doc": "docs/achados/rodada-12.md"
+  },
+  {
+   "id_post": "DfuZApgB38D",
+   "tipo": "reel",
+   "autor": "@codingwithabdullah",
+   "autor_nome": "abdullah_ai",
+   "legenda": "Stop using px for everything 😤 Here's what each CSS unit REALLY does 👇 📏 px → fixed. Never changes, no matter the screen 📐 % → follows the parent 🖥️ vw →…",
+   "legenda_completa": "Stop using px for everything 😤 Here's what each CSS unit REALLY does 👇 📏 px → fixed. Never changes, no matter the screen 📐 % → follows the parent 🖥️ vw → follows the screen width 🔤 em → follows the font size… but it STACKS 💥 ✅ rem → follows the root font size, always predictable Shrink the screen: px overflows, % and vw fit 📱 User makes their font bigger: rem grows, px ignores them ♿ Nest em 3 times: 16 × 1.5 × 1.5 × 1.5 = 54px 🤯 💾 SAVE this cheat sheet: rem → font sizes % → layouts & widths px → borders & shadows vw → full-screen sections em → button padding So… are you Team px or Team rem? Comment below 👇 🔁 Send this to a dev friend who still uses px for everything 😂 Follow @CodingWithAbdullah for daily CSS tricks ✨ #css #css3 #webdevelopment #frontend #frontenddeveloper #webdesign #html #coding #programming #learntocode #csstips #csstricks #responsivedesign #webdev #codinglife #developer #100daysofcode #uiux #javascript #codingforbeginners",
+   "url": "https://www.instagram.com/reel/DfuZApgB38D/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": "2026-11-14T14:12:15Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "mobile"
+   ],
+   "o_que_mostra": "",
+   "transcricao": "",
+   "tags": [
+    "bottom sheet",
+    "botão",
+    "tipografia"
+   ],
+   "skills": [],
+   "duracao": 34.5,
+   "arquivos": {
+    "frames": [
+     {
+      "arquivo": "reels/DfuZApgB38D/frame-1.jpg",
+      "t": 3.25,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DfuZApgB38D/frame-2.jpg",
+      "t": 15.75,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DfuZApgB38D/frame-3.jpg",
+      "t": 22.75,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DfuZApgB38D/frame-4.jpg",
+      "t": 29.25,
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "loop": {
+     "arquivo": "reels/DfuZApgB38D/loop.webp",
+     "inicio": 14.5,
+     "duracao": 4.0,
+     "w": 540,
+     "h": 960,
+     "fps": 12,
+     "bytes": 290266
+    },
+    "imagem": "reels/DfuZApgB38D/frame-1.jpg"
+   },
+   "fonte": "ig/vid_hd",
+   "origem_video": "ig/vid_hd/DfuZApgB38D.mp4",
+   "video_w": 1080,
+   "video_h": 1920,
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "unidades CSS (ux-patterns §14)"
+   }
+  },
+  {
+   "id_post": "Dfy7T4GI8l3",
+   "tipo": "reel",
+   "autor": "@zeepalm.labs",
+   "autor_nome": "Zee Palm Labs",
+   "legenda": "Comment CODE for Code This Travel App UI is TOO CLEAN 🤯",
+   "legenda_completa": "Comment CODE for Code This Travel App UI is TOO CLEAN 🤯 #flutterdeveloper #flutter #programming #coding",
+   "url": "https://www.instagram.com/reel/Dfy7T4GI8l3/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": "2026-11-16T08:29:15Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "mobile"
+   ],
+   "o_que_mostra": "app de viagem em Flutter: busca, chips de categoria, cartão com foto grande, abas inferiores",
+   "transcricao": "",
+   "tags": [
+    "formulário",
+    "mobile"
+   ],
+   "skills": [
+    "ux-patterns"
+   ],
+   "duracao": 16.0,
+   "arquivos": {
+    "frames": [
+     {
+      "arquivo": "reels/Dfy7T4GI8l3/frame-1.jpg",
+      "t": 2.25,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/Dfy7T4GI8l3/frame-2.jpg",
+      "t": 5.75,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/Dfy7T4GI8l3/frame-3.jpg",
+      "t": 9.25,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/Dfy7T4GI8l3/frame-4.jpg",
+      "t": 12.75,
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "loop": {
+     "arquivo": "reels/Dfy7T4GI8l3/loop.webp",
+     "inicio": 4.5,
+     "duracao": 4.0,
+     "w": 540,
+     "h": 960,
+     "fps": 12,
+     "bytes": 636316
+    },
+    "imagem": "reels/Dfy7T4GI8l3/frame-1.jpg"
+   },
+   "fonte": "ig/vid_hd",
+   "origem_video": "ig/vid_hd/Dfy7T4GI8l3.mp4",
+   "video_w": 1080,
+   "video_h": 1920
+  },
+  {
+   "id_post": "DgAZMSyl7H4",
+   "tipo": "carrossel",
+   "autor": "@dailywebdesign",
+   "autor_nome": "",
+   "nome": "Dashboard de casa inteligente \"Domus\" em vidro verde",
+   "legenda": "crédito a @sogaso; isca \"PROMPTS\" para guia de MVP (sem relação com o design); hashtags de UI.",
+   "legenda_completa": "crédito a @sogaso; isca \"PROMPTS\" para guia de MVP (sem relação com o design); hashtags de UI.",
+   "url": "https://www.instagram.com/p/DgAZMSyl7H4/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": null,
+   "segmentos": [
+    "FIN"
+   ],
+   "plataformas": [
+    "mobile",
+    "desktop"
+   ],
+   "o_que_mostra": "Dashboard Domus de casa inteligente (slide1)",
+   "tags": [
+    "IA",
+    "dashboard",
+    "glassmorphism"
+   ],
+   "skills": [
+    "dashboard-ui"
+   ],
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/12_DgAZMSyl7H4_1.jpg",
+      "w": 1440,
+      "h": 1800
+     },
+     {
+      "arquivo": "prints/12_DgAZMSyl7H4_2.jpg",
+      "w": 1440,
+      "h": 1800
+     },
+     {
+      "arquivo": "prints/12_DgAZMSyl7H4_3.jpg",
+      "w": 1440,
+      "h": 1800
+     },
+     {
+      "arquivo": "prints/12_DgAZMSyl7H4_4.jpg",
+      "w": 1440,
+      "h": 1800
+     },
+     {
+      "arquivo": "prints/12_DgAZMSyl7H4_5.jpg",
+      "w": 1440,
+      "h": 1800
+     },
+     {
+      "arquivo": "prints/12_DgAZMSyl7H4_6.jpg",
+      "w": 1440,
+      "h": 1800
+     }
+    ],
+    "imagem": "prints/12_DgAZMSyl7H4_1.jpg"
+   },
+   "fonte": "r12/jpg",
+   "doc": "docs/achados/rodada-12.md"
+  },
+  {
+   "id_post": "DgCfkfij01Y",
+   "tipo": "carrossel",
+   "autor": "@thebotfather.ai",
+   "autor_nome": "",
+   "nome": "Skills para agentes de IA desenharem em 3D, motion e canvas real (Parte 3)",
+   "legenda": "o agente escreve qualquer UI, mas sozinho não faz 3D, motion ou trabalho em canvas de design real. Parte 3: Spline (3D no site), Remotion ou HyperFrames…",
+   "legenda_completa": "o agente escreve qualquer UI, mas sozinho não faz 3D, motion ou trabalho em canvas de design real. Parte 3: Spline (3D no site), Remotion ou HyperFrames (vídeo), Mobbin (se o agente projeta do zero). Comentar \"SKILLS\" para 30 links das partes 1–3.",
+   "url": "https://www.instagram.com/p/DgCfkfij01Y/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": null,
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "website"
+   ],
+   "o_que_mostra": "sem imagem legível obtida.",
+   "tags": [
+    "3D",
+    "IA",
+    "formulário",
+    "landing",
+    "login",
+    "motion"
+   ],
+   "skills": [],
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/12_DgCfkfij01Y_1.jpg",
+      "w": 1080,
+      "h": 1440
+     },
+     {
+      "arquivo": "prints/12_DgCfkfij01Y_10.jpg",
+      "w": 1080,
+      "h": 1440
+     },
+     {
+      "arquivo": "prints/12_DgCfkfij01Y_11.jpg",
+      "w": 1080,
+      "h": 1440
+     },
+     {
+      "arquivo": "prints/12_DgCfkfij01Y_12.jpg",
+      "w": 1080,
+      "h": 1440
+     },
+     {
+      "arquivo": "prints/12_DgCfkfij01Y_13.jpg",
+      "w": 1080,
+      "h": 1440
+     },
+     {
+      "arquivo": "prints/12_DgCfkfij01Y_2.jpg",
+      "w": 1080,
+      "h": 1440
+     },
+     {
+      "arquivo": "prints/12_DgCfkfij01Y_3.jpg",
+      "w": 1080,
+      "h": 1440
+     },
+     {
+      "arquivo": "prints/12_DgCfkfij01Y_4.jpg",
+      "w": 1080,
+      "h": 1440
+     },
+     {
+      "arquivo": "prints/12_DgCfkfij01Y_5.jpg",
+      "w": 1080,
+      "h": 1440
+     },
+     {
+      "arquivo": "prints/12_DgCfkfij01Y_6.jpg",
+      "w": 1080,
+      "h": 1440
+     },
+     {
+      "arquivo": "prints/12_DgCfkfij01Y_7.jpg",
+      "w": 1080,
+      "h": 1440
+     },
+     {
+      "arquivo": "prints/12_DgCfkfij01Y_8.jpg",
+      "w": 1080,
+      "h": 1440
+     },
+     {
+      "arquivo": "prints/12_DgCfkfij01Y_9.jpg",
+      "w": 1080,
+      "h": 1440
+     }
+    ],
+    "imagem": "prints/12_DgCfkfij01Y_1.jpg"
+   },
+   "fonte": "r12/jpg",
+   "doc": "docs/achados/rodada-12.md",
+   "curadoria": {
+    "classe": "ferramenta",
+    "motivo": "skills de 3D, vídeo e referência para agentes (ui-motion react-bits.md)"
+   }
+  },
+  {
+   "id_post": "DgE2u_KjiC_",
+   "tipo": "carrossel",
+   "autor": "@noahelhadedy",
+   "autor_nome": "",
+   "nome": "8 sites para designers (decks, ícones, tipografia, motion)",
+   "legenda": "cinco foram criados pelo autor: Slidshift (galeria de pitch decks reais), Shotreel (screenshots → vídeos em loop), Neat Icons (1.209 ícones em quatro estilos)…",
+   "legenda_completa": "cinco foram criados pelo autor: Slidshift (galeria de pitch decks reais), Shotreel (screenshots → vídeos em loop), Neat Icons (1.209 ícones em quatro estilos), DesignBookmark (ferramentas e sites de design), DjectStudio (UI kits e templates). Outros: Typogram (canvas tipográfico para marca), Fudge (dá referências reais ao agente de IA), MotionSites (designs de site animados com os prompts). Dica: abrir a galeria de decks antes de uma apresentação.",
+   "url": "https://www.instagram.com/p/DgE2u_KjiC_/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": null,
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "website"
+   ],
+   "o_que_mostra": "Capa 'Websites 4 Designers' (slide1)",
+   "tags": [
+    "IA",
+    "branding",
+    "gráfico",
+    "landing",
+    "marca/cor",
+    "motion",
+    "tipografia"
+   ],
+   "skills": [],
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/12_DgE2u_KjiC__1.jpg",
+      "w": 1080,
+      "h": 1440
+     },
+     {
+      "arquivo": "prints/12_DgE2u_KjiC__10.jpg",
+      "w": 1080,
+      "h": 1440
+     },
+     {
+      "arquivo": "prints/12_DgE2u_KjiC__2.jpg",
+      "w": 720,
+      "h": 960
+     },
+     {
+      "arquivo": "prints/12_DgE2u_KjiC__3.jpg",
+      "w": 720,
+      "h": 960
+     },
+     {
+      "arquivo": "prints/12_DgE2u_KjiC__4.jpg",
+      "w": 720,
+      "h": 960
+     },
+     {
+      "arquivo": "prints/12_DgE2u_KjiC__5.jpg",
+      "w": 720,
+      "h": 960
+     },
+     {
+      "arquivo": "prints/12_DgE2u_KjiC__6.jpg",
+      "w": 720,
+      "h": 960
+     },
+     {
+      "arquivo": "prints/12_DgE2u_KjiC__7.jpg",
+      "w": 720,
+      "h": 960
+     },
+     {
+      "arquivo": "prints/12_DgE2u_KjiC__8.jpg",
+      "w": 720,
+      "h": 960
+     },
+     {
+      "arquivo": "prints/12_DgE2u_KjiC__9.jpg",
+      "w": 720,
+      "h": 960
+     }
+    ],
+    "imagem": "prints/12_DgE2u_KjiC__1.jpg"
+   },
+   "fonte": "r12/jpg",
+   "doc": "docs/achados/rodada-12.md",
+   "curadoria": {
+    "classe": "ferramenta",
+    "motivo": "sites para designers (ui-motion react-bits.md)"
+   }
+  },
+  {
+   "id_post": "DgFkX4QPZLg",
+   "tipo": "reel",
+   "autor": "@_code_and_chill_",
+   "autor_nome": "Code & Chill",
+   "legenda": "Marketplace review management dashboard ⭐ Link : https://codeandchill.store/templates/raveno",
+   "legenda_completa": "Marketplace review management dashboard ⭐ Link : https://codeandchill.store/templates/raveno #dashboard #uianimation #javascript #webdesign #uıdesign",
+   "url": "https://www.instagram.com/reel/DgFkX4QPZLg/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": "2026-11-23T14:13:36Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "gestão de avaliações de marketplace: barra lateral, lista longa com estrelas e painel de resposta à direita",
+   "transcricao": "",
+   "tags": [
+    "dashboard",
+    "lista/tabela",
+    "motion",
+    "sidebar"
+   ],
+   "skills": [
+    "dashboard-ui"
+   ],
+   "duracao": 8.0,
+   "arquivos": {
+    "frames": [
+     {
+      "arquivo": "reels/DgFkX4QPZLg/frame-1.jpg",
+      "t": 1.25,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgFkX4QPZLg/frame-2.jpg",
+      "t": 3.25,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgFkX4QPZLg/frame-3.jpg",
+      "t": 4.75,
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "loop": {
+     "arquivo": "reels/DgFkX4QPZLg/loop.webp",
+     "inicio": 1.0,
+     "duracao": 4.0,
+     "w": 540,
+     "h": 960,
+     "fps": 12,
+     "bytes": 327128
+    },
+    "imagem": "reels/DgFkX4QPZLg/frame-1.jpg"
+   },
+   "fonte": "ig/vid_hd",
+   "origem_video": "ig/vid_hd/DgFkX4QPZLg.mp4",
+   "video_w": 1440,
+   "video_h": 2560
+  },
+  {
+   "id_post": "DgFmNWaitX9",
+   "tipo": "carrossel",
+   "autor": "@iconlypro",
+   "autor_nome": "",
+   "nome": "Iconly Pro: ícones e conceitos de UI (rastreador de sono)",
+   "legenda": "ícones outline e animados e conceitos de UI; \"Explore thousands of icons\"; Iconly Pro.",
+   "legenda_completa": "ícones outline e animados e conceitos de UI; \"Explore thousands of icons\"; Iconly Pro.",
+   "url": "https://www.instagram.com/p/DgFmNWaitX9/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": null,
+   "segmentos": [
+    "SAU"
+   ],
+   "plataformas": [
+    "mobile"
+   ],
+   "o_que_mostra": "Tela Sleep do conceito Iconly (slide1)",
+   "tags": [
+    "motion"
+   ],
+   "skills": [
+    "segmento-saude"
+   ],
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/12_DgFmNWaitX9_1.jpg",
+      "w": 2160,
+      "h": 2700
+     },
+     {
+      "arquivo": "prints/12_DgFmNWaitX9_2.jpg",
+      "w": 2160,
+      "h": 2700
+     },
+     {
+      "arquivo": "prints/12_DgFmNWaitX9_3.jpg",
+      "w": 2160,
+      "h": 2700
+     },
+     {
+      "arquivo": "prints/12_DgFmNWaitX9_4.jpg",
+      "w": 720,
+      "h": 900
+     },
+     {
+      "arquivo": "prints/12_DgFmNWaitX9_5.jpg",
+      "w": 2160,
+      "h": 2700
+     }
+    ],
+    "imagem": "prints/12_DgFmNWaitX9_1.jpg"
+   },
+   "fonte": "r12/jpg",
+   "doc": "docs/achados/rodada-12.md"
+  },
+  {
+   "id_post": "DgIV5fSk3tP",
+   "tipo": "reel",
+   "autor": "@fabianocarvalhojr",
+   "autor_nome": "Fabiano Carvalho",
+   "legenda": "Comente \"CQTGR\" e eu te mando o link com as categorias que valem mais a pena e como mandar o Claude usar no seu projeto no seu direct. Esse é um dos sites mais…",
+   "legenda_completa": "Comente \"CQTGR\" e eu te mando o link com as categorias que valem mais a pena e como mandar o Claude usar no seu projeto no seu direct. Esse é um dos sites mais bizarros que eu já vi: ele tem tudo que você precisa pra design de front-end num lugar só. O Designeer tem inspiração de design, componentes de interface, ferramentas de desenvolvimento, recursos visuais e uma parte só pra design engineers, então se você precisa de algo específico é só ir na categoria certa. E se você não quer procurar nada sozinho, o Claude procura por você. No material eu te mando o link, as categorias que valem mais a pena com 15 recursos e como mandar o Claude usar no seu projeto. Comenta \"CQTGR\" que eu te mando no seu direct. Se for a primeira vez, a mensagem chega nas solicitações de mensagem. Salva esse post pro seu próximo projeto.",
+   "url": "https://www.instagram.com/reel/DgIV5fSk3tP/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": "2026-11-24T16:06:35Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "mobile"
+   ],
+   "o_que_mostra": "",
+   "transcricao": "",
+   "tags": [
+    "IA"
+   ],
+   "skills": [],
+   "duracao": 30.9,
+   "arquivos": {
+    "frames": [
+     {
+      "arquivo": "reels/DgIV5fSk3tP/frame-1.jpg",
+      "t": 8.75,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgIV5fSk3tP/frame-2.jpg",
+      "t": 14.75,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgIV5fSk3tP/frame-3.jpg",
+      "t": 22.25,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgIV5fSk3tP/frame-4.jpg",
+      "t": 28.75,
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "loop": {
+     "arquivo": "reels/DgIV5fSk3tP/loop.webp",
+     "inicio": 3.0,
+     "duracao": 3.5,
+     "w": 540,
+     "h": 960,
+     "fps": 10,
+     "bytes": 621058
+    },
+    "imagem": "reels/DgIV5fSk3tP/frame-1.jpg"
+   },
+   "fonte": "ig/vid_hd",
+   "origem_video": "ig/vid_hd/DgIV5fSk3tP.mp4",
+   "video_w": 1080,
+   "video_h": 1920,
+   "curadoria": {
+    "classe": "ferramenta",
+    "motivo": "site Designeer (ui-motion react-bits.md)"
+   }
+  },
+  {
+   "id_post": "DgK47y-Ccii",
+   "tipo": "carrossel",
+   "autor": "@figma.tutors",
+   "autor_nome": "",
+   "nome": "5 componentes \"caros\" do Figma: glass card, stacked cards, banking card, variações de card, pilha de design system",
+   "legenda": "\"Save these most expensive component in Figma\"; comentar \"Magic\" para lista de 300+ componentes.",
+   "legenda_completa": "\"Save these most expensive component in Figma\"; comentar \"Magic\" para lista de 300+ componentes.",
+   "url": "https://www.instagram.com/p/DgK47y-Ccii/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": null,
+   "segmentos": [
+    "FIN"
+   ],
+   "plataformas": [
+    "mobile",
+    "website"
+   ],
+   "o_que_mostra": "Componentes Figma (capa, glass card, banking card) (slide1)",
+   "tags": [
+    "glassmorphism",
+    "lista/tabela"
+   ],
+   "skills": [
+    "segmento-financeiro"
+   ],
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/12_DgK47y-Ccii_1.jpg",
+      "w": 1440,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/12_DgK47y-Ccii_2.jpg",
+      "w": 1440,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/12_DgK47y-Ccii_3.jpg",
+      "w": 1440,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/12_DgK47y-Ccii_4.jpg",
+      "w": 1440,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/12_DgK47y-Ccii_5.jpg",
+      "w": 1440,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/12_DgK47y-Ccii_6.jpg",
+      "w": 1440,
+      "h": 1920
+     }
+    ],
+    "imagem": "prints/12_DgK47y-Ccii_1.jpg"
+   },
+   "fonte": "r12/jpg",
+   "doc": "docs/achados/rodada-12.md"
+  },
+  {
+   "id_post": "DgN4mqisMGQ",
+   "tipo": "reel",
+   "autor": "@ignat.designer",
+   "autor_nome": "IGNAT • Product & UX/UI Designer",
+   "legenda": "30 screens in 8 seconds. All of them are in the kit. 30% off until Monday, code BLACKFRIDAY. dixi.agency/kit",
+   "legenda_completa": "30 screens in 8 seconds. All of them are in the kit. 30% off until Monday, code BLACKFRIDAY. dixi.agency/kit",
+   "url": "https://www.instagram.com/reel/DgN4mqisMGQ/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": "2026-11-26T19:44:44Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "mobile"
+   ],
+   "o_que_mostra": "kit de 30 telas; modal de verificação em duas etapas com código em caixas; acento verde-limão",
+   "transcricao": "",
+   "tags": [
+    "micro-interação",
+    "paleta"
+   ],
+   "skills": [
+    "dashboard-ui"
+   ],
+   "duracao": 18.2,
+   "arquivos": {
+    "frames": [
+     {
+      "arquivo": "reels/DgN4mqisMGQ/frame-1.jpg",
+      "t": 0.75,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgN4mqisMGQ/frame-2.jpg",
+      "t": 8.25,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgN4mqisMGQ/frame-3.jpg",
+      "t": 11.25,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgN4mqisMGQ/frame-4.jpg",
+      "t": 15.25,
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "loop": {
+     "arquivo": "reels/DgN4mqisMGQ/loop.webp",
+     "inicio": 5.0,
+     "duracao": 4.0,
+     "w": 540,
+     "h": 960,
+     "fps": 12,
+     "bytes": 516360
+    },
+    "imagem": "reels/DgN4mqisMGQ/frame-1.jpg"
+   },
+   "fonte": "ig/vid_hd",
+   "origem_video": "ig/vid_hd/DgN4mqisMGQ.mp4",
+   "video_w": 1080,
+   "video_h": 1920
+  },
+  {
+   "id_post": "DgPhdl4liTC",
+   "tipo": "carrossel",
+   "autor": "@ux.amish",
+   "autor_nome": "",
+   "nome": "7 bibliotecas para fugir do \"AI slop\" (kits, animações, design system para dashboards)",
+   "legenda": "a IA monta uma tela em segundos, mas é a mesma que todo mundo recebe; partir de algo feito com cuidado. Lista: 1 horizonx.so (kits de UI, shaders, mockups); 2…",
+   "legenda_completa": "a IA monta uma tela em segundos, mas é a mesma que todo mundo recebe; partir de algo feito com cuidado. Lista: 1 horizonx.so (kits de UI, shaders, mockups); 2 beui.dev (componentes animados React/React Native); 3 boardui.com (design system React para dashboards); 4 originkit.dev (800+ componentes animados gratuitos); 5 bencho.dev (micro-interações React); 6 transitions.dev (transições de UI); 7 affectui.com (UI React para agentes de IA). Muitas se plugam em agentes de código.",
+   "url": "https://www.instagram.com/p/DgPhdl4liTC/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": null,
+   "segmentos": [
+    "FIN"
+   ],
+   "plataformas": [
+    "mobile",
+    "desktop",
+    "website"
+   ],
+   "o_que_mostra": "Capa '7 libraries' com captura do boardui.com (slide1)",
+   "tags": [
+    "IA",
+    "dashboard",
+    "formulário",
+    "lista/tabela",
+    "micro-interação",
+    "motion"
+   ],
+   "skills": [],
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/12_DgPhdl4liTC_1.jpg",
+      "w": 720,
+      "h": 900
+     },
+     {
+      "arquivo": "prints/12_DgPhdl4liTC_2.jpg",
+      "w": 720,
+      "h": 900
+     },
+     {
+      "arquivo": "prints/12_DgPhdl4liTC_3.jpg",
+      "w": 720,
+      "h": 900
+     },
+     {
+      "arquivo": "prints/12_DgPhdl4liTC_4.jpg",
+      "w": 720,
+      "h": 900
+     },
+     {
+      "arquivo": "prints/12_DgPhdl4liTC_5.jpg",
+      "w": 720,
+      "h": 900
+     },
+     {
+      "arquivo": "prints/12_DgPhdl4liTC_6.jpg",
+      "w": 720,
+      "h": 900
+     },
+     {
+      "arquivo": "prints/12_DgPhdl4liTC_7.jpg",
+      "w": 720,
+      "h": 900
+     },
+     {
+      "arquivo": "prints/12_DgPhdl4liTC_8.jpg",
+      "w": 720,
+      "h": 900
+     },
+     {
+      "arquivo": "prints/12_DgPhdl4liTC_9.jpg",
+      "w": 2160,
+      "h": 2700
+     }
+    ],
+    "imagem": "prints/12_DgPhdl4liTC_1.jpg"
+   },
+   "fonte": "r12/jpg",
+   "doc": "docs/achados/rodada-12.md",
+   "curadoria": {
+    "classe": "ferramenta",
+    "motivo": "bibliotecas contra AI slop (ui-motion react-bits.md)"
+   }
+  },
+  {
+   "id_post": "DgQLgdTlFBq",
+   "tipo": "carrossel",
+   "autor": "@orbixwebui",
+   "autor_nome": "",
+   "nome": "Landing page fintech \"Payno\" com céu e celular na mão",
+   "legenda": "nuvens, painéis azul-claros e tipografia índigo escura; celular em destaque rodeado de cards flutuantes; espaçamento consistente e contornos delicados. Slide 1…",
+   "legenda_completa": "nuvens, painéis azul-claros e tipografia índigo escura; celular em destaque rodeado de cards flutuantes; espaçamento consistente e contornos delicados. Slide 1 mostra o título \"Take Control of Your Stock\" e \"From Budgeting to Investing — We've Got You Covered\".",
+   "url": "https://www.instagram.com/p/DgQLgdTlFBq/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": null,
+   "segmentos": [
+    "FIN"
+   ],
+   "plataformas": [
+    "website"
+   ],
+   "o_que_mostra": "Landing fintech Payno (hero e seções) (slide1)",
+   "tags": [
+    "landing",
+    "marca/cor",
+    "mobile",
+    "tipografia"
+   ],
+   "skills": [
+    "segmento-financeiro"
+   ],
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/12_DgQLgdTlFBq_1.jpg",
+      "w": 1080,
+      "h": 1350
+     },
+     {
+      "arquivo": "prints/12_DgQLgdTlFBq_2.jpg",
+      "w": 1080,
+      "h": 1350
+     },
+     {
+      "arquivo": "prints/12_DgQLgdTlFBq_3.jpg",
+      "w": 1080,
+      "h": 1350
+     },
+     {
+      "arquivo": "prints/12_DgQLgdTlFBq_4.jpg",
+      "w": 1080,
+      "h": 1350
+     },
+     {
+      "arquivo": "prints/12_DgQLgdTlFBq_5.jpg",
+      "w": 1080,
+      "h": 1350
+     },
+     {
+      "arquivo": "prints/12_DgQLgdTlFBq_6.jpg",
+      "w": 1080,
+      "h": 1350
+     },
+     {
+      "arquivo": "prints/12_DgQLgdTlFBq_7.jpg",
+      "w": 1080,
+      "h": 1350
+     },
+     {
+      "arquivo": "prints/12_DgQLgdTlFBq_8.jpg",
+      "w": 1080,
+      "h": 1350
+     },
+     {
+      "arquivo": "prints/12_DgQLgdTlFBq_9.jpg",
+      "w": 1080,
+      "h": 1350
+     }
+    ],
+    "imagem": "prints/12_DgQLgdTlFBq_1.jpg"
+   },
+   "fonte": "r12/jpg",
+   "doc": "docs/achados/rodada-12.md"
+  },
+  {
+   "id_post": "DgQQryFoVfl",
+   "tipo": "reel",
+   "autor": "@zentiogrid",
+   "autor_nome": "Zentiogrid",
+   "legenda": "Rounded squares and squircles aren't quite the same thing. It's a small detail, but small details make great design. Did you notice the difference before?",
+   "legenda_completa": "Rounded squares and squircles aren't quite the same thing. It's a small detail, but small details make great design. Did you notice the difference before? #UIDesign #WebDesign #GraphicDesign #Apple #DesignDetails",
+   "url": "https://www.instagram.com/reel/DgQQryFoVfl/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": "2026-11-27T17:53:24Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "mobile"
+   ],
+   "o_que_mostra": "",
+   "transcricao": "",
+   "tags": [
+    "gráfico"
+   ],
+   "skills": [],
+   "duracao": 35.9,
+   "arquivos": {
+    "frames": [
+     {
+      "arquivo": "reels/DgQQryFoVfl/frame-1.jpg",
+      "t": 4.25,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgQQryFoVfl/frame-2.jpg",
+      "t": 16.25,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgQQryFoVfl/frame-3.jpg",
+      "t": 24.75,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgQQryFoVfl/frame-4.jpg",
+      "t": 30.25,
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "loop": {
+     "arquivo": "reels/DgQQryFoVfl/loop.webp",
+     "inicio": 3.0,
+     "duracao": 4.0,
+     "w": 540,
+     "h": 960,
+     "fps": 12,
+     "bytes": 351586
+    },
+    "imagem": "reels/DgQQryFoVfl/frame-1.jpg"
+   },
+   "fonte": "ig/vid_hd",
+   "origem_video": "ig/vid_hd/DgQQryFoVfl.mp4",
+   "video_w": 1080,
+   "video_h": 1920,
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "squircle × raio comum (ux-patterns §14)"
+   }
+  },
+  {
+   "id_post": "DgQUXO3JFKJ",
+   "tipo": "reel",
+   "autor": "@falandocomdaniel",
+   "autor_nome": "Daniel Machado",
+   "legenda": "Os dois botões têm o mesmo peso. Qual é a ação principal? O vermelho parece o mais importante, né? Só que ele cancela o que você estava fazendo. É uma ação que…",
+   "legenda_completa": "Os dois botões têm o mesmo peso. Qual é a ação principal? O vermelho parece o mais importante, né? Só que ele cancela o que você estava fazendo. É uma ação que pode levar a algo que você não queria. A ação principal é que precisa se destacar: grande, preenchida, no lugar do clique. Salvar, concordar, confirmar, comprar, colocar no carrinho, cadastrar: sempre em destaque. Cancelar, não quero, desfazer, voltar: sempre com menos destaque. Mesma altura, só mais estreito, e bem do lado. Qual desses você já clicou errado? Comenta 1, 2 ou 3. 1 Checkout 2 Cadastro 3 Editor #ux #ui #design #uxdesign #figma #produto #interface",
+   "url": "https://www.instagram.com/reel/DgQUXO3JFKJ/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": "2026-11-27T18:25:29Z",
+   "segmentos": [
+    "FIN"
+   ],
+   "plataformas": [
+    "mobile"
+   ],
+   "o_que_mostra": "",
+   "transcricao": "",
+   "tags": [
+    "formulário"
+   ],
+   "skills": [],
+   "duracao": 38.4,
+   "arquivos": {
+    "frames": [
+     {
+      "arquivo": "reels/DgQUXO3JFKJ/frame-1.jpg",
+      "t": 7.25,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgQUXO3JFKJ/frame-2.jpg",
+      "t": 13.75,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgQUXO3JFKJ/frame-3.jpg",
+      "t": 25.75,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgQUXO3JFKJ/frame-4.jpg",
+      "t": 34.75,
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "loop": {
+     "arquivo": "reels/DgQUXO3JFKJ/loop.webp",
+     "inicio": 32.5,
+     "duracao": 4.0,
+     "w": 540,
+     "h": 960,
+     "fps": 12,
+     "bytes": 656922
+    },
+    "imagem": "reels/DgQUXO3JFKJ/frame-1.jpg"
+   },
+   "fonte": "ig/vid_hd",
+   "origem_video": "ig/vid_hd/DgQUXO3JFKJ.mp4",
+   "video_w": 1080,
+   "video_h": 1920,
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "ação principal × secundária (ux-patterns §14)"
+   }
+  },
+  {
+   "id_post": "DgR4kPmCYbk",
+   "tipo": "carrossel",
+   "autor": "@uxbrainy",
+   "autor_nome": "",
+   "nome": "Tempos de animação de UI (100/300/500 ms, ease-out)",
+   "legenda": "\"Motion is not 1 second\". Quase toda animação cai entre 100 e 500 ms; a 1 s até um switch parece lento. Movimentos pequenos ~100 ms (switch, checkbox); grandes…",
+   "legenda_completa": "\"Motion is not 1 second\". Quase toda animação cai entre 100 e 500 ms; a 1 s até um switch parece lento. Movimentos pequenos ~100 ms (switch, checkbox); grandes ~300 ms (sheet, modal) para o olho acompanhar; sair mais rápido do que entrar (abre em 300 ms, fecha em 200); usar ease-out (começa rápido, termina suave). Os 5 tempos estão no slide 6.",
+   "url": "https://www.instagram.com/p/DgR4kPmCYbk/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": null,
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "mobile",
+    "desktop"
+   ],
+   "o_que_mostra": "Tempos de animação (capa, 100 ms, cheat sheet) (slide1)",
+   "tags": [
+    "bottom sheet",
+    "motion"
+   ],
+   "skills": [],
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/12_DgR4kPmCYbk_1.jpg",
+      "w": 1080,
+      "h": 1440
+     },
+     {
+      "arquivo": "prints/12_DgR4kPmCYbk_2.jpg",
+      "w": 640,
+      "h": 852
+     },
+     {
+      "arquivo": "prints/12_DgR4kPmCYbk_3.jpg",
+      "w": 640,
+      "h": 852
+     },
+     {
+      "arquivo": "prints/12_DgR4kPmCYbk_4.jpg",
+      "w": 640,
+      "h": 852
+     },
+     {
+      "arquivo": "prints/12_DgR4kPmCYbk_5.jpg",
+      "w": 640,
+      "h": 852
+     },
+     {
+      "arquivo": "prints/12_DgR4kPmCYbk_6.jpg",
+      "w": 1080,
+      "h": 1440
+     },
+     {
+      "arquivo": "prints/12_DgR4kPmCYbk_7.jpg",
+      "w": 1080,
+      "h": 1440
+     }
+    ],
+    "imagem": "prints/12_DgR4kPmCYbk_1.jpg"
+   },
+   "fonte": "r12/jpg",
+   "doc": "docs/achados/rodada-12.md",
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "tempos de animação por tamanho (ui-motion micro-interactions §20)"
+   }
+  },
+  {
+   "id_post": "DgSbKJZEtXs",
+   "tipo": "carrossel",
+   "autor": "@juicelab.uiux",
+   "autor_nome": "",
+   "nome": "App mobile de pedido de serviço por localização (mapa + agenda)",
+   "legenda": "\"Finding help should feel simple\": app de pedidos de serviço por localização com interações de mapa, agendamento flexível e reserva limpa; Juice Lab.",
+   "legenda_completa": "\"Finding help should feel simple\": app de pedidos de serviço por localização com interações de mapa, agendamento flexível e reserva limpa; Juice Lab.",
+   "url": "https://www.instagram.com/p/DgSbKJZEtXs/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": null,
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "mobile"
+   ],
+   "o_que_mostra": "Três telas do app de pedido por localização (slide1)",
+   "tags": [
+    "formulário",
+    "mobile"
+   ],
+   "skills": [
+    "ux-patterns"
+   ],
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/12_DgSbKJZEtXs_1.jpg",
+      "w": 3276,
+      "h": 4095
+     },
+     {
+      "arquivo": "prints/12_DgSbKJZEtXs_2.jpg",
+      "w": 3276,
+      "h": 4095
+     },
+     {
+      "arquivo": "prints/12_DgSbKJZEtXs_3.jpg",
+      "w": 3276,
+      "h": 4095
+     },
+     {
+      "arquivo": "prints/12_DgSbKJZEtXs_4.jpg",
+      "w": 3276,
+      "h": 4095
+     },
+     {
+      "arquivo": "prints/12_DgSbKJZEtXs_5.jpg",
+      "w": 3276,
+      "h": 4095
+     }
+    ],
+    "imagem": "prints/12_DgSbKJZEtXs_1.jpg"
+   },
+   "fonte": "r12/jpg",
+   "doc": "docs/achados/rodada-12.md"
+  },
+  {
+   "id_post": "DgSjO30iHnG",
+   "tipo": "carrossel",
+   "autor": "@suraj.dsgn",
+   "autor_nome": "",
+   "nome": "5 bibliotecas de componentes UI (Magic UI, Hero UI, COSS UI, Nextra, Preline UI)",
+   "legenda": "bibliotecas de componentes para designers; \"comente Ui\" para receber todas.",
+   "legenda_completa": "bibliotecas de componentes para designers; \"comente Ui\" para receber todas.",
+   "url": "https://www.instagram.com/p/DgSjO30iHnG/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": null,
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "website"
+   ],
+   "o_que_mostra": "Bibliotecas UI (capa, Magic UI, Preline UI) (slide1)",
+   "tags": [
+    "landing"
+   ],
+   "skills": [],
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/12_DgSjO30iHnG_1.jpg",
+      "w": 1440,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/12_DgSjO30iHnG_2.jpg",
+      "w": 1440,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/12_DgSjO30iHnG_3.jpg",
+      "w": 1440,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/12_DgSjO30iHnG_4.jpg",
+      "w": 1440,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/12_DgSjO30iHnG_5.jpg",
+      "w": 1440,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/12_DgSjO30iHnG_6.jpg",
+      "w": 1440,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/12_DgSjO30iHnG_7.jpg",
+      "w": 1440,
+      "h": 1920
+     }
+    ],
+    "imagem": "prints/12_DgSjO30iHnG_1.jpg"
+   },
+   "fonte": "r12/jpg",
+   "doc": "docs/achados/rodada-12.md",
+   "curadoria": {
+    "classe": "ferramenta",
+    "motivo": "bibliotecas de componentes (ui-motion react-bits.md)"
+   }
+  },
+  {
+   "id_post": "DgTFLQespZg",
+   "tipo": "reel",
+   "autor": "@anthonyalxnder",
+   "autor_nome": "Anthony Alexander",
+   "legenda": "Everyone is using the apple-design skill (not actually made by apple btw) to clean up their vibe coded apps. Comment “apple” and I’ll send you a full breakdown…",
+   "legenda_completa": "Everyone is using the apple-design skill (not actually made by apple btw) to clean up their vibe coded apps. Comment “apple” and I’ll send you a full breakdown as well as the original skill file",
+   "url": "https://www.instagram.com/reel/DgTFLQespZg/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": "2026-11-28T20:10:05Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "mobile"
+   ],
+   "o_que_mostra": "",
+   "transcricao": "",
+   "tags": [],
+   "skills": [],
+   "duracao": 38.5,
+   "arquivos": {
+    "frames": [
+     {
+      "arquivo": "reels/DgTFLQespZg/frame-1.jpg",
+      "t": 8.75,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgTFLQespZg/frame-2.jpg",
+      "t": 21.25,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgTFLQespZg/frame-3.jpg",
+      "t": 28.25,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgTFLQespZg/frame-4.jpg",
+      "t": 35.75,
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "loop": {
+     "arquivo": "reels/DgTFLQespZg/loop.webp",
+     "inicio": 10.5,
+     "duracao": 4.0,
+     "w": 540,
+     "h": 960,
+     "fps": 12,
+     "bytes": 642202
+    },
+    "imagem": "reels/DgTFLQespZg/frame-1.jpg"
+   },
+   "fonte": "ig/vid_hd",
+   "origem_video": "ig/vid_hd/DgTFLQespZg.mp4",
+   "video_w": 1080,
+   "video_h": 1920,
+   "curadoria": {
+    "classe": "ferramenta",
+    "motivo": "skill apple-design (ui-motion §20)"
+   }
+  },
+  {
+   "id_post": "DgUIuYshfmT",
+   "tipo": "reel",
+   "autor": "@alphenex.ai",
+   "autor_nome": "Alphenex | Content Marketing & Web Design",
+   "legenda": "Your UI designs are about to level up 🚀 Here are 3 must-have UI libraries every web designer should bookmark from billion-dollar mobile app inspiration to…",
+   "legenda_completa": "Your UI designs are about to level up 🚀 Here are 3 must-have UI libraries every web designer should bookmark from billion-dollar mobile app inspiration to 1,000+ premium components and 500+ animated elements ready to use. 🔥 Want the links? 👀 Comment “UI” and I’ll send them straight to your DMs! 📩 #UIDesign #WebDesign #WebDesigner #UIUX #DesignResources",
+   "url": "https://www.instagram.com/reel/DgUIuYshfmT/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": "2026-11-29T06:00:06Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "mobile",
+    "desktop"
+   ],
+   "o_que_mostra": "",
+   "transcricao": "",
+   "tags": [
+    "mobile",
+    "motion"
+   ],
+   "skills": [],
+   "duracao": 49.0,
+   "arquivos": {
+    "frames": [
+     {
+      "arquivo": "reels/DgUIuYshfmT/frame-1.jpg",
+      "t": 4.75,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgUIuYshfmT/frame-2.jpg",
+      "t": 16.75,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgUIuYshfmT/frame-3.jpg",
+      "t": 29.75,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgUIuYshfmT/frame-4.jpg",
+      "t": 39.25,
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "loop": {
+     "arquivo": "reels/DgUIuYshfmT/loop.webp",
+     "inicio": 14.5,
+     "duracao": 3.5,
+     "w": 540,
+     "h": 960,
+     "fps": 10,
+     "bytes": 587262
+    },
+    "imagem": "reels/DgUIuYshfmT/frame-1.jpg"
+   },
+   "fonte": "ig/vid_hd",
+   "origem_video": "ig/vid_hd/DgUIuYshfmT.mp4",
+   "video_w": 1080,
+   "video_h": 1920,
+   "curadoria": {
+    "classe": "ferramenta",
+    "motivo": "lista de bibliotecas de UI (ui-motion react-bits.md)"
+   }
+  },
+  {
+   "id_post": "DgVDMtekhvd",
+   "tipo": "carrossel",
+   "autor": "@shahinurstk02",
+   "autor_nome": "",
+   "nome": "App mobile de notas, tarefas e calendário em tons lavanda",
+   "legenda": "app para notas, tarefas, calendário e áudio no mesmo lugar; ações rápidas na home (nova nota/tarefa, progresso, câmera, calendário); busca com sugestões de IA…",
+   "legenda_completa": "app para notas, tarefas, calendário e áudio no mesmo lugar; ações rápidas na home (nova nota/tarefa, progresso, câmera, calendário); busca com sugestões de IA; cadernos; tarefas separadas em ativas e novas; calendário em linha do tempo com horários, etiquetas e participantes; compartilhamento; design minimalista e calmo com cores suaves; oferta de serviço por DM.",
+   "url": "https://www.instagram.com/p/DgVDMtekhvd/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": null,
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "mobile"
+   ],
+   "o_que_mostra": "Prancha com telas de notas, calendário e compartilhamento (slide1)",
+   "tags": [
+    "IA",
+    "formulário",
+    "gamificação",
+    "lista/tabela",
+    "marca/cor",
+    "mobile",
+    "paleta"
+   ],
+   "skills": [
+    "ux-patterns"
+   ],
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/12_DgVDMtekhvd_1.jpg",
+      "w": 2160,
+      "h": 2160
+     },
+     {
+      "arquivo": "prints/12_DgVDMtekhvd_2.jpg",
+      "w": 2160,
+      "h": 2160
+     },
+     {
+      "arquivo": "prints/12_DgVDMtekhvd_3.jpg",
+      "w": 2160,
+      "h": 2160
+     },
+     {
+      "arquivo": "prints/12_DgVDMtekhvd_4.jpg",
+      "w": 2160,
+      "h": 2160
+     },
+     {
+      "arquivo": "prints/12_DgVDMtekhvd_5.jpg",
+      "w": 2160,
+      "h": 2160
+     },
+     {
+      "arquivo": "prints/12_DgVDMtekhvd_6.jpg",
+      "w": 2160,
+      "h": 2160
+     }
+    ],
+    "imagem": "prints/12_DgVDMtekhvd_1.jpg"
+   },
+   "fonte": "r12/jpg",
+   "doc": "docs/achados/rodada-12.md"
+  },
+  {
+   "id_post": "DgVUDPPEysa",
+   "tipo": "carrossel",
+   "autor": "@figma.tutors",
+   "autor_nome": "",
+   "nome": "Paletas \"caras\" no Figma: Apple Modern, Vibrant Sunset, Breeze, Minimal, Neon",
+   "legenda": "\"Save this most expensive colour pallet\"; comentar \"colours\" para estratégia de uso (um comentário cita 60/30/10).",
+   "legenda_completa": "\"Save this most expensive colour pallet\"; comentar \"colours\" para estratégia de uso (um comentário cita 60/30/10).",
+   "url": "https://www.instagram.com/p/DgVUDPPEysa/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": null,
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "mobile",
+    "website"
+   ],
+   "o_que_mostra": "Paletas com hex (Apple Modern, Vibrant Sunset, Minimal) (slide2)",
+   "tags": [
+    "marca/cor",
+    "paleta"
+   ],
+   "skills": [],
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/12_DgVUDPPEysa_1.jpg",
+      "w": 1440,
+      "h": 1904
+     },
+     {
+      "arquivo": "prints/12_DgVUDPPEysa_2.jpg",
+      "w": 1440,
+      "h": 1904
+     },
+     {
+      "arquivo": "prints/12_DgVUDPPEysa_3.jpg",
+      "w": 1440,
+      "h": 1904
+     },
+     {
+      "arquivo": "prints/12_DgVUDPPEysa_4.jpg",
+      "w": 1440,
+      "h": 1904
+     },
+     {
+      "arquivo": "prints/12_DgVUDPPEysa_5.jpg",
+      "w": 1440,
+      "h": 1904
+     },
+     {
+      "arquivo": "prints/12_DgVUDPPEysa_6.jpg",
+      "w": 1440,
+      "h": 1904
+     }
+    ],
+    "imagem": "prints/12_DgVUDPPEysa_1.jpg"
+   },
+   "fonte": "r12/jpg",
+   "doc": "docs/achados/rodada-12.md",
+   "curadoria": {
+    "classe": "paleta",
+    "motivo": "5 paletas com papéis; estão na aba Paletas (PAL-068 a PAL-072)"
+   }
+  },
+  {
+   "id_post": "DgWIRkYtR2T",
+   "tipo": "reel",
+   "autor": "@theecommguy",
+   "autor_nome": "David Feldman",
+   "legenda": "Here are 10 UX/UI tips that make websites easier to use. Save this video for your next project. Comment TIPS if you want another 10",
+   "legenda_completa": "Here are 10 UX/UI tips that make websites easier to use. Save this video for your next project. Comment TIPS if you want another 10. #ecommerce #website",
+   "url": "https://www.instagram.com/reel/DgWIRkYtR2T/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": "2026-11-30T00:38:10Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "website"
+   ],
+   "o_que_mostra": "",
+   "transcricao": "",
+   "tags": [
+    "landing"
+   ],
+   "skills": [],
+   "duracao": 50.0,
+   "arquivos": {
+    "frames": [
+     {
+      "arquivo": "reels/DgWIRkYtR2T/frame-1.jpg",
+      "t": 9.75,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgWIRkYtR2T/frame-2.jpg",
+      "t": 19.25,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgWIRkYtR2T/frame-3.jpg",
+      "t": 34.25,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgWIRkYtR2T/frame-4.jpg",
+      "t": 46.25,
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "loop": {
+     "arquivo": "reels/DgWIRkYtR2T/loop.webp",
+     "inicio": 22.5,
+     "duracao": 4.0,
+     "w": 540,
+     "h": 960,
+     "fps": 12,
+     "bytes": 708546
+    },
+    "imagem": "reels/DgWIRkYtR2T/frame-1.jpg"
+   },
+   "fonte": "ig/vid_hd",
+   "origem_video": "ig/vid_hd/DgWIRkYtR2T.mp4",
+   "video_w": 1080,
+   "video_h": 1920,
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "10 dicas de site (ux-patterns §14)"
+   }
+  },
+  {
+   "id_post": "DgWRcKeIsAP",
+   "tipo": "reel",
+   "autor": "@soni.axion",
+   "autor_nome": "A design partner for startups, scale-ups and enterprise teams.",
+   "legenda": "solid design looks sleek in both light and dark modes 🤌",
+   "legenda_completa": "solid design looks sleek in both light and dark modes 🤌",
+   "url": "https://www.instagram.com/reel/DgWRcKeIsAP/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": "2026-11-30T01:55:20Z",
+   "segmentos": [
+    "FIN"
+   ],
+   "plataformas": [
+    "mobile"
+   ],
+   "o_que_mostra": "gráfico de runway com \"hoje\" e data final; abas de cenário (queima atual, +2 engenheiros, captar US$ 500k); folha por país; tema claro/escuro no menu de perfil",
+   "transcricao": "",
+   "tags": [
+    "dark mode",
+    "detalhe",
+    "gráfico"
+   ],
+   "skills": [
+    "segmento-financeiro"
+   ],
+   "duracao": 9.5,
+   "arquivos": {
+    "frames": [
+     {
+      "arquivo": "reels/DgWRcKeIsAP/frame-1.jpg",
+      "t": 1.25,
+      "w": 1080,
+      "h": 1350
+     },
+     {
+      "arquivo": "reels/DgWRcKeIsAP/frame-2.jpg",
+      "t": 4.25,
+      "w": 1080,
+      "h": 1350
+     },
+     {
+      "arquivo": "reels/DgWRcKeIsAP/frame-3.jpg",
+      "t": 6.25,
+      "w": 1080,
+      "h": 1350
+     }
+    ],
+    "loop": {
+     "arquivo": "reels/DgWRcKeIsAP/loop.webp",
+     "inicio": 3.5,
+     "duracao": 4.0,
+     "w": 540,
+     "h": 676,
+     "fps": 12,
+     "bytes": 615032
+    },
+    "imagem": "reels/DgWRcKeIsAP/frame-1.jpg"
+   },
+   "fonte": "ig/vid_hd",
+   "origem_video": "ig/vid_hd/DgWRcKeIsAP.mp4",
+   "video_w": 1080,
+   "video_h": 1350
+  },
+  {
+   "id_post": "DgWz7i7TRuV",
+   "tipo": "reel",
+   "autor": "@code.xr",
+   "autor_nome": "Arastoo",
+   "legenda": "A stunning and modern Admin Dashboard V25 featuring a premium purple-and-white theme, elegant glassmorphism effects, smooth animations, and a powerful admin…",
+   "legenda_completa": "A stunning and modern Admin Dashboard V25 featuring a premium purple-and-white theme, elegant glassmorphism effects, smooth animations, and a powerful admin interface. 🚀 👑 Admin Dashboard V25 💜 Beautiful purple accents with a clean white UI 📊 Interactive analytics and modern dashboard elements ⚛️ React.js | CSS3 | HTML5 💬 Comment “Code” to get the complete source code! 👇 #webdevelopment #reactjs #frontend #javascript #css",
+   "url": "https://www.instagram.com/reel/DgWz7i7TRuV/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": "2026-11-30T06:56:38Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "dock lateral flutuante de ícones; três cards de métrica; painel de gráfico",
+   "transcricao": "",
+   "tags": [
+    "dashboard",
+    "glassmorphism",
+    "gráfico",
+    "motion",
+    "paleta"
+   ],
+   "skills": [
+    "dashboard-ui"
+   ],
+   "duracao": 5.7,
+   "arquivos": {
+    "frames": [
+     {
+      "arquivo": "reels/DgWz7i7TRuV/frame-1.jpg",
+      "t": 0.75,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgWz7i7TRuV/frame-2.jpg",
+      "t": 2.25,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgWz7i7TRuV/frame-3.jpg",
+      "t": 3.75,
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "loop": {
+     "arquivo": "reels/DgWz7i7TRuV/loop.webp",
+     "inicio": 0.0,
+     "duracao": 4.0,
+     "w": 540,
+     "h": 960,
+     "fps": 12,
+     "bytes": 222500
+    },
+    "imagem": "reels/DgWz7i7TRuV/frame-1.jpg"
+   },
+   "fonte": "ig/vid_hd",
+   "origem_video": "ig/vid_hd/DgWz7i7TRuV.mp4",
+   "video_w": 1440,
+   "video_h": 2560
+  },
+  {
+   "id_post": "DgX5GxIFg6V",
+   "tipo": "carrossel",
+   "autor": "@ariakitjs",
+   "autor_nome": "",
+   "nome": "Abas roláveis acessíveis: 5 detalhes (fade, botões, foco)",
+   "legenda": "abas roláveis parecem simples até testar com mouse, dedo e teclado. 5 detalhes: 1 esmaecer as bordas; 2 botões para o mouse; 3 o fade cresce com a rolagem; 4 o…",
+   "legenda_completa": "abas roláveis parecem simples até testar com mouse, dedo e teclado. 5 detalhes: 1 esmaecer as bordas; 2 botões para o mouse; 3 o fade cresce com a rolagem; 4 o botão espera o ponteiro; 5 o foco fica fora do fade. Tudo em CSS (mask, scroll-driven animations, scroll-padding) e um pouco de JS para os botões. Um comentário (satoscreator) aponta que o item 5 evita que a máscara corte o anel de foco; scroll-padding-inline no scroller, não padding na linha.",
+   "url": "https://www.instagram.com/p/DgX5GxIFg6V/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": null,
+   "segmentos": [
+    "MPE"
+   ],
+   "plataformas": [
+    "mobile",
+    "desktop",
+    "website"
+   ],
+   "o_que_mostra": "Abas roláveis com fade e seta (slide1)",
+   "tags": [
+    "botão",
+    "detalhe",
+    "motion"
+   ],
+   "skills": [],
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/12_DgX5GxIFg6V_1.jpg",
+      "w": 1080,
+      "h": 1350
+     },
+     {
+      "arquivo": "prints/12_DgX5GxIFg6V_2.jpg",
+      "w": 1080,
+      "h": 1350
+     },
+     {
+      "arquivo": "prints/12_DgX5GxIFg6V_3.jpg",
+      "w": 1080,
+      "h": 1350
+     },
+     {
+      "arquivo": "prints/12_DgX5GxIFg6V_4.jpg",
+      "w": 1080,
+      "h": 1350
+     },
+     {
+      "arquivo": "prints/12_DgX5GxIFg6V_5.jpg",
+      "w": 1080,
+      "h": 1350
+     },
+     {
+      "arquivo": "prints/12_DgX5GxIFg6V_6.jpg",
+      "w": 1080,
+      "h": 1350
+     },
+     {
+      "arquivo": "prints/12_DgX5GxIFg6V_7.jpg",
+      "w": 1080,
+      "h": 1350
+     }
+    ],
+    "imagem": "prints/12_DgX5GxIFg6V_1.jpg"
+   },
+   "fonte": "r12/jpg",
+   "doc": "docs/achados/rodada-12.md",
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "abas roláveis acessíveis (ux-patterns §14)"
+   }
+  },
+  {
+   "id_post": "DgX7LReu6JN",
+   "tipo": "reel",
+   "autor": "@gadirlabs",
+   "autor_nome": "Ahmed Gadir | Vibe Coding",
+   "legenda": "Follow for more tips on building app flows",
+   "legenda_completa": "Follow for more tips on building app flows #coding #uxdesign #claude #ai #vibecoding",
+   "url": "https://www.instagram.com/reel/DgX7LReu6JN/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": "2026-11-30T17:22:01Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "mobile"
+   ],
+   "o_que_mostra": "",
+   "transcricao": "",
+   "tags": [
+    "IA",
+    "mobile"
+   ],
+   "skills": [],
+   "duracao": 66.1,
+   "arquivos": {
+    "frames": [
+     {
+      "arquivo": "reels/DgX7LReu6JN/frame-1.jpg",
+      "t": 12.25,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgX7LReu6JN/frame-2.jpg",
+      "t": 25.75,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgX7LReu6JN/frame-3.jpg",
+      "t": 43.25,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgX7LReu6JN/frame-4.jpg",
+      "t": 64.25,
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "loop": {
+     "arquivo": "reels/DgX7LReu6JN/loop.webp",
+     "inicio": 11.5,
+     "duracao": 4.0,
+     "w": 540,
+     "h": 960,
+     "fps": 12,
+     "bytes": 620942
+    },
+    "imagem": "reels/DgX7LReu6JN/frame-1.jpg"
+   },
+   "fonte": "ig/vid_hd",
+   "origem_video": "ig/vid_hd/DgX7LReu6JN.mp4",
+   "video_w": 1080,
+   "video_h": 1920,
+   "curadoria": {
+    "classe": "regra",
+    "motivo": "onboarding por convite e dicas em sequência (ux-patterns §14)"
+   }
+  },
+  {
+   "id_post": "DgXQiXSlZDe",
+   "tipo": "carrossel",
+   "autor": "@felvrabr",
+   "autor_nome": "",
+   "nome": "Conceito de UI da Felvra (slides 1–3 de design, 4–6 de chamada para orçamento)",
+   "legenda": "\"Click the link in the bio to request a quote! Follow @felvrabr for more UI & UX\".",
+   "legenda_completa": "\"Click the link in the bio to request a quote! Follow @felvrabr for more UI & UX\".",
+   "url": "https://www.instagram.com/p/DgXQiXSlZDe/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": null,
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "mobile"
+   ],
+   "o_que_mostra": "sem imagem legível obtida; pelo texto alternativo, slides 4–6 são chamadas (\"Clica no link da bio, e solicite seu orçamento!\").",
+   "tags": [],
+   "skills": [],
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/12_DgXQiXSlZDe_1.jpg",
+      "w": 1080,
+      "h": 1350
+     },
+     {
+      "arquivo": "prints/12_DgXQiXSlZDe_2.jpg",
+      "w": 1080,
+      "h": 1350
+     },
+     {
+      "arquivo": "prints/12_DgXQiXSlZDe_3.jpg",
+      "w": 1080,
+      "h": 1350
+     },
+     {
+      "arquivo": "prints/12_DgXQiXSlZDe_4.jpg",
+      "w": 1080,
+      "h": 1350
+     },
+     {
+      "arquivo": "prints/12_DgXQiXSlZDe_5.jpg",
+      "w": 1080,
+      "h": 1350
+     },
+     {
+      "arquivo": "prints/12_DgXQiXSlZDe_6.jpg",
+      "w": 1080,
+      "h": 1350
+     }
+    ],
+    "imagem": "prints/12_DgXQiXSlZDe_1.jpg"
+   },
+   "fonte": "r12/jpg",
+   "doc": "docs/achados/rodada-12.md"
+  },
+  {
+   "id_post": "DgXdjzSJmE4",
+   "tipo": "reel",
+   "autor": "@ale.uiux",
+   "autor_nome": "Ale • UX/UI Design • AI",
+   "legenda": "Delete animation UI: 6 ways to make removing an item feel right 🗑️ Swipe to delete, dismiss a notification, undo snackbar, into the trash, chip remove and grid…",
+   "legenda_completa": "Delete animation UI: 6 ways to make removing an item feel right 🗑️ Swipe to delete, dismiss a notification, undo snackbar, into the trash, chip remove and grid collapse, all live on real app screens. Use swipe to delete in mail and message lists, a flick to dismiss notifications, an undo snackbar when deleting can't be confirmed first, a fly-to-trash motion to show where files went, a smooth reflow when a filter chip is removed, and a grid that closes the gap in photo galleries. Always animate the gap closing so people never lose their place. 📌 Save it for your next design system. Which number would you use? Music: \"Night Voyage (Chill Mix)\" by Screw-Jay (jamendo.com/track/1306035), licensed CC BY 3.0 (creativecommons.org/licenses/by/3.0) #DeleteAnimation #MicroInteractions #UIDesign #MotionDesign #UXDesign",
+   "url": "https://www.instagram.com/reel/DgXdjzSJmE4/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": "2026-11-29T19:12:04Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "mobile"
+   ],
+   "o_que_mostra": "6 animações de exclusão (deslizar, dispensar, desfazer, lixeira, chip, grade)",
+   "transcricao": "",
+   "tags": [
+    "micro-interação",
+    "mobile",
+    "motion",
+    "toast"
+   ],
+   "skills": [
+    "ui-motion"
+   ],
+   "duracao": 10.0,
+   "arquivos": {
+    "frames": [
+     {
+      "arquivo": "reels/DgXdjzSJmE4/frame-1.jpg",
+      "t": 0.75,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgXdjzSJmE4/frame-2.jpg",
+      "t": 4.25,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgXdjzSJmE4/frame-3.jpg",
+      "t": 6.75,
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "loop": {
+     "arquivo": "reels/DgXdjzSJmE4/loop.webp",
+     "inicio": 4.5,
+     "duracao": 4.0,
+     "w": 540,
+     "h": 960,
+     "fps": 12,
+     "bytes": 412816
+    },
+    "imagem": "reels/DgXdjzSJmE4/frame-1.jpg"
+   },
+   "fonte": "ig/vid_hd",
+   "origem_video": "ig/vid_hd/DgXdjzSJmE4.mp4",
+   "video_w": 1080,
+   "video_h": 1920
+  },
+  {
+   "id_post": "DgXft7lEbL0",
+   "tipo": "carrossel",
+   "autor": "@felvrabr",
+   "autor_nome": "",
+   "nome": "App mobile \"Pinea\" de busca de árvores em liquid glass",
+   "legenda": "apenas chamada para orçamento (\"Click the link in the bio to request a quote!\") e \"Follow @felvrabr for more UI & UX\".",
+   "legenda_completa": "apenas chamada para orçamento (\"Click the link in the bio to request a quote!\") e \"Follow @felvrabr for more UI & UX\".",
+   "url": "https://www.instagram.com/p/DgXft7lEbL0/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": null,
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "mobile"
+   ],
+   "o_que_mostra": "Capa do conceito Pinea (liquid glass) (slide1)",
+   "tags": [
+    "formulário",
+    "glassmorphism",
+    "mobile"
+   ],
+   "skills": [
+    "ux-patterns"
+   ],
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/12_DgXft7lEbL0_1.jpg",
+      "w": 1080,
+      "h": 1350
+     },
+     {
+      "arquivo": "prints/12_DgXft7lEbL0_2.jpg",
+      "w": 1080,
+      "h": 1350
+     },
+     {
+      "arquivo": "prints/12_DgXft7lEbL0_3.jpg",
+      "w": 1080,
+      "h": 1350
+     },
+     {
+      "arquivo": "prints/12_DgXft7lEbL0_4.jpg",
+      "w": 1080,
+      "h": 1350
+     },
+     {
+      "arquivo": "prints/12_DgXft7lEbL0_5.jpg",
+      "w": 1080,
+      "h": 1350
+     }
+    ],
+    "imagem": "prints/12_DgXft7lEbL0_1.jpg"
+   },
+   "fonte": "r12/jpg",
+   "doc": "docs/achados/rodada-12.md"
+  },
+  {
+   "id_post": "DgXpCLoEo_r",
+   "tipo": "carrossel",
+   "autor": "@juicelab.uiux",
+   "autor_nome": "",
+   "nome": "Dashboard de rede de recarga de carros elétricos (Voltera) em tablet",
+   "legenda": "\"Voltera, a smart EV charging network dashboard\" que reúne estações, analítica de energia, desempenho ao vivo e monitoramento; criado pela Juice Lab.",
+   "legenda_completa": "\"Voltera, a smart EV charging network dashboard\" que reúne estações, analítica de energia, desempenho ao vivo e monitoramento; criado pela Juice Lab.",
+   "url": "https://www.instagram.com/p/DgXpCLoEo_r/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": null,
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "mobile",
+    "desktop"
+   ],
+   "o_que_mostra": "Dashboard Voltera de recarga de EV em tablet (slide1)",
+   "tags": [
+    "dashboard"
+   ],
+   "skills": [
+    "dashboard-ui"
+   ],
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/12_DgXpCLoEo_r_1.jpg",
+      "w": 3276,
+      "h": 4095
+     },
+     {
+      "arquivo": "prints/12_DgXpCLoEo_r_2.jpg",
+      "w": 3276,
+      "h": 4095
+     },
+     {
+      "arquivo": "prints/12_DgXpCLoEo_r_3.jpg",
+      "w": 3276,
+      "h": 4095
+     },
+     {
+      "arquivo": "prints/12_DgXpCLoEo_r_4.jpg",
+      "w": 3276,
+      "h": 4095
+     },
+     {
+      "arquivo": "prints/12_DgXpCLoEo_r_5.jpg",
+      "w": 3276,
+      "h": 4095
+     },
+     {
+      "arquivo": "prints/12_DgXpCLoEo_r_6.jpg",
+      "w": 3276,
+      "h": 4095
+     },
+     {
+      "arquivo": "prints/12_DgXpCLoEo_r_7.jpg",
+      "w": 3276,
+      "h": 4095
+     }
+    ],
+    "imagem": "prints/12_DgXpCLoEo_r_1.jpg"
+   },
+   "fonte": "r12/jpg",
+   "doc": "docs/achados/rodada-12.md"
+  },
+  {
+   "id_post": "DgZ7gWltPDc",
+   "tipo": "reel",
+   "autor": "@ale.uiux",
+   "autor_nome": "Ale • UX/UI Design • AI",
+   "legenda": "Pop-up animation ideas: 8 ways to open a dialog in your app 👇 1 Scale & fade, 2 Bottom sheet, 3 Spring pop, 4 Zoom from tap, 5 Blur in, 6 Top banner, 7 3D…",
+   "legenda_completa": "Pop-up animation ideas: 8 ways to open a dialog in your app 👇 1 Scale & fade, 2 Bottom sheet, 3 Spring pop, 4 Zoom from tap, 5 Blur in, 6 Top banner, 7 3D flip, 8 Morph. Use scale & fade for calm confirmations, a bottom sheet for thumb-friendly mobile actions, a spring pop for success states and a top banner when you shouldn't block the screen. Zoom from tap and morph keep context because the modal grows out of the button, blur in focuses a permission prompt, and a 3D flip makes a reward feel earned. Keep entrances around 0.3-0.6 s with ease-out motion. 📌 Save it for your next design system. Which number would you use? Music: \"Night Voyage (Chill Mix)\" by Screw-Jay (jamendo.com/track/1306035), licensed CC BY 3.0 (creativecommons.org/licenses/by/3.0) #ModalDesign #UIAnimation #MicroInteractions #UIDesign #UXDesign",
+   "url": "https://www.instagram.com/reel/DgZ7gWltPDc/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": "2026-12-01T12:00:57Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "mobile"
+   ],
+   "o_que_mostra": "8 formas de abrir um modal (scale & fade, bottom sheet, spring, zoom do toque, blur, banner, flip 3D, morph)",
+   "transcricao": "",
+   "tags": [
+    "3D",
+    "IA",
+    "bottom sheet",
+    "botão",
+    "micro-interação",
+    "mobile",
+    "motion",
+    "onboarding"
+   ],
+   "skills": [
+    "ui-motion"
+   ],
+   "duracao": 12.5,
+   "arquivos": {
+    "frames": [
+     {
+      "arquivo": "reels/DgZ7gWltPDc/frame-1.jpg",
+      "t": 0.75,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgZ7gWltPDc/frame-2.jpg",
+      "t": 5.25,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgZ7gWltPDc/frame-3.jpg",
+      "t": 7.75,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgZ7gWltPDc/frame-4.jpg",
+      "t": 11.25,
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "loop": {
+     "arquivo": "reels/DgZ7gWltPDc/loop.webp",
+     "inicio": 7.0,
+     "duracao": 4.0,
+     "w": 540,
+     "h": 960,
+     "fps": 12,
+     "bytes": 389664
+    },
+    "imagem": "reels/DgZ7gWltPDc/frame-1.jpg"
+   },
+   "fonte": "ig/vid_hd",
+   "origem_video": "ig/vid_hd/DgZ7gWltPDc.mp4",
+   "video_w": 1080,
+   "video_h": 1920
+  },
+  {
+   "id_post": "DgaSd-PT3g4",
+   "tipo": "reel",
+   "autor": "@_code_and_chill_",
+   "autor_nome": "Code & Chill",
+   "legenda": "Endocrinology patient chart dashboard 🩺 🛒 codeandchill.store/components/kurato",
+   "legenda_completa": "Endocrinology patient chart dashboard 🩺 🛒 codeandchill.store/components/kurato #dashboard #dataviz #uianimation #webdesign #Frontend",
+   "url": "https://www.instagram.com/reel/DgaSd-PT3g4/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": "2026-12-01T15:22:50Z",
+   "segmentos": [
+    "SAU"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "cabeçalho do paciente com métricas; linha do tempo horizontal por mês com cards de glicose, sintomas e prescrições; tela de visitas com calendário",
+   "transcricao": "",
+   "tags": [
+    "dashboard",
+    "gráfico",
+    "motion"
+   ],
+   "skills": [
+    "segmento-saude"
+   ],
+   "duracao": 15.1,
+   "arquivos": {
+    "frames": [
+     {
+      "arquivo": "reels/DgaSd-PT3g4/frame-1.jpg",
+      "t": 2.75,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgaSd-PT3g4/frame-2.jpg",
+      "t": 5.25,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgaSd-PT3g4/frame-3.jpg",
+      "t": 10.25,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgaSd-PT3g4/frame-4.jpg",
+      "t": 12.25,
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "loop": {
+     "arquivo": "reels/DgaSd-PT3g4/loop.webp",
+     "inicio": 4.0,
+     "duracao": 4.0,
+     "w": 540,
+     "h": 960,
+     "fps": 12,
+     "bytes": 190038
+    },
+    "imagem": "reels/DgaSd-PT3g4/frame-1.jpg"
+   },
+   "fonte": "ig/vid_hd",
+   "origem_video": "ig/vid_hd/DgaSd-PT3g4.mp4",
+   "video_w": 1440,
+   "video_h": 2560
+  },
+  {
+   "id_post": "DgaZrYdzt1B",
+   "tipo": "reel",
+   "autor": "@code.xr",
+   "autor_nome": "Arastoo",
+   "legenda": "A stunning and modern Glassy Dashboard V58 featuring a premium dark blue glassmorphism theme, glowing neon accents, smooth animations, and a futuristic…",
+   "legenda_completa": "A stunning and modern Glassy Dashboard V58 featuring a premium dark blue glassmorphism theme, glowing neon accents, smooth animations, and a futuristic dashboard experience. 💙 💎 Glassy Dashboard V58 ✨ Beautiful transparent glass effects ⚡ Smooth interactions with a premium UI ⚛️ React.js | CSS3 | HTML5 💬 Comment “Code” to get the complete source code! 👇 #webdevelopment #reactjs #frontend #javascript #css",
+   "url": "https://www.instagram.com/reel/DgaZrYdzt1B/",
+   "data_envio": "2026-12-01T18:30:14+00:00",
+   "data_envio_fonte": "git-doc",
+   "data_origem": "2026-12-01T16:24:19Z",
+   "segmentos": [
+    "CRM"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "navegação em pílulas no topo; funil de conversão em barras horizontais; \"Sales Cycle Velocity 34,8\"; colunas de etapas com cards",
+   "transcricao": "",
+   "tags": [
+    "dark mode",
+    "dashboard",
+    "glassmorphism",
+    "gráfico",
+    "micro-interação",
+    "motion",
+    "paleta"
+   ],
+   "skills": [
+    "segmento-crm"
+   ],
+   "duracao": 5.5,
+   "arquivos": {
+    "frames": [
+     {
+      "arquivo": "reels/DgaZrYdzt1B/frame-1.jpg",
+      "t": 0.75,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgaZrYdzt1B/frame-2.jpg",
+      "t": 2.75,
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "reels/DgaZrYdzt1B/frame-3.jpg",
+      "t": 3.75,
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "loop": {
+     "arquivo": "reels/DgaZrYdzt1B/loop.webp",
+     "inicio": 0.0,
+     "duracao": 4.0,
+     "w": 540,
+     "h": 960,
+     "fps": 12,
+     "bytes": 300418
+    },
+    "imagem": "reels/DgaZrYdzt1B/frame-1.jpg"
+   },
+   "fonte": "ig/vid_hd",
+   "origem_video": "ig/vid_hd/DgaZrYdzt1B.mp4",
+   "video_w": 1440,
+   "video_h": 2560
   }
  ]
 }
