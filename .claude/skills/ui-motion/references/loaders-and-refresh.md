@@ -47,3 +47,13 @@ Drop zone com borda + glow + copy; % e tempo restante; retry inline que retoma (
 
 ## Sucesso no fim da espera
 Círculo desenha, depois o tick, **470 ms** (DfP6EoLBtgg); download: seta → anel → tick, **1,2 s** (DfVOGNnzR_D); submit: pílula 260 → 64 px vira spinner e depois tick (DfTr-mwhZT3).
+
+## Loader que diz o que está acontecendo (rodada 12)
+- **Orbes pontilhados** (`DdgPH-poGbJ`, @adilet.fndr, "Thinking Orbs"): nove estados nomeados (working, searching,
+  solving, listening, connecting…) no lugar do spinner genérico; dois tamanhos (**64px** no chat, **20px** ao lado do
+  texto); claro/escuro automático; canvas 2D sem WebGL; com `prefers-reduced-motion`, um quadro estático do estado.
+  Licença MIT segundo o post; repositório não verificado. Regra que fica: **o indicador de espera nomeia a etapa**
+  (combina com o texto de status, `ux-patterns` `perceived-performance.md`).
+- **Indicadores de etapas** (`DfcPYMcjdp3`, @ui_motion_prompts): números que viram check, barra segmentada ("Etapa 3
+  de 4"), ícones que acendem em sequência, trilha com veículo, setas tipo breadcrumb, anel em arcos. Escolha pelo espaço
+  disponível; em checkout de 3–4 etapas, barra segmentada ou números com rótulo.

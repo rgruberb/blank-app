@@ -32,6 +32,18 @@ Cada `.jpg` é uma folha de contato 4×3 com frames do reel em ordem cronológic
 | `9B_tabs_google-finance-in-page_1.jpg` | NN/g (`tabs-used-right`) | https://www.nngroup.com/articles/tabs-used-right/ | Print único: Google Finance com 2 níveis de tabs internas (mercado US/Europe/Asia… e período 1D…MAX) mudando o gráfico, anotado "In-page tabs organize different views" | Tabs internas com filtro de período (§2) |
 | `9B_touch-targets_target-app_1.jpg` | NN/g (`touch-target-size`) | https://www.nngroup.com/articles/touch-target-size/ | Print único: home do app Target com 2 botões circulares grandes (~2 cm: busca e scanner), lista com chevrons e tab bar de 5 itens com rótulo | Alvo grande para ação primária e tab bar de 5 (§2–3) |
 
+## Prints da rodada 12 (01/12/2026; relatório em `docs/achados/rodada-12.md`)
+
+| arquivo | autor | URL | o que mostra | quando abrir |
+|---|---|---|---|---|
+| `DgVDMtekhvd_1.jpg` | @shahinurstk02 | https://www.instagram.com/p/DgVDMtekhvd/ | app de notas, tarefas e calendário: cards coloridos, cadernos, calendário em linha do tempo, barra inferior flutuante com botão de ação | Home com ações rápidas; tarefas ativas × novas |
+| `DgSbKJZEtXs_1.jpg` | @juicelab.uiux | https://www.instagram.com/p/DgSbKJZEtXs/ | pedido de serviço por localização: mapa, horário preferido, tipo de ajuda e botão de pedido | Fluxo de pedido em uma tela (`components-checklists.md` §10) |
+| `DfM_ubKmeEJ_1.jpg` | @juicelab.uiux | https://www.instagram.com/p/DfM_ubKmeEJ/ | app de carros de luxo: boas-vindas, chat com cartões de veículo, agendamento de visita | Fluxo descoberta → comparação → reserva; escuro com poucos acentos |
+| `Dfy7T4GI8l3.jpg` | @zeepalm.labs | https://www.instagram.com/reel/Dfy7T4GI8l3/ | app de viagem em Flutter: busca, chips de categoria, cartão com foto grande, abas inferiores | Foto como herói do cartão; chips de categoria no topo |
+| `Df9xVKTMLA4.jpg` | @himco.design | https://www.instagram.com/reel/Df9xVKTMLA4/ | widget de navegação curva a curva: card grafite, via com brilho laranja, distância | Um acento quente num widget escuro |
+| `DgXft7lEbL0_2.jpg` | @felvrabr (Pinea) | https://www.instagram.com/p/DgXft7lEbL0/ | app em liquid glass sobre foto aérea de floresta nevada | Vidro em app de celular (`dashboard-ui` `glassmorphism.md`) |
+| `DfcPYMcjdp3.jpg` | @ui_motion_prompts | https://www.instagram.com/reel/DfcPYMcjdp3/ | 6 indicadores de etapas para checkout (números, barra segmentada, ícones, trilha, setas, anel) | Escolher o indicador de progresso (`ui-motion` `loaders-and-refresh.md`) |
+
 ## Perfis avaliados (rodadas 1, 2, 3A–3C e 7, 18/11/2026)
 Notas 1–5 como fonte de **UX/regras**. Nota com "*" é nossa (a rodada não deu nota). Inativo = sem post há mais de ~1 ano, 0 posts ou perfil inexistente.
 

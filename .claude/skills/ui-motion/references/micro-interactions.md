@@ -169,3 +169,27 @@ Medição quadro a quadro, com passo de 40–50 ms (±40 ms). As curvas são só
 - **Texto de IA "digitando" letra a letra** (Pitchlark, ≈ 900 ms). Só vale com streaming real (§17).
 - **Relógio e contadores "ao vivo" e mapa pulsando**: decoração de demo.
 - **Zoom e pan de câmera** (Invelo): pós-produção do vídeo, não do app.
+
+## 20. Rodada 12 (01/12/2026): tempos por tamanho, modais, exclusão, especificação
+Relatório em `docs/achados/rodada-12.md`.
+- **Tempo pelo tamanho do movimento** (`DgR4kPmCYbk`, @uxbrainy, "Motion is not 1000ms"): switch/checkbox **100 ms**
+  ease-out; sheet/popup **entrando 300 ms** ease-out e **saindo 200 ms** ease-in; movimento de tela grande **400 ms**;
+  maior movimento de UI **500 ms**. A 1 s até um switch parece lento. Bate com os tokens do `SKILL.md`: micro 80–160 ms,
+  painel 350 ms (300 da fonte cabe), **sair mais rápido que entrar**, e a faixa 100–500 ms (§14). O reveal de até 700 ms
+  continua só para o momento de site (`scroll-and-screen-transitions.md` §5).
+- **8 formas de abrir um modal** (`DgZ7gWltPDc`, @ale.uiux): escolha pela situação. Confirmação calma → scale & fade;
+  ação no celular → bottom sheet; sucesso → spring pop; aviso que não pode bloquear → banner no topo; manter contexto →
+  zoom a partir do toque ou morph do botão; pedido de permissão → blur in; recompensa → flip 3D (só em perfil Alto ou
+  acima, `animation-profiles.md`). Entradas de 0,3–0,6 s com ease-out.
+- **6 animações de exclusão** (`DgXdjzSJmE4`, @ale.uiux): deslizar para apagar em listas; deslizar para dispensar
+  notificação; **snackbar com desfazer** quando não houve confirmação antes; "para a lixeira" para mostrar para onde foi;
+  chip de filtro que sai e reflui; grade que fecha o vão. Regra: **anime o vão se fechando**, para a pessoa não perder o
+  lugar (mesmo token de reorder, 200 ms).
+- **Princípios para ensinar à IA** (`Df7ehKURrLy`, @bendoescareer, 19 termos; lista incompleta na fonte): origem no
+  ponto do toque, cascata, squash & stretch, rubber banding, Doherty (resposta em até 400 ms), antecipação, Fitts, slow
+  in/slow out, Hick, follow-through, arcos, Von Restorff, peak-end e **frequência de uso: quanto mais usada a tela,
+  menos animação** (o mesmo princípio do grupo Trabalho em `animation-profiles.md`).
+- **Especifique a animação por propriedade, duração e curva** (`DfG-qmXJ84Y`): "transform · 200 ms · ease-out" em vez
+  de "anima isso". Use os tokens desta skill na especificação.
+- **Gesto interrompível e projeção de momento** (`DgTFLQespZg`, sobre as HIG da Apple): os termos citados são os das
+  regras 4 e 6 do `SKILL.md`.

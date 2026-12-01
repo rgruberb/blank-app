@@ -84,6 +84,14 @@ Não são perfis: são guias oficiais lidos no navegador. Detalhes e comparaçã
 | GSAP / Lottie | Licença "Standard No Charge" (não MIT); curvas cubic-bezier no Lottie Creator | LottieFiles Motion System é pago |
 
 
+## Prints da rodada 12 (01/12/2026)
+
+| arquivo | autor | URL | o que mostra | quando abrir |
+|---|---|---|---|---|
+| `DgZ7gWltPDc.jpg` | @ale.uiux | https://www.instagram.com/reel/DgZ7gWltPDc/ | 8 formas de abrir um modal (scale & fade, bottom sheet, spring, zoom do toque, blur, banner, flip 3D, morph) | Escolher a entrada do modal (`micro-interactions.md` §20) |
+| `DgXdjzSJmE4.jpg` | @ale.uiux | https://www.instagram.com/reel/DgXdjzSJmE4/ | 6 animações de exclusão (deslizar, dispensar, desfazer, lixeira, chip, grade) | Exclusão com o vão se fechando (§20) |
+| `DdgPH-poGbJ.jpg` | @adilet.fndr | https://www.instagram.com/reel/DdgPH-poGbJ/ | orbes pontilhados de espera com o nome da etapa; tamanhos 64 e 20px | Loader que diz o que está acontecendo (`loaders-and-refresh.md`) |
+
 ## Prints da rodada 10A (27/11/2026)
 Capturas da tela inteira do navegador (~1200 px de largura; a mídia aparece com ~450 px dentro do post, texto grande legível).
 

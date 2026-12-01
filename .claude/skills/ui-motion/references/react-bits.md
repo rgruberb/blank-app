@@ -102,4 +102,13 @@ Lidos só no slide/legenda; **nenhum foi aberto, instalado ou auditado**. Mesmas
 - **The Kitchen** (dqnamo, `Df5J3c6EabL`): componentes com personalidade física (fita cassete, hold-to-delete, recibo impresso); ver `micro-interactions.md` §18.
 - **designeer.xyz**: catálogo curado (Finds, Inspiration, Resources, Tools, Portfolios; filtros Interface, Motion, 3D) com cards patrocinados (BoardUI, curso de Emil Kowalski). Fonte de descoberta, não de valores.
 - Templates de dashboard animado (@buildindex.dev: Undertow, Switchboard, Conduit; @code.xr: Glassy Dashboard V43, Sidebar V15, Navigation Tabs V20, Admin V2): referência visual em `dashboard-ui`; código vendido por CTA.
+- **Rodada 12 (listas de bibliotecas e ferramentas; nada instalado nem auditado, nomes como aparecem nos posts):**
+  horizonx.so (kits, shaders, mockups), beui.dev (componentes animados React/React Native), **boardui.com** (design
+  system React para interfaces financeiras), originkit.dev (800+ componentes animados), bencho.dev, transitions.dev,
+  affectui.com (UI para agentes de IA) (`DgPhdl4liTC`); Magic UI, Hero UI, COSS UI (sobre Base UI + Tailwind), Nextra,
+  Preline UI (`DgSjO30iHnG`); Cue Design Space, Beautiful UI (blocos para shadcn/ui), Neuform (prompt → HTML e design
+  system), UI Skills (`Df2Ppf2DMQF`); Slidshift (decks reais), Typogram, Shotreel, Neat Icons, Fudge (referências reais
+  para o agente), MotionSites, DesignBookmark, DjectStudio (`DgE2u_KjiC_`); Spline, Remotion, HyperFrames e Mobbin para
+  3D, vídeo e referência real (`DgCfkfij01Y`); iconly.pro (ícones outline e animados, `DgFmNWaitX9`). Use o mesmo teste
+  de "vazio, carregando, erro e texto longo" antes de adotar.
 Uso com o Claude (complemento): mande **1 componente + o prompt dele + os tokens desta skill**, não o site inteiro.

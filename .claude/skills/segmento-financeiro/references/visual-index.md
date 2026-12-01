@@ -41,6 +41,14 @@ Invelo (@_code_and_chill_) e Frieda (@themesbahlab) são demos; nomes e valores 
 | `11_frieda_R5-07.jpg` |  | Orçamento do mês e histórico com estado | app desktop | Frieda (@themesbahlab) | reel | "$16,654 / $20,000" com barra e chip "$3,346 left"; pizza de 4 cores com legenda em lista; histórico em barras com tampas amarela (atenção) e coral (estourou) | `CMP-FIN-19`, `CMP-FIN-20`; troque a pizza por barras | 30/11/2026 |
 | `11_invelo_R4-18.jpg` |  | Entrada de Invoices: barra crescendo e valores contando (contra-exemplo) | app desktop | Invelo (@_code_and_chill_) | reel | prancha 12,6–14,8 s: total conta por ≈ 1,5 s; pílula do filtro desliza para "Drafts" em ≈ 250 ms | copiar só a pílula do filtro; **não** a contagem (§4 do `SKILL.md`) | 30/11/2026 |
 
+## Imagens da rodada 12 (01/12/2026)
+
+| arquivo | código REF sugerido | nome | plataforma | produto/autor | URL | o que observar | como adaptar sem copiar | data |
+|---|---|---|---|---|---|---|---|---|
+| `DgQLgdTlFBq_1.jpg` |  | Landing de fintech com céu e celular na mão | website | Payno (@orbixwebui) | https://www.instagram.com/p/DgQLgdTlFBq/ | hero com celular na mão e cards flutuantes de saldo e gráfico; recursos em azulejos; preços com plano central destacado; depoimentos | produto na mão + 1–2 cards flutuantes; plano recomendado destacado com texto, não só cor | 27/11/2026 |
+| `DgWRcKeIsAP.jpg` |  | Runway com cenários e menu de perfil | app desktop | @soni.axion | https://www.instagram.com/reel/DgWRcKeIsAP/ | gráfico de runway com "hoje" e data final; abas de cenário (queima atual, +2 engenheiros, captar US$ 500k); folha por país; tema claro/escuro no menu de perfil | simulação de cenário em abas no próprio gráfico; tema e atalhos no menu de perfil | 30/11/2026 |
+| `DgK47y-Ccii_4.jpg` |  | Card bancário com ações | app mobile | @figma.tutors | https://www.instagram.com/p/DgK47y-Ccii/ | cabeçalho com gradiente azul, saldo grande, avatares, Send/Receive, última transação; espaçamento de 8px | saldo grande + 2 ações + última transação, com `tabular-nums` e R$ com 2 casas | 25/11/2026 |
+
 ## Imagens em outras skills
 Caminhos relativos a esta pasta `references/`. Descrição completa no `visual-index.md` da skill dona.
 | arquivo | skill | o que serve ao FIN |

@@ -90,6 +90,12 @@ descritos em `learning-sources.md` e abaixo em "Perfis avaliados"); `9C_landing_
 `9C_portfolio_siteinspire_1`, `9C_portfolio_awwwards-daniel-neath_1` (só páginas de galeria/listagem); os prints 9F
 (cabeçalhos de canal/grupo, sem conteúdo de design).
 
+## Prints da rodada 12 (01/12/2026)
+
+| arquivo | autor | URL | o que mostra | quando abrir |
+|---|---|---|---|---|
+| `DfnTSm2lZBL_2.jpg` | @uiuxmanuel | https://www.instagram.com/p/DfnTSm2lZBL/ | catálogo de 9 tipos de UI (Liquid Glass, Bento, Spatial, Clay, Neumorphism, Glassmorphism, Skeuomorphism, Minimalism, Maximalism); slide do Liquid Glass | Nomear o estilo no prompt (`claude-web-design-workflow.md`) |
+
 ## Perfis avaliados
 
 Avaliação das contas lidas nas rodadas 3A/3B/3C como fonte para **direção de arte, cor e branding** (leitura de

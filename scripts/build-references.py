@@ -13,6 +13,7 @@ FONTES (dados de terceiros; lidos como dado, nunca executados). Caminhos relativ
   nova/jpg9                                                    (9A–9F, ref_, tool_; exclui miniaturas < 600 px)
   r10/jpg                                                      (10A e 10C)
   r11/jpg                                                      (rodada 11: 11_<app>_<print>.jpg, 1 referência por app)
+  r12/jpg                                                      (rodada 12: 12_<ID>_<n>.jpg, carrosséis baixados em resolução cheia)
 E na repo:
   docs/achados/rodada-*.md, docs/sources.md, .claude/skills/*/references/visual-index.md
   .claude/skills/*/assets/visual-refs/*.jpg (só para casar ID → skill/segmento e data do git)
@@ -77,13 +78,15 @@ PRINT_DIRS = [
     "nova/jpg9",
     "r10/jpg",
     "r11/jpg",
+    "r12/jpg",
 ]
 CHATS = ["4bf5eb8d-chat.md", "e288bbd7-chat.txt", "d7ab0dd1-chat.md"]
 # Último recurso para a data de envio: quando o zip da rodada chegou (mtime do upload).
 FOLDER_UPLOAD = {"nova/jpg9": "7d77a0e8-Nova_rodada.zip", "r10/jpg": "dd00b13e-prints-10A.zip",
                  "jpg-new/rodada-7": "e1577a6a-prints-rodada-7.zip", "jpg-new/rodada-5": "2444c8ed-imagens-rodadas-5-e-6.zip",
                  "jpg-new/rodada-6": "2444c8ed-imagens-rodadas-5-e-6.zip",
-                 "r11/jpg": "3e636834-prints.zip"}
+                 "r11/jpg": "3e636834-prints.zip",
+                 "r12/jpg": "e3106a33-rodada-12.md"}
 
 # Capa de referências com vários frames (a 1ª imagem é a que aparece no catálogo).
 COVER = {"11_pitchlark_R1-07", "11_crextio_R2-03", "11_ventus_R3-06", "11_invelo_R4-03", "11_frieda_R5-05"}
@@ -599,7 +602,7 @@ def collect_prints():
 
 def print_post_id(fname):
     stem = fname.rsplit(".", 1)[0]
-    m = re.match(r"^(?:10A_)?(" + ID_RX + r")_\d+$", stem)
+    m = re.match(r"^(?:10A_|12_)?(" + ID_RX + r")_\d+$", stem)
     if m:
         return m.group(1)
     m = re.match(r"^9E_.+?_(" + ID_RX + r")_\d+$", stem)

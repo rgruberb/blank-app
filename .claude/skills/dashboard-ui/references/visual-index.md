@@ -124,6 +124,17 @@ Frames de reel (app gravado em ≈ 1440 px). Relatório completo em `docs/achado
 | `11_frieda_R5-03.jpg` | @themesbahlab (Frieda, template financeiro escuro) | reel (sem ID registrado) | pilha de telas em perspectiva (Analytics, My cards) e laptop com Documents em grade de 3 colunas; fundo quase preto com vinheta, acento turquesa `#04CACB` | Dashboard escuro com 1 acento; grade de documentos com miniatura clara (`layout-patterns.md` §13) |
 | `11_invelo_R4-09.jpg` | @_code_and_chill_ (Invelo) | reel | calendário mensal 8/4 com agenda do dia; dia selecionado com contorno; chips de legenda com contagem | Calendário + agenda lateral; estado vazio "A clear day" está em R4-08 |
 
+## Prints da rodada 12 (01/12/2026; relatório em `docs/achados/rodada-12.md`)
+
+| arquivo | autor | URL | o que mostra | quando abrir |
+|---|---|---|---|---|
+| `DgXpCLoEo_r_3.jpg` | @juicelab.uiux (Voltera) | https://www.instagram.com/p/DgXpCLoEo_r/ | dashboard escuro de rede de recarga de carros elétricos em tablet; foto do carro como herói; barras de desempenho | Painel de operação com foto de produto como herói |
+| `DgFkX4QPZLg.jpg` | @_code_and_chill_ (Raveno) | https://www.instagram.com/reel/DgFkX4QPZLg/ | gestão de avaliações de marketplace: barra lateral, lista longa com estrelas e painel de resposta à direita | Mestre-detalhe escuro (`desktop-app-ui` §1) |
+| `DgAZMSyl7H4_1.jpg` | @dailywebdesign (por @sogaso, Domus) | https://www.instagram.com/p/DgAZMSyl7H4/ | casa inteligente em vidro verde: energia em kWh com mini-barras, controle de clima, dispositivos, render 3D da casa | Glass com render 3D como herói (`glassmorphism.md`) |
+| `DgWz7i7TRuV.jpg` | @code.xr (Admin V25) | https://www.instagram.com/reel/DgWz7i7TRuV/ | dock lateral flutuante de ícones; três cards de métrica; painel de gráfico | Alternativa à barra lateral fixa |
+| `DgN4mqisMGQ.jpg` | @ignat.designer (Bulleon) | https://www.instagram.com/reel/DgN4mqisMGQ/ | kit de 30 telas; modal de verificação em duas etapas com código em caixas; acento verde-limão | Tela de verificação e cobertura de um kit |
+| `De_78COzoPO.jpg` | @code.xr (Glassy V5) | https://www.instagram.com/reel/De_78COzoPO/ | janela de dashboard de vidro azul-acinzentado sobre foto de sala ao pôr do sol | Série glass (V5, V7, V8, V58) |
+
 ## Perfis avaliados
 
 Contas lidas nas rodadas 3A/3B/3C avaliadas como fonte para **dashboards e telas de app** (leitura de 18/11/2026).

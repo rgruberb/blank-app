@@ -1154,6 +1154,7 @@ def parse_palettes():
                                 "brand_only": "só com marca" in cells[0], "source": "@uiuxaadi", "source_ids": ids,
                                 "tokens": tok, "contrast": con, "adjusted": adj})
             elif header[:3] == ["paleta", "modo", "fundo"]:
+                pkind = "produto" if "produto" in title.lower() else "papéis"
                 for cells in rows:
                     g = lambda i: (PAL_HEX.findall(cells[i]) or [None])
                     bg, sf, tx, t2, ac = g(2)[0], g(3)[0], g(4)[0], g(5)[0], g(6)[0]
@@ -1163,12 +1164,18 @@ def parse_palettes():
                     cols = [{"role": n, "name": "", "hex": x.upper()} for n, x in zip(names, [bg, sf, tx, t2, ac])]
                     cols += [{"role": "apoio", "name": "", "hex": x} for x in sup]
                     src = clean(cells[8])
-                    out.append({"name": clean(cells[0]), "kind": "produto", "colors": cols,
-                                "note": "Medida em produto.", "brand_only": False,
+                    out.append({"name": clean(re.sub(r"\*\*.*?\*\*", "", cells[0])), "kind": pkind, "colors": cols,
+                                "note": "Medida em produto." if pkind == "produto" else "Paleta com papéis declarados pela fonte.",
+                                "brand_only": "só com marca" in cells[0],
                                 "source": src, "source_ids": re.findall(r"`([^`]+)`", cells[8]),
                                 "tokens": tok, "contrast": con, "adjusted": adj})
+    # Códigos estáveis: 2+1, rampas e produtos ficam em PAL-001…040; as cores dos templates vêm depois (main);
+    # seções novas (ex.: "papéis") recebem códigos depois dessas, para não renumerar nada.
+    first = [pl for pl in out if pl["kind"] in ("2+1", "rampa", "produto")]
+    later = [pl for pl in out if pl["kind"] not in ("2+1", "rampa", "produto")]
+    out = first + later
     for i, pl in enumerate(out, 1):
-        pl["code"] = "PAL-%03d" % i
+        pl["code"] = "PAL-%03d" % i if pl in first else None
         pl["type"] = "palette"
         pl["mode"] = "escuro" if pl["tokens"]["dark"] else "claro"
         pl["hexes"] = [c["hex"] for c in pl["colors"]]
@@ -1303,10 +1310,14 @@ def main():
         t["ref_codes"] = resolve(t["images"])
     for c in components:
         c["ref_codes"] = resolve(c["ref_images"])
-    seg_pals = template_palettes(templates, len(palettes) + 1)
+    first = [pl for pl in palettes if pl["code"]]
+    later = [pl for pl in palettes if not pl["code"]]
+    seg_pals = template_palettes(templates, len(first) + 1)
     for pl in seg_pals:
         pl["source_posts"] = []
-    palettes += seg_pals
+    for i, pl in enumerate(later, len(first) + len(seg_pals) + 1):
+        pl["code"] = "PAL-%03d" % i
+    palettes = first + seg_pals + later
     styles = parse_styles(templates)
     # citações nas skills por ID de post (sem .jpg), dentro do texto do template/componente
     for coll in (templates, components):

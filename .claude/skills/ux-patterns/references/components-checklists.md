@@ -162,3 +162,23 @@ Fix 2 "Big numbers": **uma linha, tamanho com teto** — `white-space: nowrap; f
 
 ### 13.6 Cinco "fixes" antes de recomeçar do zero (`DgOzQOLk5m9`, @gg.designhub)
 (1) hierarquia: o mais importante maior, apoio discreto, ordem de leitura clara; (2) simplificar: tirar o não essencial, dar respiro, **uma** mensagem; (3) tipografia: entrelinha, 45–75 caracteres, contraste título × corpo; (4) remover o que não pertence (formas decorativas, informação repetida); (5) alinhamento e contraste: **uma grade**, texto com contraste forte, conferir no tamanho real de visualização. Reforço de @wejustclick.me (`Dft07xmDJkm`): contraste de cor, tamanho e peso cria foco; poucas cores e **uma lidera**. Prompts de auditoria equivalentes para o Claude: `design-direction` → `claude-web-design-workflow.md`.
+
+## 14. Rodada 12 (01/12/2026; relatório em `docs/achados/rodada-12.md`)
+- **Ação principal × secundária** (`DgQUXO3JFKJ`, @falandocomdaniel): a principal é **preenchida, maior e no ponto do
+  clique** (salvar, confirmar, comprar); a secundária (cancelar, voltar) tem **a mesma altura, é mais estreita e fica ao
+  lado**. Vermelho de alerta não faz um botão ser o principal: "Cancelar" em vermelho parece a ação mais importante.
+  Reforça o §1 e o §2 ("um primário por tela").
+- **10 dicas de site** (`DgWIRkYtR2T`): botão principal sempre no mesmo lugar; rótulo acima do campo; erro diz como
+  corrigir; preservar a posição de rolagem ao voltar; mostrar progresso; estado selecionado visível; ação destrutiva
+  separada; empty state que ensina; botão desabilitado explica o porquê; linha legível (`--measure`).
+- **Abas roláveis acessíveis** (`DgX5GxIFg6V`, @ariakitjs): máscara de **fade nas bordas** indica que há mais; o fade
+  cresce conforme rola; **botões de seta só para mouse**; o botão espera o ponteiro; o **anel de foco fica fora do fade**
+  (`scroll-padding-inline` no scroller, não padding na linha). Tudo em CSS (`mask`, scroll-driven animations) + pouco JS.
+- **Unidades CSS** (`DfuZApgB38D`): **rem** para fonte (respeita o tamanho que a pessoa escolheu no navegador; px ignora);
+  % para largura de layout; px para borda e sombra; vw para seção de tela cheia; em para padding de botão. Evite em
+  aninhado em fonte: 16 × 1,5 × 1,5 × 1,5 = 54px.
+- **Squircle × raio comum** (`DgQQryFoVfl`): o `border-radius` cola uma reta num quarto de círculo (a curvatura muda de
+  repente); o squircle suaviza essa passagem. Use em ícone de app e cards grandes quando o canto aparece muito
+  (CSS `corner-shape: squircle` onde houver suporte; senão, SVG).
+- **Onboarding por convite e dicas em sequência** (`DgX7LReu6JN`): convite com 3 formas de entrar; tooltips numerados
+  "n de 3" sobre as ações rápidas da home. Restante do vídeo é falado e não foi verificado.

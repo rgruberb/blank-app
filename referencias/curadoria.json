@@ -1,5 +1,5 @@
 {
- "_sobre": "Curadoria do catálogo (30/11/2026). 'descartada' = cortada ou sem design; 'regra' = conteúdo que é regra de UI/UX (a regra está na skill indicada); 'paleta' = post só de paleta (está na aba Paletas do catálogo). As duas classes saem da aba Referências do catálogo; os arquivos continuam em referencias/. Para voltar uma referência, apague a linha.",
+ "_sobre": "Curadoria do catálogo (30/11/2026). 'descartada' = cortada ou sem design; 'regra' = conteúdo que é regra de UI/UX (a regra está na skill indicada); 'paleta' = post só de paleta (está na aba Paletas do catálogo); 'ferramenta' = lista de ferramentas ou bibliotecas sem design próprio (os nomes estão nas skills). As duas classes saem da aba Referências do catálogo; os arquivos continuam em referencias/. Para voltar uma referência, apague a linha.",
  "itens": {
   "DfFBFpXDZLv": {
    "classe": "descartada",
@@ -360,6 +360,138 @@
    "motivo": "reel de paleta (2 bases + 1 acento aplicadas em landings); está na aba Paletas (PAL-010 a PAL-012)",
    "codigo": "REF-0009",
    "nome": "website color palettes that look expensive, two colors and one that…"
+  },
+  "Df-eTewjqrR": {
+   "classe": "regra",
+   "motivo": "pedir estilo pelo nome + frase (design-direction, claude-web-design-workflow.md)",
+   "codigo": "",
+   "nome": ""
+  },
+  "DgX7LReu6JN": {
+   "classe": "regra",
+   "motivo": "onboarding por convite e dicas em sequência (ux-patterns §14)",
+   "codigo": "",
+   "nome": ""
+  },
+  "DgWIRkYtR2T": {
+   "classe": "regra",
+   "motivo": "10 dicas de site (ux-patterns §14)",
+   "codigo": "",
+   "nome": ""
+  },
+  "DgR4kPmCYbk": {
+   "classe": "regra",
+   "motivo": "tempos de animação por tamanho (ui-motion micro-interactions §20)",
+   "codigo": "",
+   "nome": ""
+  },
+  "DgX5GxIFg6V": {
+   "classe": "regra",
+   "motivo": "abas roláveis acessíveis (ux-patterns §14)",
+   "codigo": "",
+   "nome": ""
+  },
+  "DgQUXO3JFKJ": {
+   "classe": "regra",
+   "motivo": "ação principal × secundária (ux-patterns §14)",
+   "codigo": "",
+   "nome": ""
+  },
+  "DgQQryFoVfl": {
+   "classe": "regra",
+   "motivo": "squircle × raio comum (ux-patterns §14)",
+   "codigo": "",
+   "nome": ""
+  },
+  "Df7ehKURrLy": {
+   "classe": "regra",
+   "motivo": "princípios de UX e animação (ui-motion §20)",
+   "codigo": "",
+   "nome": ""
+  },
+  "DfuZApgB38D": {
+   "classe": "regra",
+   "motivo": "unidades CSS (ux-patterns §14)",
+   "codigo": "",
+   "nome": ""
+  },
+  "DfiTf5CDU2o": {
+   "classe": "regra",
+   "motivo": "fluxo rascunho → HTML com IA (design-direction, claude-web-design-workflow.md)",
+   "codigo": "",
+   "nome": ""
+  },
+  "DbI2iubT1yA": {
+   "classe": "ferramenta",
+   "motivo": "lista de bibliotecas de UI sem nomes legíveis",
+   "codigo": "",
+   "nome": ""
+  },
+  "DgUIuYshfmT": {
+   "classe": "ferramenta",
+   "motivo": "lista de bibliotecas de UI (ui-motion react-bits.md)",
+   "codigo": "",
+   "nome": ""
+  },
+  "DgTFLQespZg": {
+   "classe": "ferramenta",
+   "motivo": "skill apple-design (ui-motion §20)",
+   "codigo": "",
+   "nome": ""
+  },
+  "Df2Ppf2DMQF": {
+   "classe": "ferramenta",
+   "motivo": "ferramentas para devs (ui-motion react-bits.md)",
+   "codigo": "",
+   "nome": ""
+  },
+  "DgE2u_KjiC_": {
+   "classe": "ferramenta",
+   "motivo": "sites para designers (ui-motion react-bits.md)",
+   "codigo": "",
+   "nome": ""
+  },
+  "DgSjO30iHnG": {
+   "classe": "ferramenta",
+   "motivo": "bibliotecas de componentes (ui-motion react-bits.md)",
+   "codigo": "",
+   "nome": ""
+  },
+  "DgPhdl4liTC": {
+   "classe": "ferramenta",
+   "motivo": "bibliotecas contra AI slop (ui-motion react-bits.md)",
+   "codigo": "",
+   "nome": ""
+  },
+  "DgIV5fSk3tP": {
+   "classe": "ferramenta",
+   "motivo": "site Designeer (ui-motion react-bits.md)",
+   "codigo": "",
+   "nome": ""
+  },
+  "DgCfkfij01Y": {
+   "classe": "ferramenta",
+   "motivo": "skills de 3D, vídeo e referência para agentes (ui-motion react-bits.md)",
+   "codigo": "",
+   "nome": ""
+  },
+  "DfG-qmXJ84Y": {
+   "classe": "ferramenta",
+   "motivo": "biblioteca de skills; regra de especificar animação (ui-motion §20)",
+   "codigo": "",
+   "nome": ""
+  },
+  "DgVUDPPEysa": {
+   "classe": "paleta",
+   "motivo": "5 paletas com papéis; estão na aba Paletas (PAL-068 a PAL-072)",
+   "codigo": "",
+   "nome": ""
+  },
+  "DgZlVl6TYiG": {
+   "classe": "descartada",
+   "motivo": "duplicado do DgaZrYdzt1B (mesmo Glassy Dashboard V58)",
+   "codigo": "",
+   "nome": ""
   }
  }
 }
