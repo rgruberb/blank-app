@@ -12,6 +12,6 @@ O portfólio e a página de saúde ficam guardados em `sites/arquivo/` e não s�
 ## Configuração no Cloudflare
 
 - Projeto Pages: `gruberia` (gruberia.pages.dev), ligado ao GitHub `rgruberb/blank-app`, branch `main`, sem build, pasta `sites/rg-ai`. Cada merge na `main` publica o site.
-- Domínios personalizados: `gruberia.com` e `www.gruberia.com` (CNAME para `gruberia.pages.dev`, com proxy).
-- DNS na Cloudflare; o domínio continua registrado na Squarespace, com os servidores de nome da Cloudflare.
-- E-mail: Google Workspace (MX, SPF, DKIM e DMARC do Google mantidos). O Email Routing da Cloudflare não é usado.
+- Endereço da landing: `rgai.gruberia.com` (domínio personalizado no Pages).
+- DNS: continua na Squarespace. Registro necessário lá: CNAME `rgai` → `gruberia.pages.dev`.
+- `gruberia.com` fica livre para o aplicativo. E-mail no Google Workspace (`rafael@gruberia.com`).
