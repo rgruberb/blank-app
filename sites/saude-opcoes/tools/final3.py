@@ -950,9 +950,9 @@ setLang(r.getAttribute('data-lang')==='en'?'en':'pt',false);
 /* ---------- A + H: geração das telas e autoplay da galeria ---------- */
 var genDone={};
 function whenGen(cb){if(window.__gen)cb(window.__gen);else document.addEventListener('gen-ready',function(){cb(window.__gen)},{once:true})}
-function genImg(img,opt){return new Promise(function(res){whenGen(function(g){(img.decode?img.decode():Promise.resolve()).catch(function(){}).then(function(){try{g(img,Object.assign({variant:'image',duration:2400},opt||{})).finished.then(res,res)}catch(e){res()}})})})}
+function genImg(img,opt){return new Promise(function(res){whenGen(function(g){(img.decode?img.decode():Promise.resolve()).catch(function(){}).then(function(){try{g(img,Object.assign({variant:'image',duration:900},opt||{})).finished.then(res,res)}catch(e){res()}})})})}
 function startAuto(p){if(RM.matches||p.getAttribute('data-userpick'))return;p.classList.add('auto')}
-function genPanel(p){var id=p.id;if(genDone[id])return;genDone[id]=1;var im=p.querySelector('.stage img');im.loading='eager';genImg(im,{duration:2200}).then(function(){startAuto(p)})}
+function genPanel(p){var id=p.id;if(genDone[id])return;genDone[id]=1;var im=p.querySelector('.stage img');im.loading='eager';genImg(im,{duration:800}).then(function(){startAuto(p)})}
 var projSec=document.getElementById('projetos');
 new IntersectionObserver(function(es){es.forEach(function(e){projSec.classList.toggle('inview',e.isIntersecting);if(e.isIntersecting){var on=projSec.querySelector('.panel:not([hidden])');if(on)genPanel(on)}})},{threshold:.25}).observe(projSec);
 document.addEventListener('tabshown',function(e){if(projSec.classList.contains('inview'))genPanel(e.detail)});
@@ -981,7 +981,7 @@ function replay(){if(RM.matches)return;
  GROUPS.forEach(function(g){if(g.el)resetGroup(g)});
  [].forEach.call(document.querySelectorAll('.panel'),function(p){p._badged=0;[].forEach.call(p.querySelectorAll('.badges span'),function(x){clearTimeout(x._t);x.classList.remove('lit')})});
  [].forEach.call(document.querySelectorAll('.tline'),function(tl){tlSet(tl,0)});tlK=0}
-var heroImg=document.querySelector('.hero .browser img');if(!RM.matches)genImg(heroImg,{duration:2600,delay:250});
+var heroImg=document.querySelector('.hero .browser img');if(!RM.matches)genImg(heroImg,{duration:1000,delay:150});
 })();"""
 
 PTALT = {}
