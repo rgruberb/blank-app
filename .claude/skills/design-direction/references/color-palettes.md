@@ -140,12 +140,12 @@ mais claro; "Texto" é a primária escura; "Ação" é o acento.
 | Paleta | Modo | Fundo | Superfície | Texto | Texto 2 | Ação | Apoio | Fonte |
 |---|---|---|---|---|---|---|---|---|
 | Apple Modern | claro | `#F5F5F7` | `#FFFFFF` | `#1D1D1F` | `#6E6E73` | `#007AFF` | `#AAAAAA` | rodada 12 `DgVUDPPEysa` |
-| Vibrant Sunset | claro | `#EADADA` | `#F6EEEE` | `#4D3A4D` | `#7A5F78` | `#BE5CA9` | `#D59CC5` | rodada 12 `DgVUDPPEysa` |
+| Vibrant Sunset **(só com marca/escolha)** | claro | `#EADADA` | `#F6EEEE` | `#4D3A4D` | `#7A5F78` | `#BE5CA9` | `#D59CC5` | rodada 12 `DgVUDPPEysa` |
 | Breeze | claro | `#E8F6FF` | `#FFFFFF` | `#0B3D91` | `#3D5F8F` | `#3BA7F2` | `#7FE7D6` | rodada 12 `DgVUDPPEysa` |
 | Minimal | claro | `#F8F6EE` | `#FFFFFF` | `#2E3A2F` | `#6B7F5B` | `#C96F4F` | `#D9C9B2` | rodada 12 `DgVUDPPEysa` |
 | Neon **(só com marca/escolha)** | claro | `#EDE9FE` | `#FFFFFF` | `#0F172A` | `#4C4F6B` | `#7C3AED` | `#22D3EE` `#A78BFA` | rodada 12 `DgVUDPPEysa` |
 
-Superfície e Texto 2 são complemento (a fonte traz primária, secundária, terciária, acento e fundo). Na Vibrant Sunset e
+Superfície e Texto 2 são complemento (a fonte traz primária, secundária, terciária, acento e fundo). Vibrant Sunset (orquídea e lilás) e Neon (violeta) seguem a regra de violeta/lilás: só com marca ou escolha. Na Vibrant Sunset e
 na Breeze, o acento claro sobre o fundo claro fica abaixo de 3:1: use-o em botão preenchido, não em texto.
 
 ## Como aplicar no código (complemento)

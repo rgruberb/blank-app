@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T18:40:23Z",
+ "generated_at": "2026-12-02T18:39:09Z",
  "theme_skills": [
   "design-direction",
   "dashboard-ui",
@@ -4637,19 +4637,22 @@
      "src": "media/REF-0001/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 0.75
+     "t": 0.75,
+     "orig": "referencias/reels/DeoGCPlzKOs/frame-1.jpg"
     },
     {
      "src": "media/REF-0001/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 2.25
+     "t": 2.25,
+     "orig": "referencias/reels/DeoGCPlzKOs/frame-2.jpg"
     },
     {
      "src": "media/REF-0001/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 5.25
+     "t": 5.25,
+     "orig": "referencias/reels/DeoGCPlzKOs/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0001/thumb.webp",
@@ -4659,7 +4662,8 @@
     "src": "media/REF-0001/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/DeoGCPlzKOs/loop.webp"
    },
    "tags": [
     "@code.xr",
@@ -4727,25 +4731,29 @@
      "src": "media/REF-0002/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 2.75
+     "t": 2.75,
+     "orig": "referencias/reels/Dd9nhiOyrZU/frame-1.jpg"
     },
     {
      "src": "media/REF-0002/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 5.25
+     "t": 5.25,
+     "orig": "referencias/reels/Dd9nhiOyrZU/frame-2.jpg"
     },
     {
      "src": "media/REF-0002/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 10.25
+     "t": 10.25,
+     "orig": "referencias/reels/Dd9nhiOyrZU/frame-3.jpg"
     },
     {
      "src": "media/REF-0002/4.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 16.25
+     "t": 16.25,
+     "orig": "referencias/reels/Dd9nhiOyrZU/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0002/1.jpg",
@@ -4755,7 +4763,8 @@
     "src": "media/REF-0002/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/Dd9nhiOyrZU/loop.webp"
    },
    "tags": [
     "3D",
@@ -4821,25 +4830,29 @@
      "src": "media/REF-0012/1.jpg",
      "w": 720,
      "h": 1280,
-     "t": 9.25
+     "t": 9.25,
+     "orig": "referencias/reels/DXRpZTTMr9a/frame-1.jpg"
     },
     {
      "src": "media/REF-0012/2.jpg",
      "w": 720,
      "h": 1280,
-     "t": 13.75
+     "t": 13.75,
+     "orig": "referencias/reels/DXRpZTTMr9a/frame-2.jpg"
     },
     {
      "src": "media/REF-0012/3.jpg",
      "w": 720,
      "h": 1280,
-     "t": 30.25
+     "t": 30.25,
+     "orig": "referencias/reels/DXRpZTTMr9a/frame-3.jpg"
     },
     {
      "src": "media/REF-0012/4.jpg",
      "w": 720,
      "h": 1280,
-     "t": 42.25
+     "t": 42.25,
+     "orig": "referencias/reels/DXRpZTTMr9a/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0012/1.jpg",
@@ -4849,7 +4862,8 @@
     "src": "media/REF-0012/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/DXRpZTTMr9a/loop.webp"
    },
    "tags": [
     "@designmotionhq",
@@ -4909,19 +4923,22 @@
      "src": "media/REF-0014/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 0.25
+     "t": 0.25,
+     "orig": "referencias/reels/DbfG6fuPE9y/frame-1.jpg"
     },
     {
      "src": "media/REF-0014/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 1.75
+     "t": 1.75,
+     "orig": "referencias/reels/DbfG6fuPE9y/frame-2.jpg"
     },
     {
      "src": "media/REF-0014/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 3.25
+     "t": 3.25,
+     "orig": "referencias/reels/DbfG6fuPE9y/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0014/1.jpg",
@@ -4931,7 +4948,8 @@
     "src": "media/REF-0014/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/DbfG6fuPE9y/loop.webp"
    },
    "tags": [
     "@_code_and_chill_",
@@ -4994,19 +5012,22 @@
      "src": "media/REF-0021/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 0.75
+     "t": 0.75,
+     "orig": "referencias/reels/De12lc1vUmr/frame-1.jpg"
     },
     {
      "src": "media/REF-0021/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 2.25
+     "t": 2.25,
+     "orig": "referencias/reels/De12lc1vUmr/frame-2.jpg"
     },
     {
      "src": "media/REF-0021/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 4.25
+     "t": 4.25,
+     "orig": "referencias/reels/De12lc1vUmr/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0021/thumb.webp",
@@ -5016,7 +5037,8 @@
     "src": "media/REF-0021/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/De12lc1vUmr/loop.webp"
    },
    "tags": [
     "@_code_and_chill_",
@@ -5082,19 +5104,22 @@
      "src": "media/REF-0022/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 0.75
+     "t": 0.75,
+     "orig": "referencias/reels/De1j52PFdpL/frame-1.jpg"
     },
     {
      "src": "media/REF-0022/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 2.75
+     "t": 2.75,
+     "orig": "referencias/reels/De1j52PFdpL/frame-2.jpg"
     },
     {
      "src": "media/REF-0022/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 4.25
+     "t": 4.25,
+     "orig": "referencias/reels/De1j52PFdpL/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0022/thumb.webp",
@@ -5104,7 +5129,8 @@
     "src": "media/REF-0022/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/De1j52PFdpL/loop.webp"
    },
    "tags": [
     "@moxen.studio",
@@ -5166,25 +5192,29 @@
      "src": "media/REF-0023/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 20.25
+     "t": 20.25,
+     "orig": "referencias/reels/De4B0UxPXIk/frame-1.jpg"
     },
     {
      "src": "media/REF-0023/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 39.25
+     "t": 39.25,
+     "orig": "referencias/reels/De4B0UxPXIk/frame-2.jpg"
     },
     {
      "src": "media/REF-0023/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 74.25
+     "t": 74.25,
+     "orig": "referencias/reels/De4B0UxPXIk/frame-3.jpg"
     },
     {
      "src": "media/REF-0023/4.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 106.75
+     "t": 106.75,
+     "orig": "referencias/reels/De4B0UxPXIk/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0023/1.jpg",
@@ -5194,7 +5224,8 @@
     "src": "media/REF-0023/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/De4B0UxPXIk/loop.webp"
    },
    "tags": [
     "@motion_ui_interface",
@@ -5259,25 +5290,29 @@
      "src": "media/REF-0026/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 2.25
+     "t": 2.25,
+     "orig": "referencias/reels/Deoi1WhP83h/frame-1.jpg"
     },
     {
      "src": "media/REF-0026/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 6.25
+     "t": 6.25,
+     "orig": "referencias/reels/Deoi1WhP83h/frame-2.jpg"
     },
     {
      "src": "media/REF-0026/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 9.75
+     "t": 9.75,
+     "orig": "referencias/reels/Deoi1WhP83h/frame-3.jpg"
     },
     {
      "src": "media/REF-0026/4.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 13.25
+     "t": 13.25,
+     "orig": "referencias/reels/Deoi1WhP83h/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0026/thumb.webp",
@@ -5287,7 +5322,8 @@
     "src": "media/REF-0026/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/Deoi1WhP83h/loop.webp"
    },
    "tags": [
     "@_code_and_chill_",
@@ -5360,19 +5396,22 @@
      "src": "media/REF-0028/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 0.25
+     "t": 0.25,
+     "orig": "referencias/reels/DfCWtPgPcfP/frame-1.jpg"
     },
     {
      "src": "media/REF-0028/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 2.75
+     "t": 2.75,
+     "orig": "referencias/reels/DfCWtPgPcfP/frame-2.jpg"
     },
     {
      "src": "media/REF-0028/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 4.25
+     "t": 4.25,
+     "orig": "referencias/reels/DfCWtPgPcfP/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0028/thumb.webp",
@@ -5382,7 +5421,8 @@
     "src": "media/REF-0028/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/DfCWtPgPcfP/loop.webp"
    },
    "tags": [
     "@_code_and_chill_",
@@ -5450,19 +5490,22 @@
      "src": "media/REF-0029/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 0.25
+     "t": 0.25,
+     "orig": "referencias/reels/DfHrMboTVDZ/frame-1.jpg"
     },
     {
      "src": "media/REF-0029/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 1.75
+     "t": 1.75,
+     "orig": "referencias/reels/DfHrMboTVDZ/frame-2.jpg"
     },
     {
      "src": "media/REF-0029/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 3.25
+     "t": 3.25,
+     "orig": "referencias/reels/DfHrMboTVDZ/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0029/thumb.webp",
@@ -5472,7 +5515,8 @@
     "src": "media/REF-0029/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/DfHrMboTVDZ/loop.webp"
    },
    "tags": [
     "@code.xr",
@@ -5542,19 +5586,22 @@
      "src": "media/REF-0030/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 0.75
+     "t": 0.75,
+     "orig": "referencias/reels/DfKPFDwz2aA/frame-1.jpg"
     },
     {
      "src": "media/REF-0030/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 2.25
+     "t": 2.25,
+     "orig": "referencias/reels/DfKPFDwz2aA/frame-2.jpg"
     },
     {
      "src": "media/REF-0030/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 3.75
+     "t": 3.75,
+     "orig": "referencias/reels/DfKPFDwz2aA/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0030/thumb.webp",
@@ -5564,7 +5611,8 @@
     "src": "media/REF-0030/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/DfKPFDwz2aA/loop.webp"
    },
    "tags": [
     "@code.xr",
@@ -5633,19 +5681,22 @@
      "src": "media/REF-0031/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 0.75
+     "t": 0.75,
+     "orig": "referencias/reels/DfMH6YTTcwx/frame-1.jpg"
     },
     {
      "src": "media/REF-0031/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 3.75
+     "t": 3.75,
+     "orig": "referencias/reels/DfMH6YTTcwx/frame-2.jpg"
     },
     {
      "src": "media/REF-0031/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 5.25
+     "t": 5.25,
+     "orig": "referencias/reels/DfMH6YTTcwx/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0031/1.jpg",
@@ -5655,7 +5706,8 @@
     "src": "media/REF-0031/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/DfMH6YTTcwx/loop.webp"
    },
    "tags": [
     "@code.xr",
@@ -5717,25 +5769,29 @@
      "src": "media/REF-0032/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 2.25
+     "t": 2.25,
+     "orig": "referencias/reels/DfP6EoLBtgg/frame-1.jpg"
     },
     {
      "src": "media/REF-0032/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 25.75
+     "t": 25.75,
+     "orig": "referencias/reels/DfP6EoLBtgg/frame-2.jpg"
     },
     {
      "src": "media/REF-0032/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 33.25
+     "t": 33.25,
+     "orig": "referencias/reels/DfP6EoLBtgg/frame-3.jpg"
     },
     {
      "src": "media/REF-0032/4.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 47.25
+     "t": 47.25,
+     "orig": "referencias/reels/DfP6EoLBtgg/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0032/1.jpg",
@@ -5745,7 +5801,8 @@
     "src": "media/REF-0032/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/DfP6EoLBtgg/loop.webp"
    },
    "tags": [
     "@motion_ui_interface",
@@ -5806,25 +5863,29 @@
      "src": "media/REF-0034/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 2.25
+     "t": 2.25,
+     "orig": "referencias/reels/DfTr-mwhZT3/frame-1.jpg"
     },
     {
      "src": "media/REF-0034/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 22.25
+     "t": 22.25,
+     "orig": "referencias/reels/DfTr-mwhZT3/frame-2.jpg"
     },
     {
      "src": "media/REF-0034/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 30.75
+     "t": 30.75,
+     "orig": "referencias/reels/DfTr-mwhZT3/frame-3.jpg"
     },
     {
      "src": "media/REF-0034/4.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 41.25
+     "t": 41.25,
+     "orig": "referencias/reels/DfTr-mwhZT3/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0034/1.jpg",
@@ -5834,7 +5895,8 @@
     "src": "media/REF-0034/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/DfTr-mwhZT3/loop.webp"
    },
    "tags": [
     "@motion_ui_interface",
@@ -5902,25 +5964,29 @@
      "src": "media/REF-0035/1.jpg",
      "w": 1080,
      "h": 1080,
-     "t": 2.75
+     "t": 2.75,
+     "orig": "referencias/reels/DfV39ohhwAC/frame-1.jpg"
     },
     {
      "src": "media/REF-0035/2.jpg",
      "w": 1080,
      "h": 1080,
-     "t": 9.75
+     "t": 9.75,
+     "orig": "referencias/reels/DfV39ohhwAC/frame-2.jpg"
     },
     {
      "src": "media/REF-0035/3.jpg",
      "w": 1080,
      "h": 1080,
-     "t": 12.75
+     "t": 12.75,
+     "orig": "referencias/reels/DfV39ohhwAC/frame-3.jpg"
     },
     {
      "src": "media/REF-0035/4.jpg",
      "w": 1080,
      "h": 1080,
-     "t": 20.75
+     "t": 20.75,
+     "orig": "referencias/reels/DfV39ohhwAC/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0035/1.jpg",
@@ -5930,7 +5996,8 @@
     "src": "media/REF-0035/loop.webp",
     "w": 540,
     "h": 540,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/DfV39ohhwAC/loop.webp"
    },
    "tags": [
     "@ui.iliasmiah000",
@@ -6001,25 +6068,29 @@
      "src": "media/REF-0036/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 5.75
+     "t": 5.75,
+     "orig": "referencias/reels/DfVOGNnzR_D/frame-1.jpg"
     },
     {
      "src": "media/REF-0036/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 15.75
+     "t": 15.75,
+     "orig": "referencias/reels/DfVOGNnzR_D/frame-2.jpg"
     },
     {
      "src": "media/REF-0036/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 25.75
+     "t": 25.75,
+     "orig": "referencias/reels/DfVOGNnzR_D/frame-3.jpg"
     },
     {
      "src": "media/REF-0036/4.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 38.25
+     "t": 38.25,
+     "orig": "referencias/reels/DfVOGNnzR_D/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0036/1.jpg",
@@ -6029,7 +6100,8 @@
     "src": "media/REF-0036/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/DfVOGNnzR_D/loop.webp"
    },
    "tags": [
     "@motion_ui_interface",
@@ -6089,25 +6161,29 @@
      "src": "media/REF-0037/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 2.25
+     "t": 2.25,
+     "orig": "referencias/reels/DfWjKQPhUbn/frame-1.jpg"
     },
     {
      "src": "media/REF-0037/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 16.25
+     "t": 16.25,
+     "orig": "referencias/reels/DfWjKQPhUbn/frame-2.jpg"
     },
     {
      "src": "media/REF-0037/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 33.25
+     "t": 33.25,
+     "orig": "referencias/reels/DfWjKQPhUbn/frame-3.jpg"
     },
     {
      "src": "media/REF-0037/4.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 41.25
+     "t": 41.25,
+     "orig": "referencias/reels/DfWjKQPhUbn/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0037/1.jpg",
@@ -6117,7 +6193,8 @@
     "src": "media/REF-0037/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/DfWjKQPhUbn/loop.webp"
    },
    "tags": [
     "@motion_ui_interface",
@@ -6176,25 +6253,29 @@
      "src": "media/REF-0038/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 2.25
+     "t": 2.25,
+     "orig": "referencias/reels/DfZkZZ4hkuV/frame-1.jpg"
     },
     {
      "src": "media/REF-0038/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 20.25
+     "t": 20.25,
+     "orig": "referencias/reels/DfZkZZ4hkuV/frame-2.jpg"
     },
     {
      "src": "media/REF-0038/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 29.25
+     "t": 29.25,
+     "orig": "referencias/reels/DfZkZZ4hkuV/frame-3.jpg"
     },
     {
      "src": "media/REF-0038/4.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 36.75
+     "t": 36.75,
+     "orig": "referencias/reels/DfZkZZ4hkuV/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0038/1.jpg",
@@ -6204,7 +6285,8 @@
     "src": "media/REF-0038/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/DfZkZZ4hkuV/loop.webp"
    },
    "tags": [
     "@motion_ui_interface",
@@ -6265,25 +6347,29 @@
      "src": "media/REF-0040/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 2.75
+     "t": 2.75,
+     "orig": "referencias/reels/DfcwOHLh76I/frame-1.jpg"
     },
     {
      "src": "media/REF-0040/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 17.75
+     "t": 17.75,
+     "orig": "referencias/reels/DfcwOHLh76I/frame-2.jpg"
     },
     {
      "src": "media/REF-0040/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 35.75
+     "t": 35.75,
+     "orig": "referencias/reels/DfcwOHLh76I/frame-3.jpg"
     },
     {
      "src": "media/REF-0040/4.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 48.25
+     "t": 48.25,
+     "orig": "referencias/reels/DfcwOHLh76I/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0040/thumb.webp",
@@ -6293,7 +6379,8 @@
     "src": "media/REF-0040/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/DfcwOHLh76I/loop.webp"
    },
    "tags": [
     "@motion_ui_interface",
@@ -6361,19 +6448,22 @@
      "src": "media/REF-0042/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 0.75
+     "t": 0.75,
+     "orig": "referencias/reels/DffBnb2vlUn/frame-1.jpg"
     },
     {
      "src": "media/REF-0042/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 2.25
+     "t": 2.25,
+     "orig": "referencias/reels/DffBnb2vlUn/frame-2.jpg"
     },
     {
      "src": "media/REF-0042/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 4.75
+     "t": 4.75,
+     "orig": "referencias/reels/DffBnb2vlUn/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0042/thumb.webp",
@@ -6383,7 +6473,8 @@
     "src": "media/REF-0042/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/DffBnb2vlUn/loop.webp"
    },
    "tags": [
     "@_code_and_chill_",
@@ -6451,25 +6542,29 @@
      "src": "media/REF-0043/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 2.75
+     "t": 2.75,
+     "orig": "referencias/reels/DfgcqeMBPCU/frame-1.jpg"
     },
     {
      "src": "media/REF-0043/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 18.25
+     "t": 18.25,
+     "orig": "referencias/reels/DfgcqeMBPCU/frame-2.jpg"
     },
     {
      "src": "media/REF-0043/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 29.25
+     "t": 29.25,
+     "orig": "referencias/reels/DfgcqeMBPCU/frame-3.jpg"
     },
     {
      "src": "media/REF-0043/4.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 46.25
+     "t": 46.25,
+     "orig": "referencias/reels/DfgcqeMBPCU/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0043/thumb.webp",
@@ -6479,7 +6574,8 @@
     "src": "media/REF-0043/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/DfgcqeMBPCU/loop.webp"
    },
    "tags": [
     "@motion_ui_interface",
@@ -6546,19 +6642,22 @@
      "src": "media/REF-0044/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 0.75
+     "t": 0.75,
+     "orig": "referencias/reels/DfkNvnePItL/frame-1.jpg"
     },
     {
      "src": "media/REF-0044/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 2.25
+     "t": 2.25,
+     "orig": "referencias/reels/DfkNvnePItL/frame-2.jpg"
     },
     {
      "src": "media/REF-0044/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 4.75
+     "t": 4.75,
+     "orig": "referencias/reels/DfkNvnePItL/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0044/thumb.webp",
@@ -6568,7 +6667,8 @@
     "src": "media/REF-0044/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/DfkNvnePItL/loop.webp"
    },
    "tags": [
     "3D",
@@ -6631,25 +6731,29 @@
      "src": "media/REF-0045/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 13.75
+     "t": 13.75,
+     "orig": "referencias/reels/Dflzxq5Bqfj/frame-1.jpg"
     },
     {
      "src": "media/REF-0045/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 26.25
+     "t": 26.25,
+     "orig": "referencias/reels/Dflzxq5Bqfj/frame-2.jpg"
     },
     {
      "src": "media/REF-0045/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 49.25
+     "t": 49.25,
+     "orig": "referencias/reels/Dflzxq5Bqfj/frame-3.jpg"
     },
     {
      "src": "media/REF-0045/4.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 69.75
+     "t": 69.75,
+     "orig": "referencias/reels/Dflzxq5Bqfj/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0045/thumb.webp",
@@ -6659,7 +6763,8 @@
     "src": "media/REF-0045/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/Dflzxq5Bqfj/loop.webp"
    },
    "tags": [
     "@motion_ui_interface",
@@ -6720,19 +6825,22 @@
      "src": "media/REF-0047/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 0.75
+     "t": 0.75,
+     "orig": "referencias/reels/DfrqAX9v59S/frame-1.jpg"
     },
     {
      "src": "media/REF-0047/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 2.25
+     "t": 2.25,
+     "orig": "referencias/reels/DfrqAX9v59S/frame-2.jpg"
     },
     {
      "src": "media/REF-0047/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 3.75
+     "t": 3.75,
+     "orig": "referencias/reels/DfrqAX9v59S/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0047/thumb.webp",
@@ -6742,7 +6850,8 @@
     "src": "media/REF-0047/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/DfrqAX9v59S/loop.webp"
    },
    "tags": [
     "@_code_and_chill_",
@@ -6804,25 +6913,29 @@
      "src": "media/REF-0048/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 0.75
+     "t": 0.75,
+     "orig": "referencias/reels/DfvAY82DSvD/frame-1.jpg"
     },
     {
      "src": "media/REF-0048/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 5.25
+     "t": 5.25,
+     "orig": "referencias/reels/DfvAY82DSvD/frame-2.jpg"
     },
     {
      "src": "media/REF-0048/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 7.75
+     "t": 7.75,
+     "orig": "referencias/reels/DfvAY82DSvD/frame-3.jpg"
     },
     {
      "src": "media/REF-0048/4.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 9.75
+     "t": 9.75,
+     "orig": "referencias/reels/DfvAY82DSvD/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0048/thumb.webp",
@@ -6832,7 +6945,8 @@
     "src": "media/REF-0048/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/DfvAY82DSvD/loop.webp"
    },
    "tags": [
     "@ale.uiux",
@@ -6899,25 +7013,29 @@
      "src": "media/REF-0050/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 0.75
+     "t": 0.75,
+     "orig": "referencias/reels/DfwavjimeIa/frame-1.jpg"
     },
     {
      "src": "media/REF-0050/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 4.25
+     "t": 4.25,
+     "orig": "referencias/reels/DfwavjimeIa/frame-2.jpg"
     },
     {
      "src": "media/REF-0050/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 7.75
+     "t": 7.75,
+     "orig": "referencias/reels/DfwavjimeIa/frame-3.jpg"
     },
     {
      "src": "media/REF-0050/4.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 10.25
+     "t": 10.25,
+     "orig": "referencias/reels/DfwavjimeIa/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0050/thumb.webp",
@@ -6927,7 +7045,8 @@
     "src": "media/REF-0050/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/DfwavjimeIa/loop.webp"
    },
    "tags": [
     "@ale.uiux",
@@ -6984,19 +7103,22 @@
      "src": "media/REF-0053/1.jpg",
      "w": 324,
      "h": 406,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/1CTThcky5H_1.jpg"
     },
     {
      "src": "media/REF-0053/2.jpg",
      "w": 324,
      "h": 406,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/1CTThcky5H_2.jpg"
     },
     {
      "src": "media/REF-0053/3.jpg",
      "w": 324,
      "h": 406,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/1CTThcky5H_3.jpg"
     }
    ],
    "thumb": "media/REF-0053/1.jpg",
@@ -7063,19 +7185,22 @@
      "src": "media/REF-0054/1.jpg",
      "w": 324,
      "h": 304,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/1A3pMvMBW2_1.jpg"
     },
     {
      "src": "media/REF-0054/2.jpg",
      "w": 324,
      "h": 304,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/1A3pMvMBW2_2.jpg"
     },
     {
      "src": "media/REF-0054/3.jpg",
      "w": 324,
      "h": 304,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/1A3pMvMBW2_3.jpg"
     }
    ],
    "thumb": "media/REF-0054/1.jpg",
@@ -7144,25 +7269,29 @@
      "src": "media/REF-0055/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 2.75
+     "t": 2.75,
+     "orig": "referencias/reels/Dfui4V5BMbz/frame-1.jpg"
     },
     {
      "src": "media/REF-0055/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 4.75
+     "t": 4.75,
+     "orig": "referencias/reels/Dfui4V5BMbz/frame-2.jpg"
     },
     {
      "src": "media/REF-0055/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 9.25
+     "t": 9.25,
+     "orig": "referencias/reels/Dfui4V5BMbz/frame-3.jpg"
     },
     {
      "src": "media/REF-0055/4.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 11.25
+     "t": 11.25,
+     "orig": "referencias/reels/Dfui4V5BMbz/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0055/thumb.webp",
@@ -7172,7 +7301,8 @@
     "src": "media/REF-0055/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 3.0
+    "dur": 3.0,
+    "orig": "referencias/reels/Dfui4V5BMbz/loop.webp"
    },
    "tags": [
     "@felvrabr",
@@ -7236,25 +7366,29 @@
      "src": "media/REF-0056/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 2.25
+     "t": 2.25,
+     "orig": "referencias/reels/DfpCOjIB1Rb/frame-1.jpg"
     },
     {
      "src": "media/REF-0056/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 4.75
+     "t": 4.75,
+     "orig": "referencias/reels/DfpCOjIB1Rb/frame-2.jpg"
     },
     {
      "src": "media/REF-0056/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 9.25
+     "t": 9.25,
+     "orig": "referencias/reels/DfpCOjIB1Rb/frame-3.jpg"
     },
     {
      "src": "media/REF-0056/4.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 11.25
+     "t": 11.25,
+     "orig": "referencias/reels/DfpCOjIB1Rb/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0056/thumb.webp",
@@ -7264,7 +7398,8 @@
     "src": "media/REF-0056/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 3.0
+    "dur": 3.0,
+    "orig": "referencias/reels/DfpCOjIB1Rb/loop.webp"
    },
    "tags": [
     "@felvrabr",
@@ -7329,19 +7464,22 @@
      "src": "media/REF-0057/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 0.75
+     "t": 0.75,
+     "orig": "referencias/reels/Dfj_FGsTAVB/frame-1.jpg"
     },
     {
      "src": "media/REF-0057/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 2.25
+     "t": 2.25,
+     "orig": "referencias/reels/Dfj_FGsTAVB/frame-2.jpg"
     },
     {
      "src": "media/REF-0057/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 4.75
+     "t": 4.75,
+     "orig": "referencias/reels/Dfj_FGsTAVB/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0057/thumb.webp",
@@ -7351,7 +7489,8 @@
     "src": "media/REF-0057/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/Dfj_FGsTAVB/loop.webp"
    },
    "tags": [
     "3D",
@@ -7422,19 +7561,22 @@
      "src": "media/REF-0058/1.jpg",
      "w": 360,
      "h": 640,
-     "t": 0.75
+     "t": 0.75,
+     "orig": "referencias/reels/DfXoXVFPBfd/frame-1.jpg"
     },
     {
      "src": "media/REF-0058/2.jpg",
      "w": 360,
      "h": 640,
-     "t": 2.25
+     "t": 2.25,
+     "orig": "referencias/reels/DfXoXVFPBfd/frame-2.jpg"
     },
     {
      "src": "media/REF-0058/3.jpg",
      "w": 360,
      "h": 640,
-     "t": 4.75
+     "t": 4.75,
+     "orig": "referencias/reels/DfXoXVFPBfd/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0058/1.jpg",
@@ -7444,7 +7586,8 @@
     "src": "media/REF-0058/loop.webp",
     "w": 360,
     "h": 640,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/DfXoXVFPBfd/loop.webp"
    },
    "tags": [
     "#7088E0",
@@ -7511,19 +7654,22 @@
      "src": "media/REF-0059/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 0.75
+     "t": 0.75,
+     "orig": "referencias/reels/DfeT74YvQaD/frame-1.jpg"
     },
     {
      "src": "media/REF-0059/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 2.25
+     "t": 2.25,
+     "orig": "referencias/reels/DfeT74YvQaD/frame-2.jpg"
     },
     {
      "src": "media/REF-0059/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 4.75
+     "t": 4.75,
+     "orig": "referencias/reels/DfeT74YvQaD/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0059/thumb.webp",
@@ -7533,7 +7679,8 @@
     "src": "media/REF-0059/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/DfeT74YvQaD/loop.webp"
    },
    "tags": [
     "#261E13",
@@ -7596,25 +7743,29 @@
      "src": "media/REF-0060/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 2.75
+     "t": 2.75,
+     "orig": "referencias/reels/Dfr9S5yhlvX/frame-1.jpg"
     },
     {
      "src": "media/REF-0060/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 4.75
+     "t": 4.75,
+     "orig": "referencias/reels/Dfr9S5yhlvX/frame-2.jpg"
     },
     {
      "src": "media/REF-0060/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 8.25
+     "t": 8.25,
+     "orig": "referencias/reels/Dfr9S5yhlvX/frame-3.jpg"
     },
     {
      "src": "media/REF-0060/4.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 13.75
+     "t": 13.75,
+     "orig": "referencias/reels/Dfr9S5yhlvX/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0060/thumb.webp",
@@ -7624,7 +7775,8 @@
     "src": "media/REF-0060/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 3.0
+    "dur": 3.0,
+    "orig": "referencias/reels/Dfr9S5yhlvX/loop.webp"
    },
    "tags": [
     "@felvrabr",
@@ -7683,19 +7835,22 @@
      "src": "media/REF-0061/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 0.75
+     "t": 0.75,
+     "orig": "referencias/reels/Dfct0mNvg3f/frame-1.jpg"
     },
     {
      "src": "media/REF-0061/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 2.25
+     "t": 2.25,
+     "orig": "referencias/reels/Dfct0mNvg3f/frame-2.jpg"
     },
     {
      "src": "media/REF-0061/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 4.75
+     "t": 4.75,
+     "orig": "referencias/reels/Dfct0mNvg3f/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0061/thumb.webp",
@@ -7705,7 +7860,8 @@
     "src": "media/REF-0061/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/Dfct0mNvg3f/loop.webp"
    },
    "tags": [
     "#781840",
@@ -7777,19 +7933,22 @@
      "src": "media/REF-0062/1.jpg",
      "w": 960,
      "h": 526,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/Dfr6X8qFPwC_1.jpg"
     },
     {
      "src": "media/REF-0062/2.jpg",
      "w": 960,
      "h": 526,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/Dfr6X8qFPwC_2.jpg"
     },
     {
      "src": "media/REF-0062/3.jpg",
      "w": 960,
      "h": 526,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/Dfr6X8qFPwC_3.jpg"
     }
    ],
    "thumb": "media/REF-0062/1.jpg",
@@ -7862,19 +8021,22 @@
      "src": "media/REF-0063/1.jpg",
      "w": 960,
      "h": 526,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/De_J0aOl9SJ_1.jpg"
     },
     {
      "src": "media/REF-0063/2.jpg",
      "w": 960,
      "h": 526,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/De_J0aOl9SJ_2.jpg"
     },
     {
      "src": "media/REF-0063/3.jpg",
      "w": 960,
      "h": 526,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/De_J0aOl9SJ_3.jpg"
     }
    ],
    "thumb": "media/REF-0063/1.jpg",
@@ -7941,19 +8103,22 @@
      "src": "media/REF-0064/1.jpg",
      "w": 960,
      "h": 526,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/Df1eAHODjT9_1.jpg"
     },
     {
      "src": "media/REF-0064/2.jpg",
      "w": 960,
      "h": 526,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/Df1eAHODjT9_2.jpg"
     },
     {
      "src": "media/REF-0064/3.jpg",
      "w": 960,
      "h": 526,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/Df1eAHODjT9_3.jpg"
     }
    ],
    "thumb": "media/REF-0064/1.jpg",
@@ -8021,19 +8186,22 @@
      "src": "media/REF-0065/1.jpg",
      "w": 960,
      "h": 526,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DfKaOBqjUr4_1.jpg"
     },
     {
      "src": "media/REF-0065/2.jpg",
      "w": 960,
      "h": 526,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DfKaOBqjUr4_2.jpg"
     },
     {
      "src": "media/REF-0065/3.jpg",
      "w": 960,
      "h": 526,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DfKaOBqjUr4_3.jpg"
     }
    ],
    "thumb": "media/REF-0065/1.jpg",
@@ -8102,19 +8270,22 @@
      "src": "media/REF-0066/1.jpg",
      "w": 960,
      "h": 526,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/Dfo__tSjk9k_1.jpg"
     },
     {
      "src": "media/REF-0066/2.jpg",
      "w": 960,
      "h": 526,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/Dfo__tSjk9k_2.jpg"
     },
     {
      "src": "media/REF-0066/3.jpg",
      "w": 960,
      "h": 526,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/Dfo__tSjk9k_3.jpg"
     }
    ],
    "thumb": "media/REF-0066/1.jpg",
@@ -8185,19 +8356,22 @@
      "src": "media/REF-0067/1.jpg",
      "w": 288,
      "h": 360,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DSIMwtvDluO_1.jpg"
     },
     {
      "src": "media/REF-0067/2.jpg",
      "w": 288,
      "h": 360,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DSIMwtvDluO_2.jpg"
     },
     {
      "src": "media/REF-0067/3.jpg",
      "w": 288,
      "h": 360,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DSIMwtvDluO_3.jpg"
     }
    ],
    "thumb": "media/REF-0067/1.jpg",
@@ -8268,19 +8442,22 @@
      "src": "media/REF-0068/1.jpg",
      "w": 264,
      "h": 330,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DVg6uh7AV25_1.jpg"
     },
     {
      "src": "media/REF-0068/2.jpg",
      "w": 264,
      "h": 330,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DVg6uh7AV25_2.jpg"
     },
     {
      "src": "media/REF-0068/3.jpg",
      "w": 264,
      "h": 330,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DVg6uh7AV25_3.jpg"
     }
    ],
    "thumb": "media/REF-0068/1.jpg",
@@ -8348,7 +8525,8 @@
      "src": "media/REF-0069/1.jpg",
      "w": 540,
      "h": 676,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DXeeUP7FKGs_1.jpg"
     }
    ],
    "thumb": "media/REF-0069/1.jpg",
@@ -8420,13 +8598,15 @@
      "src": "media/REF-0070/1.jpg",
      "w": 289,
      "h": 194,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DYpD5C7zwx6_1.jpg"
     },
     {
      "src": "media/REF-0070/2.jpg",
      "w": 289,
      "h": 194,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DYpD5C7zwx6_2.jpg"
     }
    ],
    "thumb": "media/REF-0070/1.jpg",
@@ -8496,19 +8676,22 @@
      "src": "media/REF-0071/1.jpg",
      "w": 360,
      "h": 450,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/Dak9nkTFpYI_1.jpg"
     },
     {
      "src": "media/REF-0071/2.jpg",
      "w": 240,
      "h": 300,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/Dak9nkTFpYI_2.jpg"
     },
     {
      "src": "media/REF-0071/3.jpg",
      "w": 288,
      "h": 360,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/Dak9nkTFpYI_3.jpg"
     }
    ],
    "thumb": "media/REF-0071/1.jpg",
@@ -8575,7 +8758,8 @@
      "src": "media/REF-0072/1.jpg",
      "w": 450,
      "h": 564,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DXZUwW2jca__1.jpg"
     }
    ],
    "thumb": "media/REF-0072/1.jpg",
@@ -8645,13 +8829,15 @@
      "src": "media/REF-0077/1.jpg",
      "w": 540,
      "h": 676,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DfUWa0jAed7_1.jpg"
     },
     {
      "src": "media/REF-0077/2.jpg",
      "w": 540,
      "h": 676,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DfUWa0jAed7_2.jpg"
     }
    ],
    "thumb": "media/REF-0077/1.jpg",
@@ -8721,13 +8907,15 @@
      "src": "media/REF-0079/1.jpg",
      "w": 540,
      "h": 676,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DfUvP_ulPC6_1.jpg"
     },
     {
      "src": "media/REF-0079/2.jpg",
      "w": 540,
      "h": 676,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DfUvP_ulPC6_2.jpg"
     }
    ],
    "thumb": "media/REF-0079/1.jpg",
@@ -8804,19 +8992,22 @@
      "src": "media/REF-0080/1.jpg",
      "w": 675,
      "h": 508,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DfaQe-CiBfJ_1.jpg"
     },
     {
      "src": "media/REF-0080/2.jpg",
      "w": 675,
      "h": 508,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DfaQe-CiBfJ_2.jpg"
     },
     {
      "src": "media/REF-0080/3.jpg",
      "w": 675,
      "h": 508,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DfaQe-CiBfJ_3.jpg"
     }
    ],
    "thumb": "media/REF-0080/1.jpg",
@@ -8893,25 +9084,29 @@
      "src": "media/REF-0081/1.jpg",
      "w": 540,
      "h": 676,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DfcdrhgFFMR_1.jpg"
     },
     {
      "src": "media/REF-0081/2.jpg",
      "w": 540,
      "h": 676,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DfcdrhgFFMR_2.jpg"
     },
     {
      "src": "media/REF-0081/3.jpg",
      "w": 540,
      "h": 676,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DfcdrhgFFMR_3.jpg"
     },
     {
      "src": "media/REF-0081/4.jpg",
      "w": 420,
      "h": 526,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DfcdrhgFFMR_4.jpg"
     }
    ],
    "thumb": "media/REF-0081/1.jpg",
@@ -8993,19 +9188,22 @@
      "src": "media/REF-0083/1.jpg",
      "w": 480,
      "h": 600,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DfkBGDyDgqS_1.jpg"
     },
     {
      "src": "media/REF-0083/2.jpg",
      "w": 360,
      "h": 450,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DfkBGDyDgqS_2.jpg"
     },
     {
      "src": "media/REF-0083/3.jpg",
      "w": 360,
      "h": 450,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DfkBGDyDgqS_3.jpg"
     }
    ],
    "thumb": "media/REF-0083/1.jpg",
@@ -9076,13 +9274,15 @@
      "src": "media/REF-0084/1.jpg",
      "w": 540,
      "h": 676,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DftsSH-jnfs_1.jpg"
     },
     {
      "src": "media/REF-0084/2.jpg",
      "w": 540,
      "h": 676,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DftsSH-jnfs_2.jpg"
     }
    ],
    "thumb": "media/REF-0084/1.jpg",
@@ -9153,19 +9353,22 @@
      "src": "media/REF-0085/1.jpg",
      "w": 540,
      "h": 676,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/Dfus5sWFAov_1.jpg"
     },
     {
      "src": "media/REF-0085/2.jpg",
      "w": 540,
      "h": 676,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/Dfus5sWFAov_2.jpg"
     },
     {
      "src": "media/REF-0085/3.jpg",
      "w": 540,
      "h": 676,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/Dfus5sWFAov_3.jpg"
     }
    ],
    "thumb": "media/REF-0085/1.jpg",
@@ -9235,19 +9438,22 @@
      "src": "media/REF-0086/1.jpg",
      "w": 600,
      "h": 750,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/Df4Shdgmafx_1.jpg"
     },
     {
      "src": "media/REF-0086/2.jpg",
      "w": 360,
      "h": 450,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/Df4Shdgmafx_2.jpg"
     },
     {
      "src": "media/REF-0086/3.jpg",
      "w": 360,
      "h": 450,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/Df4Shdgmafx_4.jpg"
     }
    ],
    "thumb": "media/REF-0086/1.jpg",
@@ -9318,19 +9524,22 @@
      "src": "media/REF-0087/1.jpg",
      "w": 420,
      "h": 526,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DffCenmFASU_1.jpg"
     },
     {
      "src": "media/REF-0087/2.jpg",
      "w": 420,
      "h": 526,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DffCenmFASU_2.jpg"
     },
     {
      "src": "media/REF-0087/3.jpg",
      "w": 420,
      "h": 526,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DffCenmFASU_4.jpg"
     }
    ],
    "thumb": "media/REF-0087/1.jpg",
@@ -9404,19 +9613,22 @@
      "src": "media/REF-0088/1.jpg",
      "w": 420,
      "h": 526,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DfmwyDclA0Q_2.jpg"
     },
     {
      "src": "media/REF-0088/2.jpg",
      "w": 420,
      "h": 526,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DfmwyDclA0Q_3.jpg"
     },
     {
      "src": "media/REF-0088/3.jpg",
      "w": 420,
      "h": 526,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DfmwyDclA0Q_4.jpg"
     }
    ],
    "thumb": "media/REF-0088/1.jpg",
@@ -9485,19 +9697,22 @@
      "src": "media/REF-0089/1.jpg",
      "w": 270,
      "h": 338,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/Dfr4RMBlaPH_2.jpg"
     },
     {
      "src": "media/REF-0089/2.jpg",
      "w": 360,
      "h": 450,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/Dfr4RMBlaPH_3.jpg"
     },
     {
      "src": "media/REF-0089/3.jpg",
      "w": 360,
      "h": 450,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/Dfr4RMBlaPH_4.jpg"
     }
    ],
    "thumb": "media/REF-0089/1.jpg",
@@ -9563,19 +9778,22 @@
      "src": "media/REF-0090/1.jpg",
      "w": 330,
      "h": 414,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DfuhN08lTWN_3.jpg"
     },
     {
      "src": "media/REF-0090/2.jpg",
      "w": 330,
      "h": 414,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DfuhN08lTWN_4.jpg"
     },
     {
      "src": "media/REF-0090/3.jpg",
      "w": 330,
      "h": 414,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/DfuhN08lTWN_5.jpg"
     }
    ],
    "thumb": "media/REF-0090/1.jpg",
@@ -9644,7 +9862,8 @@
      "src": "media/REF-0091/1.jpg",
      "w": 1200,
      "h": 706,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10A_DgAT3fVBJ8B_1.jpg"
     }
    ],
    "thumb": "media/REF-0091/1.jpg",
@@ -9717,7 +9936,8 @@
      "src": "media/REF-0092/1.jpg",
      "w": 1200,
      "h": 706,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10A_DgAqhGGDBws_1.jpg"
     }
    ],
    "thumb": "media/REF-0092/1.jpg",
@@ -9781,7 +10001,8 @@
      "src": "media/REF-0103/1.jpg",
      "w": 960,
      "h": 428,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/9A_apple-sheet-detents_1.jpg"
     }
    ],
    "thumb": "media/REF-0103/1.jpg",
@@ -9839,7 +10060,8 @@
      "src": "media/REF-0104/1.jpg",
      "w": 960,
      "h": 428,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/9A_apple-tabbar_1.jpg"
     }
    ],
    "thumb": "media/REF-0104/1.jpg",
@@ -9898,7 +10120,8 @@
      "src": "media/REF-0105/1.jpg",
      "w": 960,
      "h": 428,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/9A_m3-canonical-feed_1.jpg"
     }
    ],
    "thumb": "media/REF-0105/1.jpg",
@@ -9955,7 +10178,8 @@
      "src": "media/REF-0106/1.jpg",
      "w": 960,
      "h": 428,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/9A_m3-canonical-listdetail_1.jpg"
     }
    ],
    "thumb": "media/REF-0106/1.jpg",
@@ -10013,7 +10237,8 @@
      "src": "media/REF-0107/1.jpg",
      "w": 960,
      "h": 428,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/9B_formularios_hoteltonight-botao-fixo_1.jpg"
     }
    ],
    "thumb": "media/REF-0107/1.jpg",
@@ -10070,7 +10295,8 @@
      "src": "media/REF-0108/1.jpg",
      "w": 960,
      "h": 428,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/9B_navegacao_facebook-tabbar_1.jpg"
     }
    ],
    "thumb": "media/REF-0108/1.jpg",
@@ -10128,7 +10354,8 @@
      "src": "media/REF-0109/1.jpg",
      "w": 744,
      "h": 418,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/9D_figma-crm-dashboard-kit_1.jpg"
     }
    ],
    "thumb": "media/REF-0109/1.jpg",
@@ -10185,7 +10412,8 @@
      "src": "media/REF-0111/1.jpg",
      "w": 744,
      "h": 418,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/9D_figma-obra-shadcn-kit_1.jpg"
     }
    ],
    "thumb": "media/REF-0111/1.jpg",
@@ -10243,7 +10471,8 @@
      "src": "media/REF-0112/1.jpg",
      "w": 334,
      "h": 692,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/9D_framework7-ios26-kitchen-sink_1.jpg"
     }
    ],
    "thumb": "media/REF-0112/1.jpg",
@@ -10301,7 +10530,8 @@
      "src": "media/REF-0113/1.jpg",
      "w": 374,
      "h": 724,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/9D_ionic-ios-sheet-modal_1.jpg"
     }
    ],
    "thumb": "media/REF-0113/1.jpg",
@@ -10358,7 +10588,8 @@
      "src": "media/REF-0114/1.jpg",
      "w": 374,
      "h": 724,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/9D_ionic-ios-tab-bar_1.jpg"
     }
    ],
    "thumb": "media/REF-0114/1.jpg",
@@ -10415,7 +10646,8 @@
      "src": "media/REF-0115/1.jpg",
      "w": 960,
      "h": 428,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/9D_shadcn-blocks-dashboard_1.jpg"
     }
    ],
    "thumb": "media/REF-0115/1.jpg",
@@ -10475,7 +10707,8 @@
      "src": "media/REF-0116/1.jpg",
      "w": 441,
      "h": 654,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/9D_shadcn-blocks-dashboard_2.jpg"
     }
    ],
    "thumb": "media/REF-0116/1.jpg",
@@ -10533,7 +10766,8 @@
      "src": "media/REF-0117/1.jpg",
      "w": 634,
      "h": 856,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/9D_shadcn-drawer_1.jpg"
     }
    ],
    "thumb": "media/REF-0117/1.jpg",
@@ -10593,7 +10827,8 @@
      "src": "media/REF-0119/1.jpg",
      "w": 960,
      "h": 428,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/9D_supabase-library-blocks_1.jpg"
     }
    ],
    "thumb": "media/REF-0119/1.jpg",
@@ -10657,7 +10892,8 @@
      "src": "media/REF-0122/1.jpg",
      "w": 960,
      "h": 428,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/9B_empty-states_datadog_1.jpg"
     }
    ],
    "thumb": "media/REF-0122/1.jpg",
@@ -10724,7 +10960,8 @@
      "src": "media/REF-0123/1.jpg",
      "w": 960,
      "h": 428,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/9B_formularios_slack-forca-senha_1.jpg"
     }
    ],
    "thumb": "media/REF-0123/1.jpg",
@@ -10795,7 +11032,8 @@
      "src": "media/REF-0124/1.jpg",
      "w": 960,
      "h": 428,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/9B_permissoes_venmo-camera-negada_1.jpg"
     }
    ],
    "thumb": "media/REF-0124/1.jpg",
@@ -10864,7 +11102,8 @@
      "src": "media/REF-0125/1.jpg",
      "w": 960,
      "h": 428,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/9B_tabelas_painel-lateral-crm_1.jpg"
     }
    ],
    "thumb": "media/REF-0125/1.jpg",
@@ -10933,7 +11172,8 @@
      "src": "media/REF-0128/1.jpg",
      "w": 960,
      "h": 664,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/9D_motion-examples-swipe_1.jpg"
     }
    ],
    "thumb": "media/REF-0128/1.jpg",
@@ -10999,7 +11239,8 @@
      "src": "media/REF-0130/1.jpg",
      "w": 960,
      "h": 428,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/9C_perfil-criador_nomey_1.jpg"
     }
    ],
    "thumb": "media/REF-0130/1.jpg",
@@ -11069,7 +11310,8 @@
      "src": "media/REF-0131/1.jpg",
      "w": 960,
      "h": 428,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/9C_perfil-criador_nomey_2.jpg"
     }
    ],
    "thumb": "media/REF-0131/1.jpg",
@@ -11138,7 +11380,8 @@
      "src": "media/REF-0132/1.jpg",
      "w": 960,
      "h": 428,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/9C_perfil-criador_nomey_3.jpg"
     }
    ],
    "thumb": "media/REF-0132/1.jpg",
@@ -11207,7 +11450,8 @@
      "src": "media/REF-0133/1.jpg",
      "w": 960,
      "h": 428,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/9C_propostas_cook_1.jpg"
     }
    ],
    "thumb": "media/REF-0133/1.jpg",
@@ -11275,7 +11519,8 @@
      "src": "media/REF-0134/1.jpg",
      "w": 960,
      "h": 428,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/9C_propostas_cook_2.jpg"
     }
    ],
    "thumb": "media/REF-0134/1.jpg",
@@ -11346,7 +11591,8 @@
      "src": "media/REF-0139/1.jpg",
      "w": 1200,
      "h": 662,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10A_DfkL5N_H4GK_1.jpg"
     }
    ],
    "thumb": "media/REF-0139/1.jpg",
@@ -11411,7 +11657,8 @@
      "src": "media/REF-0145/1.jpg",
      "w": 1200,
      "h": 662,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_CRM_attio_home-workspace-ia_1.jpg"
     }
    ],
    "thumb": "media/REF-0145/1.jpg",
@@ -11479,7 +11726,8 @@
      "src": "media/REF-0146/1.jpg",
      "w": 982,
      "h": 572,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_CRM_dribbble-conceptzilla_crm-leads-tabela_1.jpg"
     }
    ],
    "thumb": "media/REF-0146/1.jpg",
@@ -11544,7 +11792,8 @@
      "src": "media/REF-0147/1.jpg",
      "w": 982,
      "h": 572,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_CRM_dribbble-ronas-it_bizlink-tarefas-mobile_1.jpg"
     }
    ],
    "thumb": "media/REF-0147/1.jpg",
@@ -11608,7 +11857,8 @@
      "src": "media/REF-0148/1.jpg",
      "w": 1200,
      "h": 662,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_CRM_hubspot_home-card-contato_1.jpg"
     }
    ],
    "thumb": "media/REF-0148/1.jpg",
@@ -11677,7 +11927,8 @@
      "src": "media/REF-0149/1.jpg",
      "w": 1200,
      "h": 706,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_CRM_pipedrive_deals-kanban-app_1.jpg"
     }
    ],
    "thumb": "media/REF-0149/1.jpg",
@@ -11748,7 +11999,8 @@
      "src": "media/REF-0150/1.jpg",
      "w": 1200,
      "h": 662,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_CRM_pipedrive_home-hero-confianca_1.jpg"
     }
    ],
    "thumb": "media/REF-0150/1.jpg",
@@ -11811,7 +12063,8 @@
      "src": "media/REF-0151/1.jpg",
      "w": 1200,
      "h": 662,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_CRM_rd-station-crm_home-funil-kanban_1.jpg"
     }
    ],
    "thumb": "media/REF-0151/1.jpg",
@@ -11877,7 +12130,8 @@
      "src": "media/REF-0152/1.jpg",
      "w": 982,
      "h": 572,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_FIN_dribbble-conceptzilla_banco-app-ios-saldo-transacoes_1.jpg"
     }
    ],
    "thumb": "media/REF-0152/1.jpg",
@@ -11938,7 +12192,8 @@
      "src": "media/REF-0153/1.jpg",
      "w": 985,
      "h": 536,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_FIN_dribbble-flexy_faturamento-seguro-tablet_1.jpg"
     }
    ],
    "thumb": "media/REF-0153/1.jpg",
@@ -12001,7 +12256,8 @@
      "src": "media/REF-0154/1.jpg",
      "w": 985,
      "h": 550,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_FIN_dribbble-outcrowd_fintech-dashboard-transferencia_1.jpg"
     }
    ],
    "thumb": "media/REF-0154/1.jpg",
@@ -12064,7 +12320,8 @@
      "src": "media/REF-0155/1.jpg",
      "w": 1200,
      "h": 662,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_FIN_mercury_home-aviso-regulatorio_1.jpg"
     }
    ],
    "thumb": "media/REF-0155/1.jpg",
@@ -12127,7 +12384,8 @@
      "src": "media/REF-0156/1.jpg",
      "w": 1200,
      "h": 662,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_FIN_monzo_home-selos-protecao_1.jpg"
     }
    ],
    "thumb": "media/REF-0156/1.jpg",
@@ -12188,7 +12446,8 @@
      "src": "media/REF-0157/1.jpg",
      "w": 1200,
      "h": 662,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_FIN_ramp_home-dashboard-ia_1.jpg"
     }
    ],
    "thumb": "media/REF-0157/1.jpg",
@@ -12245,7 +12504,8 @@
      "src": "media/REF-0158/1.jpg",
      "w": 1200,
      "h": 662,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_FIN_stripe-billing_planos-precos-cards_1.jpg"
     }
    ],
    "thumb": "media/REF-0158/1.jpg",
@@ -12305,7 +12565,8 @@
      "src": "media/REF-0159/1.jpg",
      "w": 1200,
      "h": 706,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_FIN_stripe-invoicing_fatura-pagamento-moeda_1.jpg"
     }
    ],
    "thumb": "media/REF-0159/1.jpg",
@@ -12367,7 +12628,8 @@
      "src": "media/REF-0160/1.jpg",
      "w": 1200,
      "h": 662,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_FIN_stripe_checkout-pagamento_1.jpg"
     }
    ],
    "thumb": "media/REF-0160/1.jpg",
@@ -12434,7 +12696,8 @@
      "src": "media/REF-0161/1.jpg",
      "w": 1200,
      "h": 662,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_FIN_wise_home-hero_1.jpg"
     }
    ],
    "thumb": "media/REF-0161/1.jpg",
@@ -12501,7 +12764,8 @@
      "src": "media/REF-0162/1.jpg",
      "w": 1200,
      "h": 662,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_FIN_wise_precos-transparentes_1.jpg"
     }
    ],
    "thumb": "media/REF-0162/1.jpg",
@@ -12562,7 +12826,8 @@
      "src": "media/REF-0163/1.jpg",
      "w": 1200,
      "h": 662,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_FIN_wise_selos-confianca-regulacao_1.jpg"
     }
    ],
    "thumb": "media/REF-0163/1.jpg",
@@ -12626,7 +12891,8 @@
      "src": "media/REF-0164/1.jpg",
      "w": 1200,
      "h": 706,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_JUR_clio_home-numeros-confianca_1.jpg"
     }
    ],
    "thumb": "media/REF-0164/1.jpg",
@@ -12692,7 +12958,8 @@
      "src": "media/REF-0165/1.jpg",
      "w": 982,
      "h": 574,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_JUR_dribbble-mara-bureau_painel-prioridades-ia_1.jpg"
     }
    ],
    "thumb": "media/REF-0165/1.jpg",
@@ -12760,7 +13027,8 @@
      "src": "media/REF-0166/1.jpg",
      "w": 1200,
      "h": 662,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_JUR_harvey_command-center-dashboard_1.jpg"
     }
    ],
    "thumb": "media/REF-0166/1.jpg",
@@ -12826,7 +13094,8 @@
      "src": "media/REF-0167/1.jpg",
      "w": 1200,
      "h": 706,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_JUR_jusbrasil_home-busca-processo_1.jpg"
     }
    ],
    "thumb": "media/REF-0167/1.jpg",
@@ -12894,7 +13163,8 @@
      "src": "media/REF-0168/1.jpg",
      "w": 1200,
      "h": 706,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_MPE_beacons_perfil-link-bio-mock_1.jpg"
     }
    ],
    "thumb": "media/REF-0168/1.jpg",
@@ -12961,7 +13231,8 @@
      "src": "media/REF-0169/1.jpg",
      "w": 1200,
      "h": 662,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_MPE_calendly_agenda-reserva-calendario_1.jpg"
     }
    ],
    "thumb": "media/REF-0169/1.jpg",
@@ -13023,7 +13294,8 @@
      "src": "media/REF-0170/1.jpg",
      "w": 1200,
      "h": 662,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_MPE_framer_home-prompt-canvas_1.jpg"
     }
    ],
    "thumb": "media/REF-0170/1.jpg",
@@ -13087,7 +13359,8 @@
      "src": "media/REF-0171/1.jpg",
      "w": 1200,
      "h": 706,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_PUB_buffer_agendamento-ideias-boards_1.jpg"
     }
    ],
    "thumb": "media/REF-0171/1.jpg",
@@ -13155,7 +13428,8 @@
      "src": "media/REF-0172/1.jpg",
      "w": 982,
      "h": 578,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_PUB_dribbble-talha-sarwar_adexa-case-dashboard-anuncios_1.jpg"
     }
    ],
    "thumb": "media/REF-0172/1.jpg",
@@ -13222,7 +13496,8 @@
      "src": "media/REF-0173/1.jpg",
      "w": 982,
      "h": 576,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_PUB_dribbble-vektora_nebula-analytics-campanhas_1.jpg"
     }
    ],
    "thumb": "media/REF-0173/1.jpg",
@@ -13289,7 +13564,8 @@
      "src": "media/REF-0174/1.jpg",
      "w": 1200,
      "h": 706,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_PUB_klaviyo_dashboard-receita-atribuida_1.jpg"
     }
    ],
    "thumb": "media/REF-0174/1.jpg",
@@ -13355,7 +13631,8 @@
      "src": "media/REF-0175/1.jpg",
      "w": 1200,
      "h": 706,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_PUB_mailchimp_home-selos-avaliacao_1.jpg"
     }
    ],
    "thumb": "media/REF-0175/1.jpg",
@@ -13419,7 +13696,8 @@
      "src": "media/REF-0176/1.jpg",
      "w": 1200,
      "h": 706,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_PUB_semrush_home-busca-insights_1.jpg"
     }
    ],
    "thumb": "media/REF-0176/1.jpg",
@@ -13481,7 +13759,8 @@
      "src": "media/REF-0177/1.jpg",
      "w": 1200,
      "h": 662,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_SAU_calm_home-ajuda-categorias_1.jpg"
     }
    ],
    "thumb": "media/REF-0177/1.jpg",
@@ -13542,7 +13821,8 @@
      "src": "media/REF-0178/1.jpg",
      "w": 1200,
      "h": 706,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_SAU_doctoralia_home-busca-especialista_1.jpg"
     }
    ],
    "thumb": "media/REF-0178/1.jpg",
@@ -13608,7 +13888,8 @@
      "src": "media/REF-0179/1.jpg",
      "w": 985,
      "h": 550,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_SAU_dribbble-phenomenon-lably_dashboard-exames-ia_1.jpg"
     }
    ],
    "thumb": "media/REF-0179/1.jpg",
@@ -13674,7 +13955,8 @@
      "src": "media/REF-0180/1.jpg",
      "w": 982,
      "h": 572,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_SAU_dribbble-ronas-it_telemedicina-agenda-mobile_1.jpg"
     }
    ],
    "thumb": "media/REF-0180/1.jpg",
@@ -13739,7 +14021,8 @@
      "src": "media/REF-0181/1.jpg",
      "w": 1200,
      "h": 706,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_SAU_headspace_cards-objetivos_1.jpg"
     }
    ],
    "thumb": "media/REF-0181/1.jpg",
@@ -13802,7 +14085,8 @@
      "src": "media/REF-0182/1.jpg",
      "w": 1200,
      "h": 662,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/10C_SAU_zocdoc_home-busca-seguro-saude_1.jpg"
     }
    ],
    "thumb": "media/REF-0182/1.jpg",
@@ -13867,7 +14151,8 @@
      "src": "media/REF-0184/1.jpg",
      "w": 960,
      "h": 428,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/9C_portfolio_awwwards-daniel-neath_1.jpg"
     }
    ],
    "thumb": "media/REF-0184/1.jpg",
@@ -13945,25 +14230,29 @@
      "src": "media/REF-0186/1.jpg",
      "w": 1456,
      "h": 836,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/11_crextio_R2-03.jpg"
     },
     {
      "src": "media/REF-0186/2.jpg",
      "w": 1456,
      "h": 836,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/11_crextio_R2-05.jpg"
     },
     {
      "src": "media/REF-0186/3.jpg",
      "w": 1456,
      "h": 836,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/11_crextio_R2-06.jpg"
     },
     {
      "src": "media/REF-0186/4.jpg",
      "w": 1456,
      "h": 836,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/11_crextio_R2-08.jpg"
     }
    ],
    "thumb": "media/REF-0186/1.jpg",
@@ -14048,25 +14337,29 @@
      "src": "media/REF-0187/1.jpg",
      "w": 1456,
      "h": 836,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/11_invelo_R4-03.jpg"
     },
     {
      "src": "media/REF-0187/2.jpg",
      "w": 1456,
      "h": 836,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/11_invelo_R4-05.jpg"
     },
     {
      "src": "media/REF-0187/3.jpg",
      "w": 1456,
      "h": 836,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/11_invelo_R4-09.jpg"
     },
     {
      "src": "media/REF-0187/4.jpg",
      "w": 1456,
      "h": 836,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/11_invelo_R4-10.jpg"
     }
    ],
    "thumb": "media/REF-0187/1.jpg",
@@ -14152,25 +14445,29 @@
      "src": "media/REF-0188/1.jpg",
      "w": 1456,
      "h": 836,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/11_pitchlark_R1-07.jpg"
     },
     {
      "src": "media/REF-0188/2.jpg",
      "w": 1456,
      "h": 836,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/11_pitchlark_R1-03.jpg"
     },
     {
      "src": "media/REF-0188/3.jpg",
      "w": 1456,
      "h": 836,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/11_pitchlark_R1-06.jpg"
     },
     {
      "src": "media/REF-0188/4.jpg",
      "w": 1456,
      "h": 836,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/11_pitchlark_R1-11.jpg"
     }
    ],
    "thumb": "media/REF-0188/1.jpg",
@@ -14250,25 +14547,29 @@
      "src": "media/REF-0189/1.jpg",
      "w": 1456,
      "h": 836,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/11_ventus_R3-06.jpg"
     },
     {
      "src": "media/REF-0189/2.jpg",
      "w": 1456,
      "h": 836,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/11_ventus_R3-02.jpg"
     },
     {
      "src": "media/REF-0189/3.jpg",
      "w": 1456,
      "h": 836,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/11_ventus_R3-05.jpg"
     },
     {
      "src": "media/REF-0189/4.jpg",
      "w": 1456,
      "h": 836,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/11_ventus_R3-08.jpg"
     }
    ],
    "thumb": "media/REF-0189/1.jpg",
@@ -14345,25 +14646,29 @@
      "src": "media/REF-0190/1.jpg",
      "w": 1456,
      "h": 836,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/11_frieda_R5-05.jpg"
     },
     {
      "src": "media/REF-0190/2.jpg",
      "w": 1456,
      "h": 836,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/11_frieda_R5-03.jpg"
     },
     {
      "src": "media/REF-0190/3.jpg",
      "w": 1456,
      "h": 836,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/11_frieda_R5-07.jpg"
     },
     {
      "src": "media/REF-0190/4.jpg",
      "w": 1456,
      "h": 836,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/11_frieda_R5-01.jpg"
     }
    ],
    "thumb": "media/REF-0190/1.jpg",
@@ -14428,25 +14733,29 @@
      "src": "media/REF-0192/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 6.25
+     "t": 6.25,
+     "orig": "referencias/reels/DdgPH-poGbJ/frame-1.jpg"
     },
     {
      "src": "media/REF-0192/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 10.25
+     "t": 10.25,
+     "orig": "referencias/reels/DdgPH-poGbJ/frame-2.jpg"
     },
     {
      "src": "media/REF-0192/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 22.25
+     "t": 22.25,
+     "orig": "referencias/reels/DdgPH-poGbJ/frame-3.jpg"
     },
     {
      "src": "media/REF-0192/4.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 27.75
+     "t": 27.75,
+     "orig": "referencias/reels/DdgPH-poGbJ/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0192/1.jpg",
@@ -14456,7 +14765,8 @@
     "src": "media/REF-0192/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/DdgPH-poGbJ/loop.webp"
    },
    "tags": [
     "@adilet.fndr",
@@ -14513,19 +14823,22 @@
      "src": "media/REF-0193/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 0.75
+     "t": 0.75,
+     "orig": "referencias/reels/De_78COzoPO/frame-1.jpg"
     },
     {
      "src": "media/REF-0193/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 3.75
+     "t": 3.75,
+     "orig": "referencias/reels/De_78COzoPO/frame-2.jpg"
     },
     {
      "src": "media/REF-0193/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 4.75
+     "t": 4.75,
+     "orig": "referencias/reels/De_78COzoPO/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0193/thumb.webp",
@@ -14535,7 +14848,8 @@
     "src": "media/REF-0193/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/De_78COzoPO/loop.webp"
    },
    "tags": [
     "@code.xr",
@@ -14593,19 +14907,22 @@
      "src": "media/REF-0197/1.jpg",
      "w": 1078,
      "h": 1348,
-     "t": 1.25
+     "t": 1.25,
+     "orig": "referencias/reels/Df9xVKTMLA4/frame-1.jpg"
     },
     {
      "src": "media/REF-0197/2.jpg",
      "w": 1078,
      "h": 1348,
-     "t": 4.25
+     "t": 4.25,
+     "orig": "referencias/reels/Df9xVKTMLA4/frame-2.jpg"
     },
     {
      "src": "media/REF-0197/3.jpg",
      "w": 1078,
      "h": 1348,
-     "t": 6.25
+     "t": 6.25,
+     "orig": "referencias/reels/Df9xVKTMLA4/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0197/1.jpg",
@@ -14615,7 +14932,8 @@
     "src": "media/REF-0197/loop.webp",
     "w": 540,
     "h": 676,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/Df9xVKTMLA4/loop.webp"
    },
    "tags": [
     "@himco.design",
@@ -14678,25 +14996,29 @@
      "src": "media/REF-0199/1.jpg",
      "w": 3276,
      "h": 4095,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DfM_ubKmeEJ_1.jpg"
     },
     {
      "src": "media/REF-0199/2.jpg",
      "w": 3276,
      "h": 4095,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DfM_ubKmeEJ_2.jpg"
     },
     {
      "src": "media/REF-0199/3.jpg",
      "w": 3276,
      "h": 4095,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DfM_ubKmeEJ_3.jpg"
     },
     {
      "src": "media/REF-0199/4.jpg",
      "w": 3276,
      "h": 4095,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DfM_ubKmeEJ_4.jpg"
     }
    ],
    "thumb": "media/REF-0199/thumb.webp",
@@ -14757,25 +15079,29 @@
      "src": "media/REF-0200/1.jpg",
      "w": 720,
      "h": 1280,
-     "t": 2.25
+     "t": 2.25,
+     "orig": "referencias/reels/DfcPYMcjdp3/frame-1.jpg"
     },
     {
      "src": "media/REF-0200/2.jpg",
      "w": 720,
      "h": 1280,
-     "t": 5.25
+     "t": 5.25,
+     "orig": "referencias/reels/DfcPYMcjdp3/frame-2.jpg"
     },
     {
      "src": "media/REF-0200/3.jpg",
      "w": 720,
      "h": 1280,
-     "t": 6.75
+     "t": 6.75,
+     "orig": "referencias/reels/DfcPYMcjdp3/frame-3.jpg"
     },
     {
      "src": "media/REF-0200/4.jpg",
      "w": 720,
      "h": 1280,
-     "t": 10.25
+     "t": 10.25,
+     "orig": "referencias/reels/DfcPYMcjdp3/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0200/1.jpg",
@@ -14785,7 +15111,8 @@
     "src": "media/REF-0200/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/DfcPYMcjdp3/loop.webp"
    },
    "tags": [
     "@ui_motion_prompts",
@@ -14855,25 +15182,29 @@
      "src": "media/REF-0202/1.jpg",
      "w": 1440,
      "h": 1440,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DfnTSm2lZBL_1.jpg"
     },
     {
      "src": "media/REF-0202/2.jpg",
      "w": 1440,
      "h": 1440,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DfnTSm2lZBL_10.jpg"
     },
     {
      "src": "media/REF-0202/3.jpg",
      "w": 1440,
      "h": 1440,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DfnTSm2lZBL_2.jpg"
     },
     {
      "src": "media/REF-0202/4.jpg",
      "w": 1440,
      "h": 1440,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DfnTSm2lZBL_3.jpg"
     }
    ],
    "thumb": "media/REF-0202/1.jpg",
@@ -14934,7 +15265,8 @@
      "src": "media/REF-0203/1.jpg",
      "w": 1088,
      "h": 1344,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DfpKmgUtJcE_1.jpg"
     }
    ],
    "thumb": "media/REF-0203/thumb.webp",
@@ -14994,25 +15326,29 @@
      "src": "media/REF-0205/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 2.25
+     "t": 2.25,
+     "orig": "referencias/reels/Dfy7T4GI8l3/frame-1.jpg"
     },
     {
      "src": "media/REF-0205/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 5.75
+     "t": 5.75,
+     "orig": "referencias/reels/Dfy7T4GI8l3/frame-2.jpg"
     },
     {
      "src": "media/REF-0205/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 9.25
+     "t": 9.25,
+     "orig": "referencias/reels/Dfy7T4GI8l3/frame-3.jpg"
     },
     {
      "src": "media/REF-0205/4.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 12.75
+     "t": 12.75,
+     "orig": "referencias/reels/Dfy7T4GI8l3/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0205/thumb.webp",
@@ -15022,7 +15358,8 @@
     "src": "media/REF-0205/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/Dfy7T4GI8l3/loop.webp"
    },
    "tags": [
     "@zeepalm.labs",
@@ -15084,25 +15421,29 @@
      "src": "media/REF-0206/1.jpg",
      "w": 1440,
      "h": 1800,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DgAZMSyl7H4_1.jpg"
     },
     {
      "src": "media/REF-0206/2.jpg",
      "w": 1440,
      "h": 1800,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DgAZMSyl7H4_2.jpg"
     },
     {
      "src": "media/REF-0206/3.jpg",
      "w": 1440,
      "h": 1800,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DgAZMSyl7H4_3.jpg"
     },
     {
      "src": "media/REF-0206/4.jpg",
      "w": 1440,
      "h": 1800,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DgAZMSyl7H4_4.jpg"
     }
    ],
    "thumb": "media/REF-0206/thumb.webp",
@@ -15168,19 +15509,22 @@
      "src": "media/REF-0209/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 1.25
+     "t": 1.25,
+     "orig": "referencias/reels/DgFkX4QPZLg/frame-1.jpg"
     },
     {
      "src": "media/REF-0209/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 3.25
+     "t": 3.25,
+     "orig": "referencias/reels/DgFkX4QPZLg/frame-2.jpg"
     },
     {
      "src": "media/REF-0209/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 4.75
+     "t": 4.75,
+     "orig": "referencias/reels/DgFkX4QPZLg/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0209/thumb.webp",
@@ -15190,7 +15534,8 @@
     "src": "media/REF-0209/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/DgFkX4QPZLg/loop.webp"
    },
    "tags": [
     "@_code_and_chill_",
@@ -15254,25 +15599,29 @@
      "src": "media/REF-0210/1.jpg",
      "w": 2160,
      "h": 2700,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DgFmNWaitX9_1.jpg"
     },
     {
      "src": "media/REF-0210/2.jpg",
      "w": 2160,
      "h": 2700,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DgFmNWaitX9_2.jpg"
     },
     {
      "src": "media/REF-0210/3.jpg",
      "w": 2160,
      "h": 2700,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DgFmNWaitX9_3.jpg"
     },
     {
      "src": "media/REF-0210/4.jpg",
      "w": 720,
      "h": 900,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DgFmNWaitX9_4.jpg"
     }
    ],
    "thumb": "media/REF-0210/thumb.webp",
@@ -15339,25 +15688,29 @@
      "src": "media/REF-0212/1.jpg",
      "w": 1440,
      "h": 1920,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DgK47y-Ccii_1.jpg"
     },
     {
      "src": "media/REF-0212/2.jpg",
      "w": 1440,
      "h": 1920,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DgK47y-Ccii_2.jpg"
     },
     {
      "src": "media/REF-0212/3.jpg",
      "w": 1440,
      "h": 1920,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DgK47y-Ccii_3.jpg"
     },
     {
      "src": "media/REF-0212/4.jpg",
      "w": 1440,
      "h": 1920,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DgK47y-Ccii_4.jpg"
     }
    ],
    "thumb": "media/REF-0212/1.jpg",
@@ -15420,25 +15773,29 @@
      "src": "media/REF-0213/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 0.75
+     "t": 0.75,
+     "orig": "referencias/reels/DgN4mqisMGQ/frame-1.jpg"
     },
     {
      "src": "media/REF-0213/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 8.25
+     "t": 8.25,
+     "orig": "referencias/reels/DgN4mqisMGQ/frame-2.jpg"
     },
     {
      "src": "media/REF-0213/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 11.25
+     "t": 11.25,
+     "orig": "referencias/reels/DgN4mqisMGQ/frame-3.jpg"
     },
     {
      "src": "media/REF-0213/4.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 15.25
+     "t": 15.25,
+     "orig": "referencias/reels/DgN4mqisMGQ/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0213/thumb.webp",
@@ -15448,7 +15805,8 @@
     "src": "media/REF-0213/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/DgN4mqisMGQ/loop.webp"
    },
    "tags": [
     "@ignat.designer",
@@ -15516,25 +15874,29 @@
      "src": "media/REF-0215/1.jpg",
      "w": 1080,
      "h": 1350,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DgQLgdTlFBq_1.jpg"
     },
     {
      "src": "media/REF-0215/2.jpg",
      "w": 1080,
      "h": 1350,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DgQLgdTlFBq_2.jpg"
     },
     {
      "src": "media/REF-0215/3.jpg",
      "w": 1080,
      "h": 1350,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DgQLgdTlFBq_3.jpg"
     },
     {
      "src": "media/REF-0215/4.jpg",
      "w": 1080,
      "h": 1350,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DgQLgdTlFBq_4.jpg"
     }
    ],
    "thumb": "media/REF-0215/thumb.webp",
@@ -15602,25 +15964,29 @@
      "src": "media/REF-0219/1.jpg",
      "w": 3276,
      "h": 4095,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DgSbKJZEtXs_1.jpg"
     },
     {
      "src": "media/REF-0219/2.jpg",
      "w": 3276,
      "h": 4095,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DgSbKJZEtXs_2.jpg"
     },
     {
      "src": "media/REF-0219/3.jpg",
      "w": 3276,
      "h": 4095,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DgSbKJZEtXs_3.jpg"
     },
     {
      "src": "media/REF-0219/4.jpg",
      "w": 3276,
      "h": 4095,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DgSbKJZEtXs_4.jpg"
     }
    ],
    "thumb": "media/REF-0219/thumb.webp",
@@ -15689,25 +16055,29 @@
      "src": "media/REF-0223/1.jpg",
      "w": 2160,
      "h": 2160,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DgVDMtekhvd_1.jpg"
     },
     {
      "src": "media/REF-0223/2.jpg",
      "w": 2160,
      "h": 2160,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DgVDMtekhvd_2.jpg"
     },
     {
      "src": "media/REF-0223/3.jpg",
      "w": 2160,
      "h": 2160,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DgVDMtekhvd_3.jpg"
     },
     {
      "src": "media/REF-0223/4.jpg",
      "w": 2160,
      "h": 2160,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DgVDMtekhvd_4.jpg"
     }
    ],
    "thumb": "media/REF-0223/thumb.webp",
@@ -15774,19 +16144,22 @@
      "src": "media/REF-0226/1.jpg",
      "w": 1080,
      "h": 1350,
-     "t": 1.25
+     "t": 1.25,
+     "orig": "referencias/reels/DgWRcKeIsAP/frame-1.jpg"
     },
     {
      "src": "media/REF-0226/2.jpg",
      "w": 1080,
      "h": 1350,
-     "t": 4.25
+     "t": 4.25,
+     "orig": "referencias/reels/DgWRcKeIsAP/frame-2.jpg"
     },
     {
      "src": "media/REF-0226/3.jpg",
      "w": 1080,
      "h": 1350,
-     "t": 6.25
+     "t": 6.25,
+     "orig": "referencias/reels/DgWRcKeIsAP/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0226/1.jpg",
@@ -15796,7 +16169,8 @@
     "src": "media/REF-0226/loop.webp",
     "w": 540,
     "h": 676,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/DgWRcKeIsAP/loop.webp"
    },
    "tags": [
     "@soni.axion",
@@ -15856,19 +16230,22 @@
      "src": "media/REF-0227/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 0.75
+     "t": 0.75,
+     "orig": "referencias/reels/DgWz7i7TRuV/frame-1.jpg"
     },
     {
      "src": "media/REF-0227/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 2.25
+     "t": 2.25,
+     "orig": "referencias/reels/DgWz7i7TRuV/frame-2.jpg"
     },
     {
      "src": "media/REF-0227/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 3.75
+     "t": 3.75,
+     "orig": "referencias/reels/DgWz7i7TRuV/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0227/thumb.webp",
@@ -15878,7 +16255,8 @@
     "src": "media/REF-0227/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/DgWz7i7TRuV/loop.webp"
    },
    "tags": [
     "@code.xr",
@@ -15936,25 +16314,29 @@
      "src": "media/REF-0230/1.jpg",
      "w": 1080,
      "h": 1350,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DgXQiXSlZDe_1.jpg"
     },
     {
      "src": "media/REF-0230/2.jpg",
      "w": 1080,
      "h": 1350,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DgXQiXSlZDe_2.jpg"
     },
     {
      "src": "media/REF-0230/3.jpg",
      "w": 1080,
      "h": 1350,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DgXQiXSlZDe_3.jpg"
     },
     {
      "src": "media/REF-0230/4.jpg",
      "w": 1080,
      "h": 1350,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DgXQiXSlZDe_4.jpg"
     }
    ],
    "thumb": "media/REF-0230/thumb.webp",
@@ -16012,19 +16394,22 @@
      "src": "media/REF-0231/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 0.75
+     "t": 0.75,
+     "orig": "referencias/reels/DgXdjzSJmE4/frame-1.jpg"
     },
     {
      "src": "media/REF-0231/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 4.25
+     "t": 4.25,
+     "orig": "referencias/reels/DgXdjzSJmE4/frame-2.jpg"
     },
     {
      "src": "media/REF-0231/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 6.75
+     "t": 6.75,
+     "orig": "referencias/reels/DgXdjzSJmE4/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0231/thumb.webp",
@@ -16034,7 +16419,8 @@
     "src": "media/REF-0231/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/DgXdjzSJmE4/loop.webp"
    },
    "tags": [
     "@ale.uiux",
@@ -16097,25 +16483,29 @@
      "src": "media/REF-0232/1.jpg",
      "w": 1080,
      "h": 1350,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DgXft7lEbL0_1.jpg"
     },
     {
      "src": "media/REF-0232/2.jpg",
      "w": 1080,
      "h": 1350,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DgXft7lEbL0_2.jpg"
     },
     {
      "src": "media/REF-0232/3.jpg",
      "w": 1080,
      "h": 1350,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DgXft7lEbL0_3.jpg"
     },
     {
      "src": "media/REF-0232/4.jpg",
      "w": 1080,
      "h": 1350,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DgXft7lEbL0_4.jpg"
     }
    ],
    "thumb": "media/REF-0232/thumb.webp",
@@ -16185,25 +16575,29 @@
      "src": "media/REF-0233/1.jpg",
      "w": 3276,
      "h": 4095,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DgXpCLoEo_r_1.jpg"
     },
     {
      "src": "media/REF-0233/2.jpg",
      "w": 3276,
      "h": 4095,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DgXpCLoEo_r_2.jpg"
     },
     {
      "src": "media/REF-0233/3.jpg",
      "w": 3276,
      "h": 4095,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DgXpCLoEo_r_3.jpg"
     },
     {
      "src": "media/REF-0233/4.jpg",
      "w": 3276,
      "h": 4095,
-     "t": null
+     "t": null,
+     "orig": "referencias/prints/12_DgXpCLoEo_r_4.jpg"
     }
    ],
    "thumb": "media/REF-0233/thumb.webp",
@@ -16265,25 +16659,29 @@
      "src": "media/REF-0234/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 0.75
+     "t": 0.75,
+     "orig": "referencias/reels/DgZ7gWltPDc/frame-1.jpg"
     },
     {
      "src": "media/REF-0234/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 5.25
+     "t": 5.25,
+     "orig": "referencias/reels/DgZ7gWltPDc/frame-2.jpg"
     },
     {
      "src": "media/REF-0234/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 7.75
+     "t": 7.75,
+     "orig": "referencias/reels/DgZ7gWltPDc/frame-3.jpg"
     },
     {
      "src": "media/REF-0234/4.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 11.25
+     "t": 11.25,
+     "orig": "referencias/reels/DgZ7gWltPDc/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0234/thumb.webp",
@@ -16293,7 +16691,8 @@
     "src": "media/REF-0234/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/DgZ7gWltPDc/loop.webp"
    },
    "tags": [
     "3D",
@@ -16355,25 +16754,29 @@
      "src": "media/REF-0235/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 2.75
+     "t": 2.75,
+     "orig": "referencias/reels/DgaSd-PT3g4/frame-1.jpg"
     },
     {
      "src": "media/REF-0235/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 5.25
+     "t": 5.25,
+     "orig": "referencias/reels/DgaSd-PT3g4/frame-2.jpg"
     },
     {
      "src": "media/REF-0235/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 10.25
+     "t": 10.25,
+     "orig": "referencias/reels/DgaSd-PT3g4/frame-3.jpg"
     },
     {
      "src": "media/REF-0235/4.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 12.25
+     "t": 12.25,
+     "orig": "referencias/reels/DgaSd-PT3g4/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0235/1.jpg",
@@ -16383,7 +16786,8 @@
     "src": "media/REF-0235/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/DgaSd-PT3g4/loop.webp"
    },
    "tags": [
     "@_code_and_chill_",
@@ -16442,19 +16846,22 @@
      "src": "media/REF-0236/1.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 0.75
+     "t": 0.75,
+     "orig": "referencias/reels/DgaZrYdzt1B/frame-1.jpg"
     },
     {
      "src": "media/REF-0236/2.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 2.75
+     "t": 2.75,
+     "orig": "referencias/reels/DgaZrYdzt1B/frame-2.jpg"
     },
     {
      "src": "media/REF-0236/3.jpg",
      "w": 1080,
      "h": 1920,
-     "t": 3.75
+     "t": 3.75,
+     "orig": "referencias/reels/DgaZrYdzt1B/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0236/thumb.webp",
@@ -16464,7 +16871,8 @@
     "src": "media/REF-0236/loop.webp",
     "w": 540,
     "h": 960,
-    "dur": 4.0
+    "dur": 4.0,
+    "orig": "referencias/reels/DgaZrYdzt1B/loop.webp"
    },
    "tags": [
     "@code.xr",
@@ -22371,7 +22779,7 @@
     }
    ],
    "note": "Paleta com papéis declarados pela fonte.",
-   "brand_only": false,
+   "brand_only": true,
    "source": "rodada 12 `DgVUDPPEysa`",
    "source_ids": [
     "DgVUDPPEysa"
