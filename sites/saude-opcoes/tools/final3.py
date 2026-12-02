@@ -177,7 +177,7 @@ def tt(k, tag="span", cls=""):
     c = f' class="{cls}"' if cls else ""
     return f'<{tag}{c} {ti(k)}>{tx(k)}</{tag}>'
 
-IMG = "portfolio/img/"
+IMG = "img/"
 PROJECTS = [
  dict(id="riskai", name="RiskAI FIDC", p="ra", own=False, rows=[("dt_prob","ra_prob"),("dt_what","ra_what"),("dt_how","ra_how")],
       shots=[("riskai-1.webp","ra_s1","ra_a1"),("riskai-2.webp","ra_s2","ra_a2"),("riskai-4.webp","ra_s3","ra_a3"),("riskai-5.webp","ra_s4","ra_a4")]),
@@ -719,6 +719,8 @@ html,body{overflow-x:clip}
 .nav:active{transform:translateY(-50%) scale(.92)}
 @media(hover:none){.nav{opacity:1;width:40px;height:40px}}
 .cnt{position:absolute;right:12px;bottom:12px;z-index:2;font:500 .72rem/1 var(--f-mono);letter-spacing:.04em;padding:6px 9px;border-radius:999px;background:rgba(7,9,11,.6);color:#fff;pointer-events:none;font-variant-numeric:tabular-nums}
+footer .foot-li{display:inline-flex;align-items:center;gap:6px;min-height:28px;color:var(--ink-2);text-decoration:none;font-weight:600}
+footer .foot-li:hover{color:var(--accent)}
 @media(prefers-reduced-transparency:reduce){.browser,.badge,.float,.tablist,.top.scrolled{backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--surface)}}
 """
 
@@ -752,7 +754,7 @@ EN = {k: v[1] for k, v in T.items()}
 faq_ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
     {"@type": "Question", "name": T[f"q{i}"][0], "acceptedAnswer": {"@type": "Answer", "text": T[f"a{i}"][0]}} for i in (1, 4, 5, 6, 7, 8, 9)]}, ensure_ascii=False)
 org_ld = json.dumps({"@context": "https://schema.org", "@type": "Organization", "name": "RG AI Ltda", "url": "https://gruberia.com/", "email": "rafael@gruberia.com",
-    "founder": {"@type": "Person", "name": "Rafael Gruber Bernstein"}, "sameAs": ["https://www.linkedin.com/in/rafaelgruberbernstein"]}, ensure_ascii=False)
+    "founder": {"@type": "Person", "name": "Rafael Gruber Bernstein"}, "sameAs": ["https://www.linkedin.com/in/rafaelgruberbernstein/"]}, ensure_ascii=False)
 
 HEAD_JS = r"""(function(){var r=document.documentElement;r.classList.add('js');try{var l=localStorage.getItem('rgai-lang');if(l==='en'||l==='pt')r.setAttribute('data-lang',l)}catch(e){}if(!r.getAttribute('data-lang')){r.setAttribute('data-lang',/^pt/i.test(navigator.language||'pt')?'pt':'en')}})();"""
 
@@ -998,7 +1000,7 @@ head_meta = f"""<title>{tx('title')}</title>
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:locale:alternate" content="en_US">
-<meta property="og:image" content="https://gruberia.com/portfolio/img/riskai-1.webp">
+<meta property="og:image" content="https://gruberia.com/img/riskai-1.webp">
 <script type="application/ld+json">{org_ld}</script>
 <script>{HEAD_JS}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1100,14 +1102,14 @@ body = f"""<div class="aurora" aria-hidden="true"><span class="b b1"></span><spa
       <div class="cta-card rv">
         <h2 id="h-final" {ti('fin_k')}>{tx('fin_k')}</h2>
         <div class="crow"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3.5 6.5l8.5 6 8.5-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span><code id="mail">rafael@gruberia.com</code><button class="btn dark" id="copy" type="button"><svg class="ok-mark" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M6 10.5l2.8 2.6L14 7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span {ti('copy')}>{tx('copy')}</span></button></div>
-        <div class="crow"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 10.5v6M8 7.5v.01M11.5 16.5v-3.2c0-1.6 1-2.8 2.4-2.8s2.1 1 2.1 2.6v3.4M11.5 10.5v6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span><a class="lnk" href="https://www.linkedin.com/in/rafaelgruberbernstein" target="_blank" rel="noopener">linkedin.com/in/rafaelgruberbernstein <span aria-hidden="true">↗</span></a></div>
+        <div class="crow"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 10.5v6M8 7.5v.01M11.5 16.5v-3.2c0-1.6 1-2.8 2.4-2.8s2.1 1 2.1 2.6v3.4M11.5 10.5v6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span><a class="lnk" href="https://www.linkedin.com/in/rafaelgruberbernstein/" target="_blank" rel="noopener">linkedin.com/in/rafaelgruberbernstein <span aria-hidden="true">↗</span></a></div>
         <p class="status" id="status" role="status" aria-live="polite"></p>
       </div>
     </div>
   </section>
 </main>
 <div class="spot" aria-hidden="true"></div><button type="button" class="pause" id="pause" aria-pressed="false" aria-label="Pausar animações"><svg class="pa" viewBox="0 0 14 14" aria-hidden="true"><path d="M4 2.5v9M10 2.5v9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="pl" viewBox="0 0 14 14" aria-hidden="true"><path d="M4 2.5l8 4.5-8 4.5z" fill="currentColor"/></svg></button>
-<footer><div class="w"><span {ti('foot1')}>{tx('foot1')}</span><span {ti('foot2')}>{tx('foot2')}</span></div></footer>
+<footer><div class="w"><span {ti('foot1')}>{tx('foot1')}</span><a class="foot-li" href="https://www.linkedin.com/in/rafaelgruberbernstein/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a><span {ti('foot2')}>{tx('foot2')}</span></div></footer>
 <script type="module">import {{ generate }} from "./vendor/ui-generation.js"; window.__gen = generate; document.dispatchEvent(new Event("gen-ready"));</script>
 <script>{BODY_JS}</script>"""
 
