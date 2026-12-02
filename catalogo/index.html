@@ -814,6 +814,8 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
     </div>
     <div id="kitWarn"></div>
     <button class="btn primary" id="genPrompt" type="button">Gerar prompt</button>
+    <button class="btn" id="kitZip" type="button" hidden>Baixar imagens do kit (.zip)</button>
+    <small class="mlevel-h" id="kitZipHint" hidden>CLAUDE.md + as imagens das referências em <code>referencias/…</code>, os mesmos caminhos que o prompt cita. Descompacte na raiz do projeto.</small>
     <button class="clear-f" id="kitClear" type="button">Esvaziar kit</button>
   </aside>
 </div>
@@ -1328,7 +1330,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
       if (Object.keys(segs).length > 1) w = '<div class="warn" role="note"><strong>Componentes de vários segmentos</strong> (' + Object.keys(segs).join(", ") + ') e nenhum template. O prompt usa o segmento do primeiro componente como principal.</div>';
     }
     $("kitWarn").innerHTML = w;
-    $("genPrompt").disabled = !n; $("kitBarGen").disabled = !n;
+    $("genPrompt").disabled = !n; $("kitBarGen").disabled = !n; $("kitZip").disabled = !n;
   }
 
   function toggleKit(code) {
@@ -1793,6 +1795,71 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
   $("scrim").addEventListener("click", function () { if (!$("modal").hidden) closeModal(); else if (!$("drawer").hidden) closeDrawer(); else closeSheets(); });
   $("kitMotionV").addEventListener("change", function () { setMotion("v", this.value); });
   $("kitMotionT").addEventListener("change", function () { setMotion("t", this.value); });
+  /* ---------- baixar imagens do kit (.zip sem compressão: JPG e WebP já são comprimidos) ---------- */
+  var CRC_T = (function () { var t = new Uint32Array(256); for (var n = 0; n < 256; n++) { var c = n; for (var k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
+  function crc32(u) { var c = 0xFFFFFFFF; for (var i = 0; i < u.length; i++) c = CRC_T[(c ^ u[i]) & 255] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; }
+  function makeZip(files) {
+    var enc = new TextEncoder(), parts = [], central = [], off = 0, d = new Date();
+    var dt = ((d.getHours() << 11) | (d.getMinutes() << 5) | (d.getSeconds() >> 1)) & 0xFFFF, dd = (((d.getFullYear() - 1980) << 9) | ((d.getMonth() + 1) << 5) | d.getDate()) & 0xFFFF;
+    files.forEach(function (f) {
+      var name = enc.encode(f.name), data = f.data, crc = crc32(data);
+      var h = new DataView(new ArrayBuffer(30));
+      h.setUint32(0, 0x04034b50, true); h.setUint16(4, 20, true); h.setUint16(6, 0x0800, true); h.setUint16(8, 0, true);
+      h.setUint16(10, dt, true); h.setUint16(12, dd, true); h.setUint32(14, crc, true); h.setUint32(18, data.length, true); h.setUint32(22, data.length, true);
+      h.setUint16(26, name.length, true); h.setUint16(28, 0, true);
+      parts.push(h.buffer, name, data);
+      var c = new DataView(new ArrayBuffer(46));
+      c.setUint32(0, 0x02014b50, true); c.setUint16(4, 20, true); c.setUint16(6, 20, true); c.setUint16(8, 0x0800, true); c.setUint16(10, 0, true);
+      c.setUint16(12, dt, true); c.setUint16(14, dd, true); c.setUint32(16, crc, true); c.setUint32(20, data.length, true); c.setUint32(24, data.length, true);
+      c.setUint16(28, name.length, true); c.setUint32(42, off, true);
+      central.push(c.buffer, name);
+      off += 30 + name.length + data.length;
+    });
+    var csize = central.reduce(function (a, b) { return a + b.byteLength; }, 0), e = new DataView(new ArrayBuffer(22));
+    e.setUint32(0, 0x06054b50, true); e.setUint16(8, files.length, true); e.setUint16(10, files.length, true); e.setUint32(12, csize, true); e.setUint32(16, off, true);
+    return new Blob(parts.concat(central, [e.buffer]), { type: "application/zip" });
+  }
+  function kitRefSet() {
+    var out = [];
+    S.kit.refs.concat.apply(S.kit.refs.slice(), S.kit.cmps.map(function (c) { return (ALL[c] && ALL[c].ref_codes) || []; }))
+      .forEach(function (c) { if (ALL[c] && ALL[c].media && out.indexOf(ALL[c]) < 0) out.push(ALL[c]); });
+    return out;
+  }
+  var dlApi = null, zipBusy = false;
+  function setZipVisible() { var on = !!dlApi || window.top === window; $("kitZip").hidden = !on; $("kitZipHint").hidden = !on; }
+  setZipVisible();
+  if (window.claude && window.claude.use) window.claude.use("downloads").then(function (d) { dlApi = d; setZipVisible(); }, function () { });
+  $("kitZip").addEventListener("click", function () {
+    if (zipBusy) return;
+    var refs = kitRefSet(), b = this, label = b.textContent;
+    var n = (S.kit.sty ? 1 : 0) + (S.kit.pal ? 1 : 0) + S.kit.cmps.length + S.kit.refs.length;
+    if (!n) { toast("O kit está vazio."); return; }
+    var jobs = [];
+    refs.forEach(function (r) {
+      r.media.forEach(function (m) { if (m.orig) jobs.push({ name: m.orig, src: m.src }); });
+      if (r.loop && r.loop.orig) jobs.push({ name: r.loop.orig, src: r.loop.src });
+    });
+    zipBusy = true; b.disabled = true; b.textContent = "Preparando… 0/" + jobs.length;
+    var done = 0;
+    Promise.all(jobs.map(function (j) {
+      return fetch(j.src).then(function (res) { if (!res.ok) throw 0; return res.arrayBuffer(); })
+        .then(function (buf) { b.textContent = "Preparando… " + (++done) + "/" + jobs.length; return { name: j.name, data: new Uint8Array(buf) }; }, function () { return null; });
+    })).then(function (got) {
+      var files = [{ name: "CLAUDE.md", data: new TextEncoder().encode(buildPrompt()) }].concat(got.filter(Boolean));
+      var miss = jobs.length - (files.length - 1), blob = makeZip(files), fname = "kit-design-" + new Date().toISOString().slice(0, 10) + ".zip";
+      var after = function () { toast(refs.length ? (files.length - 1) + " imagens de " + refs.length + " referências" + (miss ? " (" + miss + " não carregaram)" : "") : "Sem referências no kit: o .zip leva só o CLAUDE.md"); };
+      if (dlApi) return dlApi.save({ filename: fname, data: blob }).then(after, function (e) {
+        var c = e && e.code;
+        if (c === "declined") return;
+        if (c === "rate_limited") toast("Já há um download aguardando confirmação.");
+        else if (c === "host_unavailable") { toast("Este app não salva arquivos. Abra o catálogo no navegador ou no computador."); dlApi = null; setZipVisible(); }
+        else if (c === "too_large") toast("O .zip ficou grande demais. Tire algumas referências do kit.");
+        else { toast("Download indisponível aqui."); dlApi = null; setZipVisible(); }
+      });
+      var a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = fname; document.body.appendChild(a); a.click();
+      setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 4000); after();
+    }).then(function () { zipBusy = false; b.disabled = false; b.textContent = label; });
+  });
   $("genPrompt").addEventListener("click", function () { $("mdTitle").textContent = "CLAUDE.md do kit"; openPrompt(); });
   $("kitBarGen").addEventListener("click", function () { $("mdTitle").textContent = "CLAUDE.md do kit"; openPrompt(); });
   $("kitClear").addEventListener("click", function () { S.kit = { sty: null, pal: null, cmps: [], refs: [] }; save(); render(); toast("Kit esvaziado"); });
