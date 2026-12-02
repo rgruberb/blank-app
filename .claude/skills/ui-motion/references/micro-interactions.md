@@ -173,14 +173,14 @@ Medição quadro a quadro, com passo de 40–50 ms (±40 ms). As curvas são só
 ## 20. Rodada 12 (01/12/2026): tempos por tamanho, modais, exclusão, especificação
 Relatório em `docs/achados/rodada-12.md`.
 - **Tempo pelo tamanho do movimento** (`DgR4kPmCYbk`, @uxbrainy, "Motion is not 1000ms"): switch/checkbox **100 ms**
-  ease-out; sheet/popup **entrando 300 ms** ease-out e **saindo 200 ms** ease-in; movimento de tela grande **400 ms**;
+  ease-out; sheet/popup **entrando 300 ms** ease-out e **saindo 200 ms** ease-in (token `--dur-exit`); movimento de tela grande **400 ms**;
   maior movimento de UI **500 ms**. A 1 s até um switch parece lento. Bate com os tokens do `SKILL.md`: micro 80–160 ms,
   painel 350 ms (300 da fonte cabe), **sair mais rápido que entrar**, e a faixa 100–500 ms (§14). O reveal de até 700 ms
   continua só para o momento de site (`scroll-and-screen-transitions.md` §5).
 - **8 formas de abrir um modal** (`DgZ7gWltPDc`, @ale.uiux): escolha pela situação. Confirmação calma → scale & fade;
   ação no celular → bottom sheet; sucesso → spring pop; aviso que não pode bloquear → banner no topo; manter contexto →
   zoom a partir do toque ou morph do botão; pedido de permissão → blur in; recompensa → flip 3D (só em perfil Alto ou
-  acima, `animation-profiles.md`). Entradas de 0,3–0,6 s com ease-out.
+  acima, `animation-profiles.md`). A fonte usa entradas de 0,3–0,6 s; aqui vale o token: abrir com `--dur-expand` (350 ms) ease-out, fechar com `--dur-exit` (200 ms) e nunca passar de 500 ms.
 - **6 animações de exclusão** (`DgXdjzSJmE4`, @ale.uiux): deslizar para apagar em listas; deslizar para dispensar
   notificação; **snackbar com desfazer** quando não houve confirmação antes; "para a lixeira" para mostrar para onde foi;
   chip de filtro que sai e reflui; grade que fecha o vão. Regra: **anime o vão se fechando**, para a pessoa não perder o

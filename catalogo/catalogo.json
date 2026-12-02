@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T18:40:23Z",
+ "generated_at": "2026-12-02T13:07:24Z",
  "theme_skills": [
   "design-direction",
   "dashboard-ui",
@@ -22371,7 +22371,7 @@
     }
    ],
    "note": "Paleta com papéis declarados pela fonte.",
-   "brand_only": false,
+   "brand_only": true,
    "source": "rodada 12 `DgVUDPPEysa`",
    "source_ids": [
     "DgVUDPPEysa"

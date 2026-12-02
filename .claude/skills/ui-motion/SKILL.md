@@ -47,6 +47,7 @@ Motion é metade de como uma interface "parece". Apps premium não são mais rá
 | `--dur-reorder` (outros abrem espaço) | 200 ms | DfP6EoLBtgg (tela) |
 | `--dur-morph-icon` | 300–400 ms | DfVOGNnzR_D |
 | `--dur-expand` | 350 ms ease-out | DfP6EoLBtgg |
+| `--dur-exit` (fechar painel, sheet, modal) | 200 ms ease-in: sair mais rápido do que entrar | DgR4kPmCYbk (rodada 12) |
 | `--dur-success` (círculo → tick) | 470 ms | DfP6EoLBtgg, DfZkZZ4hkuV |
 | `--dur-reveal` | ~700 ms (sempre < 1 s) | Dfvja0XCyIi |
 | `--dur-scene` | ~1,2 s | Dfvja0XCyIi |
