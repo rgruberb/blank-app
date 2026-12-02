@@ -1005,7 +1005,7 @@ def build_media(refs, make):
             if make:
                 shutil.copyfile(src, dst)      # resolução cheia para o lightbox
             w, h = im["w"], im["h"]
-            media.append({"src": "%s/%d.jpg" % (rel_d, i), "w": w, "h": h, "t": im.get("t")})
+            media.append({"src": "%s/%d.jpg" % (rel_d, i), "w": w, "h": h, "t": im.get("t"), "orig": im["path"]})
         # Miniatura da grade (640 px). Para caber no limite de arquivos por versão do Artifact (511),
         # a 1ª imagem serve de miniatura quando já é leve (≤ 800 px de largura ou ≤ 120 KB).
         r["media"] = media
@@ -1025,7 +1025,7 @@ def build_media(refs, make):
             if make:
                 shutil.copyfile(os.path.join(ROOT, r["src_loop"]["path"]), os.path.join(d, "loop.webp"))
             r["loop"] = {"src": rel_d + "/loop.webp", "w": r["src_loop"]["w"], "h": r["src_loop"]["h"],
-                         "dur": r["src_loop"]["dur"]}
+                         "dur": r["src_loop"]["dur"], "orig": r["src_loop"]["path"]}
         r["image"] = r["image"] or (r["src_images"][0]["path"] if r["src_images"] else "")
         r.pop("src_images", None)
         r.pop("src_loop", None)
