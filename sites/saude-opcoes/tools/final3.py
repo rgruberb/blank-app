@@ -753,7 +753,7 @@ LOGO = '<svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32"
 EN = {k: v[1] for k, v in T.items()}
 faq_ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
     {"@type": "Question", "name": T[f"q{i}"][0], "acceptedAnswer": {"@type": "Answer", "text": T[f"a{i}"][0]}} for i in (1, 4, 5, 6, 7, 8, 9)]}, ensure_ascii=False)
-org_ld = json.dumps({"@context": "https://schema.org", "@type": "Organization", "name": "RG AI Ltda", "url": "https://gruberia.com/", "email": "rafael@gruberia.com",
+org_ld = json.dumps({"@context": "https://schema.org", "@type": "Organization", "name": "RG AI Ltda", "url": "https://rgai.gruberia.com/", "email": "rafael@gruberia.com",
     "founder": {"@type": "Person", "name": "Rafael Gruber Bernstein"}, "sameAs": ["https://www.linkedin.com/in/rafaelgruberbernstein/"]}, ensure_ascii=False)
 
 HEAD_JS = r"""(function(){var r=document.documentElement;r.classList.add('js');try{var l=localStorage.getItem('rgai-lang');if(l==='en'||l==='pt')r.setAttribute('data-lang',l)}catch(e){}if(!r.getAttribute('data-lang')){r.setAttribute('data-lang',/^pt/i.test(navigator.language||'pt')?'pt':'en')}})();"""
@@ -1000,7 +1000,7 @@ head_meta = f"""<title>{tx('title')}</title>
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:locale:alternate" content="en_US">
-<meta property="og:image" content="https://gruberia.com/img/riskai-1.webp">
+<meta property="og:image" content="https://rgai.gruberia.com/img/riskai-1.webp">
 <script type="application/ld+json">{org_ld}</script>
 <script>{HEAD_JS}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1121,7 +1121,7 @@ else:
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<link rel="canonical" href="https://gruberia.com/">
+<link rel="canonical" href="https://rgai.gruberia.com/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 {head_meta}
 </head>
