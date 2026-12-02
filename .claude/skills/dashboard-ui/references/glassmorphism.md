@@ -167,7 +167,7 @@ formulário entram. Com Framer Motion (complemento): `AnimatePresence mode="wait
 - Ofereça modo opaco (Clear / Tinted / Off) em apps de uso diário, como o app de tasks faz.
 
 ## Rodada 12: números do glass card no Figma e novos exemplos
-- **Apple-style glass card** (`DgK47y-Ccii`, @figma.tutors): raio **32px**, preenchimento branco **10–20%**, desfoque de
+- **Apple-style glass card** (`DgK47y-Ccii`, @figma.tutors): raio **32px** (é o card de destaque do exemplo; cards comuns continuam em 16–24px, item 4 acima), preenchimento branco **10–20%**, desfoque de
   camada **40–80** (no Figma; em CSS, `backdrop-filter: blur()` de ~20–40px dá efeito parecido, inferência), traço sutil;
   espaçamento de **8px** no banking card. Confira o contraste do texto sobre o vidro (4,5:1).
 - **Glassy Dashboard V58 e V5** (`DgaZrYdzt1B`, `De_78COzoPO`, @code.xr): mesma série da V7/V8; vidro claro sobre foto
