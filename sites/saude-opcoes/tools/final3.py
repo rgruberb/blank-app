@@ -97,7 +97,7 @@ T = {
  # fundador
  "fd_k": ("Fundador", "Founder"),
  "fd_role": ("Fundador · Product Owner · Engenheiro mecânico (PUC-Rio e Technion)", "Founder · Product Owner · Mechanical engineer (PUC-Rio and Technion)"),
- "fd_p": ("Engenheiro experiente em conduzir produtos de dados e inteligência artificial do conceito à produção, incluindo dois produtos de reconhecimento de imagens na Radix. Desde março de 2026, à frente da RG AI.", "An experienced engineer in taking data and artificial intelligence products from concept to production, including two image-recognition products at Radix. Leading RG AI since March 2026."),
+ "fd_p": ("Engenheiro experiente em conduzir produtos de dados e inteligência artificial do conceito à produção, incluindo dois produtos de reconhecimento de imagens. Desde março de 2026, à frente da RG AI.", "An experienced engineer in taking data and artificial intelligence products from concept to production, including two image-recognition products. Leading RG AI since March 2026."),
  "fd_c1": ("CSPO", "CSPO"), "fd_c2": ("Inglês fluente", "Fluent English"), "fd_c3": ("Claude Code", "Claude Code"),
  # planos
  "pl_k": ("Preços e planos", "Pricing and plans"), "pl_h": ("Comece pequeno, cresça com o app", "Start small, grow with the app"),
