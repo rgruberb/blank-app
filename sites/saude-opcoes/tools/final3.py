@@ -40,11 +40,12 @@ T = {
  "ra_what": ("Apresenta a evolução da situação de cada cliente e sinaliza com antecedência os indícios de risco, como atrasos e solicitações de prorrogação. Também compara o desempenho da carteira com indicadores do Banco Central.", "Presents how each client's situation is evolving and flags early signs of risk, such as late payments and extension requests. It also compares portfolio performance with Central Bank indicators."),
  "ra_how": ("Todas as análises são validadas com dados históricos antes da implantação. O sistema é atualizado diariamente e publica apenas os resultados aprovados nessa validação.", "All analyses are validated against historical data before deployment. The system is updated daily and publishes only results that pass this validation."),
  "ra_stat": ("Em produção.", "In production."),
- "ra_s1": ("Resumo", "Summary"), "ra_s2": ("Ficha do grupo", "Group profile"), "ra_s3": ("Sinais", "Signals"), "ra_s4": ("PDD e indicadores", "Provisions vs. indicators"),
- "ra_a1": ("Resumo da carteira com grupos por faixa de risco e maiores variações.", "Portfolio summary with groups by risk band and largest changes."),
- "ra_a2": ("Ficha de um grupo econômico com risco total, limite e sinais.", "Economic group profile with total risk, limit and signals."),
- "ra_a3": ("Sinais de piora na carteira, com número de grupos e risco de cada sinal.", "Deterioration signals, with number of groups and risk per signal."),
- "ra_a4": ("PDD lançada mês a mês ao lado da inadimplência PJ do Banco Central.", "Monthly provisions next to the Central Bank's corporate default rate."),
+ "ra_s1": ("Resumo", "Summary"), "ra_s2": ("Grupos", "Groups"), "ra_s3": ("Ficha do grupo", "Group profile"), "ra_s4": ("Comitê de crédito", "Credit committee"), "ra_s5": ("Dashboard", "Dashboard"),
+ "ra_a1": ("Resumo da carteira com exposição total, grupos em deterioração e PDD lançada.", "Portfolio summary with total exposure, deteriorating groups and booked provisions."),
+ "ra_a2": ("Lista de grupos ordenada pelos sinais de piora em relação ao próprio histórico.", "Groups ranked by signs of deterioration against their own history."),
+ "ra_a3": ("Ficha de um grupo econômico com exposição, limite e a evolução de cada indicador.", "Economic group profile with exposure, limit and how each indicator is evolving."),
+ "ra_a4": ("Etapas da análise do comitê de crédito e registro das reuniões.", "Credit committee review stages and meeting records."),
+ "ra_a5": ("Painel da carteira com a evolução da exposição por situação e os vencimentos.", "Portfolio dashboard with exposure by status over time and upcoming maturities."),
  # LeadScout
  "ls_tag": ("Em produção · área comercial", "In production · sales"),
  "ls_out": ("Pesquisa de novos clientes com inteligência artificial, com conferência de cada informação.", "Prospecting with artificial intelligence, with every piece of information checked."),
@@ -180,7 +181,7 @@ def tt(k, tag="span", cls=""):
 IMG = "img/"
 PROJECTS = [
  dict(id="riskai", name="RiskAI FIDC", p="ra", own=False, rows=[("dt_prob","ra_prob"),("dt_what","ra_what"),("dt_how","ra_how")],
-      shots=[("riskai-1.webp","ra_s1","ra_a1"),("riskai-2.webp","ra_s2","ra_a2"),("riskai-4.webp","ra_s3","ra_a3"),("riskai-5.webp","ra_s4","ra_a4")]),
+      shots=[("riskai-1.webp","ra_s1","ra_a1"),("riskai-2.webp","ra_s2","ra_a2"),("riskai-3.webp","ra_s3","ra_a3"),("riskai-4.webp","ra_s4","ra_a4"),("riskai-5.webp","ra_s5","ra_a5")]),
  dict(id="leadscout", name="LeadScout", p="ls", own=False, rows=[("dt_prob","ls_prob"),("dt_what","ls_what"),("dt_how","ls_how")],
       shots=[("leadscout-1.webp","ls_s1","ls_a1"),("leadscout-2.webp","ls_s2","ls_a2"),("leadscout-3.webp","ls_s3","ls_a3")]),
  dict(id="carteira360", name="Carteira360", p="c3", own=False, rows=[("dt_prob","c3_prob"),("dt_what","c3_what"),("dt_how","c3_how")],
