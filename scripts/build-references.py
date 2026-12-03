@@ -96,6 +96,14 @@ COVER = {"11_pitchlark_R1-07", "11_crextio_R2-03", "11_ventus_R3-06", "11_invelo
 # Zip de origem por referência, quando difere do da pasta (data de envio = upload do zip).
 UPLOAD_BY_KEY = {"11_frieda": "34e39ea8-prints_R5.zip", "11_invelo": "36a5a02e-prints_R4.zip"}
 
+# Vídeos enviados como arquivo (WhatsApp), sem post do Instagram: ID local de 11 caracteres, sem link,
+# data de envio = horário do arquivo, quadros escolhidos à mão (segundos no vídeo recortado).
+LOCAL_VIDEOS = {
+    "WA20261203a": {"data_envio": "2026-12-03T14:45:00-03:00", "frames": [0.65, 2.65, 10.65, 12.65], "loop": 1.2,
+                    "segmentos": ["FIN", "CRM"], "plataformas": ["desktop"],
+                    "nome": "3 dashboards feitos com IA: Orbit escuro, Vortix claro e vidro sobre foto"},
+}
+
 # Investimento/quant e fora do tema: nunca entram.
 EXCLUDE_IDS = {
     "DfowdSMiPzc", "De7NqmHkbzU", "DfFnuSOkqi9", "Dfr5It0xAzA", "DfztwFuxh4f",   # carrosséis quant
@@ -551,13 +559,15 @@ def build_reel(pid, force=False):
     scenes = scene_times(path)
     smp = samples(path)
     n = 4 if dur >= 12 else 3
-    times = choose_frames(dur, scenes, smp, n)
+    times = LOCAL_VIDEOS.get(pid, {}).get("frames") or choose_frames(dur, scenes, smp, n)
     frames = []
     for i, t in enumerate(times, 1):
         fn = "frame-%d.jpg" % i
         fw, fh = extract_frame(path, t, os.path.join(od, fn), width=min(FRAME_MAX_W, w or FRAME_MAX_W))
         frames.append({"arquivo": "reels/%s/%s" % (pid, fn), "t": round(t, 2), "w": fw, "h": fh})
     start, length = loop_window(dur, smp)
+    if LOCAL_VIDEOS.get(pid, {}).get("loop") is not None:
+        start, length = LOCAL_VIDEOS[pid]["loop"], min(4.0, dur - LOCAL_VIDEOS[pid]["loop"])
     ln, lw, lfps = make_loop(path, start, length, os.path.join(od, "loop.webp"), min(LOOP_W, w or LOOP_W))
     lh = round(lw * (h or 16) / (w or 9) / 2) * 2
     info = {"v": 2, "origem": os.path.relpath(path, SCRATCH), "duracao": round(dur, 1), "w": w, "h": h,
@@ -673,6 +683,11 @@ def main():
     def send_date(pid, names):
         if pid and pid in sent:
             return sent[pid][0], "whatsapp"
+        # Rodadas com relatório (ROUND_DOCS_FIRST): a data do relatório vale antes da data do git das imagens,
+        # que entram na repo minutos depois e mudariam a data já publicada.
+        d = first_text_date(pid or names[0], [x for x in doc_dates if x[0] in ROUND_DOCS_FIRST])
+        if d and d != "9999":
+            return d, "git-doc"
         cands = []
         for n in names:
             for k in (n + ".jpg", n):
@@ -720,6 +735,9 @@ def main():
             origin = datetime.datetime.fromtimestamp(meta["timestamp"], datetime.timezone.utc).strftime(
                 "%Y-%m-%dT%H:%M:%SZ")
         ds, dsrc = send_date(pid, [pid])
+        local = LOCAL_VIDEOS.get(pid)
+        if local:
+            ds, dsrc = local["data_envio"], "whatsapp-arquivo"
         text = " ".join([desc, what, transcript[:300]])
         segs = sorted(seg_cite.get(pid, set()))
         for s in infer_segments(" ".join([desc, what])):
@@ -729,7 +747,7 @@ def main():
         records.append({
             "id_post": pid, "tipo": "reel", "autor": author, "autor_nome": meta.get("uploader") or "",
             "legenda": short_caption(desc), "legenda_completa": clean(desc, 1200),
-            "url": "https://www.instagram.com/reel/%s/" % pid,
+            "url": "" if local else "https://www.instagram.com/reel/%s/" % pid,
             "data_envio": ds, "data_envio_fonte": dsrc, "data_origem": origin,
             "segmentos": segs or ["GER"], "plataformas": infer_platforms(text, ["mobile"]),
             "o_que_mostra": clean(what, 600) or transcript[:400], "transcricao": transcript,
@@ -739,6 +757,8 @@ def main():
             "fonte": os.path.dirname(info.get("origem", VID_DIR)), "origem_video": info.get("origem", ""),
             "video_w": info.get("w"), "video_h": info.get("h"),
         })
+        if local:
+            records[-1].update({k: local[k] for k in ("segmentos", "plataformas", "nome") if k in local})
     # ---------------- prints
     prints = collect_prints()
     groups = {}

@@ -135,6 +135,12 @@ Frames de reel (app gravado em ≈ 1440 px). Relatório completo em `docs/achado
 | `DgN4mqisMGQ.jpg` | @ignat.designer (Bulleon) | https://www.instagram.com/reel/DgN4mqisMGQ/ | kit de 30 telas; modal de verificação em duas etapas com código em caixas; acento verde-limão | Tela de verificação e cobertura de um kit |
 | `De_78COzoPO.jpg` | @code.xr (Glassy V5) | https://www.instagram.com/reel/De_78COzoPO/ | janela de dashboard de vidro azul-acinzentado sobre foto de sala ao pôr do sol | Série glass (V5, V7, V8, V58) |
 
+## Vídeo da rodada 13 (03/12/2026; relatório em `docs/achados/rodada-13.md`)
+
+| arquivo | autor | URL | o que mostra | quando abrir |
+|---|---|---|---|---|
+| `WA20261203a.jpg` | anúncio de @luccas2santos (dashboards possivelmente do @code.xr) | vídeo enviado pelo WhatsApp, sem link | 3 dashboards: Orbit escuro (receita, heatmap de coorte em triângulo, funil com % entre etapas, clientes), Vortix claro com card laranja de pontos e aba em pílula preta, e vidro sobre foto de sala com dock de ícones; troca de página com desfoque que resolve em ≈ 500 ms | Coorte e funil (`layout-patterns.md` §14), card de destaque, transição expressiva (`ui-motion` §21) |
+
 ## Perfis avaliados
 
 Contas lidas nas rodadas 3A/3B/3C avaliadas como fonte para **dashboards e telas de app** (leitura de 18/11/2026).

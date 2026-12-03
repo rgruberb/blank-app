@@ -175,3 +175,10 @@ formulário entram. Com Framer Motion (complemento): `AnimatePresence mode="wait
 - **Admin V25** (`DgWz7i7TRuV`): dock lateral flutuante de ícones em vez de barra lateral fixa, sobre fundo escuro.
 - **Domus** (`DgAZMSyl7H4`, @dailywebdesign por @sogaso): vidro verde-oliva sobre bege com render 3D da casa como herói.
 - **Pinea** (`DgXft7lEbL0`, @felvrabr): liquid glass em app de celular sobre foto aérea de floresta.
+
+## Rodada 13: troca de página no vidro (`WA20261203a`)
+- Mesma foto de sala ao pôr do sol da série Glassy. Na troca de página, os painéis somem e **a foto fica sozinha**
+  por um instante; os novos painéis entram com fade e ficam nítidos (≈ 500–700 ms). Funciona porque o fundo não muda:
+  ele segura o lugar da pessoa. Em app de uso diário, encurte para fade de até 200 ms (`ui-motion` §21).
+- Cards "Saved" de vidro **tingidos** (azul, âmbar, violeta, verde, vermelho): a tinta identifica a categoria; mantenha
+  o texto com 4,5:1 sobre a parte mais clara da foto.

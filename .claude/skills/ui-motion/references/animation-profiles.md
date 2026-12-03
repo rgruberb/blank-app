@@ -32,7 +32,7 @@ Cada perfil inclui tudo o que o anterior permite.
 | | **Baixo** | **Médio** (padrão) | **Alto** | **Muito alto** |
 |---|---|---|---|---|
 | Feedback funcional (press 0,95 em 160 ms, hover, foco, sucesso, toast, skeleton) | sim | sim | sim | sim |
-| Troca de tela | corte ou fade ≤ 200 ms | fade/slide padrão | + 1 transição expressiva (card→página, shared element) | expressiva em toda navegação principal |
+| Troca de tela | corte ou fade ≤ 200 ms | fade/slide padrão | + 1 transição expressiva (card→página, shared element, desfoque que resolve: `micro-interactions.md` §21) | expressiva em toda navegação principal |
 | Reveal ao rolar | nenhum | 1 reveal discreto por seção (≤ 8px, ≤ 400 ms, uma vez, sem cascata) | idem | idem |
 | Momentos animados por página | **0** | **1** (hero **ou** CTA/seção) | **até 3** | sem teto fixo: 1 por seção no máximo |
 | Cascata (stagger 70–100 ms) em galeria ou lista | não | só se for **o** momento | sim, conta como momento | sim |

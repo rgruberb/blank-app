@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T18:39:09Z",
+ "generated_at": "2026-12-03T17:53:55Z",
  "theme_skills": [
   "design-direction",
   "dashboard-ui",
@@ -16,11 +16,11 @@
    "code": "FIN",
    "name": "Financeiro",
    "skill": "segmento-financeiro",
-   "count": 59,
+   "count": 60,
    "counts": {
     "templates": 5,
     "components": 20,
-    "references": 34
+    "references": 35
    },
    "rules": {
     "priority": "1. Skill de app específico (se o projeto tiver uma) > 2. segmento (esta) > 3. plataforma (`website-ui`, `desktop-app-ui`, `mobile-app-ui`) > 4. tema (`design-direction`, `ui-motion`, `ux-patterns`, `dashboard-ui`) > 5. skills de terceiros (`ext-*`: só implementação, com os valores das skills acima). Esta skill decide cor, tom, números, o que não animar e o que a regulação exige; layout, alvos e breakpoints vêm da plataforma.",
@@ -48,11 +48,11 @@
    "code": "CRM",
    "name": "CRM",
    "skill": "segmento-crm",
-   "count": 46,
+   "count": 47,
    "counts": {
     "templates": 4,
     "components": 19,
-    "references": 23
+    "references": 24
    },
    "rules": {
     "priority": "1. Skill de app específico (se houver) > 2. segmento (esta) > 3. plataforma (`desktop-app-ui`, `mobile-app-ui`, `website-ui`) > 4. tema (`dashboard-ui`, `ux-patterns`, `ui-motion`, `design-direction`) > 5. skills de terceiros (`ext-*`: só implementação, com os valores acima). Esta skill decide cor, densidade, números do funil, o que não animar e o que a LGPD pede; shell, breakpoints e teclado vêm de `desktop-app-ui`. Densidade alta não reduz alvos: no mobile continuam 44pt/48dp com 8px entre…",
@@ -888,11 +888,11 @@
    ],
    "ref_related": [
     "REF-0067",
+    "REF-0237",
     "REF-0044",
     "REF-0154",
     "REF-0028",
-    "REF-0042",
-    "REF-0206"
+    "REF-0042"
    ],
    "tags": [
     "FIN",
@@ -970,8 +970,8 @@
     "REF-0040",
     "REF-0160",
     "REF-0107",
-    "REF-0182",
-    "REF-0044"
+    "REF-0237",
+    "REF-0182"
    ],
    "tags": [
     "FIN",
@@ -1126,10 +1126,10 @@
    "ref_related": [
     "REF-0044",
     "REF-0081",
+    "REF-0237",
     "REF-0206",
     "REF-0212",
-    "REF-0226",
-    "REF-0154"
+    "REF-0226"
    ],
    "tags": [
     "FIN",
@@ -1344,12 +1344,12 @@
     "REF-0154"
    ],
    "ref_related": [
+    "REF-0237",
     "REF-0067",
     "REF-0044",
     "REF-0081",
     "REF-0028",
-    "REF-0042",
-    "REF-0206"
+    "REF-0042"
    ],
    "tags": [
     "FIN",
@@ -1430,10 +1430,10 @@
    "ref_related": [
     "REF-0028",
     "REF-0042",
+    "REF-0237",
     "REF-0081",
     "REF-0226",
-    "REF-0067",
-    "REF-0154"
+    "REF-0067"
    ],
    "tags": [
     "FIN",
@@ -1468,12 +1468,12 @@
     "REF-0187"
    ],
    "ref_related": [
+    "REF-0237",
     "REF-0067",
     "REF-0081",
     "REF-0028",
     "REF-0042",
-    "REF-0044",
-    "REF-0206"
+    "REF-0044"
    ],
    "tags": [
     "FIN",
@@ -1511,9 +1511,9 @@
     "REF-0081",
     "REF-0028",
     "REF-0042",
+    "REF-0237",
     "REF-0067",
-    "REF-0069",
-    "REF-0044"
+    "REF-0069"
    ],
    "tags": [
     "FIN",
@@ -1553,9 +1553,9 @@
     "REF-0081",
     "REF-0028",
     "REF-0042",
+    "REF-0237",
     "REF-0067",
-    "REF-0200",
-    "REF-0069"
+    "REF-0200"
    ],
    "tags": [
     "FIN",
@@ -1591,11 +1591,11 @@
    ],
    "ref_related": [
     "REF-0080",
+    "REF-0237",
     "REF-0206",
     "REF-0190",
     "REF-0189",
-    "REF-0081",
-    "REF-0067"
+    "REF-0081"
    ],
    "tags": [
     "FIN",
@@ -1670,12 +1670,12 @@
     "REF-0153"
    ],
    "ref_related": [
+    "REF-0237",
     "REF-0044",
     "REF-0200",
     "REF-0040",
     "REF-0206",
-    "REF-0226",
-    "REF-0187"
+    "REF-0226"
    ],
    "tags": [
     "FIN",
@@ -1757,10 +1757,10 @@
    "ref_related": [
     "REF-0035",
     "REF-0091",
+    "REF-0237",
     "REF-0145",
     "REF-0059",
-    "REF-0028",
-    "REF-0029"
+    "REF-0028"
    ],
    "tags": [
     "CRM",
@@ -1944,12 +1944,12 @@
     "REF-0147"
    ],
    "ref_related": [
+    "REF-0237",
     "REF-0149",
     "REF-0236",
     "REF-0057",
     "REF-0145",
-    "REF-0188",
-    "REF-0148"
+    "REF-0188"
    ],
    "tags": [
     "CRM",
@@ -1987,9 +1987,9 @@
     "REF-0113",
     "REF-0035",
     "REF-0059",
+    "REF-0237",
     "REF-0145",
-    "REF-0149",
-    "REF-0134"
+    "REF-0149"
    ],
    "tags": [
     "CRM",
@@ -2165,8 +2165,8 @@
     "REF-0150",
     "REF-0035",
     "REF-0091",
-    "REF-0149",
-    "REF-0236"
+    "REF-0237",
+    "REF-0149"
    ],
    "tags": [
     "CRM",
@@ -2204,12 +2204,12 @@
     "REF-0145"
    ],
    "ref_related": [
+    "REF-0237",
     "REF-0113",
     "REF-0188",
     "REF-0148",
     "REF-0151",
-    "REF-0030",
-    "REF-0149"
+    "REF-0030"
    ],
    "tags": [
     "CRM",
@@ -2252,7 +2252,7 @@
     "REF-0035",
     "REF-0147",
     "REF-0113",
-    "REF-0145"
+    "REF-0237"
    ],
    "tags": [
     "CRM",
@@ -2291,8 +2291,8 @@
     "REF-0139",
     "REF-0035",
     "REF-0145",
-    "REF-0236",
-    "REF-0146"
+    "REF-0237",
+    "REF-0236"
    ],
    "tags": [
     "CRM",
@@ -2376,8 +2376,8 @@
     "REF-0146",
     "REF-0035",
     "REF-0091",
-    "REF-0151",
-    "REF-0113"
+    "REF-0237",
+    "REF-0151"
    ],
    "tags": [
     "CRM",
@@ -2462,7 +2462,7 @@
     "REF-0035",
     "REF-0147",
     "REF-0113",
-    "REF-0236"
+    "REF-0237"
    ],
    "tags": [
     "CRM",
@@ -16891,6 +16891,105 @@
     "segmento-crm"
    ],
    "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "reel",
+   "id_post": "WA20261203a",
+   "name": "3 dashboards feitos com IA: Orbit escuro, Vortix claro e vidro sobre…",
+   "author": "@luccas2santos",
+   "author_name": "luccas2santos",
+   "url": "",
+   "what": "3 dashboards: Orbit escuro (receita, heatmap de coorte em triângulo, funil com % entre etapas, clientes), Vortix claro com card laranja de pontos e aba em pílula preta, e vidro sobre foto de sala com dock de ícones; troca de página com desfoque que resolve em ≈ 500 ms",
+   "when": "Coorte e funil (`layout-patterns.md` §14), card de destaque, transição expressiva (`ui-motion` §21)",
+   "caption": "Anúncio (gravação de tela enviada pelo WhatsApp) com 3 dashboards feitos com IA: analytics escuro Orbit (receita, coortes, funil, clientes), fintech claro Vortix com programa de pontos laranja e dashboard de vidro sobre foto de sala ao pôr do sol. Troca de página com desfoque.",
+   "segment": "FIN",
+   "segments": [
+    "FIN",
+    "CRM"
+   ],
+   "platforms": [
+    "desktop",
+    "website"
+   ],
+   "skills": [
+    "dashboard-ui"
+   ],
+   "date_added": "2026-12-03T17:45:00Z",
+   "date_source": "whatsapp-arquivo",
+   "date_origin": null,
+   "duration": 16.2,
+   "aliases": [
+    "WA20261203a.jpg"
+   ],
+   "image": "referencias/reels/WA20261203a/frame-1.jpg",
+   "doc": "",
+   "skill_images": [
+    ".claude/skills/dashboard-ui/assets/visual-refs/WA20261203a.jpg"
+   ],
+   "screens": [
+    "dashboard",
+    "motion"
+   ],
+   "code": "REF-0237",
+   "media": [
+    {
+     "src": "media/REF-0237/1.jpg",
+     "w": 392,
+     "h": 240,
+     "t": 0.65,
+     "orig": "referencias/reels/WA20261203a/frame-1.jpg"
+    },
+    {
+     "src": "media/REF-0237/2.jpg",
+     "w": 392,
+     "h": 240,
+     "t": 2.65,
+     "orig": "referencias/reels/WA20261203a/frame-2.jpg"
+    },
+    {
+     "src": "media/REF-0237/3.jpg",
+     "w": 392,
+     "h": 240,
+     "t": 10.65,
+     "orig": "referencias/reels/WA20261203a/frame-3.jpg"
+    },
+    {
+     "src": "media/REF-0237/4.jpg",
+     "w": 392,
+     "h": 240,
+     "t": 12.65,
+     "orig": "referencias/reels/WA20261203a/frame-4.jpg"
+    }
+   ],
+   "thumb": "media/REF-0237/1.jpg",
+   "thumb_w": 392,
+   "thumb_h": 240,
+   "loop": {
+    "src": "media/REF-0237/loop.webp",
+    "w": 392,
+    "h": 240,
+    "dur": 4.0,
+    "orig": "referencias/reels/WA20261203a/loop.webp"
+   },
+   "tags": [
+    "@luccas2santos",
+    "CRM",
+    "FIN",
+    "IA",
+    "dark mode",
+    "dashboard",
+    "dashboard-ui",
+    "desktop",
+    "glassmorphism",
+    "gráfico",
+    "micro-interação",
+    "motion",
+    "reel",
+    "referência",
+    "website"
+   ],
+   "cited_by": []
   }
  ],
  "palettes": [
@@ -23121,6 +23220,182 @@
      "name": "Paletas \"caras\" no Figma: Apple Modern, Vibrant Sunset, Breeze…"
     }
    ]
+  },
+  {
+   "name": "Orbit (analytics escuro)",
+   "kind": "medida",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#050D20"
+    },
+    {
+     "role": "superfície",
+     "name": "",
+     "hex": "#121529"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#F4F6FF"
+    },
+    {
+     "role": "texto 2",
+     "name": "",
+     "hex": "#737D98"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#3947CF"
+    },
+    {
+     "role": "apoio",
+     "name": "",
+     "hex": "#4BC7E2"
+    }
+   ],
+   "note": "Medida em vídeo (hex aproximado).",
+   "brand_only": false,
+   "source": "rodada 13 `WA20261203a`",
+   "source_ids": [
+    "WA20261203a"
+   ],
+   "tokens": {
+    "bg": "#050D20",
+    "surface": "#121529",
+    "text": "#F4F6FF",
+    "muted": "#737D98",
+    "border": "#2B3244",
+    "dark": true,
+    "action": "#3947CF",
+    "on_action": "#FFFFFF",
+    "action_text": "#6A75DB",
+    "accent2": "#4BC7E2"
+   },
+   "contrast": {
+    "text": 17.9,
+    "muted": 4.7,
+    "action": 2.7,
+    "on_action": 7.1
+   },
+   "adjusted": true,
+   "code": "PAL-073",
+   "type": "palette",
+   "mode": "escuro",
+   "hexes": [
+    "#050D20",
+    "#121529",
+    "#F4F6FF",
+    "#737D98",
+    "#3947CF",
+    "#4BC7E2"
+   ],
+   "tags": [
+    "#050D20",
+    "#121529",
+    "#3947CF",
+    "#4BC7E2",
+    "#737D98",
+    "#F4F6FF",
+    "escuro",
+    "medida",
+    "paleta"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0237"
+   ],
+   "source_posts": []
+  },
+  {
+   "name": "Vortix (fintech claro)",
+   "kind": "medida",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#F7F0F2"
+    },
+    {
+     "role": "superfície",
+     "name": "",
+     "hex": "#FFFFFF"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#0C0E0E"
+    },
+    {
+     "role": "texto 2",
+     "name": "",
+     "hex": "#6E6869"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#EE6237"
+    },
+    {
+     "role": "apoio",
+     "name": "",
+     "hex": "#0B1211"
+    }
+   ],
+   "note": "Medida em vídeo (hex aproximado).",
+   "brand_only": false,
+   "source": "rodada 13 `WA20261203a`",
+   "source_ids": [
+    "WA20261203a"
+   ],
+   "tokens": {
+    "bg": "#F7F0F2",
+    "surface": "#FFFFFF",
+    "text": "#0C0E0E",
+    "muted": "#6E6869",
+    "border": "#D1CCCE",
+    "dark": false,
+    "action": "#EE6237",
+    "on_action": "#111111",
+    "action_text": "#B24A29",
+    "accent2": "#0B1211"
+   },
+   "contrast": {
+    "text": 17.2,
+    "muted": 4.9,
+    "action": 2.9,
+    "on_action": 5.8
+   },
+   "adjusted": true,
+   "code": "PAL-074",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#F7F0F2",
+    "#FFFFFF",
+    "#0C0E0E",
+    "#6E6869",
+    "#EE6237",
+    "#0B1211"
+   ],
+   "tags": [
+    "#0B1211",
+    "#0C0E0E",
+    "#6E6869",
+    "#EE6237",
+    "#F7F0F2",
+    "#FFFFFF",
+    "claro",
+    "medida",
+    "paleta"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0237"
+   ],
+   "source_posts": []
   }
  ],
  "hidden_references": [

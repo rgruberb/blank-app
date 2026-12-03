@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-01T18:39:35Z",
+ "gerado_em": "2026-12-03T17:53:07Z",
  "fontes": {
   "scratch": "<scratchpad da sessão>",
   "pastas": [
@@ -13677,6 +13677,82 @@
    "origem_video": "ig/vid_hd/DgaZrYdzt1B.mp4",
    "video_w": 1440,
    "video_h": 2560
+  },
+  {
+   "id_post": "WA20261203a",
+   "tipo": "reel",
+   "autor": "@luccas2santos",
+   "autor_nome": "luccas2santos",
+   "legenda": "Anúncio (gravação de tela enviada pelo WhatsApp) com 3 dashboards feitos com IA: analytics escuro Orbit (receita, coortes, funil, clientes), fintech claro…",
+   "legenda_completa": "Anúncio (gravação de tela enviada pelo WhatsApp) com 3 dashboards feitos com IA: analytics escuro Orbit (receita, coortes, funil, clientes), fintech claro Vortix com programa de pontos laranja e dashboard de vidro sobre foto de sala ao pôr do sol. Troca de página com desfoque.",
+   "url": "",
+   "data_envio": "2026-12-03T14:45:00-03:00",
+   "data_envio_fonte": "whatsapp-arquivo",
+   "data_origem": null,
+   "segmentos": [
+    "FIN",
+    "CRM"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "3 dashboards: Orbit escuro (receita, heatmap de coorte em triângulo, funil com % entre etapas, clientes), Vortix claro com card laranja de pontos e aba em pílula preta, e vidro sobre foto de sala com dock de ícones; troca de página com desfoque que resolve em ≈ 500 ms",
+   "transcricao": "",
+   "tags": [
+    "IA",
+    "dark mode",
+    "dashboard",
+    "glassmorphism",
+    "gráfico",
+    "micro-interação"
+   ],
+   "skills": [
+    "dashboard-ui"
+   ],
+   "duracao": 16.2,
+   "arquivos": {
+    "frames": [
+     {
+      "arquivo": "reels/WA20261203a/frame-1.jpg",
+      "t": 0.65,
+      "w": 392,
+      "h": 240
+     },
+     {
+      "arquivo": "reels/WA20261203a/frame-2.jpg",
+      "t": 2.65,
+      "w": 392,
+      "h": 240
+     },
+     {
+      "arquivo": "reels/WA20261203a/frame-3.jpg",
+      "t": 10.65,
+      "w": 392,
+      "h": 240
+     },
+     {
+      "arquivo": "reels/WA20261203a/frame-4.jpg",
+      "t": 12.65,
+      "w": 392,
+      "h": 240
+     }
+    ],
+    "loop": {
+     "arquivo": "reels/WA20261203a/loop.webp",
+     "inicio": 1.2,
+     "duracao": 4.0,
+     "w": 392,
+     "h": 240,
+     "fps": 12,
+     "bytes": 150950
+    },
+    "imagem": "reels/WA20261203a/frame-1.jpg"
+   },
+   "fonte": "ig/vid",
+   "origem_video": "ig/vid/WA20261203a.mp4",
+   "video_w": 392,
+   "video_h": 240,
+   "nome": "3 dashboards feitos com IA: Orbit escuro, Vortix claro e vidro sobre foto"
   }
  ]
 }

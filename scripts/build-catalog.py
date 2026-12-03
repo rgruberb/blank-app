@@ -1154,7 +1154,7 @@ def parse_palettes():
                                 "brand_only": "só com marca" in cells[0], "source": "@uiuxaadi", "source_ids": ids,
                                 "tokens": tok, "contrast": con, "adjusted": adj})
             elif header[:3] == ["paleta", "modo", "fundo"]:
-                pkind = "produto" if "produto" in title.lower() else "papéis"
+                pkind = "produto" if "produto" in title.lower() else ("medida" if "medida" in title.lower() else "papéis")
                 for cells in rows:
                     g = lambda i: (PAL_HEX.findall(cells[i]) or [None])
                     bg, sf, tx, t2, ac = g(2)[0], g(3)[0], g(4)[0], g(5)[0], g(6)[0]
@@ -1165,7 +1165,7 @@ def parse_palettes():
                     cols += [{"role": "apoio", "name": "", "hex": x} for x in sup]
                     src = clean(cells[8])
                     out.append({"name": clean(re.sub(r"\*\*.*?\*\*", "", cells[0])), "kind": pkind, "colors": cols,
-                                "note": "Medida em produto." if pkind == "produto" else "Paleta com papéis declarados pela fonte.",
+                                "note": {"produto": "Medida em produto.", "medida": "Medida em vídeo (hex aproximado)."}.get(pkind, "Paleta com papéis declarados pela fonte."),
                                 "brand_only": "só com marca" in cells[0],
                                 "source": src, "source_ids": re.findall(r"`([^`]+)`", cells[8]),
                                 "tokens": tok, "contrast": con, "adjusted": adj})

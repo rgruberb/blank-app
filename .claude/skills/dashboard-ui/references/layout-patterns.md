@@ -473,3 +473,16 @@ Detalhes de setor (saúde, financeiro, CRM) ficam nas skills `segmento-*`; aqui 
   ≈ 3× o rótulo, com chip de variação ao lado.
 - **Contraste:** o template usa cinza `#575758` sobre `#1D1D1D` (≈ 2,3:1) nos rótulos pequenos. Use texto secundário
   de pelo menos 4,5:1 (no escuro, algo como `#A1A1AA` sobre `#1D1D1D`; confira).
+
+## 14. Coortes, funil e card de destaque (rodada 13, `WA20261203a`)
+- **Heatmap de coorte em triângulo:** linhas = mês de entrada, colunas = mês 0, 1, 2…; a célula leva o % e a cor
+  clareia conforme a retenção cai (um matiz só). Acima, KPIs dos meses-chave (1, 3, 6, 12) com o selecionado em
+  destaque. A "paisagem" 3D da mesma matriz, ao lado, é decoração: não substitui o heatmap (gráfico 3D distorce a
+  leitura).
+- **Funil com conversão entre etapas:** barras por etapa com o número em cima e o **% de conversão num chip entre uma
+  barra e a seguinte**; a taxa geral em número grande no topo. Embaixo, a tabela por canal com a mesma ordem de etapas.
+- **Um card de destaque colorido** entre cards brancos (Vortix: o card laranja de pontos) e **aba ativa em pílula
+  preta** na top bar: o acento fica só no que deve ser lembrado (`design-direction`, 60/30/10).
+- **Gráfico cinza com 1 barra na cor de ação** (o dia ou item selecionado), também no dashboard de vidro.
+- **Painel da conta à direita da tabela** (Customers): MRR, plano, uso e sinal de expansão sem sair da lista
+  (`desktop-app-ui` §1).
