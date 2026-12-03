@@ -176,7 +176,7 @@ formulário entram. Com Framer Motion (complemento): `AnimatePresence mode="wait
 - **Domus** (`DgAZMSyl7H4`, @dailywebdesign por @sogaso): vidro verde-oliva sobre bege com render 3D da casa como herói.
 - **Pinea** (`DgXft7lEbL0`, @felvrabr): liquid glass em app de celular sobre foto aérea de floresta.
 
-## Rodada 13: troca de página no vidro (`WA20261203a`)
+## Rodada 13: troca de página no vidro (`WA20261203c`)
 - Mesma foto de sala ao pôr do sol da série Glassy. Na troca de página, os painéis somem e **a foto fica sozinha**
   por um instante; os novos painéis entram com fade e ficam nítidos (≈ 500–700 ms). Funciona porque o fundo não muda:
   ele segura o lugar da pessoa. Em app de uso diário, encurte para fade de até 200 ms (`ui-motion` §21).

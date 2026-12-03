@@ -4,8 +4,9 @@
 um **anúncio** do perfil @luccas2santos (curso "Primeiro App com IA"). O curso não entra no catálogo; entram os 3
 dashboards que o anúncio mostra.
 
-**Referência criada:** `WA20261203a` (ID local, sem link do Instagram). Recorte só da área dos dashboards (392×240),
-sem a barra do celular, o nome do perfil e o botão "Learn more". Frames em `referencias/reels/WA20261203a/`.
+**Referências criadas (3, uma por dashboard; IDs locais, sem link do Instagram):** `WA20261203a` Orbit (0,35–6,55 s),
+`WA20261203b` Vortix (6,55–11,6 s) e `WA20261203c` vidro (11,7–16,5 s). Recorte só da área dos dashboards (392×240),
+sem a barra do celular, o nome do perfil e o botão "Learn more". Frames em `referencias/reels/WA20261203{a,b,c}/`.
 A resolução é baixa: dá para ler layout, cor e tempo, não os textos pequenos. Hex aproximados (vídeo comprimido).
 
 O nome "Code XR" aparece como usuário no dashboard claro, e o dashboard de vidro usa a mesma foto de sala ao pôr do sol

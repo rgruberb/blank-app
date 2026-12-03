@@ -79,6 +79,7 @@ PRINT_DIRS = [
     "r10/jpg",
     "r11/jpg",
     "r12/jpg",
+    "r14jpg/jpg",
 ]
 CHATS = ["4bf5eb8d-chat.md", "e288bbd7-chat.txt", "d7ab0dd1-chat.md"]
 # Último recurso para a data de envio: quando o zip da rodada chegou (mtime do upload).
@@ -86,22 +87,30 @@ FOLDER_UPLOAD = {"nova/jpg9": "7d77a0e8-Nova_rodada.zip", "r10/jpg": "dd00b13e-p
                  "jpg-new/rodada-7": "e1577a6a-prints-rodada-7.zip", "jpg-new/rodada-5": "2444c8ed-imagens-rodadas-5-e-6.zip",
                  "jpg-new/rodada-6": "2444c8ed-imagens-rodadas-5-e-6.zip",
                  "r11/jpg": "3e636834-prints.zip",
-                 "r12/jpg": "e3106a33-rodada-12.md"}
+                 "r12/jpg": "e3106a33-rodada-12.md",
+                 "r14jpg/jpg": "9e081a8a-Gravando_2026-12-03_145009.mp4"}
 
 # Rodadas cujo relatório vale como data de envio antes dos visual-index das skills (a partir da 12).
 ROUND_DOCS_FIRST = {"docs/achados/rodada-12.md"}
 
 # Capa de referências com vários frames (a 1ª imagem é a que aparece no catálogo).
-COVER = {"11_pitchlark_R1-07", "11_crextio_R2-03", "11_ventus_R3-06", "11_invelo_R4-03", "11_frieda_R5-05"}
+COVER = {"11_pitchlark_R1-07", "11_crextio_R2-03", "11_ventus_R3-06", "11_invelo_R4-03", "11_frieda_R5-05", "14_fieldnote_S07"}
 # Zip de origem por referência, quando difere do da pasta (data de envio = upload do zip).
 UPLOAD_BY_KEY = {"11_frieda": "34e39ea8-prints_R5.zip", "11_invelo": "36a5a02e-prints_R4.zip"}
 
 # Vídeos enviados como arquivo (WhatsApp), sem post do Instagram: ID local de 11 caracteres, sem link,
 # data de envio = horário do arquivo, quadros escolhidos à mão (segundos no vídeo recortado).
 LOCAL_VIDEOS = {
-    "WA20261203a": {"data_envio": "2026-12-03T14:45:00-03:00", "frames": [0.65, 2.65, 10.65, 12.65], "loop": 1.2,
-                    "segmentos": ["FIN", "CRM"], "plataformas": ["desktop"],
-                    "nome": "3 dashboards feitos com IA: Orbit escuro, Vortix claro e vidro sobre foto"},
+    # Rodada 13: 1 vídeo com 3 dashboards, dividido em 3 referências (a = Orbit, b = Vortix, c = vidro).
+    "WA20261203a": {"data_envio": "2026-12-03T14:45:00-03:00", "frames": [0.65, 2.65, 4.65, 6.05], "loop": 1.2,
+                    "segmentos": ["CRM"], "plataformas": ["desktop"],
+                    "nome": "Orbit: analytics escuro com receita, coortes, funil e clientes"},
+    "WA20261203b": {"data_envio": "2026-12-03T14:45:00-03:00", "frames": [0.95, 2.8, 4.45], "loop": 1.0,
+                    "segmentos": ["FIN"], "plataformas": ["desktop"],
+                    "nome": "Vortix: fintech clara com carteira, cartões e programa de pontos laranja"},
+    "WA20261203c": {"data_envio": "2026-12-03T14:45:00-03:00", "frames": [1.3, 2.8, 4.6], "loop": 0.5,
+                    "segmentos": ["GER"], "plataformas": ["desktop"],
+                    "nome": "Dashboard de vidro sobre foto de sala: home, mensagens e salvos"},
 }
 
 # Investimento/quant e fora do tema: nunca entram.
@@ -766,7 +775,7 @@ def main():
     for src, fname in prints:
         stem = fname.rsplit(".", 1)[0]
         pid = print_post_id(fname)
-        m11 = re.match(r"^(11_[a-z0-9-]+)_", stem)   # rodada 11: todos os frames de um app viram 1 referência
+        m11 = re.match(r"^(1[14]_[a-z0-9-]+)_", stem)   # rodadas 11 e 14: todos os frames de um app viram 1 referência
         key = pid or (m11.group(1) if m11 else stem)
         if key not in groups:
             groups[key] = {"pid": pid, "files": []}
@@ -841,7 +850,7 @@ def main():
             for c in sorted(seg_cite.get(s, ())):
                 if c not in segs:
                     segs.append(c)
-        for c in ([] if key.startswith("11_") else infer_segments(seg_txt)):
+        for c in ([] if key[:3] in ("11_", "14_") else infer_segments(seg_txt)):
             if c not in segs:
                 segs.append(c)
         segs = list(dict.fromkeys(segs))
@@ -853,7 +862,7 @@ def main():
         if pid and not fb and sent.get(pid, (0, ""))[1] == "post" and len(imgs) == 1:
             tipo = "print"
         ds, dsrc = send_date(pid, stems)
-        if key.startswith("11_"):
+        if key[:3] in ("11_", "14_"):
             ds, dsrc = None, None   # rodada 11: a data é a do upload do zip (os docs que citam os arquivos são mais antigos)
         if not ds:
             z = os.path.join(UPLOADS, UPLOAD_BY_KEY.get(key) or
@@ -874,7 +883,7 @@ def main():
             skills |= skill_cite.get(s, set()) | set(skill_imgs.get(s, []))
         text = " ".join([name, what, legend])
         records.append({
-            "id_post": pid or (key if key.startswith("11_") else stems[0]), "tipo": tipo, "autor": author, "autor_nome": meta.get("uploader") or "",
+            "id_post": pid or (key if key[:3] in ("11_", "14_") else stems[0]), "tipo": tipo, "autor": author, "autor_nome": meta.get("uploader") or "",
             "nome": unquote(name), "legenda": unquote(clean(legend, 160)), "legenda_completa": unquote(clean(legend, 1200)),
             "url": url, "data_envio": ds, "data_envio_fonte": dsrc, "data_origem": origin,
             "segmentos": segs or ["GER"], "plataformas": plats or ["website"],

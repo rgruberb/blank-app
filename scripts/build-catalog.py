@@ -789,6 +789,7 @@ def probe_size(path):
 ID_RX = r"[A-Za-z0-9_\-]{10,11}"
 MAX_MEDIA_FILES = 509
 MAX_PRINT_IMAGES = 4          # por referência de prints no catálogo (limite de 511 arquivos; a biblioteca mantém todas)
+MAX_IMAGES_BY_ID = {"14_fieldnote": 27}   # kit de telas: o usuário pediu todas as telas no catálogo
 _SKILL_IMAGES = None
 
 
@@ -856,12 +857,13 @@ def load_library():
             imgs = [{"path": "referencias/" + x["arquivo"], "w": x["w"], "h": x["h"]} for x in a.get("imagens", [])]
             loop = None
         all_imgs = imgs
-        if rec["tipo"] != "reel" and len(imgs) > MAX_PRINT_IMAGES:
+        cap = MAX_IMAGES_BY_ID.get(rec["id_post"], MAX_PRINT_IMAGES)
+        if rec["tipo"] != "reel" and len(imgs) > cap:
             # Frames de reel em lote (rodada 11): a capa e os escolhidos pelas skills primeiro; o resto fica
             # só em referencias/prints/ (limite de arquivos por versão do Artifact).
             chosen = skill_image_names()
             imgs = imgs[:1] + sorted(imgs[1:], key=lambda i: os.path.basename(i["path"]) not in chosen)
-            imgs = imgs[:MAX_PRINT_IMAGES]
+            imgs = imgs[:cap]
         segs = [x for x in rec.get("segmentos") or ["GER"]]
         nonger = [x for x in segs if x != "GER"]
         segs = nonger or ["GER"]

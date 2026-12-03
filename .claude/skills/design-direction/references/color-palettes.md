@@ -148,17 +148,20 @@ mais claro; "Texto" é a primária escura; "Ação" é o acento.
 Superfície e Texto 2 são complemento (a fonte traz primária, secundária, terciária, acento e fundo). Vibrant Sunset (orquídea e lilás) e Neon (violeta) seguem a regra de violeta/lilás: só com marca ou escolha. Na Vibrant Sunset e
 na Breeze, o acento claro sobre o fundo claro fica abaixo de 3:1: use-o em botão preenchido, não em texto.
 
-## Paletas medidas em vídeo (rodada 13, `WA20261203a`)
+## Paletas medidas em vídeo (rodadas 13 e 14)
 
-Amostradas de um vídeo em baixa resolução (392 px): hex aproximados. Texto do Orbit e Texto 2 do Vortix são
-complemento (o texto pequeno não dá para amostrar). Relatório em `docs/achados/rodada-13.md`.
+Amostradas de vídeos em baixa resolução (392–524 px): hex aproximados. Texto do Orbit e Texto 2 do Vortix e da
+Fieldnote são complemento (o texto pequeno não dá para amostrar). Relatórios em `docs/achados/rodada-13.md` e `rodada-14.md`.
 
 | Paleta | Modo | Fundo | Superfície | Texto | Texto 2 | Ação | Apoio | Fonte |
 |---|---|---|---|---|---|---|---|---|
 | Orbit (analytics escuro) | escuro | `#050D20` | `#121529` | `#F4F6FF` | `#737D98` | `#3947CF` | `#4BC7E2` | rodada 13 `WA20261203a` |
-| Vortix (fintech claro) | claro | `#F7F0F2` | `#FFFFFF` | `#0C0E0E` | `#6E6869` | `#EE6237` | `#0B1211` | rodada 13 `WA20261203a` |
+| Vortix (fintech claro) | claro | `#F7F0F2` | `#FFFFFF` | `#0C0E0E` | `#6E6869` | `#EE6237` | `#0B1211` | rodada 13 `WA20261203b` |
+| Fieldnote (ferramenta clara) | claro | `#EFF0F3` | `#FFFFFF` | `#111214` | `#6B6E76` | `#111214` | `#D6F75F` `#252429` | rodada 14 `14_fieldnote` |
 
 No Vortix, branco sobre o laranja `#EE6237` fica perto de 3:1: use texto escuro no botão ou escureça o laranja.
+Na Fieldnote a ação é o preto (botões "New workflow") e o lime `#D6F75F` só marca estado ("Waiting on you") e destaque;
+lime como texto sobre o fundo claro não passa de 3:1 (use-o como fundo de chip, com texto escuro). Texto 2 é complemento.
 
 ## Como aplicar no código (complemento)
 

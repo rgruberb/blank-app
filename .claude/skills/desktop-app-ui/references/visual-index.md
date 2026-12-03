@@ -94,3 +94,16 @@ app desktop / web app. Caminhos relativos à pasta da skill (`desktop-app-ui/`),
 **Total: 57 imagens** (dashboard-ui 40, ux-patterns 10, ui-motion 5, design-direction 2). Fora daqui: os prints
 mobile do @shohan.designs (`DffCenmFASU_*`, `DfmwyDclA0Q_*`) estão em `mobile-app-ui`; `DfcdrhgFFMR_2–_4` da rodada 7
 repetem `_1–_3` e `1CTThcky5H_*` repete `DffBnb2vlUn` (não copiados).
+
+## Rodada 14: kit de 30 telas (biblioteca `referencias/`, não copiado para as skills)
+Relatório em `docs/achados/rodada-14.md`. Caminhos a partir da raiz da repo; abra 1–2 por vez.
+
+| arquivo | o que mostra | quando abrir |
+|---|---|---|
+| `referencias/prints/14_fieldnote_S07.jpg` | lista densa de fluxos com abas, filtros em pílula, mini-histórico em barrinhas, status em chip lime | Tabela como tela principal, versão compacta |
+| `referencias/prints/14_fieldnote_S10.jpg` | detalhe de execução: banner de falha com "Retry run", etapas e log em mono | Tela de detalhe com log |
+| `referencias/prints/14_fieldnote_S17.jpg` | matriz de notificações (eventos × canais) com checkboxes, quiet hours | Settings de notificação |
+| `referencias/prints/14_fieldnote_S24.jpg` … `S27.jpg` | 404 dentro do shell, vazio, erro com código, skeleton | Estados (`ux-patterns`) |
+| `referencias/prints/14_fieldnote_S28.jpg` … `S30.jpg` | modal de publicar, menu de contexto e tooltip, paleta de comandos | Sobreposições e ⌘K |
+| `referencias/prints/14_fieldnote_S20.jpg` … `S23.jpg` | entrar, 2 etapas, recuperar e criar senha | Fluxo de conta |
+

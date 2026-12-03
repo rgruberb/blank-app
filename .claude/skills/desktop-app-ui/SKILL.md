@@ -214,6 +214,8 @@ Se o projeto é de um setor, abra primeiro a skill `segmento-*` correspondente.
 - [ ] Tudo alcançável por Tab, foco visível, `Esc` fecha, ⌘K funciona, atalhos aparecem no tooltip.
 - [ ] Ações de hover e de clique direito também existem num botão visível.
 - [ ] Vazio, carregando, erro, texto longo e "nenhum resultado" desenhados.
+- [ ] Cobertura completa (kit de 30 telas, rodada 14 `14_fieldnote`): 404 dentro do shell, modal, menu de contexto,
+      tooltip, toast, ⌘K e o fluxo de conta (entrar, 2 etapas, recuperar e criar senha), além das telas principais.
 - [ ] Um acento; alertas com cor + ícone + texto; delta pelo sentido bom/ruim.
 - [ ] Motion só funcional; `prefers-reduced-motion` respeitado; toasts no canto inferior direito.
 - [ ] Dark e light revisados; contraste 4,5:1 texto, 3:1 bordas e ícones.
@@ -265,7 +267,7 @@ Se o projeto é de um setor, abra primeiro a skill `segmento-*` correspondente.
 Esta skill **não tem imagens próprias**: o índice aponta para as das skills de tema. Cada uma custa contexto; abra
 1–2 escolhidas pela coluna "quando abrir". Atalhos: shell com sidebar larga `DfV39ohhwAC`, rail + top nav
 `De12lc1vUmr`, sidebar recolhível `DfMH6YTTcwx`, ⌘K `DeUr5-AhdvQ`, settings `DdRneVWhBSY`, paginação `DdtzWoMhLtW`,
-toasts `DXRpZTTMr9a`.
+toasts `DXRpZTTMr9a`, kit de 30 telas de app (estados, settings, login) `referencias/prints/14_fieldnote_S*.jpg`.
 
 ## Skills externas (dependências)
 Pode delegar para `ext-impeccable`, `ext-playwright-cli` e `ext-transitions-dev`. Elas **não** fazem parte da repo;

@@ -139,7 +139,9 @@ Frames de reel (app gravado em ≈ 1440 px). Relatório completo em `docs/achado
 
 | arquivo | autor | URL | o que mostra | quando abrir |
 |---|---|---|---|---|
-| `WA20261203a.jpg` | anúncio de @luccas2santos (dashboards possivelmente do @code.xr) | vídeo enviado pelo WhatsApp, sem link | 3 dashboards: Orbit escuro (receita, heatmap de coorte em triângulo, funil com % entre etapas, clientes), Vortix claro com card laranja de pontos e aba em pílula preta, e vidro sobre foto de sala com dock de ícones; troca de página com desfoque que resolve em ≈ 500 ms | Coorte e funil (`layout-patterns.md` §14), card de destaque, transição expressiva (`ui-motion` §21) |
+| `WA20261203a.jpg` | anúncio de @luccas2santos (dashboards possivelmente do @code.xr) | vídeo enviado pelo WhatsApp, sem link | Orbit, analytics escuro: receita com globo decorativo, heatmap de coorte em triângulo, funil com % de conversão entre etapas, tabela de clientes com painel da conta; troca de página com desfoque que resolve em ≈ 500 ms | Coorte e funil (`layout-patterns.md` §14), transição expressiva (`ui-motion` §21) |
+| `WA20261203b.jpg` | anúncio de @luccas2santos | vídeo enviado pelo WhatsApp, sem link | Vortix, fintech clara: abas em pílula com a ativa preta, um card laranja entre cards brancos, cartão e toggles de controle, programa de pontos com barra até o próximo nível | Card de destaque e programa de pontos (`layout-patterns.md` §14) |
+| `WA20261203c.jpg` | anúncio de @luccas2santos (mesma sala da série Glassy do @code.xr) | vídeo enviado pelo WhatsApp, sem link | vidro sobre foto de sala ao pôr do sol: dock de ícones flutuante, barras cinza com 1 azul, mensagens em 3 colunas, cards salvos tingidos; painéis somem e voltam sobre a foto | Troca de página no vidro (`glassmorphism.md`) |
 
 ## Perfis avaliados
 

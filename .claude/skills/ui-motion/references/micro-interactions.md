@@ -194,7 +194,7 @@ Relatório em `docs/achados/rodada-12.md`.
 - **Gesto interrompível e projeção de momento** (`DgTFLQespZg`, sobre as HIG da Apple): os termos citados são os das
   regras 4 e 6 do `SKILL.md`.
 
-## 21. Troca de página com desfoque que resolve (rodada 13, `WA20261203a`)
+## 21. Troca de página com desfoque que resolve (rodada 13, `WA20261203a`, `WA20261203b`, `WA20261203c`)
 Relatório em `docs/achados/rodada-13.md`. Anúncio com 3 dashboards (Orbit escuro, Vortix claro, vidro sobre foto).
 - **O que se vê:** a página nova entra já no lugar, **desfocada**, e fica nítida em **≈ 500 ms** (medido a 20 qps); o
   título é legível desde o 1º quadro. No dashboard claro, o conteúdo antigo some e fica só a moldura (top bar e rail)
