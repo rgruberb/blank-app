@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-01T18:39:35Z",
+ "gerado_em": "2026-12-03T18:08:00Z",
  "fontes": {
   "scratch": "<scratchpad da sessão>",
   "pastas": [
@@ -18,7 +18,8 @@
    "nova/jpg9",
    "r10/jpg",
    "r11/jpg",
-   "r12/jpg"
+   "r12/jpg",
+   "r14jpg/jpg"
   ],
   "chats": [
    "4bf5eb8d-chat.md",
@@ -13677,6 +13678,402 @@
    "origem_video": "ig/vid_hd/DgaZrYdzt1B.mp4",
    "video_w": 1440,
    "video_h": 2560
+  },
+  {
+   "id_post": "WA20261203a",
+   "tipo": "reel",
+   "autor": "@luccas2santos",
+   "autor_nome": "luccas2santos",
+   "legenda": "Trecho de anúncio (vídeo enviado pelo WhatsApp): dashboard escuro Orbit com Revenue overview, Retention cohorts, Acquisition funnel e Customers; troca de…",
+   "legenda_completa": "Trecho de anúncio (vídeo enviado pelo WhatsApp): dashboard escuro Orbit com Revenue overview, Retention cohorts, Acquisition funnel e Customers; troca de página com desfoque.",
+   "url": "",
+   "data_envio": "2026-12-03T14:45:00-03:00",
+   "data_envio_fonte": "whatsapp-arquivo",
+   "data_origem": null,
+   "segmentos": [
+    "CRM"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "Orbit, analytics escuro: receita com globo decorativo, heatmap de coorte em triângulo, funil com % de conversão entre etapas, tabela de clientes com painel da conta; troca de página com desfoque que resolve em ≈ 500 ms",
+   "transcricao": "",
+   "tags": [
+    "dark mode",
+    "dashboard",
+    "gráfico",
+    "lista/tabela",
+    "micro-interação"
+   ],
+   "skills": [
+    "dashboard-ui"
+   ],
+   "duracao": 6.2,
+   "arquivos": {
+    "frames": [
+     {
+      "arquivo": "reels/WA20261203a/frame-1.jpg",
+      "t": 0.65,
+      "w": 392,
+      "h": 240
+     },
+     {
+      "arquivo": "reels/WA20261203a/frame-2.jpg",
+      "t": 2.65,
+      "w": 392,
+      "h": 240
+     },
+     {
+      "arquivo": "reels/WA20261203a/frame-3.jpg",
+      "t": 4.65,
+      "w": 392,
+      "h": 240
+     },
+     {
+      "arquivo": "reels/WA20261203a/frame-4.jpg",
+      "t": 6.05,
+      "w": 392,
+      "h": 240
+     }
+    ],
+    "loop": {
+     "arquivo": "reels/WA20261203a/loop.webp",
+     "inicio": 1.2,
+     "duracao": 4.0,
+     "w": 392,
+     "h": 240,
+     "fps": 12,
+     "bytes": 150950
+    },
+    "imagem": "reels/WA20261203a/frame-1.jpg"
+   },
+   "fonte": "ig/vid",
+   "origem_video": "ig/vid/WA20261203a.mp4",
+   "video_w": 392,
+   "video_h": 240,
+   "nome": "Orbit: analytics escuro com receita, coortes, funil e clientes"
+  },
+  {
+   "id_post": "WA20261203b",
+   "tipo": "reel",
+   "autor": "@luccas2santos",
+   "autor_nome": "luccas2santos",
+   "legenda": "Trecho de anúncio (vídeo enviado pelo WhatsApp): fintech clara Vortix com Good morning, Messages, Manage (cartões) e Rewards Program laranja",
+   "legenda_completa": "Trecho de anúncio (vídeo enviado pelo WhatsApp): fintech clara Vortix com Good morning, Messages, Manage (cartões) e Rewards Program laranja.",
+   "url": "",
+   "data_envio": "2026-12-03T14:45:00-03:00",
+   "data_envio_fonte": "whatsapp-arquivo",
+   "data_origem": null,
+   "segmentos": [
+    "FIN"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "Vortix, fintech clara: abas em pílula com a ativa preta, um card laranja entre cards brancos, cartão e toggles de controle, programa de pontos com barra até o próximo nível",
+   "transcricao": "",
+   "tags": [
+    "micro-interação"
+   ],
+   "skills": [
+    "dashboard-ui"
+   ],
+   "duracao": 5.1,
+   "arquivos": {
+    "frames": [
+     {
+      "arquivo": "reels/WA20261203b/frame-1.jpg",
+      "t": 0.95,
+      "w": 392,
+      "h": 240
+     },
+     {
+      "arquivo": "reels/WA20261203b/frame-2.jpg",
+      "t": 2.8,
+      "w": 392,
+      "h": 240
+     },
+     {
+      "arquivo": "reels/WA20261203b/frame-3.jpg",
+      "t": 4.45,
+      "w": 392,
+      "h": 240
+     }
+    ],
+    "loop": {
+     "arquivo": "reels/WA20261203b/loop.webp",
+     "inicio": 1.0,
+     "duracao": 4.0,
+     "w": 392,
+     "h": 240,
+     "fps": 12,
+     "bytes": 75616
+    },
+    "imagem": "reels/WA20261203b/frame-1.jpg"
+   },
+   "fonte": "ig/vid",
+   "origem_video": "ig/vid/WA20261203b.mp4",
+   "video_w": 392,
+   "video_h": 240,
+   "nome": "Vortix: fintech clara com carteira, cartões e programa de pontos laranja"
+  },
+  {
+   "id_post": "WA20261203c",
+   "tipo": "reel",
+   "autor": "@luccas2santos",
+   "autor_nome": "luccas2santos",
+   "legenda": "Trecho de anúncio (vídeo enviado pelo WhatsApp): dashboard de vidro sobre foto de sala ao pôr do sol com Home, Messages e Saved",
+   "legenda_completa": "Trecho de anúncio (vídeo enviado pelo WhatsApp): dashboard de vidro sobre foto de sala ao pôr do sol com Home, Messages e Saved.",
+   "url": "",
+   "data_envio": "2026-12-03T14:45:00-03:00",
+   "data_envio_fonte": "whatsapp-arquivo",
+   "data_origem": null,
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "vidro sobre foto de sala ao pôr do sol: dock de ícones flutuante, barras cinza com 1 azul, mensagens em 3 colunas, cards salvos tingidos; painéis somem e voltam sobre a foto",
+   "transcricao": "",
+   "tags": [
+    "dashboard",
+    "glassmorphism",
+    "gráfico"
+   ],
+   "skills": [
+    "dashboard-ui"
+   ],
+   "duracao": 4.8,
+   "arquivos": {
+    "frames": [
+     {
+      "arquivo": "reels/WA20261203c/frame-1.jpg",
+      "t": 1.3,
+      "w": 392,
+      "h": 240
+     },
+     {
+      "arquivo": "reels/WA20261203c/frame-2.jpg",
+      "t": 2.8,
+      "w": 392,
+      "h": 240
+     },
+     {
+      "arquivo": "reels/WA20261203c/frame-3.jpg",
+      "t": 4.6,
+      "w": 392,
+      "h": 240
+     }
+    ],
+    "loop": {
+     "arquivo": "reels/WA20261203c/loop.webp",
+     "inicio": 0.5,
+     "duracao": 4.0,
+     "w": 392,
+     "h": 240,
+     "fps": 12,
+     "bytes": 147436
+    },
+    "imagem": "reels/WA20261203c/frame-1.jpg"
+   },
+   "fonte": "ig/vid",
+   "origem_video": "ig/vid/WA20261203c.mp4",
+   "video_w": 392,
+   "video_h": 240,
+   "nome": "Dashboard de vidro sobre foto de sala: home, mensagens e salvos"
+  },
+  {
+   "id_post": "14_fieldnote",
+   "tipo": "print",
+   "autor": "autor não identificado",
+   "autor_nome": "",
+   "nome": "Fieldnote — kit de 30 telas de app de automação de fluxos",
+   "legenda": "",
+   "legenda_completa": "",
+   "url": "",
+   "data_envio": "2026-12-03T17:53:23Z",
+   "data_envio_fonte": "upload",
+   "data_origem": null,
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "Overview: \"Runs today\" com o total grande (333) e variação em chip, histograma de pontos por hora, taxa de sucesso, mediana e pico em mono, alerta de fila com \"Pause retries\", e embaixo Workflows e \"Needs you\"",
+   "tags": [
+    "lista/tabela",
+    "mobile"
+   ],
+   "skills": [],
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/14_fieldnote_S01.jpg",
+      "w": 444,
+      "h": 394
+     },
+     {
+      "arquivo": "prints/14_fieldnote_S02.jpg",
+      "w": 444,
+      "h": 394
+     },
+     {
+      "arquivo": "prints/14_fieldnote_S03.jpg",
+      "w": 444,
+      "h": 394
+     },
+     {
+      "arquivo": "prints/14_fieldnote_S04.jpg",
+      "w": 444,
+      "h": 394
+     },
+     {
+      "arquivo": "prints/14_fieldnote_S05.jpg",
+      "w": 444,
+      "h": 394
+     },
+     {
+      "arquivo": "prints/14_fieldnote_S06.jpg",
+      "w": 464,
+      "h": 397
+     },
+     {
+      "arquivo": "prints/14_fieldnote_S07.jpg",
+      "w": 464,
+      "h": 397
+     },
+     {
+      "arquivo": "prints/14_fieldnote_S08.jpg",
+      "w": 464,
+      "h": 397
+     },
+     {
+      "arquivo": "prints/14_fieldnote_S09.jpg",
+      "w": 464,
+      "h": 397
+     },
+     {
+      "arquivo": "prints/14_fieldnote_S10.jpg",
+      "w": 464,
+      "h": 397
+     },
+     {
+      "arquivo": "prints/14_fieldnote_S11.jpg",
+      "w": 464,
+      "h": 397
+     },
+     {
+      "arquivo": "prints/14_fieldnote_S12.jpg",
+      "w": 464,
+      "h": 397
+     },
+     {
+      "arquivo": "prints/14_fieldnote_S13.jpg",
+      "w": 464,
+      "h": 397
+     },
+     {
+      "arquivo": "prints/14_fieldnote_S14.jpg",
+      "w": 464,
+      "h": 397
+     },
+     {
+      "arquivo": "prints/14_fieldnote_S15.jpg",
+      "w": 464,
+      "h": 397
+     },
+     {
+      "arquivo": "prints/14_fieldnote_S16.jpg",
+      "w": 464,
+      "h": 397
+     },
+     {
+      "arquivo": "prints/14_fieldnote_S17.jpg",
+      "w": 464,
+      "h": 397
+     },
+     {
+      "arquivo": "prints/14_fieldnote_S18.jpg",
+      "w": 464,
+      "h": 397
+     },
+     {
+      "arquivo": "prints/14_fieldnote_S19.jpg",
+      "w": 464,
+      "h": 397
+     },
+     {
+      "arquivo": "prints/14_fieldnote_S20.jpg",
+      "w": 464,
+      "h": 397
+     },
+     {
+      "arquivo": "prints/14_fieldnote_S21.jpg",
+      "w": 464,
+      "h": 397
+     },
+     {
+      "arquivo": "prints/14_fieldnote_S22.jpg",
+      "w": 464,
+      "h": 397
+     },
+     {
+      "arquivo": "prints/14_fieldnote_S23.jpg",
+      "w": 464,
+      "h": 397
+     },
+     {
+      "arquivo": "prints/14_fieldnote_S24.jpg",
+      "w": 464,
+      "h": 397
+     },
+     {
+      "arquivo": "prints/14_fieldnote_S25.jpg",
+      "w": 464,
+      "h": 397
+     },
+     {
+      "arquivo": "prints/14_fieldnote_S26.jpg",
+      "w": 464,
+      "h": 397
+     },
+     {
+      "arquivo": "prints/14_fieldnote_S27.jpg",
+      "w": 464,
+      "h": 397
+     },
+     {
+      "arquivo": "prints/14_fieldnote_S28.jpg",
+      "w": 464,
+      "h": 397
+     },
+     {
+      "arquivo": "prints/14_fieldnote_S29.jpg",
+      "w": 464,
+      "h": 397
+     },
+     {
+      "arquivo": "prints/14_fieldnote_S30.jpg",
+      "w": 464,
+      "h": 397
+     },
+     {
+      "arquivo": "prints/14_fieldnote_W1.jpg",
+      "w": 484,
+      "h": 860
+     },
+     {
+      "arquivo": "prints/14_fieldnote_W2.jpg",
+      "w": 484,
+      "h": 860
+     }
+    ],
+    "imagem": "prints/14_fieldnote_S01.jpg"
+   },
+   "fonte": "r14jpg/jpg",
+   "doc": ""
   }
  ]
 }

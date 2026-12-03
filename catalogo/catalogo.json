@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T18:39:09Z",
+ "generated_at": "2026-12-03T18:08:51Z",
  "theme_skills": [
   "design-direction",
   "dashboard-ui",
@@ -16,11 +16,11 @@
    "code": "FIN",
    "name": "Financeiro",
    "skill": "segmento-financeiro",
-   "count": 59,
+   "count": 60,
    "counts": {
     "templates": 5,
     "components": 20,
-    "references": 34
+    "references": 35
    },
    "rules": {
     "priority": "1. Skill de app específico (se o projeto tiver uma) > 2. segmento (esta) > 3. plataforma (`website-ui`, `desktop-app-ui`, `mobile-app-ui`) > 4. tema (`design-direction`, `ui-motion`, `ux-patterns`, `dashboard-ui`) > 5. skills de terceiros (`ext-*`: só implementação, com os valores das skills acima). Esta skill decide cor, tom, números, o que não animar e o que a regulação exige; layout, alvos e breakpoints vêm da plataforma.",
@@ -48,11 +48,11 @@
    "code": "CRM",
    "name": "CRM",
    "skill": "segmento-crm",
-   "count": 46,
+   "count": 47,
    "counts": {
     "templates": 4,
     "components": 19,
-    "references": 23
+    "references": 24
    },
    "rules": {
     "priority": "1. Skill de app específico (se houver) > 2. segmento (esta) > 3. plataforma (`desktop-app-ui`, `mobile-app-ui`, `website-ui`) > 4. tema (`dashboard-ui`, `ux-patterns`, `ui-motion`, `design-direction`) > 5. skills de terceiros (`ext-*`: só implementação, com os valores acima). Esta skill decide cor, densidade, números do funil, o que não animar e o que a LGPD pede; shell, breakpoints e teclado vêm de `desktop-app-ui`. Densidade alta não reduz alvos: no mobile continuam 44pt/48dp com 8px entre…",
@@ -202,11 +202,11 @@
    "code": "GER",
    "name": "Geral",
    "skill": null,
-   "count": 61,
+   "count": 63,
    "counts": {
     "templates": 0,
     "components": 0,
-    "references": 61
+    "references": 63
    },
    "rules": {
     "tone": "Referências gerais das skills de tema e plataforma (design-direction, dashboard-ui, ui-motion, ux-patterns, mobile-app-ui, desktop-app-ui, website-ui). Valem para qualquer segmento, abaixo das regras do segmento."
@@ -1670,12 +1670,12 @@
     "REF-0153"
    ],
    "ref_related": [
+    "REF-0238",
     "REF-0044",
     "REF-0200",
     "REF-0040",
     "REF-0206",
-    "REF-0226",
-    "REF-0187"
+    "REF-0226"
    ],
    "tags": [
     "FIN",
@@ -1716,10 +1716,10 @@
    "ref_related": [
     "REF-0057",
     "REF-0021",
+    "REF-0237",
     "REF-0109",
     "REF-0059",
-    "REF-0028",
-    "REF-0029"
+    "REF-0028"
    ],
    "tags": [
     "CRM",
@@ -1759,8 +1759,8 @@
     "REF-0091",
     "REF-0145",
     "REF-0059",
-    "REF-0028",
-    "REF-0029"
+    "REF-0237",
+    "REF-0028"
    ],
    "tags": [
     "CRM",
@@ -1803,10 +1803,10 @@
    "ref_related": [
     "REF-0057",
     "REF-0021",
+    "REF-0237",
     "REF-0028",
     "REF-0029",
-    "REF-0035",
-    "REF-0042"
+    "REF-0035"
    ],
    "tags": [
     "CRM",
@@ -1944,12 +1944,12 @@
     "REF-0147"
    ],
    "ref_related": [
+    "REF-0237",
     "REF-0149",
     "REF-0236",
     "REF-0057",
     "REF-0145",
-    "REF-0188",
-    "REF-0148"
+    "REF-0188"
    ],
    "tags": [
     "CRM",
@@ -1987,9 +1987,9 @@
     "REF-0113",
     "REF-0035",
     "REF-0059",
+    "REF-0237",
     "REF-0145",
-    "REF-0149",
-    "REF-0134"
+    "REF-0149"
    ],
    "tags": [
     "CRM",
@@ -2165,8 +2165,8 @@
     "REF-0150",
     "REF-0035",
     "REF-0091",
-    "REF-0149",
-    "REF-0236"
+    "REF-0237",
+    "REF-0149"
    ],
    "tags": [
     "CRM",
@@ -2209,7 +2209,7 @@
     "REF-0148",
     "REF-0151",
     "REF-0030",
-    "REF-0149"
+    "REF-0237"
    ],
    "tags": [
     "CRM",
@@ -2252,7 +2252,7 @@
     "REF-0035",
     "REF-0147",
     "REF-0113",
-    "REF-0145"
+    "REF-0237"
    ],
    "tags": [
     "CRM",
@@ -2291,8 +2291,8 @@
     "REF-0139",
     "REF-0035",
     "REF-0145",
-    "REF-0236",
-    "REF-0146"
+    "REF-0237",
+    "REF-0236"
    ],
    "tags": [
     "CRM",
@@ -2334,7 +2334,7 @@
     "REF-0057",
     "REF-0021",
     "REF-0151",
-    "REF-0109"
+    "REF-0237"
    ],
    "tags": [
     "CRM",
@@ -2462,7 +2462,7 @@
     "REF-0035",
     "REF-0147",
     "REF-0113",
-    "REF-0236"
+    "REF-0237"
    ],
    "tags": [
     "CRM",
@@ -16891,6 +16891,574 @@
     "segmento-crm"
    ],
    "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "reel",
+   "id_post": "WA20261203a",
+   "name": "Orbit: analytics escuro com receita, coortes, funil e clientes",
+   "author": "@luccas2santos",
+   "author_name": "luccas2santos",
+   "url": "",
+   "what": "Orbit, analytics escuro: receita com globo decorativo, heatmap de coorte em triângulo, funil com % de conversão entre etapas, tabela de clientes com painel da conta; troca de página com desfoque que resolve em ≈ 500 ms",
+   "when": "Coorte e funil (`layout-patterns.md` §14), transição expressiva (`ui-motion` §21)",
+   "caption": "Trecho de anúncio (vídeo enviado pelo WhatsApp): dashboard escuro Orbit com Revenue overview, Retention cohorts, Acquisition funnel e Customers; troca de página com desfoque.",
+   "segment": "CRM",
+   "segments": [
+    "CRM"
+   ],
+   "platforms": [
+    "desktop",
+    "website"
+   ],
+   "skills": [
+    "dashboard-ui"
+   ],
+   "date_added": "2026-12-03T17:45:00Z",
+   "date_source": "whatsapp-arquivo",
+   "date_origin": null,
+   "duration": 6.2,
+   "aliases": [
+    "WA20261203a.jpg"
+   ],
+   "image": "referencias/reels/WA20261203a/frame-1.jpg",
+   "doc": "",
+   "skill_images": [
+    ".claude/skills/dashboard-ui/assets/visual-refs/WA20261203a.jpg"
+   ],
+   "screens": [
+    "dashboard",
+    "lista/tabela",
+    "motion"
+   ],
+   "code": "REF-0237",
+   "media": [
+    {
+     "src": "media/REF-0237/1.jpg",
+     "w": 392,
+     "h": 240,
+     "t": 0.65,
+     "orig": "referencias/reels/WA20261203a/frame-1.jpg"
+    },
+    {
+     "src": "media/REF-0237/2.jpg",
+     "w": 392,
+     "h": 240,
+     "t": 2.65,
+     "orig": "referencias/reels/WA20261203a/frame-2.jpg"
+    },
+    {
+     "src": "media/REF-0237/3.jpg",
+     "w": 392,
+     "h": 240,
+     "t": 4.65,
+     "orig": "referencias/reels/WA20261203a/frame-3.jpg"
+    },
+    {
+     "src": "media/REF-0237/4.jpg",
+     "w": 392,
+     "h": 240,
+     "t": 6.05,
+     "orig": "referencias/reels/WA20261203a/frame-4.jpg"
+    }
+   ],
+   "thumb": "media/REF-0237/1.jpg",
+   "thumb_w": 392,
+   "thumb_h": 240,
+   "loop": {
+    "src": "media/REF-0237/loop.webp",
+    "w": 392,
+    "h": 240,
+    "dur": 4.0,
+    "orig": "referencias/reels/WA20261203a/loop.webp"
+   },
+   "tags": [
+    "@luccas2santos",
+    "CRM",
+    "dark mode",
+    "dashboard",
+    "dashboard-ui",
+    "desktop",
+    "gráfico",
+    "lista/tabela",
+    "micro-interação",
+    "motion",
+    "reel",
+    "referência",
+    "website"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "reel",
+   "id_post": "WA20261203b",
+   "name": "Vortix: fintech clara com carteira, cartões e programa de pontos laranja",
+   "author": "@luccas2santos",
+   "author_name": "luccas2santos",
+   "url": "",
+   "what": "Vortix, fintech clara: abas em pílula com a ativa preta, um card laranja entre cards brancos, cartão e toggles de controle, programa de pontos com barra até o próximo nível",
+   "when": "Card de destaque e programa de pontos (`layout-patterns.md` §14)",
+   "caption": "Trecho de anúncio (vídeo enviado pelo WhatsApp): fintech clara Vortix com Good morning, Messages, Manage (cartões) e Rewards Program laranja.",
+   "segment": "FIN",
+   "segments": [
+    "FIN"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [
+    "dashboard-ui"
+   ],
+   "date_added": "2026-12-03T17:45:00Z",
+   "date_source": "whatsapp-arquivo",
+   "date_origin": null,
+   "duration": 5.1,
+   "aliases": [
+    "WA20261203b.jpg"
+   ],
+   "image": "referencias/reels/WA20261203b/frame-1.jpg",
+   "doc": "",
+   "skill_images": [
+    ".claude/skills/dashboard-ui/assets/visual-refs/WA20261203b.jpg"
+   ],
+   "screens": [
+    "motion"
+   ],
+   "code": "REF-0238",
+   "media": [
+    {
+     "src": "media/REF-0238/1.jpg",
+     "w": 392,
+     "h": 240,
+     "t": 0.95,
+     "orig": "referencias/reels/WA20261203b/frame-1.jpg"
+    },
+    {
+     "src": "media/REF-0238/2.jpg",
+     "w": 392,
+     "h": 240,
+     "t": 2.8,
+     "orig": "referencias/reels/WA20261203b/frame-2.jpg"
+    },
+    {
+     "src": "media/REF-0238/3.jpg",
+     "w": 392,
+     "h": 240,
+     "t": 4.45,
+     "orig": "referencias/reels/WA20261203b/frame-3.jpg"
+    }
+   ],
+   "thumb": "media/REF-0238/1.jpg",
+   "thumb_w": 392,
+   "thumb_h": 240,
+   "loop": {
+    "src": "media/REF-0238/loop.webp",
+    "w": 392,
+    "h": 240,
+    "dur": 4.0,
+    "orig": "referencias/reels/WA20261203b/loop.webp"
+   },
+   "tags": [
+    "@luccas2santos",
+    "FIN",
+    "dashboard-ui",
+    "desktop",
+    "micro-interação",
+    "motion",
+    "reel",
+    "referência"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "reel",
+   "id_post": "WA20261203c",
+   "name": "Dashboard de vidro sobre foto de sala: home, mensagens e salvos",
+   "author": "@luccas2santos",
+   "author_name": "luccas2santos",
+   "url": "",
+   "what": "vidro sobre foto de sala ao pôr do sol: dock de ícones flutuante, barras cinza com 1 azul, mensagens em 3 colunas, cards salvos tingidos; painéis somem e voltam sobre a foto",
+   "when": "Troca de página no vidro (`glassmorphism.md`)",
+   "caption": "Trecho de anúncio (vídeo enviado pelo WhatsApp): dashboard de vidro sobre foto de sala ao pôr do sol com Home, Messages e Saved.",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "desktop",
+    "website"
+   ],
+   "skills": [
+    "dashboard-ui"
+   ],
+   "date_added": "2026-12-03T17:45:00Z",
+   "date_source": "whatsapp-arquivo",
+   "date_origin": null,
+   "duration": 4.8,
+   "aliases": [
+    "WA20261203c.jpg"
+   ],
+   "image": "referencias/reels/WA20261203c/frame-1.jpg",
+   "doc": "",
+   "skill_images": [
+    ".claude/skills/dashboard-ui/assets/visual-refs/WA20261203c.jpg"
+   ],
+   "screens": [
+    "dashboard"
+   ],
+   "code": "REF-0239",
+   "media": [
+    {
+     "src": "media/REF-0239/1.jpg",
+     "w": 392,
+     "h": 240,
+     "t": 1.3,
+     "orig": "referencias/reels/WA20261203c/frame-1.jpg"
+    },
+    {
+     "src": "media/REF-0239/2.jpg",
+     "w": 392,
+     "h": 240,
+     "t": 2.8,
+     "orig": "referencias/reels/WA20261203c/frame-2.jpg"
+    },
+    {
+     "src": "media/REF-0239/3.jpg",
+     "w": 392,
+     "h": 240,
+     "t": 4.6,
+     "orig": "referencias/reels/WA20261203c/frame-3.jpg"
+    }
+   ],
+   "thumb": "media/REF-0239/1.jpg",
+   "thumb_w": 392,
+   "thumb_h": 240,
+   "loop": {
+    "src": "media/REF-0239/loop.webp",
+    "w": 392,
+    "h": 240,
+    "dur": 4.0,
+    "orig": "referencias/reels/WA20261203c/loop.webp"
+   },
+   "tags": [
+    "@luccas2santos",
+    "GER",
+    "dashboard",
+    "dashboard-ui",
+    "desktop",
+    "glassmorphism",
+    "gráfico",
+    "reel",
+    "referência",
+    "website"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "print",
+   "id_post": "14_fieldnote",
+   "name": "Fieldnote — kit de 30 telas de app de automação de fluxos",
+   "author": "autor não identificado",
+   "author_name": "",
+   "url": "",
+   "what": "Overview: \"Runs today\" com o total grande (333) e variação em chip, histograma de pontos por hora, taxa de sucesso, mediana e pico em mono, alerta de fila com \"Pause retries\", e embaixo Workflows e \"Needs you\"",
+   "when": "",
+   "caption": "",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-03T17:53:23Z",
+   "date_source": "upload",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "14_fieldnote_S01.jpg",
+    "14_fieldnote_S02.jpg",
+    "14_fieldnote_S03.jpg",
+    "14_fieldnote_S04.jpg",
+    "14_fieldnote_S05.jpg",
+    "14_fieldnote_S06.jpg",
+    "14_fieldnote_S07.jpg",
+    "14_fieldnote_S08.jpg",
+    "14_fieldnote_S09.jpg",
+    "14_fieldnote_S10.jpg",
+    "14_fieldnote_S11.jpg",
+    "14_fieldnote_S12.jpg",
+    "14_fieldnote_S13.jpg",
+    "14_fieldnote_S14.jpg",
+    "14_fieldnote_S15.jpg",
+    "14_fieldnote_S16.jpg",
+    "14_fieldnote_S17.jpg",
+    "14_fieldnote_S18.jpg",
+    "14_fieldnote_S19.jpg",
+    "14_fieldnote_S20.jpg",
+    "14_fieldnote_S21.jpg",
+    "14_fieldnote_S22.jpg",
+    "14_fieldnote_S23.jpg",
+    "14_fieldnote_S24.jpg",
+    "14_fieldnote_S25.jpg",
+    "14_fieldnote_S26.jpg",
+    "14_fieldnote_S27.jpg",
+    "14_fieldnote_S28.jpg",
+    "14_fieldnote_S29.jpg",
+    "14_fieldnote_S30.jpg",
+    "14_fieldnote_W1.jpg",
+    "14_fieldnote_W2.jpg"
+   ],
+   "image": "referencias/prints/14_fieldnote_S01.jpg",
+   "doc": "",
+   "screens": [
+    "lista/tabela"
+   ],
+   "code": "REF-0240",
+   "media": [
+    {
+     "src": "media/REF-0240/1.jpg",
+     "w": 444,
+     "h": 394,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_S01.jpg"
+    },
+    {
+     "src": "media/REF-0240/2.jpg",
+     "w": 444,
+     "h": 394,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_S02.jpg"
+    },
+    {
+     "src": "media/REF-0240/3.jpg",
+     "w": 444,
+     "h": 394,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_S03.jpg"
+    },
+    {
+     "src": "media/REF-0240/4.jpg",
+     "w": 444,
+     "h": 394,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_S04.jpg"
+    },
+    {
+     "src": "media/REF-0240/5.jpg",
+     "w": 444,
+     "h": 394,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_S05.jpg"
+    },
+    {
+     "src": "media/REF-0240/6.jpg",
+     "w": 464,
+     "h": 397,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_S06.jpg"
+    },
+    {
+     "src": "media/REF-0240/7.jpg",
+     "w": 464,
+     "h": 397,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_S07.jpg"
+    },
+    {
+     "src": "media/REF-0240/8.jpg",
+     "w": 464,
+     "h": 397,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_S08.jpg"
+    },
+    {
+     "src": "media/REF-0240/9.jpg",
+     "w": 464,
+     "h": 397,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_S09.jpg"
+    },
+    {
+     "src": "media/REF-0240/10.jpg",
+     "w": 464,
+     "h": 397,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_S10.jpg"
+    },
+    {
+     "src": "media/REF-0240/11.jpg",
+     "w": 464,
+     "h": 397,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_S11.jpg"
+    },
+    {
+     "src": "media/REF-0240/12.jpg",
+     "w": 464,
+     "h": 397,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_S12.jpg"
+    },
+    {
+     "src": "media/REF-0240/13.jpg",
+     "w": 464,
+     "h": 397,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_S13.jpg"
+    },
+    {
+     "src": "media/REF-0240/14.jpg",
+     "w": 464,
+     "h": 397,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_S14.jpg"
+    },
+    {
+     "src": "media/REF-0240/15.jpg",
+     "w": 464,
+     "h": 397,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_S15.jpg"
+    },
+    {
+     "src": "media/REF-0240/16.jpg",
+     "w": 464,
+     "h": 397,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_S16.jpg"
+    },
+    {
+     "src": "media/REF-0240/17.jpg",
+     "w": 464,
+     "h": 397,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_S17.jpg"
+    },
+    {
+     "src": "media/REF-0240/18.jpg",
+     "w": 464,
+     "h": 397,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_S18.jpg"
+    },
+    {
+     "src": "media/REF-0240/19.jpg",
+     "w": 464,
+     "h": 397,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_S19.jpg"
+    },
+    {
+     "src": "media/REF-0240/20.jpg",
+     "w": 464,
+     "h": 397,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_S20.jpg"
+    },
+    {
+     "src": "media/REF-0240/21.jpg",
+     "w": 464,
+     "h": 397,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_S21.jpg"
+    },
+    {
+     "src": "media/REF-0240/22.jpg",
+     "w": 464,
+     "h": 397,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_S22.jpg"
+    },
+    {
+     "src": "media/REF-0240/23.jpg",
+     "w": 464,
+     "h": 397,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_S23.jpg"
+    },
+    {
+     "src": "media/REF-0240/24.jpg",
+     "w": 464,
+     "h": 397,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_S24.jpg"
+    },
+    {
+     "src": "media/REF-0240/25.jpg",
+     "w": 464,
+     "h": 397,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_S25.jpg"
+    },
+    {
+     "src": "media/REF-0240/26.jpg",
+     "w": 464,
+     "h": 397,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_S26.jpg"
+    },
+    {
+     "src": "media/REF-0240/27.jpg",
+     "w": 464,
+     "h": 397,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_S27.jpg"
+    },
+    {
+     "src": "media/REF-0240/28.jpg",
+     "w": 464,
+     "h": 397,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_S28.jpg"
+    },
+    {
+     "src": "media/REF-0240/29.jpg",
+     "w": 464,
+     "h": 397,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_S29.jpg"
+    },
+    {
+     "src": "media/REF-0240/30.jpg",
+     "w": 464,
+     "h": 397,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_S30.jpg"
+    },
+    {
+     "src": "media/REF-0240/31.jpg",
+     "w": 484,
+     "h": 860,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_W1.jpg"
+    },
+    {
+     "src": "media/REF-0240/32.jpg",
+     "w": 484,
+     "h": 860,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_W2.jpg"
+    }
+   ],
+   "thumb": "media/REF-0240/1.jpg",
+   "thumb_w": 444,
+   "thumb_h": 394,
+   "loop": null,
+   "tags": [
+    "GER",
+    "autor não identificado",
+    "desktop",
+    "lista/tabela",
+    "mobile",
+    "print",
+    "referência"
+   ],
+   "cited_by": []
   }
  ],
  "palettes": [
@@ -23121,6 +23689,276 @@
      "name": "Paletas \"caras\" no Figma: Apple Modern, Vibrant Sunset, Breeze…"
     }
    ]
+  },
+  {
+   "name": "Orbit (analytics escuro)",
+   "kind": "medida",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#050D20"
+    },
+    {
+     "role": "superfície",
+     "name": "",
+     "hex": "#121529"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#F4F6FF"
+    },
+    {
+     "role": "texto 2",
+     "name": "",
+     "hex": "#737D98"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#3947CF"
+    },
+    {
+     "role": "apoio",
+     "name": "",
+     "hex": "#4BC7E2"
+    }
+   ],
+   "note": "Medida em vídeo (hex aproximado).",
+   "brand_only": false,
+   "source": "rodada 13 `WA20261203a`",
+   "source_ids": [
+    "WA20261203a"
+   ],
+   "tokens": {
+    "bg": "#050D20",
+    "surface": "#121529",
+    "text": "#F4F6FF",
+    "muted": "#737D98",
+    "border": "#2B3244",
+    "dark": true,
+    "action": "#3947CF",
+    "on_action": "#FFFFFF",
+    "action_text": "#6A75DB",
+    "accent2": "#4BC7E2"
+   },
+   "contrast": {
+    "text": 17.9,
+    "muted": 4.7,
+    "action": 2.7,
+    "on_action": 7.1
+   },
+   "adjusted": true,
+   "code": "PAL-073",
+   "type": "palette",
+   "mode": "escuro",
+   "hexes": [
+    "#050D20",
+    "#121529",
+    "#F4F6FF",
+    "#737D98",
+    "#3947CF",
+    "#4BC7E2"
+   ],
+   "tags": [
+    "#050D20",
+    "#121529",
+    "#3947CF",
+    "#4BC7E2",
+    "#737D98",
+    "#F4F6FF",
+    "escuro",
+    "medida",
+    "paleta"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0237"
+   ],
+   "source_posts": []
+  },
+  {
+   "name": "Vortix (fintech claro)",
+   "kind": "medida",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#F7F0F2"
+    },
+    {
+     "role": "superfície",
+     "name": "",
+     "hex": "#FFFFFF"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#0C0E0E"
+    },
+    {
+     "role": "texto 2",
+     "name": "",
+     "hex": "#6E6869"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#EE6237"
+    },
+    {
+     "role": "apoio",
+     "name": "",
+     "hex": "#0B1211"
+    }
+   ],
+   "note": "Medida em vídeo (hex aproximado).",
+   "brand_only": false,
+   "source": "rodada 13 `WA20261203b`",
+   "source_ids": [
+    "WA20261203b"
+   ],
+   "tokens": {
+    "bg": "#F7F0F2",
+    "surface": "#FFFFFF",
+    "text": "#0C0E0E",
+    "muted": "#6E6869",
+    "border": "#D1CCCE",
+    "dark": false,
+    "action": "#EE6237",
+    "on_action": "#111111",
+    "action_text": "#B24A29",
+    "accent2": "#0B1211"
+   },
+   "contrast": {
+    "text": 17.2,
+    "muted": 4.9,
+    "action": 2.9,
+    "on_action": 5.8
+   },
+   "adjusted": true,
+   "code": "PAL-074",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#F7F0F2",
+    "#FFFFFF",
+    "#0C0E0E",
+    "#6E6869",
+    "#EE6237",
+    "#0B1211"
+   ],
+   "tags": [
+    "#0B1211",
+    "#0C0E0E",
+    "#6E6869",
+    "#EE6237",
+    "#F7F0F2",
+    "#FFFFFF",
+    "claro",
+    "medida",
+    "paleta"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0238"
+   ],
+   "source_posts": []
+  },
+  {
+   "name": "Fieldnote (ferramenta clara)",
+   "kind": "medida",
+   "colors": [
+    {
+     "role": "fundo",
+     "name": "",
+     "hex": "#EFF0F3"
+    },
+    {
+     "role": "superfície",
+     "name": "",
+     "hex": "#FFFFFF"
+    },
+    {
+     "role": "texto",
+     "name": "",
+     "hex": "#111214"
+    },
+    {
+     "role": "texto 2",
+     "name": "",
+     "hex": "#6B6E76"
+    },
+    {
+     "role": "ação",
+     "name": "",
+     "hex": "#111214"
+    },
+    {
+     "role": "apoio",
+     "name": "",
+     "hex": "#D6F75F"
+    },
+    {
+     "role": "apoio",
+     "name": "",
+     "hex": "#252429"
+    }
+   ],
+   "note": "Medida em vídeo (hex aproximado).",
+   "brand_only": false,
+   "source": "rodada 14 `14_fieldnote`",
+   "source_ids": [
+    "14_fieldnote"
+   ],
+   "tokens": {
+    "bg": "#EFF0F3",
+    "surface": "#FFFFFF",
+    "text": "#111214",
+    "muted": "#666970",
+    "border": "#CBCCCF",
+    "dark": false,
+    "action": "#111214",
+    "on_action": "#FFFFFF",
+    "action_text": "#111214",
+    "accent2": "#D6F75F"
+   },
+   "contrast": {
+    "text": 16.4,
+    "muted": 4.8,
+    "action": 16.4,
+    "on_action": 18.7
+   },
+   "adjusted": true,
+   "code": "PAL-075",
+   "type": "palette",
+   "mode": "claro",
+   "hexes": [
+    "#EFF0F3",
+    "#FFFFFF",
+    "#111214",
+    "#6B6E76",
+    "#111214",
+    "#D6F75F",
+    "#252429"
+   ],
+   "tags": [
+    "#111214",
+    "#252429",
+    "#6B6E76",
+    "#D6F75F",
+    "#EFF0F3",
+    "#FFFFFF",
+    "claro",
+    "medida",
+    "paleta"
+   ],
+   "segment": "GER",
+   "ref_codes": [
+    "REF-0240"
+   ],
+   "source_posts": []
   }
  ],
  "hidden_references": [

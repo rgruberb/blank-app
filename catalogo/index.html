@@ -1202,11 +1202,9 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
   window.addEventListener("resize", function () { clearTimeout(rsT); rsT = setTimeout(function () { if (D && S.tab === "references" && masonryCols() !== lastCols) render(); }, 150); });
   function renderInsp() {
     var box = $("insp");
-    // links que você mandou (data do WhatsApp) primeiro; completa com as demais mais novas
+    // as 7 mais novas pela data de envio (link no chat, arquivo enviado ou rodada)
     var byDate = function (a, b) { return b.date_added.localeCompare(a.date_added) || b.code.localeCompare(a.code); };
-    var dated = D.references.filter(function (r) { return r.kind !== "skill" && r.date_added; });
-    var list = dated.filter(function (r) { return r.date_source === "whatsapp"; }).sort(byDate).slice(0, 7);
-    if (list.length < 7) list = list.concat(dated.filter(function (r) { return list.indexOf(r) < 0; }).sort(byDate).slice(0, 7 - list.length));
+    var list = D.references.filter(function (r) { return r.kind !== "skill" && r.date_added; }).sort(byDate).slice(0, 7);
     INSP = list.map(function (r) { return r.code; });
     box.hidden = !list.length;
     if (!list.length) return;

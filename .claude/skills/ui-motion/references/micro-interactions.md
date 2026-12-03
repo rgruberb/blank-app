@@ -193,3 +193,24 @@ Relatório em `docs/achados/rodada-12.md`.
   de "anima isso". Use os tokens desta skill na especificação.
 - **Gesto interrompível e projeção de momento** (`DgTFLQespZg`, sobre as HIG da Apple): os termos citados são os das
   regras 4 e 6 do `SKILL.md`.
+
+## 21. Troca de página com desfoque que resolve (rodada 13, `WA20261203a`, `WA20261203b`, `WA20261203c`)
+Relatório em `docs/achados/rodada-13.md`. Anúncio com 3 dashboards (Orbit escuro, Vortix claro, vidro sobre foto).
+- **O que se vê:** a página nova entra já no lugar, **desfocada**, e fica nítida em **≈ 500 ms** (medido a 20 qps); o
+  título é legível desde o 1º quadro. No dashboard claro, o conteúdo antigo some e fica só a moldura (top bar e rail)
+  antes do novo entrar. Do claro para o vidro, um dissolve de **≈ 400 ms**.
+- **Onde usar:** é transição **expressiva**: conta como o momento animado nos perfis **Alto** e **Muito alto**
+  (`animation-profiles.md`). Em telas de trabalho (Baixo e Médio) troque por fade de até 200 ms. A moldura (barra
+  lateral, top bar) fica parada: só a área de conteúdo troca.
+- **Receita leve:** anime a opacidade com `transform` e use o desfoque só na entrada e com raio pequeno.
+  `filter: blur()` na página inteira custa GPU (regra de performance desta skill: `transform` e `opacity`); limite a
+  ≤ 8px, a ≤ 300 ms, ao contêiner do conteúdo e teste em celular médio.
+  ```css
+  @keyframes page-in { from { opacity: 0; filter: blur(8px); transform: scale(.99); } to { opacity: 1; filter: none; transform: none; } }
+  .page-enter { animation: page-in 300ms var(--ease-out) both; }
+  @media (prefers-reduced-motion: reduce) { .page-enter { animation: fade-in 150ms linear both; } }
+  ```
+  O vídeo usa ≈ 500 ms porque é vitrine; num app, fique nos 300 ms do token de painel.
+- **Não copie:** números de funil mudando sozinhos e pontos contando (8.906 → 12.406) são "contadores ao vivo". Ficam
+  fora de telas de trabalho (`segmento-crm`, `segmento-financeiro` §4); contagem de pontos (não é dinheiro) só em
+  vitrine, uma vez e em menos de 1 s.

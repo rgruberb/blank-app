@@ -135,6 +135,14 @@ Frames de reel (app gravado em ≈ 1440 px). Relatório completo em `docs/achado
 | `DgN4mqisMGQ.jpg` | @ignat.designer (Bulleon) | https://www.instagram.com/reel/DgN4mqisMGQ/ | kit de 30 telas; modal de verificação em duas etapas com código em caixas; acento verde-limão | Tela de verificação e cobertura de um kit |
 | `De_78COzoPO.jpg` | @code.xr (Glassy V5) | https://www.instagram.com/reel/De_78COzoPO/ | janela de dashboard de vidro azul-acinzentado sobre foto de sala ao pôr do sol | Série glass (V5, V7, V8, V58) |
 
+## Vídeo da rodada 13 (03/12/2026; relatório em `docs/achados/rodada-13.md`)
+
+| arquivo | autor | URL | o que mostra | quando abrir |
+|---|---|---|---|---|
+| `WA20261203a.jpg` | anúncio de @luccas2santos (dashboards possivelmente do @code.xr) | vídeo enviado pelo WhatsApp, sem link | Orbit, analytics escuro: receita com globo decorativo, heatmap de coorte em triângulo, funil com % de conversão entre etapas, tabela de clientes com painel da conta; troca de página com desfoque que resolve em ≈ 500 ms | Coorte e funil (`layout-patterns.md` §14), transição expressiva (`ui-motion` §21) |
+| `WA20261203b.jpg` | anúncio de @luccas2santos | vídeo enviado pelo WhatsApp, sem link | Vortix, fintech clara: abas em pílula com a ativa preta, um card laranja entre cards brancos, cartão e toggles de controle, programa de pontos com barra até o próximo nível | Card de destaque e programa de pontos (`layout-patterns.md` §14) |
+| `WA20261203c.jpg` | anúncio de @luccas2santos (mesma sala da série Glassy do @code.xr) | vídeo enviado pelo WhatsApp, sem link | vidro sobre foto de sala ao pôr do sol: dock de ícones flutuante, barras cinza com 1 azul, mensagens em 3 colunas, cards salvos tingidos; painéis somem e voltam sobre a foto | Troca de página no vidro (`glassmorphism.md`) |
+
 ## Perfis avaliados
 
 Contas lidas nas rodadas 3A/3B/3C avaliadas como fonte para **dashboards e telas de app** (leitura de 18/11/2026).
