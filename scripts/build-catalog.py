@@ -789,7 +789,7 @@ def probe_size(path):
 ID_RX = r"[A-Za-z0-9_\-]{10,11}"
 MAX_MEDIA_FILES = 509
 MAX_PRINT_IMAGES = 4          # por referência de prints no catálogo (limite de 511 arquivos; a biblioteca mantém todas)
-MAX_IMAGES_BY_ID = {"14_fieldnote": 27}   # kit de telas: o usuário pediu todas as telas no catálogo
+MAX_IMAGES_BY_ID = {"14_fieldnote": 32}   # kit de telas: o usuário pediu todas as telas no catálogo
 _SKILL_IMAGES = None
 
 

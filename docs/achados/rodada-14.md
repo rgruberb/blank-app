@@ -1,21 +1,27 @@
 # Rodada 14 — vídeo das 30 telas (03/12/2026)
 
-**Fonte:** 1 vídeo de 8,7 s (`Gravando 2026-12-03 145009.mp4`, 524×904, gravação de tela de um post). Anúncio de um
+**Fonte:** 2 vídeos. O 1º tem 8,7 s (`Gravando 2026-12-03 145009.mp4`, 524×904, gravação de tela de um post). Anúncio de um
 kit à venda: "30 screens. 24 hours." de um app de automação de fluxos (**Fieldnote**; telas de login com a marca
 **Mullion**). O vídeo mostra as telas em sequência, cada uma por ≈ 0,3 s, com número e nome embaixo ("07 /30
 Workflows · Compact"), e termina numa parede com todas as telas no tema claro e no escuro.
 
-**O que foi capturado:** **25 telas (06 a 30)**, um quadro nítido de cada, mais as 2 paredes. **As telas 01 a 05 não
-estão no vídeo:** a gravação começa na 06. Elas aparecem só na parede final, pequenas demais para extrair. Para
-tê-las, grave o post desde o começo. O autor do post não aparece na gravação.
+O 2º (`Gravando 2026-12-03 150643.mp4`, 5,6 s, 494×874) é a gravação do mesmo post desde o começo e traz as telas 01 a 05.
 
-**Referência criada:** `14_fieldnote` (1 referência com 27 imagens, `referencias/prints/14_fieldnote_*.jpg`). Resolução
+**O que foi capturado:** **as 30 telas**, um quadro nítido de cada (01–05 do 2º vídeo, 06–30 do 1º), mais as 2
+paredes. O autor do post não aparece na gravação.
+
+**Referência criada:** `14_fieldnote` (1 referência com 32 imagens; capa: 01 Overview, `referencias/prints/14_fieldnote_*.jpg`). Resolução
 baixa (≈ 400 px de largura por tela): dá para ler layout e componentes, não os textos pequenos.
 
 ## 1. As telas
 
 | arquivo | nome | autor | plataforma | segmento | o que observar |
 |---|---|---|---|---|---|
+| `14_fieldnote_S01.jpg` | Fieldnote — kit de 30 telas de app de automação de fluxos | autor não identificado | app desktop | GER | Overview: "Runs today" com o total grande (333) e variação em chip, histograma de pontos por hora, taxa de sucesso, mediana e pico em mono, alerta de fila com "Pause retries", e embaixo Workflows e "Needs you" |
+| `14_fieldnote_S02.jpg` | Fieldnote — kit de 30 telas de app de automação de fluxos | autor não identificado | app desktop | GER | Workflows: a lista na densidade normal (a S07 é a compacta), com Import e New workflow |
+| `14_fieldnote_S03.jpg` | Fieldnote — kit de 30 telas de app de automação de fluxos | autor não identificado | app desktop | GER | Workflow detail: "Invoice reconciliation" com etapas numeradas e status (a que falhou fica contornada), últimas 24 execuções em barrinhas, gatilho e execuções recentes |
+| `14_fieldnote_S04.jpg` | Fieldnote — kit de 30 telas de app de automação de fluxos | autor não identificado | app desktop | GER | New workflow · Trigger: stepper Trigger → Steps → Review, 3 cards de escolha do gatilho (agenda, evento, manual), agenda com as próximas execuções, resumo e "Start from a template" à direita |
+| `14_fieldnote_S05.jpg` | Fieldnote — kit de 30 telas de app de automação de fluxos | autor não identificado | app desktop | GER | New workflow · Steps: lista de etapas com status do teste e a etapa selecionada editada num painel à direita (app, ação, campos, toggles) |
 | `14_fieldnote_S06.jpg` | Fieldnote — kit de 30 telas de app de automação de fluxos | autor não identificado | app desktop | GER | New workflow · Review: revisão antes de publicar: "Check and publish" com resumo (gatilho, etapas, dono), aviso de teste e coluna "Test run" com o log da execução de teste |
 | `14_fieldnote_S07.jpg` | Fieldnote — kit de 30 telas de app de automação de fluxos | autor não identificado | app desktop | GER | Workflows · Compact: lista densa de fluxos com abas (Active, Paused, Drafts, Archived), filtros em pílula, mini-histórico de execuções em barrinhas e status em chip ("Waiting on you" em lime) |
 | `14_fieldnote_S08.jpg` | Fieldnote — kit de 30 telas de app de automação de fluxos | autor não identificado | app desktop | GER | Approvals: mestre-detalhe: fila "Waiting on you" à esquerda, pedido aberto à direita ("Okta admin for Leo Park") com contexto e botões de aprovar ou recusar |
@@ -41,7 +47,7 @@ baixa (≈ 400 px de largura por tela): dá para ler layout e componentes, não 
 | `14_fieldnote_S28.jpg` | Fieldnote — kit de 30 telas de app de automação de fluxos | autor não identificado | app desktop | GER | Modal: "Publish Invoice reconciliation?" sobre a lista escurecida: texto curto, 2 checkboxes de opção, Cancel e Publish |
 | `14_fieldnote_S29.jpg` | Fieldnote — kit de 30 telas de app de automação de fluxos | autor não identificado | app desktop | GER | Menu, tooltip and toast: menu de contexto da linha (Edit, Duplicate, Pause, Copy link, Delete em vermelho), e tooltip no botão Import (o toast não aparece no quadro capturado) |
 | `14_fieldnote_S30.jpg` | Fieldnote — kit de 30 telas de app de automação de fluxos | autor não identificado | app desktop | GER | Command palette: paleta de comandos sobre a Overview escurecida: busca, resultados agrupados (fluxos, execuções, ações) e atalhos |
-| `14_fieldnote_W1.jpg` | Fieldnote — kit de 30 telas de app de automação de fluxos | autor não identificado | app desktop | GER | Every screen. One kit.: parede inclinada com as 30 telas no tema claro (inclui as telas 01–05, pequenas demais para extrair) |
+| `14_fieldnote_W1.jpg` | Fieldnote — kit de 30 telas de app de automação de fluxos | autor não identificado | app desktop | GER | Every screen. One kit.: parede inclinada com as 30 telas no tema claro (todas as 30) |
 | `14_fieldnote_W2.jpg` | Fieldnote — kit de 30 telas de app de automação de fluxos | autor não identificado | app desktop | GER | Light and dark.: a mesma parede no tema escuro: fundo quase preto, superfícies cinza-grafite e o mesmo lime |
 
 ## 2. Sistema visual
@@ -62,7 +68,7 @@ faltar (vazio, erro, carregando, 404, modal, menu, tooltip, toast, paleta de com
 modal curto).
 
 ## 4. O que vale para as skills
-- Use as 25 telas como **lista de telas a entregar** num app de desktop (`desktop-app-ui`, "Checklist (desktop)").
+- Use as 30 telas como **lista de telas a entregar** num app de desktop (`desktop-app-ui`, "Checklist (desktop)").
 - **404 dentro do shell** (S24), com atalhos para as áreas: a pessoa não perde a navegação.
 - **Erro com causa e código** (S26) e **vazio com uma ação** (S25), na mesma moldura da lista.
 - **Checklist de requisitos de senha ao vivo** (S23) e código de 2 etapas em caixas (S21).

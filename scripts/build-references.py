@@ -94,7 +94,7 @@ FOLDER_UPLOAD = {"nova/jpg9": "7d77a0e8-Nova_rodada.zip", "r10/jpg": "dd00b13e-p
 ROUND_DOCS_FIRST = {"docs/achados/rodada-12.md"}
 
 # Capa de referências com vários frames (a 1ª imagem é a que aparece no catálogo).
-COVER = {"11_pitchlark_R1-07", "11_crextio_R2-03", "11_ventus_R3-06", "11_invelo_R4-03", "11_frieda_R5-05", "14_fieldnote_S07"}
+COVER = {"11_pitchlark_R1-07", "11_crextio_R2-03", "11_ventus_R3-06", "11_invelo_R4-03", "11_frieda_R5-05", "14_fieldnote_S01"}
 # Zip de origem por referência, quando difere do da pasta (data de envio = upload do zip).
 UPLOAD_BY_KEY = {"11_frieda": "34e39ea8-prints_R5.zip", "11_invelo": "36a5a02e-prints_R4.zip"}
 

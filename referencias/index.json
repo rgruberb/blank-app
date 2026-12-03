@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-03T17:58:20Z",
+ "gerado_em": "2026-12-03T18:08:00Z",
  "fontes": {
   "scratch": "<scratchpad da sessão>",
   "pastas": [
@@ -13901,7 +13901,7 @@
    "plataformas": [
     "desktop"
    ],
-   "o_que_mostra": "Workflows · Compact: lista densa de fluxos com abas (Active, Paused, Drafts, Archived), filtros em pílula, mini-histórico de execuções em barrinhas e status em chip (\"Waiting on you\" em lime)",
+   "o_que_mostra": "Overview: \"Runs today\" com o total grande (333) e variação em chip, histograma de pontos por hora, taxa de sucesso, mediana e pico em mono, alerta de fila com \"Pause retries\", e embaixo Workflows e \"Needs you\"",
    "tags": [
     "lista/tabela",
     "mobile"
@@ -13910,12 +13910,37 @@
    "arquivos": {
     "imagens": [
      {
-      "arquivo": "prints/14_fieldnote_S07.jpg",
+      "arquivo": "prints/14_fieldnote_S01.jpg",
+      "w": 444,
+      "h": 394
+     },
+     {
+      "arquivo": "prints/14_fieldnote_S02.jpg",
+      "w": 444,
+      "h": 394
+     },
+     {
+      "arquivo": "prints/14_fieldnote_S03.jpg",
+      "w": 444,
+      "h": 394
+     },
+     {
+      "arquivo": "prints/14_fieldnote_S04.jpg",
+      "w": 444,
+      "h": 394
+     },
+     {
+      "arquivo": "prints/14_fieldnote_S05.jpg",
+      "w": 444,
+      "h": 394
+     },
+     {
+      "arquivo": "prints/14_fieldnote_S06.jpg",
       "w": 464,
       "h": 397
      },
      {
-      "arquivo": "prints/14_fieldnote_S06.jpg",
+      "arquivo": "prints/14_fieldnote_S07.jpg",
       "w": 464,
       "h": 397
      },
@@ -14045,7 +14070,7 @@
       "h": 860
      }
     ],
-    "imagem": "prints/14_fieldnote_S07.jpg"
+    "imagem": "prints/14_fieldnote_S01.jpg"
    },
    "fonte": "r14jpg/jpg",
    "doc": ""

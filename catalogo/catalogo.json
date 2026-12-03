@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T17:59:18Z",
+ "generated_at": "2026-12-03T18:08:51Z",
  "theme_skills": [
   "design-direction",
   "dashboard-ui",
@@ -17164,7 +17164,7 @@
    "author": "autor não identificado",
    "author_name": "",
    "url": "",
-   "what": "Workflows · Compact: lista densa de fluxos com abas (Active, Paused, Drafts, Archived), filtros em pílula, mini-histórico de execuções em barrinhas e status em chip (\"Waiting on you\" em lime)",
+   "what": "Overview: \"Runs today\" com o total grande (333) e variação em chip, histograma de pontos por hora, taxa de sucesso, mediana e pico em mono, alerta de fila com \"Pause retries\", e embaixo Workflows e \"Needs you\"",
    "when": "",
    "caption": "",
    "segment": "GER",
@@ -17180,8 +17180,13 @@
    "date_origin": null,
    "duration": null,
    "aliases": [
-    "14_fieldnote_S07.jpg",
+    "14_fieldnote_S01.jpg",
+    "14_fieldnote_S02.jpg",
+    "14_fieldnote_S03.jpg",
+    "14_fieldnote_S04.jpg",
+    "14_fieldnote_S05.jpg",
     "14_fieldnote_S06.jpg",
+    "14_fieldnote_S07.jpg",
     "14_fieldnote_S08.jpg",
     "14_fieldnote_S09.jpg",
     "14_fieldnote_S10.jpg",
@@ -17208,7 +17213,7 @@
     "14_fieldnote_W1.jpg",
     "14_fieldnote_W2.jpg"
    ],
-   "image": "referencias/prints/14_fieldnote_S07.jpg",
+   "image": "referencias/prints/14_fieldnote_S01.jpg",
    "doc": "",
    "screens": [
     "lista/tabela"
@@ -17217,188 +17222,223 @@
    "media": [
     {
      "src": "media/REF-0240/1.jpg",
-     "w": 464,
-     "h": 397,
+     "w": 444,
+     "h": 394,
      "t": null,
-     "orig": "referencias/prints/14_fieldnote_S07.jpg"
+     "orig": "referencias/prints/14_fieldnote_S01.jpg"
     },
     {
      "src": "media/REF-0240/2.jpg",
-     "w": 464,
-     "h": 397,
+     "w": 444,
+     "h": 394,
      "t": null,
-     "orig": "referencias/prints/14_fieldnote_S06.jpg"
+     "orig": "referencias/prints/14_fieldnote_S02.jpg"
     },
     {
      "src": "media/REF-0240/3.jpg",
-     "w": 464,
-     "h": 397,
+     "w": 444,
+     "h": 394,
      "t": null,
-     "orig": "referencias/prints/14_fieldnote_S08.jpg"
+     "orig": "referencias/prints/14_fieldnote_S03.jpg"
     },
     {
      "src": "media/REF-0240/4.jpg",
-     "w": 464,
-     "h": 397,
+     "w": 444,
+     "h": 394,
      "t": null,
-     "orig": "referencias/prints/14_fieldnote_S09.jpg"
+     "orig": "referencias/prints/14_fieldnote_S04.jpg"
     },
     {
      "src": "media/REF-0240/5.jpg",
-     "w": 464,
-     "h": 397,
+     "w": 444,
+     "h": 394,
      "t": null,
-     "orig": "referencias/prints/14_fieldnote_S10.jpg"
+     "orig": "referencias/prints/14_fieldnote_S05.jpg"
     },
     {
      "src": "media/REF-0240/6.jpg",
      "w": 464,
      "h": 397,
      "t": null,
-     "orig": "referencias/prints/14_fieldnote_S11.jpg"
+     "orig": "referencias/prints/14_fieldnote_S06.jpg"
     },
     {
      "src": "media/REF-0240/7.jpg",
      "w": 464,
      "h": 397,
      "t": null,
-     "orig": "referencias/prints/14_fieldnote_S12.jpg"
+     "orig": "referencias/prints/14_fieldnote_S07.jpg"
     },
     {
      "src": "media/REF-0240/8.jpg",
      "w": 464,
      "h": 397,
      "t": null,
-     "orig": "referencias/prints/14_fieldnote_S13.jpg"
+     "orig": "referencias/prints/14_fieldnote_S08.jpg"
     },
     {
      "src": "media/REF-0240/9.jpg",
      "w": 464,
      "h": 397,
      "t": null,
-     "orig": "referencias/prints/14_fieldnote_S14.jpg"
+     "orig": "referencias/prints/14_fieldnote_S09.jpg"
     },
     {
      "src": "media/REF-0240/10.jpg",
      "w": 464,
      "h": 397,
      "t": null,
-     "orig": "referencias/prints/14_fieldnote_S15.jpg"
+     "orig": "referencias/prints/14_fieldnote_S10.jpg"
     },
     {
      "src": "media/REF-0240/11.jpg",
      "w": 464,
      "h": 397,
      "t": null,
-     "orig": "referencias/prints/14_fieldnote_S16.jpg"
+     "orig": "referencias/prints/14_fieldnote_S11.jpg"
     },
     {
      "src": "media/REF-0240/12.jpg",
      "w": 464,
      "h": 397,
      "t": null,
-     "orig": "referencias/prints/14_fieldnote_S17.jpg"
+     "orig": "referencias/prints/14_fieldnote_S12.jpg"
     },
     {
      "src": "media/REF-0240/13.jpg",
      "w": 464,
      "h": 397,
      "t": null,
-     "orig": "referencias/prints/14_fieldnote_S18.jpg"
+     "orig": "referencias/prints/14_fieldnote_S13.jpg"
     },
     {
      "src": "media/REF-0240/14.jpg",
      "w": 464,
      "h": 397,
      "t": null,
-     "orig": "referencias/prints/14_fieldnote_S19.jpg"
+     "orig": "referencias/prints/14_fieldnote_S14.jpg"
     },
     {
      "src": "media/REF-0240/15.jpg",
      "w": 464,
      "h": 397,
      "t": null,
-     "orig": "referencias/prints/14_fieldnote_S20.jpg"
+     "orig": "referencias/prints/14_fieldnote_S15.jpg"
     },
     {
      "src": "media/REF-0240/16.jpg",
      "w": 464,
      "h": 397,
      "t": null,
-     "orig": "referencias/prints/14_fieldnote_S21.jpg"
+     "orig": "referencias/prints/14_fieldnote_S16.jpg"
     },
     {
      "src": "media/REF-0240/17.jpg",
      "w": 464,
      "h": 397,
      "t": null,
-     "orig": "referencias/prints/14_fieldnote_S22.jpg"
+     "orig": "referencias/prints/14_fieldnote_S17.jpg"
     },
     {
      "src": "media/REF-0240/18.jpg",
      "w": 464,
      "h": 397,
      "t": null,
-     "orig": "referencias/prints/14_fieldnote_S23.jpg"
+     "orig": "referencias/prints/14_fieldnote_S18.jpg"
     },
     {
      "src": "media/REF-0240/19.jpg",
      "w": 464,
      "h": 397,
      "t": null,
-     "orig": "referencias/prints/14_fieldnote_S24.jpg"
+     "orig": "referencias/prints/14_fieldnote_S19.jpg"
     },
     {
      "src": "media/REF-0240/20.jpg",
      "w": 464,
      "h": 397,
      "t": null,
-     "orig": "referencias/prints/14_fieldnote_S25.jpg"
+     "orig": "referencias/prints/14_fieldnote_S20.jpg"
     },
     {
      "src": "media/REF-0240/21.jpg",
      "w": 464,
      "h": 397,
      "t": null,
-     "orig": "referencias/prints/14_fieldnote_S26.jpg"
+     "orig": "referencias/prints/14_fieldnote_S21.jpg"
     },
     {
      "src": "media/REF-0240/22.jpg",
      "w": 464,
      "h": 397,
      "t": null,
-     "orig": "referencias/prints/14_fieldnote_S27.jpg"
+     "orig": "referencias/prints/14_fieldnote_S22.jpg"
     },
     {
      "src": "media/REF-0240/23.jpg",
      "w": 464,
      "h": 397,
      "t": null,
-     "orig": "referencias/prints/14_fieldnote_S28.jpg"
+     "orig": "referencias/prints/14_fieldnote_S23.jpg"
     },
     {
      "src": "media/REF-0240/24.jpg",
      "w": 464,
      "h": 397,
      "t": null,
-     "orig": "referencias/prints/14_fieldnote_S29.jpg"
+     "orig": "referencias/prints/14_fieldnote_S24.jpg"
     },
     {
      "src": "media/REF-0240/25.jpg",
      "w": 464,
      "h": 397,
      "t": null,
-     "orig": "referencias/prints/14_fieldnote_S30.jpg"
+     "orig": "referencias/prints/14_fieldnote_S25.jpg"
     },
     {
      "src": "media/REF-0240/26.jpg",
+     "w": 464,
+     "h": 397,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_S26.jpg"
+    },
+    {
+     "src": "media/REF-0240/27.jpg",
+     "w": 464,
+     "h": 397,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_S27.jpg"
+    },
+    {
+     "src": "media/REF-0240/28.jpg",
+     "w": 464,
+     "h": 397,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_S28.jpg"
+    },
+    {
+     "src": "media/REF-0240/29.jpg",
+     "w": 464,
+     "h": 397,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_S29.jpg"
+    },
+    {
+     "src": "media/REF-0240/30.jpg",
+     "w": 464,
+     "h": 397,
+     "t": null,
+     "orig": "referencias/prints/14_fieldnote_S30.jpg"
+    },
+    {
+     "src": "media/REF-0240/31.jpg",
      "w": 484,
      "h": 860,
      "t": null,
      "orig": "referencias/prints/14_fieldnote_W1.jpg"
     },
     {
-     "src": "media/REF-0240/27.jpg",
+     "src": "media/REF-0240/32.jpg",
      "w": 484,
      "h": 860,
      "t": null,
@@ -17406,8 +17446,8 @@
     }
    ],
    "thumb": "media/REF-0240/1.jpg",
-   "thumb_w": 464,
-   "thumb_h": 397,
+   "thumb_w": 444,
+   "thumb_h": 394,
    "loop": null,
    "tags": [
     "GER",

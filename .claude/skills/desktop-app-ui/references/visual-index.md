@@ -100,6 +100,8 @@ Relatório em `docs/achados/rodada-14.md`. Caminhos a partir da raiz da repo; ab
 
 | arquivo | o que mostra | quando abrir |
 |---|---|---|
+| `referencias/prints/14_fieldnote_S01.jpg` | Overview: total do dia grande com variação, histograma de pontos, métricas em mono, alerta com ação, "Needs you" | Home de ferramenta operacional |
+| `referencias/prints/14_fieldnote_S04.jpg`, `S05.jpg` | criar fluxo em 3 passos: stepper, cards de escolha do gatilho, lista de etapas com painel de edição à direita | Assistente de criação em etapas (`ux-patterns`) |
 | `referencias/prints/14_fieldnote_S07.jpg` | lista densa de fluxos com abas, filtros em pílula, mini-histórico em barrinhas, status em chip lime | Tabela como tela principal, versão compacta |
 | `referencias/prints/14_fieldnote_S10.jpg` | detalhe de execução: banner de falha com "Retry run", etapas e log em mono | Tela de detalhe com log |
 | `referencias/prints/14_fieldnote_S17.jpg` | matriz de notificações (eventos × canais) com checkboxes, quiet hours | Settings de notificação |
