@@ -1,0 +1,535 @@
+{
+ "rodada": 15,
+ "descricao": "Triagem de 08/12/2026: referências marcadas pelo usuário na página de triagem (segmentos CRI = Criativo e APL = Estilo Apple).",
+ "itens": [
+  {
+   "id": "a1-04",
+   "segmento": "APL",
+   "plataforma": "mobile",
+   "so": "iOS",
+   "app": "Mapas — Lugares Visitados (iOS 26)",
+   "tela": "sheet com categorias e cidades em fotos",
+   "autor": "Apple",
+   "conceito": false,
+   "o_que_mostra": "Sheet \"Visited Places\" com selo BETA e botão fechar circular; seções \"By Category\" (tiles coloridos Dining/Travel/Nature com contagem) e \"By City\" (fotos com nome sobreposto), lista \"All Visits\" e campo de busca em vidro no rodapé.",
+   "por_que": "Hierarquia por seções com título + chevron + subtítulo cinza, e mistura de tiles de cor sólida com fotografia sem perder ordem.",
+   "tags": [
+    "sheet",
+    "seções",
+    "fotografia",
+    "busca no rodapé",
+    "iOS 26"
+   ],
+   "url": "https://www.apple.com/newsroom/2025/06/apple-elevates-the-iphone-experience-with-ios-26/",
+   "fonte_tipo": "site oficial",
+   "marcada_em": "2026-12-08T18:22:27.459Z",
+   "arquivos": [
+    "15_a1-04_1.jpg"
+   ]
+  },
+  {
+   "id": "a2-15",
+   "segmento": "APL",
+   "plataforma": "desktop",
+   "so": "macOS",
+   "app": "Mercury Weather",
+   "tela": "janela escura + previsão na barra de menus",
+   "autor": "Triple Glazed Studios",
+   "conceito": false,
+   "o_que_mostra": "Janela escura com card azul translúcido 'Vancouver 75°' e gráficos de temperatura; no canto superior, um menu bar extra com previsão por hora e diária e botão 'Show Mercury'.",
+   "por_que": "Menu bar extra que repete o vocabulário da janela principal para consulta rápida sem abrir o app.",
+   "tags": [
+    "menu bar",
+    "dark mode",
+    "cards",
+    "clima",
+    "translucidez"
+   ],
+   "url": "https://apps.apple.com/us/app/mercury-weather/id1621800675?platform=mac",
+   "fonte_tipo": "site oficial",
+   "marcada_em": "2026-12-08T18:21:56.713Z",
+   "arquivos": [
+    "15_a2-15_1.jpg"
+   ]
+  },
+  {
+   "id": "a2-19",
+   "segmento": "APL",
+   "plataforma": "desktop",
+   "so": "macOS",
+   "app": "Reeder",
+   "tela": "Settings (dark) com escolha visual de layout",
+   "autor": "Silvio Rizzi",
+   "conceito": false,
+   "o_que_mostra": "Janela de Settings escura sobreposta ao app: sidebar com General, Display & Layout, Default Apps; painel com pop-up Appearance e opções de avatar/layout como miniaturas selecionáveis com contorno amarelo.",
+   "por_que": "Preferência mostrada como miniatura do resultado (não só texto), com o acento do app marcando a escolha.",
+   "tags": [
+    "settings",
+    "dark mode",
+    "sidebar",
+    "seleção visual"
+   ],
+   "url": "https://apps.apple.com/us/app/reeder/id6475002485?platform=mac",
+   "fonte_tipo": "site oficial",
+   "marcada_em": "2026-12-08T18:22:01.577Z",
+   "arquivos": [
+    "15_a2-19_1.jpg"
+   ]
+  },
+  {
+   "id": "a2-24",
+   "segmento": "APL",
+   "plataforma": "desktop",
+   "so": "macOS",
+   "app": "OmniFocus 4",
+   "tela": "perspectiva com inspector (dark)",
+   "autor": "The Omni Group",
+   "conceito": false,
+   "o_que_mostra": "Janela escura com rail de ícones coloridos e badges, lista 'High Priority' com chips de data (Tomorrow em amarelo, Yesterday em vermelho), linha selecionada em azul e inspector à direita com Defer, Planned, Due (+1d, +1w, +1m) e Repeat.",
+   "por_que": "Inspector com atalhos de data (+1d/+1w/+1m) e chips semânticos por cor: densidade de app pro dentro do HIG.",
+   "tags": [
+    "inspector",
+    "dark mode",
+    "navigation rail",
+    "chips",
+    "lista"
+   ],
+   "url": "https://apps.apple.com/us/app/omnifocus-4/id1542143627?platform=mac",
+   "fonte_tipo": "site oficial",
+   "marcada_em": "2026-12-08T18:22:06.709Z",
+   "arquivos": [
+    "15_a2-24_1.jpg"
+   ]
+  },
+  {
+   "id": "c1-03",
+   "segmento": "CRI",
+   "plataforma": "mobile",
+   "so": "iOS",
+   "app": "The Outsiders Fitness Tracker",
+   "tela": "progresso de treino semanal",
+   "autor": "Gentler Stories",
+   "conceito": false,
+   "o_que_mostra": "Grade escura em que cada semana é uma linha de bolhas azuis de tamanho proporcional à carga do dia, com total e variação (+107%, −59%) alinhados à direita.",
+   "por_que": "Finalista ADA 2026 (Interaction): troca o gráfico de barras por uma matriz de bolhas que mostra ritmo e volume de uma vez — padrão de 'heatmap de bolhas' reaproveitável.",
+   "tags": [
+    "data viz",
+    "matriz de bolhas",
+    "dark",
+    "fitness",
+    "ADA 2026"
+   ],
+   "url": "https://apps.apple.com/us/app/the-outsiders-fitness-tracker/id6751584800",
+   "fonte_tipo": "outro",
+   "marcada_em": "2026-12-08T18:19:32.159Z",
+   "arquivos": [
+    "15_c1-03_1.jpg"
+   ]
+  },
+  {
+   "id": "c1-06",
+   "segmento": "CRI",
+   "plataforma": "mobile",
+   "so": "iOS",
+   "app": "Harvee: Watch Stress Monitor",
+   "tela": "home de nível de estresse",
+   "autor": "Peak Labs Ltd",
+   "conceito": false,
+   "o_que_mostra": "Topo com mascote 3D de pelúcia fazendo exercício numa cena fotorrealista; abaixo, nível 'Normal' num slider e cards de sono com barras coloridas.",
+   "por_que": "Finalista ADA 2026 (Social Impact): o estado fisiológico vira personagem 3D com humor variável, trocando o anel de score por emoção.",
+   "tags": [
+    "mascote 3D",
+    "personagem",
+    "saúde",
+    "score emocional",
+    "ADA 2026"
+   ],
+   "url": "https://apps.apple.com/us/app/harvee-watch-stress-monitor/id6746194884",
+   "fonte_tipo": "outro",
+   "marcada_em": "2026-12-08T18:19:45.545Z",
+   "arquivos": [
+    "15_c1-06_1.jpg"
+   ]
+  },
+  {
+   "id": "c1-12",
+   "segmento": "CRI",
+   "plataforma": "mobile",
+   "so": "iOS",
+   "app": "Opal: Screen Time Control",
+   "tela": "home de foco",
+   "autor": "Opal OS",
+   "conceito": false,
+   "o_que_mostra": "Uma pedra opala 3D iridescente sobre um pedestal numa caverna escura é o herói da home; abaixo, score 94, tempo de tela e ícones de apps bloqueados.",
+   "por_que": "Finalista ADA 2025 (Social Impact): a métrica vira uma gema 3D que evolui — recompensa material e premium no lugar do anel de progresso.",
+   "tags": [
+    "3D",
+    "gema",
+    "dark",
+    "gamificação",
+    "ADA 2025"
+   ],
+   "url": "https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "fonte_tipo": "outro",
+   "marcada_em": "2026-12-08T18:20:01.780Z",
+   "arquivos": [
+    "15_c1-12_1.jpg"
+   ]
+  },
+  {
+   "id": "c2-02",
+   "segmento": "CRI",
+   "plataforma": "desktop",
+   "so": "web app",
+   "app": "NASA Dashboard – Meteorite Analysis",
+   "tela": "dashboard de análise científica",
+   "autor": "Sogaso / Orizon",
+   "conceito": true,
+   "o_que_mostra": "Painel em preto e branco com foto monocromática de um meteorito ocupando o centro, cruzes de mira e mini-painéis de distância, energia e ameaças nas bordas; único acento é um ciano pequeno.",
+   "por_que": "O dado principal é uma imagem, não um gráfico: o objeto analisado vira o fundo do painel e os números orbitam em volta.",
+   "tags": [
+    "monocromático",
+    "foto como dado",
+    "HUD",
+    "ciência"
+   ],
+   "url": "https://dribbble.com/shots/26719728-NASA-Dashboard-Meteorite-Analysis-Concept",
+   "fonte_tipo": "dribbble",
+   "marcada_em": "2026-12-08T18:27:23.112Z",
+   "arquivos": [
+    "15_c2-02_1.jpg"
+   ]
+  },
+  {
+   "id": "c2-17",
+   "segmento": "CRI",
+   "plataforma": "desktop",
+   "so": "web app",
+   "app": "PELAGIC – Ocean Mission Control",
+   "tela": "mission control de restauração de recifes",
+   "autor": "Syed / DigitalCloud",
+   "conceito": true,
+   "o_que_mostra": "Foto submarina de recife com um drone em primeiro plano como hero do painel, KPIs em laranja coral, mapa de rota com pontos A/B e perfil de profundidade em linha; texto pequeno espaçado nas margens.",
+   "por_que": "Foto real do ambiente monitorado em vez de ilustração genérica, e a paleta vem do assunto (azul-oceano + coral).",
+   "tags": [
+    "foto",
+    "mapa de rota",
+    "paleta temática",
+    "editorial"
+   ],
+   "url": "https://dribbble.com/shots/27774372-PELAGIC-Ocean-Mission-Control-UI",
+   "fonte_tipo": "dribbble",
+   "marcada_em": "2026-12-08T18:27:51.111Z",
+   "arquivos": [
+    "15_c2-17_1.jpg"
+   ]
+  },
+  {
+   "id": "c2-23",
+   "segmento": "CRI",
+   "plataforma": "desktop",
+   "so": "web app",
+   "app": "AeroSim – Engineering Simulation",
+   "tela": "software de simulação CFD",
+   "autor": "Arounda",
+   "conceito": true,
+   "o_que_mostra": "Carro 3D em corte com o fluxo de ar colorido (do amarelo ao azul) saindo das saídas de ventilação, painel lateral de parâmetros, régua de velocidade em gradiente e tag '3.180 m/s' flutuando sobre o modelo.",
+   "por_que": "Software técnico de engenharia tratado com tipografia e cor de produto de consumo; o resultado da simulação é o centro da tela.",
+   "tags": [
+    "3D",
+    "simulação",
+    "gradiente como dado",
+    "ferramenta técnica"
+   ],
+   "url": "https://dribbble.com/shots/27839816-UI-UX-Design-Product-Design-for-Engineering-Simulation-Software",
+   "fonte_tipo": "dribbble",
+   "marcada_em": "2026-12-08T18:27:59.145Z",
+   "arquivos": [
+    "15_c2-23_1.jpg"
+   ]
+  },
+  {
+   "id": "c3-08",
+   "segmento": "CRI",
+   "plataforma": "website",
+   "so": "site",
+   "app": "PSP Production",
+   "tela": "home de produtora",
+   "autor": "Lynksen",
+   "conceito": false,
+   "o_que_mostra": "Vídeo de lancha em tela cheia com uma lista de trabalhos recentes em barras salmão horizontais sobrepostas, como um gráfico de barras; nav entre colchetes e rótulo do projeto em bloco preto no rodapé.",
+   "por_que": "A lista de projetos vira barras de dados sobre o vídeo, um índice com cara de gráfico em vez de menu.",
+   "tags": [
+    "barras",
+    "vídeo",
+    "colchetes",
+    "índice",
+    "sobreposição"
+   ],
+   "url": "https://www.awwwards.com/sites/psp-production",
+   "fonte_tipo": "awwwards",
+   "marcada_em": "2026-12-08T18:20:52.954Z",
+   "arquivos": [
+    "15_c3-08_1.jpg"
+   ]
+  },
+  {
+   "id": "c4-04",
+   "segmento": "CRI",
+   "plataforma": "desktop",
+   "so": "web app",
+   "app": "Energy Data Visualization",
+   "tela": "painel de produção e consumo de energia",
+   "autor": "George Railean (Fuselab Creative)",
+   "conceito": true,
+   "o_que_mostra": "Fundo preto com textura de partículas cor de brasa; gauge semicircular com dois números finos (1.03 produção / 0.94 consumo), scatter plot com quadrante vinho e barras de fonte de energia em gradiente laranja, branco e azul.",
+   "por_que": "Paleta quente monocromática (preto + âmbar) e textura de fundo viva dão clima de painel \"ao vivo\" sem neon genérico.",
+   "tags": [
+    "dark",
+    "paleta quente",
+    "gauge",
+    "scatter",
+    "textura de partículas"
+   ],
+   "url": "https://dribbble.com/shots/27302608-Energy-Data-Visualization-Dashboard-UI",
+   "fonte_tipo": "dribbble",
+   "marcada_em": "2026-12-08T18:28:11.135Z",
+   "arquivos": [
+    "15_c4-04_1.jpg"
+   ]
+  },
+  {
+   "id": "c4-11",
+   "segmento": "CRI",
+   "plataforma": "desktop",
+   "so": "web app",
+   "app": "Silv",
+   "tela": "dashboard de wearable (saúde geral)",
+   "autor": "HALO LAB",
+   "conceito": true,
+   "o_que_mostra": "Fundo em degradê lilás-rosado; o score 89% fica dentro de uma guirlanda de flores fotográficas, com cards translúcidos de batimento, sono, recuperação e o anel inteligente em 3D.",
+   "por_que": "Substitui o anel de progresso por um objeto orgânico (guirlanda) que dá emoção ao score de saúde.",
+   "tags": [
+    "ilustração orgânica",
+    "score",
+    "pastel",
+    "saúde",
+    "wearable"
+   ],
+   "url": "https://dribbble.com/shots/27341855-Wearable-Health-Dashboard-UI-Design-Silv",
+   "fonte_tipo": "dribbble",
+   "marcada_em": "2026-12-08T18:28:22.823Z",
+   "arquivos": [
+    "15_c4-11_1.jpg"
+   ]
+  },
+  {
+   "id": "c4-13",
+   "segmento": "CRI",
+   "plataforma": "desktop",
+   "so": "web app",
+   "app": "NovaHealth",
+   "tela": "análise de saúde com corpo 3D",
+   "autor": "Sogaso (Orizon)",
+   "conceito": true,
+   "o_que_mostra": "Esqueleto holográfico feito de partículas brancas em fundo azul-noite, com articulações destacadas em amarelo e vermelho marcando inflamação; sinais vitais e alertas em cards à esquerda e à direita.",
+   "por_que": "O corpo é a navegação: o dado aparece onde está no corpo, um uso espacial com propósito.",
+   "tags": [
+    "3D",
+    "corpo humano",
+    "partículas",
+    "saúde",
+    "dark"
+   ],
+   "url": "https://dribbble.com/shots/26765145-NovaHealth-Health-Analysis-Dashboard-Concept",
+   "fonte_tipo": "dribbble",
+   "marcada_em": "2026-12-08T18:28:31.741Z",
+   "arquivos": [
+    "15_c4-13_1.jpg",
+    "15_c4-13_2.jpg"
+   ]
+  },
+  {
+   "id": "c4-15",
+   "segmento": "CRI",
+   "plataforma": "desktop",
+   "so": "web app",
+   "app": "IndHub",
+   "tela": "overview de setor industrial (IoT)",
+   "autor": "Xmethod",
+   "conceito": true,
+   "o_que_mostra": "Fundo grafite com uma refinaria em miniatura 3D preta soltando fumaça e brilho laranja no centro; gauge de temperatura 79 °C, frasco de reator \"enchendo\" em âmbar e alerta de emergência.",
+   "por_que": "Gêmeo digital em escala de maquete torna o estado da planta legível de relance; a cor âmbar só aparece onde há risco.",
+   "tags": [
+    "3D",
+    "gêmeo digital",
+    "IoT",
+    "âmbar",
+    "dark"
+   ],
+   "url": "https://dribbble.com/shots/27501289-Industrial-IoT-Dashboard",
+   "fonte_tipo": "dribbble",
+   "marcada_em": "2026-12-08T18:28:37.685Z",
+   "arquivos": [
+    "15_c4-15_1.jpg"
+   ]
+  },
+  {
+   "id": "c4-21",
+   "segmento": "CRI",
+   "plataforma": "desktop",
+   "so": "web app",
+   "app": "Control — Policy Intelligence",
+   "tela": "mapa de rede de uma lei",
+   "autor": "Tusher Sardar",
+   "conceito": true,
+   "o_que_mostra": "Painel escuro com manchete serifada em itálico (\"AI Accountability Act, and how it’s actually landing.\"), uma constelação de nós e arestas coloridas ligando órgãos e regras, e números grandes (+20, 2,318) na base.",
+   "por_que": "Constelação de rede + manchete editorial transformam um documento jurídico em um sistema visível.",
+   "tags": [
+    "grafo de rede",
+    "serifa itálica",
+    "editorial",
+    "dark",
+    "constelação"
+   ],
+   "url": "https://dribbble.com/shots/27815364-AI-Policy-Intelligence-Dashboard-Network-Map",
+   "fonte_tipo": "dribbble",
+   "marcada_em": "2026-12-08T18:29:18.275Z",
+   "arquivos": [
+    "15_c4-21_1.jpg"
+   ]
+  },
+  {
+   "id": "c4-22",
+   "segmento": "CRI",
+   "plataforma": "desktop",
+   "so": "web app",
+   "app": "Asian Games Cycling",
+   "tela": "painel ao vivo de prova de ciclismo",
+   "autor": "NICKELFOX",
+   "conceito": true,
+   "o_que_mostra": "Foto do pelotão em tela cheia com título \"Men’s Cycling\" e selo LIVE vermelho; à direita, mapa do circuito com o traçado em neon, card vermelho do atleta líder e tabela de leaderboard em vidro escuro.",
+   "por_que": "Painel esportivo ao vivo com cara de transmissão de TV: foto, traçado e ranking numa só cena.",
+   "tags": [
+    "ao vivo",
+    "foto cheia",
+    "esportes",
+    "mapa de rota",
+    "leaderboard"
+   ],
+   "url": "https://dribbble.com/shots/27787560-Asian-Games-Cycling-Live-Sports-Dashboard",
+   "fonte_tipo": "dribbble",
+   "marcada_em": "2026-12-08T18:29:14.471Z",
+   "arquivos": [
+    "15_c4-22_1.jpg"
+   ]
+  },
+  {
+   "id": "c4-26",
+   "segmento": "CRI",
+   "plataforma": "mobile",
+   "so": "iOS",
+   "app": "AI OS — Data AI Device",
+   "tela": "grade de widgets de dados em celular dobrável",
+   "autor": "Geex Arts",
+   "conceito": true,
+   "o_que_mostra": "Tela de iPhone dobrável preta com grade 4×3 de tiles quadrados, cada um com gradiente próprio (magenta, ciano, vermelho, oliva) e um número ou micro-visual (partículas, ondas, ponto).",
+   "por_que": "Cada métrica ganha cor e textura próprias, como um painel de \"humores\" de dados; ideia para dashboard mobile sem lista.",
+   "tags": [
+    "tiles",
+    "gradiente",
+    "mobile",
+    "dobrável",
+    "widgets"
+   ],
+   "url": "https://dribbble.com/shots/26659172-Data-AI-Device",
+   "fonte_tipo": "dribbble",
+   "marcada_em": "2026-12-08T19:31:44.112Z",
+   "arquivos": [
+    "15_c4-26_1.jpg"
+   ]
+  },
+  {
+   "id": "c4-29",
+   "segmento": "CRI",
+   "plataforma": "desktop",
+   "so": "web app",
+   "app": "Neka",
+   "tela": "monitor cardiovascular",
+   "autor": "RonDesignLab",
+   "conceito": true,
+   "o_que_mostra": "Silhueta humana desfocada à esquerda e uma grade de tiles em degradês verde, amarelo, coral e cinza-azulado; cada tile tem um número fino (99, 0.5) e gráficos de linha branca como molas e arcos.",
+   "por_que": "Gradiente por métrica e linhas finas \"respirando\" deixam o painel clínico calmo e tátil, longe do branco hospitalar.",
+   "tags": [
+    "gradiente",
+    "tiles",
+    "linha fina",
+    "saúde",
+    "calmo"
+   ],
+   "url": "https://dribbble.com/shots/27440482-Neka-UI-Health-Monitoring-Dashboard-Design",
+   "fonte_tipo": "dribbble",
+   "marcada_em": "2026-12-08T19:31:33.576Z",
+   "arquivos": [
+    "15_c4-29_1.jpg",
+    "15_c4-29_2.jpg"
+   ]
+  },
+  {
+   "id": "c4-32",
+   "segmento": "CRI",
+   "plataforma": "desktop",
+   "so": "web app",
+   "app": "Linear Insights",
+   "tela": "analytics de projetos",
+   "autor": "Linear",
+   "conceito": false,
+   "o_que_mostra": "Fundo quase preto com tabela de contagem em que uma célula selecionada tem borda azul, ao lado de um beeswarm de pontos coloridos por tempo de conclusão com tooltip da issue.",
+   "por_que": "Beeswarm mostra cada item individual em vez de média; viz discreta que vira ação (clicar no ponto abre a issue).",
+   "tags": [
+    "beeswarm",
+    "dark",
+    "minimalista",
+    "drill-down"
+   ],
+   "url": "https://linear.app/insights",
+   "fonte_tipo": "site oficial",
+   "marcada_em": "2026-12-08T18:19:11.533Z",
+   "arquivos": [
+    "15_c4-32_1.jpg",
+    "15_c4-32_2.jpg"
+   ]
+  },
+  {
+   "id": "c7-04",
+   "segmento": "CRI",
+   "plataforma": "desktop",
+   "so": "macOS",
+   "app": "CleanMyMac",
+   "tela": "utilitário de manutenção do Mac",
+   "autor": "MacPaw",
+   "conceito": false,
+   "o_que_mostra": "Seis telas do CleanMyMac em que cada módulo tem a própria cor de fundo saturada: Smart Care roxo com cartões de tarefas, Cleanup verde com uma esfera 3D de vidro, Email Cleanup claro, Protection magenta com uma mão 3D, Performance laranja e Cloud Cleanup azul com nuvem 3D. Botão Scan redondo e luminoso no rodapé, barra lateral fina de ícones.",
+   "por_que": "Troca o dashboard cinza de utilitário por um mundo de cor por seção e objetos 3D de vidro como ícone-herói, deixando cada tarefa memorável e fácil de reconhecer.",
+   "tags": [
+    "cor por seção",
+    "3D",
+    "vidro",
+    "ícone-herói",
+    "gradiente",
+    "utilitário"
+   ],
+   "url": "https://apps.apple.com/us/app/cleanmymac-by-macpaw/id1339170533?platform=mac",
+   "fonte_tipo": "site oficial",
+   "marcada_em": "2026-12-08T19:29:49.370Z",
+   "arquivos": [
+    "15_c7-04_1.jpg",
+    "15_c7-04_2.jpg",
+    "15_c7-04_3.jpg",
+    "15_c7-04_4.jpg",
+    "15_c7-04_5.jpg",
+    "15_c7-04_6.jpg"
+   ]
+  }
+ ]
+}

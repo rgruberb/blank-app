@@ -65,6 +65,7 @@ FRAME_Q = 85
 LOOP_W = 540
 LOOP_LIMIT = 700 * 1024
 META_DIRS = ["ig/meta", "meta10", "ig/meta10", "ig/meta3"]
+R15_DIR = "r15/jpg"
 TR_DIR = "ig/tr"
 SRC_DIR = "sources"
 PRINT_DIRS = [
@@ -893,6 +894,33 @@ def main():
             "fonte": os.path.relpath(os.path.dirname(files[0][0]), SCRATCH),
             "doc": os.path.relpath(sec["doc"], ROOT) if sec.get("doc") else "",
         })
+    # Rodada 15 (triagem com checkbox): metadados em docs/achados/rodada-15.json, imagens em r15/jpg/.
+    r15 = os.path.join(ROOT, "docs", "achados", "rodada-15.json")
+    if os.path.exists(r15):
+        with open(r15, encoding="utf-8") as f:
+            itens = json.load(f).get("itens", [])
+        for it in itens:
+            key = "15_" + it["id"]
+            if only and key not in only:
+                continue
+            srcs = [sp(R15_DIR, fn) for fn in it["arquivos"]]
+            if not all(os.path.exists(s) for s in srcs):
+                continue
+            imgs = [build_print(s, fn, force) for s, fn in zip(srcs, it["arquivos"])]
+            text = " ".join([it["app"], it["tela"], it["o_que_mostra"]])
+            records.append({
+                "id_post": key, "tipo": "carrossel" if len(imgs) > 1 else "print",
+                "autor": it["autor"] or re.sub(r"^www\.", "", re.sub(r"^https?://([^/]+).*$", r"\1", it["url"])),
+                "autor_nome": "", "nome": "%s — %s" % (it["app"], it["tela"]),
+                "legenda": clean(it["por_que"], 160), "legenda_completa": clean(it["por_que"], 1200),
+                "url": it["url"], "data_envio": it["marcada_em"], "data_envio_fonte": "triagem", "data_origem": None,
+                "segmentos": [it["segmento"]], "plataformas": [it["plataforma"]],
+                "o_que_mostra": clean(it["o_que_mostra"], 600),
+                "tags": sorted(set(infer_tags(text) + infer_screens(text) + (["conceito"] if it["conceito"] else []))),
+                "skills": [], "conceito": it["conceito"], "so": it["so"],
+                "arquivos": {"imagens": imgs, "imagem": imgs[0]["arquivo"]},
+                "fonte": R15_DIR, "doc": "docs/achados/rodada-15.md",
+            })
     records.sort(key=lambda r: (r["data_envio"] is None, utc(r["data_envio"]) or "", r["id_post"]))
     # curadoria (referencias/curadoria.json): marca o que saiu do catálogo e por quê
     try:

@@ -925,7 +925,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
     try { localStorage.setItem(THEME_KEY, themeNow); } catch (e) { }
     toast("Tema: " + THEME_LBL[themeNow]);
   });
-  var SEG_ORDER = ["FIN", "CRM", "PUB", "MPE", "SAU", "JUR", "GER"];
+  var SEG_ORDER = ["FIN", "CRM", "PUB", "MPE", "SAU", "JUR", "CRI", "APL", "GER"];
   var PLAT_NAMES = { mobile: "Mobile", desktop: "Desktop", website: "Website" };
   var CATS = ["navegação", "dados", "formulário", "feedback", "motion", "layout", "confiança", "conteúdo"];
   var SCREENS = ["dashboard", "landing", "lista/tabela", "formulário", "detalhe", "onboarding", "motion", "marca/cor"];
@@ -1546,7 +1546,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
       "WebGL/3D/vídeo de fundo: no máximo 1 por página."] }
   };
   // Sugerido por segmento: [Vitrine, Trabalho] (espelho de animation-profiles.md). Só o padrão; o usuário escolhe qualquer nível.
-  var MOTION_BY_SEG = { FIN: ["baixo", "baixo"], JUR: ["baixo", "baixo"], SAU: ["baixo", "baixo"], CRM: ["medio", "medio"], PUB: ["alto", "medio"], MPE: ["alto", "medio"], GER: ["medio", "medio"] };
+  var MOTION_BY_SEG = { FIN: ["baixo", "baixo"], JUR: ["baixo", "baixo"], SAU: ["baixo", "baixo"], CRM: ["medio", "medio"], PUB: ["alto", "medio"], MPE: ["alto", "medio"], CRI: ["alto", "medio"], APL: ["medio", "baixo"], GER: ["medio", "medio"] };
   var MGROUPS = { v: { name: "Vitrine", screens: "site, landing, portfólio, link na bio, onboarding, página de campanha", key: "motionV", idx: 0 },
                   t: { name: "Trabalho", screens: "tabela, formulário, painel, dashboard, settings, checkout, telas de uso diário", key: "motionT", idx: 1 } };
   function kitSeg() {
