@@ -358,6 +358,11 @@ main { min-width: 0; }
 .mcard { break-inside: avoid; margin: 0 0 14px; background: var(--panel); border: 1px solid var(--line-2); border-radius: 14px; overflow: hidden; display: block; position: relative; }
 .mcard:hover { border-color: var(--line); box-shadow: var(--shadow); }
 .mcard.inkit { border-color: var(--mark); box-shadow: 0 0 0 1px var(--mark); }
+.mcard.todel { border-color: #C2410C; box-shadow: 0 0 0 1px #C2410C; }
+.mcard.todel .m-media { opacity: .55; }
+.delmark { display: inline-block; font-size: 11px; font-weight: 600; color: #fff; background: #C2410C; border-radius: 10px; padding: 1px 7px; margin-left: 6px; }
+.btn.del { color: #C2410C; border-color: #C2410C; }
+.btn.del[aria-pressed="true"] { background: #C2410C; color: #fff; }
 .m-media { display: block; width: 100%; border: 0; padding: 0; background: var(--sunk); cursor: zoom-in; position: relative; overflow: hidden; }
 .m-media img { width: 100%; height: auto; display: block; }
 .m-media.tall img { aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; }
@@ -890,6 +895,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
     <div class="lb-acts">
       <button class="btn primary" id="lbAdd" type="button">Adicionar ao kit</button>
       <a class="btn" id="lbLink" href="#" target="_blank" rel="noopener">Abrir post</a>
+      <button class="btn del" id="lbDel" type="button" aria-pressed="false">Marcar para excluir</button>
     </div>
     <div class="lb-refnav">
       <button class="btn sm" id="lbPrevRef" type="button">← Referência anterior</button>
@@ -959,6 +965,32 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
   function load() { try { var v = JSON.parse(localStorage.getItem(LS_KEY) || "null"); if (v && typeof v === "object") { ["tab", "seg", "screen", "cat", "kind", "sort", "motion", "motionV", "motionT"].forEach(function (k) { if (typeof v[k] === "string") S[k] = v[k]; }); if (S.motion && !S.motionV && !S.motionT) { S.motionV = S.motionT = S.motion; } S.motion = ""; if (Array.isArray(v.plats) && v.plats.length === 1) S.plats = v.plats; if (Array.isArray(v.segs)) S.segs = v.segs; else if (v.seg) S.segs = [v.seg]; if (Array.isArray(v.screens)) S.screens = v.screens; else if (v.screen) S.screens = [v.screen]; if (v.kit && typeof v.kit === "object") S.kit = { sty: v.kit.sty || null, pal: v.kit.pal || null, cmps: v.kit.cmps || [], refs: v.kit.refs || [] }; S.legacyTpl = v.kit.tpl || null; } } catch (e) { } }
   function save() { try { localStorage.setItem(LS_KEY, JSON.stringify({ tab: S.tab, segs: S.segs, screens: S.screens, cat: S.cat, kind: S.kind, plats: S.plats, sort: S.sort, motionV: S.motionV, motionT: S.motionT, kit: S.kit })); } catch (e) { } }
   var toastT = null;
+  /* ---------- marcar para excluir (db: coleção "excluir", doc = código REF) ---------- */
+  var DEL = {}, delDb = null;
+  try { DEL = JSON.parse(localStorage.getItem("catalogo-excluir") || "{}") || {}; } catch (e) { DEL = {}; }
+  function saveDelLocal() { try { localStorage.setItem("catalogo-excluir", JSON.stringify(DEL)); } catch (e) { } }
+  function isDel(code) { return !!DEL[code]; }
+  function delCount() { return D ? D.references.filter(function (r) { return DEL[r.code]; }).length : 0; }
+  function toggleDel(code) {
+    var r = ALL[code]; if (!r) return;
+    var on = !DEL[code];
+    if (on) DEL[code] = { id_post: r.id_post, name: r.name, at: new Date().toISOString() }; else delete DEL[code];
+    saveDelLocal();
+    if (delDb) { var ref = delDb.doc("excluir/" + code); (on ? ref.set(DEL[code]) : ref.delete()).catch(function () { toast("Não consegui salvar a marcação no catálogo; ficou só neste navegador."); }); }
+    toast(on ? code + " marcada para excluir" : code + " desmarcada");
+    if (!$("lb").hidden) renderLB();
+    render();
+  }
+  if (window.claude && window.claude.use) window.claude.use("db").then(function (db) {
+    if (!db) return; delDb = db;
+    db.collection("excluir").onSnapshot(function (snap) {
+      var remote = {};
+      (snap.docs || []).forEach(function (d) { remote[d.id] = d.data ? d.data() : d; });
+      Object.keys(DEL).forEach(function (k) { if (!remote[k]) db.doc("excluir/" + k).set(DEL[k]).catch(function () { }); });
+      Object.keys(remote).forEach(function (k) { DEL[k] = remote[k]; });
+      saveDelLocal(); if (D) render(); if (!$("lb").hidden) renderLB();
+    }, function () { });
+  }, function () { });
   function toast(msg) { var t = $("toast"); t.textContent = msg; t.hidden = false; clearTimeout(toastT); toastT = setTimeout(function () { t.hidden = true; }, 2200); }
   function copyText(text, onOk, onFail) {
     try {
@@ -1121,6 +1153,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
     if (!opts.noScr && S.screens.length && !(it.screens || []).some(function (s) { return S.screens.indexOf(s) >= 0; })) return false;
     if (kind === "components" && S.cat && it.category !== S.cat) return false;
     if (kind === "references" && S.kind && it.kind !== S.kind) return false;
+    if (kind === "references" && S.del && !DEL[it.code]) return false;
     if (kind !== "styles" && it.platforms && it.platforms.length && !it.platforms.some(function (p) { return S.plats.indexOf(p) >= 0; })) return false;
     return match(it, S.q);
   }
@@ -1182,8 +1215,8 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
   }
   function cardRef(r) {
     var tall = r.thumb_h > r.thumb_w * 1.5;
-    return '<article class="mcard' + (inKit(r.code) ? " inkit" : "") + '"><button class="m-media' + (tall ? " tall" : "") + '" type="button" data-lb="' + r.code + '" aria-label="Abrir ' + esc(r.code + " " + r.name) + ' em tela cheia">' + thumbImg(r) + badge(r) + '</button>' +
-      '<div class="m-b"><div class="m-meta"><span class="code">' + r.code + '</span><time datetime="' + esc(r.date_added || "") + '">' + esc(fmtDate(r.date_added)) + '</time>' + addBtn(r) + '</div><h3><button type="button" data-lb="' + r.code + '">' + esc(r.name) + '</button></h3>' +
+    return '<article class="mcard' + (inKit(r.code) ? " inkit" : "") + (isDel(r.code) ? " todel" : "") + '"><button class="m-media' + (tall ? " tall" : "") + '" type="button" data-lb="' + r.code + '" aria-label="Abrir ' + esc(r.code + " " + r.name) + ' em tela cheia">' + thumbImg(r) + badge(r) + '</button>' +
+      '<div class="m-b"><div class="m-meta"><span class="code">' + r.code + '</span><time datetime="' + esc(r.date_added || "") + '">' + esc(fmtDate(r.date_added)) + '</time>' + (isDel(r.code) ? '<span class="delmark">a excluir</span>' : "") + addBtn(r) + '</div><h3><button type="button" data-lb="' + r.code + '">' + esc(r.name) + '</button></h3>' +
       '<div class="m-by">' + esc(r.author || "autor não informado") + ' · ' + esc(r.segments.join(" · ")) + '</div></div></article>';
   }
   function masonryCols() { var w = $("grid").clientWidth || window.innerWidth; return w < 560 ? 2 : Math.max(2, Math.min(5, Math.floor((w + 14) / 250))); }
@@ -1249,7 +1282,8 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
     var cats = CATS.filter(function (c) { return D.components.some(function (x) { return x.category === c; }); });
     $("catChips").innerHTML = cats.map(function (c, i) { return '<button class="chip" type="button" id="cat-' + i + '" data-cat="' + c + '" aria-pressed="' + (S.cat === c) + '">' + c + '</button>'; }).join("");
     $("catBox").hidden = S.tab !== "components";
-    $("kindChips").innerHTML = KINDS.filter(function (k) { return D.references.some(function (r) { return r.kind === k[0]; }); }).map(function (k, i) { var n = D.references.filter(function (r) { return r.kind === k[0] && passFilters(r, "references"); }).length; return '<button class="chip" type="button" id="kind-' + i + '" data-kind="' + k[0] + '" aria-pressed="' + (S.kind === k[0]) + '">' + k[1] + ' <span class="mono" style="opacity:.7">' + n + '</span></button>'; }).join("");
+    $("kindChips").innerHTML = KINDS.filter(function (k) { return D.references.some(function (r) { return r.kind === k[0]; }); }).map(function (k, i) { var n = D.references.filter(function (r) { return r.kind === k[0] && passFilters(r, "references"); }).length; return '<button class="chip" type="button" id="kind-' + i + '" data-kind="' + k[0] + '" aria-pressed="' + (S.kind === k[0]) + '">' + k[1] + ' <span class="mono" style="opacity:.7">' + n + '</span></button>'; }).join("") +
+      (delCount() || S.del ? '<button class="chip" type="button" data-delf="1" aria-pressed="' + !!S.del + '">Marcadas para excluir <span class="mono" style="opacity:.7">' + delCount() + '</span></button>' : "");
     $("kindBox").hidden = S.tab !== "references";
     renderInsp();
     document.querySelectorAll("[data-plat]").forEach(function (b) { b.setAttribute("aria-pressed", S.plats.indexOf(b.dataset.plat) >= 0); });
@@ -1502,6 +1536,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
     $("lbKv").innerHTML = kv.map(function (x) { return '<dt>' + x[0] + '</dt><dd>' + x[1] + '</dd>'; }).join("");
     var on = inKit(r.code);
     $("lbAdd").textContent = on ? "Remover do kit" : "Adicionar ao kit"; $("lbAdd").className = "btn" + (on ? "" : " primary"); $("lbAdd").dataset.add = r.code;
+    var dl = isDel(r.code); $("lbDel").textContent = dl ? "Desmarcar exclusão" : "Marcar para excluir"; $("lbDel").setAttribute("aria-pressed", dl); $("lbDel").dataset.del = r.code;
     var a = $("lbLink"); if (r.url) { a.hidden = false; a.href = r.url; a.textContent = /instagram|facebook/.test(r.url) ? "Abrir post" : "Abrir fonte"; } else a.hidden = true;
     $("lbPrevRef").disabled = LB.i <= 0; $("lbNextRef").disabled = LB.i >= LB.list.length - 1;
     // pré-carrega a próxima imagem
@@ -1718,6 +1753,8 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
     if (d.slide) { LB.slide = +d.slide; renderLB(); return; }
     if (d.mlevel !== undefined && d.mgroup) { setMotion(d.mgroup, d.mlevel); return; }
     if (d.add) { toggleKit(d.add); return; }
+    if (d.del) { toggleDel(d.del); return; }
+    if (d.delf) { S.del = !S.del; render(); return; }
     if (d.open) { $("results").hidden = true; if (!$("lb").hidden && ALL[d.open] && ALL[d.open].type !== "reference") closeLB(); openDrawer(d.open); return; }
     if (d.rm) { toggleKit(d.rm); return; }
     if (d.tab) { S.tab = d.tab; save(); render(); return; }
