@@ -1425,7 +1425,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
         (tk.action ? '<dt>Ação</dt><dd>' + tk.action + ' · texto do botão ' + tk.on_action + ' (' + cn.on_action + ':1) · contra o fundo ' + cn.action + ':1</dd>' : '<dt>Ação</dt><dd>sem acento: escolha um de matiz oposto</dd>') +
         (tk.secondary ? '<dt>Secundária</dt><dd>' + tk.secondary + ' (a outra base, ≈ 30%)</dd>' : "") + (tk.accent2 ? '<dt>Apoio</dt><dd>' + tk.accent2 + '</dd>' : "") +
         '<dt>Tipo</dt><dd>' + esc(it.kind) + ' · ' + esc(it.mode) + '</dd>' + (it.note ? '<dt>Nota</dt><dd>' + md(it.note) + '</dd>' : "") + (it.source ? '<dt>Fonte</dt><dd>' + md(it.source) + '</dd>' : "") + '</dl>' +
-        (it.adjusted ? '<p style="color:var(--ink-2);font-size:12.5px;margin:8px 0 0">Algum texto foi escurecido ou clareado para chegar a 4,5:1.</p>' : "") + (it.brand_only ? '<p style="color:var(--ink-2);font-size:12.5px;margin:8px 0 0">Violeta/lilás: só com marca ou escolha explícita (regra da skill design-direction).</p>' : "") +
+        (it.adjusted ? '<p style="color:var(--ink-2);font-size:12.5px;margin:8px 0 0">Algum texto foi escurecido ou clareado para chegar a 4,5:1.</p>' : "") + (it.brand_only ? '<p style="color:var(--ink-2);font-size:12.5px;margin:8px 0 0">Só com marca ou escolha explícita: violeta/lilás e os looks "default de IA" (creme + laranja, preto + lima, preto + dourado) ficam fora da sugestão padrão (regra da skill design-direction).</p>' : "") +
         '<p style="margin:10px 0 0"><button class="btn sm" type="button" data-copypal="' + code + '">Copiar tokens CSS</button></p></div>';
       if ((it.source_posts || []).length && !(it.ref_codes || []).length) b += '<div class="dsec"><h3>Post original</h3><ul class="rules">' + it.source_posts.map(function (s) { return '<li><a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.author + " · " + s.name) + '</a></li>'; }).join("") + '</ul></div>';
       else b += refGallery(it);
@@ -1626,7 +1626,7 @@ main { border-radius: 28px; padding: 26px 26px 30px; }
       L.push("- Cores: " + pal.colors.map(function (c) { return c.hex + " (" + c.role + (c.name ? ", " + c.name : "") + ")"; }).join(", "));
       L.push("- Contraste conferido: texto " + pc.text + ":1, texto secundário " + pc.muted + ":1" + (pc.on_action != null ? ", texto do botão " + pc.on_action + ":1, ação contra o fundo " + pc.action + ":1" : ", sem acento (escolha um de matiz oposto ao das bases)") + (pal.adjusted ? " (algum texto foi ajustado para 4,5:1)" : "") + ".");
       if (pc.action != null && pc.action < 3) L.push("- A cor de ação tem menos de 3:1 contra o fundo: use-a em botão preenchido (com `--color-on-action`), nunca como texto ou ícone solto sobre o fundo; para link use `--color-action-text`.");
-      if (pal.brand_only) L.push("- Violeta/lilás: só use se a marca pedir (regra da `design-direction`).");
+      if (pal.brand_only) L.push("- Só use se a marca pedir: violeta/lilás e os looks \"default de IA\" ficam fora da sugestão padrão (regra da `design-direction`).");
       L.push("- Proporção 60/30/10: fundo e superfície ≈ 60%, secundária ≈ 30%, acento ≤ 10% (`design-direction`).");
       L.push("", "```css", palCss(pal), "```", "");
     }

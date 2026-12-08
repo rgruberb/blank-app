@@ -3,6 +3,20 @@
 Data: 08/12/2026. Nada foi mudado nas skills ainda. Este documento é a base da discussão, e cada item tem um código
 (D1, X3, L-UX-2…) para a gente decidir item por item.
 
+## Status (08/12/2026)
+
+- **Aplicado:**
+  - D1–D4 (rebaixados a opção);
+  - D5 e D6 (tabela inteira);
+  - D7 (densidade do grupo Trabalho);
+  - D8 e D9;
+  - correções X1–X18;
+  - reinstalação das `ext-*` (impeccable 4.13.1; ui-generation com transform, generation, scan e analyze);
+  - `CLAUDE.md` com a política de relatórios locais do impeccable;
+  - catálogo regenerado (PAL-046 ganhou o acento `#5E6AD2`; PAL-010 creme passou a "só com marca").
+- **Pendente de decisão:** D10a–D10k, todas as lacunas da Parte 3 e o Olive Luxe (`color-palettes.md`, quase-preto +
+  dourado), que não foi marcado como "default de IA".
+
 ## Método
 
 Foram 20 repositórios em 2 frentes (10 em cada), lidos por 10 agentes com a mesma régua: **Contradição**, **Regra que

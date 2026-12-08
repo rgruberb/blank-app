@@ -120,7 +120,7 @@ Regras transversais: valor com `tabular-nums`; R$ com 2 casas; variação com si
   `website-ui/references/website-patterns.md` §4.
 
 ## CMP-FIN-15 — Envelhecimento de recebíveis (aging)
-- **Anatomia:** rótulo em sentence case ("Em aberto"; a referência usa caixa-alta, só como assinatura de marca) → valor
+- **Anatomia:** rótulo em sentence case ("Em aberto"; a referência usa caixa-alta, que aqui não se copia) → valor
   total grande → **barra empilhada** por faixa de atraso (a vencer, 1–30, 31–60, 60+ dias) → legenda com valor de
   cada faixa.
 - **Estados:** sem atraso (1 faixa só), faixa selecionada filtra a lista abaixo.
