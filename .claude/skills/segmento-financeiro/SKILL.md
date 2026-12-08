@@ -91,7 +91,7 @@ CET em % a.a. na oferta/contratação de crédito (Res. CMN 4.881/2020; a 3.517/
 8º, 9º e 18 (finalidade, consentimento destacado, informação ostensiva, tela de direitos do titular); fundos: Res. CVM
 175 (seção de material de divulgação, texto não lido); Anbima e CDC art. 54-B: não verificados.
 
-**8. Acessibilidade.** Público amplo, inclui idosos e baixa literacia financeira (inferência): contraste alto nos
+**8. Acessibilidade.** WCAG 2.2 AA (`ux-patterns` → `components-checklists.md` § "WCAG 2.2 AA"): login com CPF, token e código Pix aceitam colar e gerenciador de senha (3.3.8), sem CAPTCHA de quebra-cabeça; não peça de novo o que já foi informado (3.3.7). Público amplo, inclui idosos e baixa literacia financeira (inferência): contraste alto nos
 valores (4,5:1 texto — `ux-patterns/references/typography-and-touch.md` §3); ganho/perda nunca só por cor; alvos
 grandes na confirmação (44pt/48dp, `mobile-app-ui` regra 1); siglas explicadas (CET, CDI, a.a., IOF).
 

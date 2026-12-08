@@ -75,7 +75,7 @@ Gancho: "Find the crop tool. Found it yet?" Uma barra de 12 ícones parece lenta
 ## 8. Micro-interações em slow-mo (vídeo de `DfgcqeMBPCU`)
 O áudio e os frames deste reel mostram "More smooth details, in slow-mo (part 6)". A legenda fala de dark patterns (veja `dark-patterns.md`). Valores exibidos nos frames:
 - **Bottom sheet**: segue o dedo e faz snap em **146px** com **overshoot de 7px**; a página escurece.
-- **Tooltip**: cresce da seta, escala **50% → 100%** a partir da seta.
+- **Tooltip**: cresce da seta, com `transform-origin` na seta. O reel mostra 50% → 100%; a regra atual é a pré-escala **0,98 → 1** (abaixo de 0,9 vira zoom), ver `ui-motion` → `micro-interactions.md` §23 e "Overlays acessíveis" abaixo.
 - **Typing dots**: 3 pontos em onda, **100ms** de defasagem; depois a bolha se abre na mensagem.
 - **Toast**: entra subindo **64px**; o anterior recua para **92%** e forma uma pilha.
 - **File drop**: o arquivo sobe a **110%**, a zona brilha e ele pousa a **55%**.
