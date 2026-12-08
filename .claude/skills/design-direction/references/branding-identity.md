@@ -40,13 +40,18 @@ Checklist rápido (complemento): 1 ideia central · legível a 16–32 px · ver
 |---|---|---|---|---|
 | Budget | vermelho/laranja vivos, cores altas | bold, grande | ofertas ("25% EXTRA"), selos, pouco espaço | "barato" |
 | Mid-range | azul + bege, selo verde "VALUE" | sans limpa | benefício explícito ("made with real butter") | "confiável, bom valor" |
-| Premium | **preto + dourado** | **serifa discreta** | **muito espaço vazio**, holofote | "caro" |
+| Premium | **preto + dourado** (o post; clichê, ver abaixo) | **serifa discreta** | **muito espaço vazio**, holofote | "caro" |
 
 Regras:
 - **Defina o preço e o posicionamento primeiro; depois desenhe para ele.**
 - Design caro em produto barato (ou o contrário) é *mismatch* → perda de vendas. Não "deixe tudo premium".
 - Vale para web também (complemento): landing de produto barato com serifa+dourado+vazio promete o que não entrega;
   SaaS premium com selos e cores gritando parece promoção.
+- **Preto + dourado é o clichê de premium** (comparativo 12/2026: Anthropic `frontend-design`, oil-ui; o
+  `ext-impeccable` recusa cor escolhida "por associação de categoria"). É um "default de IA": use só com
+  marca ou escolha explícita. O que comunica premium é o resto da linha: **serifa discreta, muito espaço vazio,
+  poucos elementos**, com a cor da marca. Antes de escolher claro ou escuro, escreva 1 frase da cena de uso (quem,
+  onde, sob que luz).
 
 ## 4. Movimento do logo (@theglidestudio, Dfzkwu3hSj5)
 

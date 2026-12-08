@@ -6,7 +6,7 @@ Base: rodada 10B §13 (hex medidos por `getComputedStyle` em páginas de marketi
   Escala **1,2** para app denso (`desktop-app-ui` regra 3; `ux-patterns/references/typography-and-touch.md` §2).
   Sombra só em elemento que flutua (menu, popover, card arrastado), tingida (`design-direction/references/layers-and-trust-layout.md` §4).
 - Motion: tokens de `ui-motion/SKILL.md`; em CRM nunca reordenar linhas lidas, animar contador ao filtrar ou atrasar atalho.
-- Tamanhos de texto: linha de tabela 13–14px (como as células do `desktop-app-ui`), com modo compacto opcional de 12px (piso); corpo 16px (escala geral de app).
+- Tamanhos de texto: linha de tabela 13–14px (como as células do `desktop-app-ui`), com modo compacto opcional de 12px (piso); corpo 14px no app (16px em formulário longo e leitura; `desktop-app-ui` regra 3).
 
 ---
 
@@ -15,7 +15,7 @@ Base: rodada 10B §13 (hex medidos por `getComputedStyle` em páginas de marketi
 |---|---|
 | Fundo | `#0F1011`; mais profundo `#08090A` |
 | Texto | `#F7F8F8` (principal), `#D0D6E0`, `#8A8F98`, `#62666D` (terciário/desabilitado) |
-| Acento / estado | verde `#27A644` (sucesso/ação), vermelho `#F34E52` (erro/risco) |
+| Acento / estado | acento `#5E6AD2` (lavanda do Linear; é violeta, então só com marca) ou o acento do cliente; verde `#27A644` **só em status** (sucesso), vermelho `#F34E52` (erro/risco) (comparativo 12/2026: linear.app DESIGN.md) |
 | Par tipográfico | `Inter Variable` + `Berkeley Mono` (IDs, atalhos) |
 | Escala | 1,2 (inferência) |
 | Raio | pequeno/médio (inferência; não medido) |

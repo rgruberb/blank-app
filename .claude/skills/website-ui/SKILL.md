@@ -36,13 +36,13 @@ Se o projeto é de um setor, abra primeiro a skill `segmento-*` correspondente.
 
 | Conflito | Vale | Em vez de |
 |---|---|---|
-| **Quantidade de animação** | Segue o **perfil de animação** de cada grupo de tela (**Vitrine**: site, landing, portfólio, onboarding; **Trabalho**: tabela, formulário, painel, settings). O usuário escolhe qualquer nível para qualquer grupo; sem escolha, vale o sugerido pelo segmento (`ui-motion/references/animation-profiles.md`). No perfil **Médio** (padrão): **1 momento animado por página**: a entrada do hero **ou** um momento no CTA/seção, nunca os dois. Página longa também fica com 1. Não contam: micro-feedback funcional (press, hover, foco, sucesso), o reveal discreto de seção (linha "Scroll reveal") e a transição de navegação padrão (fade/slide). Transição **expressiva** (shared element, morph, card→página) **conta** | `design-taste-frontend`: entrada do hero + 1 momento por página (2 em página longa) |
-| **Durações** | Os tokens de `ui-motion`: press **160 ms** (feedback em 0 ms), stagger **70–100 ms**, expandir card/abrir painel **350 ms**, sucesso **470 ms**, reveal do momento **≤ 700 ms** (reveal discreto de seção **≤ 400 ms**). Onde `ui-motion` não tem número, use o token de `transitions-dev` (micro 80 ms, quick 150 ms, fast 250 ms) | `transitions-dev`: stagger 40 ms, panel open 400 ms, success check 500 ms |
-| **Sombras** | Seções e blocos se separam por **espaço ou mudança de fundo**, sem sombra (as duas fontes concordam). **Sombra tingida** (cor do fundo, blur = 2× Y, ~8%) **só em elementos que flutuam**: dropdown, popover, modal, card arrastável, toast | `design-taste-frontend` sem sombras em nada; e sombra preta genérica |
-| **Motion em app nativo/RN** | Os mesmos tokens de `ui-motion` (press **0,95 em 160 ms**, painel **350 ms**, sucesso **470 ms**); as skills `expo` (como `expo-animation`) entram só com a implementação (Reanimated na thread de UI, springs, haptics) | `expo-animation`: press 0,97 em 100–150 ms e tudo < 300 ms; ECC `motion-foundations` (não instalada): fast 180 / normal 350 / slow 600 ms |
-| **Scroll reveal** | **1 reveal discreto por seção** é permitido e **não conta** como momento: opacidade + deslocamento **≤ 8px**, **≤ 400 ms**, uma vez, **sem stagger/cascata**. Cascata (stagger **70–100 ms**) em galeria ou lista só quando ela for **o** momento da página. Esta regra supera o veto de fade-in no scroll | `design-taste-frontend`: nenhum fade-in de card/seção no scroll |
+| **Quantidade de animação** | Segue o **perfil de animação** de cada grupo de tela (**Vitrine**: site, landing, portfólio, onboarding; **Trabalho**: tabela, formulário, painel, settings). O usuário escolhe qualquer nível para qualquer grupo; sem escolha, vale o sugerido pelo segmento (`ui-motion/references/animation-profiles.md`). No perfil **Médio** (padrão): **1 momento animado por página**: a entrada do hero **ou** um momento no CTA/seção, nunca os dois. Página longa também fica com 1. Não contam: micro-feedback funcional (press, hover, foco, sucesso), o reveal discreto de seção (linha "Scroll reveal") e a transição de navegação padrão (fade/slide). Transição **expressiva** (shared element, morph, card→página) **conta**. **Gate do taste:** o `ext-taste-skill` 2.5.1 instala um hook `Stop` que reprova página sem `hero-enter` **e** sem momento; no perfil Baixo ou Médio, registre waiver em `.taste-skill/waivers.json` (máx. 5, motivo = "perfil X do projeto") ou não arme o gate. Desde a 2.5.0 o taste só faz site de empresa (comparativo 12/2026) | `design-taste-frontend` 2.5.1: entrada do hero + 1 momento por página (2 em página longa, ≥ 8 seções), **obrigatórios**: o gate reprova sem eles |
+| **Durações** | Os tokens de `ui-motion`: press **graduado** (0,95 em ícone e botão redondo ≤ 64px; 0,97 em botão comum; 0,99 em card e botão largo ≥ 200px) em **100–160 ms**, feedback em 0 ms; overlay pequeno (tooltip, menu, dropdown, popover) **100–150 ms**; modal e dialog **200–250 ms**; **350 ms** só para painel grande e card que expande; saída **~60% da entrada**, ease-out e sem cascata; stagger **70 ms** (100 ms só em lista curta) com **teto total ~500 ms**; sucesso **470 ms**; menu e navegação do site **≤ 350 ms**; UI de Trabalho **≤ 500 ms**; reveal do momento **≤ 700 ms** só na vitrine (reveal discreto **≤ 400 ms**). Toggle 100 ms. Onde `ui-motion` não tem número, use o token de `transitions-dev` (micro 80 ms, quick 150 ms, fast 250 ms) (comparativo 12/2026) | `transitions-dev`: stagger 40 ms, panel open 400 ms, success check 500 ms, toggle 350 ms com bounce |
+| **Sombras** | Seções e blocos se separam por **espaço ou mudança de fundo**, sem sombra (as duas fontes concordam). **Sombra tingida** (cor do fundo, blur = 2× Y, ~8%) **só em elementos que flutuam**: dropdown, popover, modal, card arrastável, toast | `design-taste-frontend` 2.5.1: sem sombra em seção, botão, nav e foto, sombra suave só no hover de card (e na janela de app em página tech); o painel do nav sem sombra em página não-tech diverge da nossa sombra em dropdown; e sombra preta genérica |
+| **Motion em app nativo/RN** | Os mesmos tokens de `ui-motion` (press **graduado 0,95/0,97/0,99 em 100–160 ms**, modal **200–250 ms**, painel grande **350 ms**, sucesso **470 ms**); as skills `expo` (como `expo-animation`) entram só com a implementação (Reanimated na thread de UI, springs, haptics) | `expo-animation`: press 0,97 em 100–150 ms e tudo < 300 ms; ECC `motion-foundations` (não instalada): fast 180 / normal 350 / slow 600 ms |
+| **Scroll reveal** | Reveal discreto **nas seções-chave, com entrada que varia conforme o conteúdo** (nunca o mesmo efeito em toda seção) é permitido e **não conta** como momento: opacidade + deslocamento **≤ 8px**, **≤ 400 ms**, uma vez, **sem stagger/cascata**. Cascata (stagger **70 ms**, teto total ~500 ms) em galeria ou lista só quando ela for **o** momento da página. Esta regra (decisão do usuário, mantida em 12/2026) supera os vetos ao lado | `design-taste-frontend`: nenhum fade-in de card/seção no scroll; Anthropic `frontend-design`: fade-and-slide-up em cada seção "reads as AI-generated"; `ext-impeccable`: "not one identical entrance on every section" |
 | **Stack de app mobile** | App novo **só de celular** (sem web app ou painel gêmeo) → **Expo/React Native**: a implementação fica com as skills `expo` (plugin opcional), mas os tokens de motion de `ui-motion` e as regras de UX das skills do projeto continuam valendo em RN. Produto com **web app/painel gêmeo** → **PWA → Capacitor** com o mesmo código React DOM. Projeto existente mantém o stack que já tem, e a skill de app específico pode fixar outro (passo 1 do workflow de `mobile-app-ui`). Não migre um web app para Expo por iniciativa própria | `expo-web-to-native`: "transformar site em app" = migrar para Expo/RN |
-| **Violeta/lilás** | **Evite como cor padrão** quando o cliente não tem marca: as sugestões padrão de paleta saem sem violeta/lilás, para fugir do visual genérico "de IA". **Permitido** quando vem da marca, do segmento (lilás Linktree em `segmento-marca-pessoal`, roxo Attio/Pipedrive em `segmento-crm`) ou de uma paleta escolhida em `design-direction` (as paletas violeta lá estão marcadas "só com marca/escolha"); nunca em gradiente roxo→azul (`ux-patterns` `dark-patterns.md`) | `design-taste-frontend`: nunca violeta ou lilás na página, nem com marca |
+| **Violeta/lilás** | **Evite como cor padrão** quando o cliente não tem marca: as sugestões padrão de paleta saem sem violeta/lilás, para fugir do visual genérico "de IA". **Permitido** quando vem da marca, do segmento (lilás Linktree em `segmento-marca-pessoal`, roxo Attio/Pipedrive em `segmento-crm`) ou de uma paleta escolhida em `design-direction` (as paletas violeta lá estão marcadas "só com marca/escolha"); nunca em gradiente roxo→azul (`ux-patterns` `dark-patterns.md`) | `design-taste-frontend`: nunca violeta ou lilás na página nem na paleta da marca (logos reais mantêm as cores) |
 
 ## Regras de website (com números)
 
@@ -72,13 +72,15 @@ Se o projeto é de um setor, abra primeiro a skill `segmento-*` correspondente.
   acima da dobra (`layers-and-trust-layout.md` §2).
 - **Título primeiro:** título e CTA no primeiro paint; "2 s em branco parecem uma hora" (`ux-patterns` →
   `ux-laws.md`, Doherty; `ui-motion` → `page-transitions-and-timing.md`).
-- Identidade em camadas: cor + tipo → luz/vidro → movimento; trio sans + 1 palavra em serif itálico + mono em labels
-  (`layers-and-trust-layout.md` §1). Detalhes em `website-patterns.md` §1.
+- Identidade em camadas: cor + tipo → profundidade (luz, sombra tingida ou foto; vidro só com foto/mapa/mídia por trás)
+  → movimento; no máximo 2 famílias. A palavra em serif itálico (ou na cor da marca) é **opção** editorial com motivo
+  (marca pessoal, agência, bem-estar, editorial); mono só em dado tabular e código, nunca em eyebrow
+  (`layers-and-trust-layout.md` §1; comparativo 12/2026). Detalhes em `website-patterns.md` §1.
 
 **5. Navegação, header e footer**
 - Navbar mínima: logo à esquerda, **3–5 links**, **1 CTA** colorido à direita (RWB Porsche `DYpD5C7zwx6`; glide:
   "nav reduzida a logo + Sign in"). Hick: menos opções, decisão mais rápida.
-- Menu (mobile/fullscreen) **nasce do botão** que o abriu, fundo escurece; abre em **~0,7 s**, press em **0,16 s**
+- Menu (mobile/fullscreen) **nasce do botão** que o abriu, fundo escurece; abre em **≤ 350 ms** (o reel dizia ~0,7 s; comparativo 12/2026: taste 200 ms, oil ≤ 500 ms), press em **0,1–0,16 s**
   (`ui-motion` → `page-transitions-and-timing.md`). Header sticky com altura ≤ 64–72px (complemento); reforço da rodada 10A:
   @theglidestudio `DgCe3izzZVP` mostra um header ocupando **50%** do celular — "devolva a página ao leitor": encolha.
 - Footer **sempre alcançável**: infinite scroll enterra contato e termos → "Load more, then stop" (`ux-patterns` →
@@ -100,8 +102,9 @@ Se o projeto é de um setor, abra primeiro a skill `segmento-*` correspondente.
 - Fluida (complemento): `clamp()` por degrau, ex. h1 `clamp(2.441rem, 1.6rem + 3.5vw, 3.815rem)` (39→61px), corpo
   **16px** fixo (degrau da escala). **Exceção declarada:** leitura longa (blog, artigo) pode usar **18px** no
   corpo do texto, só ali. Nunca `vw` puro (quebra zoom).
-- Line-height **1,5** corpo → **1,1** display; tracking **−0,02em** títulos ≥ 39px, **+0,05em** caps; 2–3 famílias, o
-  mesmo par no site inteiro (`design-direction` → `typography-pairing.md`). Carregue a fonte de verdade
+- Line-height **1,5** corpo → **1,1** display; tracking **−0,02em** títulos ≥ 39px; rótulo em sentence case e tracking
+  0 (**+0,05em** só na caixa-alta de assinatura de marca); no máximo 2 famílias, o mesmo par no site inteiro; Inter é
+  escolha neutra em vitrine, não padrão (alternativas em `design-direction` → `estilos.md`) (`design-direction` → `typography-pairing.md`). Carregue a fonte de verdade
   (`display=swap`, self-host, ≤ 2–3 pesos) — `ux-patterns` → `dark-patterns.md` §C; `perceived-performance.md` item 29.
 - Escolher fonte livre: **Typewolf "40 Best Google Fonts"** (9C, atualizada 12/01/2026; open source, uso comercial,
   famílias com vários pesos). Confira acentos PT na página de cada fonte; as fontes da home do Typewolf (Neue Montreal,
@@ -121,9 +124,10 @@ Se o projeto é de um setor, abra primeiro a skill `segmento-*` correspondente.
 - **Um momento animado por página: hero OU CTA** (perfil Médio, o padrão; outros perfis em `ui-motion/references/animation-profiles.md`), não os dois; "se tudo mexe, nada é especial". Não contam: feedback
   funcional (press, hover, foco), o reveal discreto de seção e a transição de navegação padrão (fade/slide); transição
   expressiva (shared element, morph, card→página) conta (`ui-motion` → `scroll-and-screen-transitions.md` §5).
-- Scroll reveal fora do momento: **1 por seção**, opacidade + deslocamento **≤ 8px**, **≤ 400 ms**, **uma vez só**,
-  **sem stagger**, nunca no conteúdo já visível no load; sem scroll-jacking; sem parallax decorativo no mobile (§1–§4).
-  Cascata (stagger **70–100 ms**) em galeria só se ela for **o** momento; o reveal do momento vai até **≤ 700 ms**.
+- Scroll reveal fora do momento: **nas seções-chave**, com entrada conforme o conteúdo, opacidade + deslocamento
+  **≤ 8px**, **≤ 400 ms**, **uma vez só**, **sem stagger**, nunca no conteúdo já visível no load; sem scroll-jacking;
+  sem parallax decorativo no mobile (§1–§4). Cascata (stagger **70 ms**, teto total ~500 ms) em galeria só se ela for
+  **o** momento; o reveal do momento vai até **≤ 700 ms**.
 - 5 padrões de site (headline reveal, micro-interactions, portfolio showcase, animated gallery, scroll reveal): escolha
   **1 expressivo**, um efeito por vez, teste desktop e mobile (§6).
 - `prefers-reduced-motion`: troque deslocamento por fade ≤ 150 ms ou corte; mantenha estados.
@@ -132,7 +136,8 @@ Se o projeto é de um setor, abra primeiro a skill `segmento-*` correspondente.
 - **Toda interação "premium" tem custo** (@thedesignstack.co.in `DgNTvDZCMNX`): rastro de cursor some no celular,
   fundo que muda por seção pode falhar em contraste, spotlight esconde conteúdo, footer takeover exige cuidado no
   mobile, distorção no hover e cenas de scroll/showreel pesam. Tabela em `scroll-and-screen-transitions.md` §7.
-- Carrossel horizontal com **máscara nas bordas** e altura de seção em `dvh` no celular (`css-recipes.md` §14).
+- Carrossel horizontal com **máscara nas bordas** e altura de seção em `svh` no celular (`css-recipes.md` §14); `dvh` faz a seção pular quando a barra do navegador
+  recolhe.
 
 **10. SEO e semântica** (complemento)
 - Um `<h1>` por página; hierarquia h2/h3 sem pular; landmarks `header`/`nav`/`main`/`footer`; `<a>` para navegar,
@@ -144,11 +149,11 @@ Se o projeto é de um setor, abra primeiro a skill `segmento-*` correspondente.
 **11. Acessibilidade**
 - Alvos web: piso **24×24px** (WCAG 2.2 AA 2.5.8), **meta 44** (AAA); cresça por padding; **~8px** entre alvos
   (`ux-patterns` → `typography-and-touch.md` §1). Links inline no texto são isentos do piso (complemento).
-- Contraste: texto **4,5:1**, texto grande (24px / 19px bold), ícones e bordas **3:1**; texto sobre foto com scrim
+- Contraste: texto **4,5:1**, texto grande (≥ 24px, ou ≥ 18,66px bold), ícones e bordas **3:1**; texto sobre foto com scrim
   medido **no ponto mais claro** (§3). Focus ring visível; skip link "Pular para o conteúdo" (complemento).
 - Dark mode: sem `#000` (ex. `#0C1424`), texto ~87% (§4). Formulários: label visível, erro em texto, não só cor.
 - Medir contraste: **Coolors contrast checker** (coolors.co/contrast-checker, 9C) — AA **4,5:1** texto normal e **3:1**
-  texto grande (≥ 18pt ou negrito); AAA **7:1** e **4,5:1**. Teste cada par de token claro **e** escuro; paleta bonita
+  texto grande (≥ 24px, ou ≥ 18,66px em negrito); AAA **7:1** e **4,5:1**. Teste cada par de token claro **e** escuro; paleta bonita
   não define papel semântico (texto, borda, estado). NN/g (9B): teste também em escala de cinza e com foco visível espesso.
 
 **12. Formulários e confiança (NN/g web, 9B)**

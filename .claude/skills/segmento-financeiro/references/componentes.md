@@ -120,8 +120,9 @@ Regras transversais: valor com `tabular-nums`; R$ com 2 casas; variação com si
   `website-ui/references/website-patterns.md` §4.
 
 ## CMP-FIN-15 — Envelhecimento de recebíveis (aging)
-- **Anatomia:** rótulo em caixa-alta ("EM ABERTO") → valor total grande → **barra empilhada** por faixa de atraso (a
-  vencer, 1–30, 31–60, 60+ dias) → legenda com valor de cada faixa.
+- **Anatomia:** rótulo em sentence case ("Em aberto"; a referência usa caixa-alta, que aqui não se copia) → valor
+  total grande → **barra empilhada** por faixa de atraso (a vencer, 1–30, 31–60, 60+ dias) → legenda com valor de
+  cada faixa.
 - **Estados:** sem atraso (1 faixa só), faixa selecionada filtra a lista abaixo.
 - **Regras:** cada faixa tem rótulo e valor em texto, não só cor; a faixa mais atrasada usa a cor de erro do projeto;
   a barra não cresce animada ao entrar na tela (§4 do `SKILL.md`; inferência).
@@ -140,7 +141,8 @@ Regras transversais: valor com `tabular-nums`; R$ com 2 casas; variação com si
 - **Anatomia:** abas Todos / Entradas / Saídas → filtro + busca → tabela (data, descrição, categoria, status, valor à
   direita) → rodapé **"Mostrando 1–2 de 2"**.
 - **Estados:** buscando (a lista filtra a cada tecla), sem resultado (frase + limpar busca), carregando.
-- **Regras:** cabeçalho em caixa-alta pequena; valores `tabular-nums` com sinal; entrada nova aparece no topo com
+- **Regras:** cabeçalho em sentence case, tracking 0, peso 500 (caixa-alta só como assinatura de marca; comparativo
+  12/2026); valores `tabular-nums` com sinal; entrada nova aparece no topo com
   cross-fade ≤ 200 ms, sem contagem de números (inferência). Detalhe de linha em `CMP-FIN-02`.
 - **Plataformas:** desktop. **Referências:** `11_ventus_R3-05.jpg` (Transactions com busca).
 

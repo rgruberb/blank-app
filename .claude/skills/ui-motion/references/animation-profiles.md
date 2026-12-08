@@ -31,11 +31,11 @@ Cada perfil inclui tudo o que o anterior permite.
 
 | | **Baixo** | **Médio** (padrão) | **Alto** | **Muito alto** |
 |---|---|---|---|---|
-| Feedback funcional (press 0,95 em 160 ms, hover, foco, sucesso, toast, skeleton) | sim | sim | sim | sim |
+| Feedback funcional (press 0,95 / 0,97 / 0,99 em 100–160 ms, hover, foco, sucesso, toast, skeleton) | sim | sim | sim | sim |
 | Troca de tela | corte ou fade ≤ 200 ms | fade/slide padrão | + 1 transição expressiva (card→página, shared element, desfoque que resolve: `micro-interactions.md` §21) | expressiva em toda navegação principal |
-| Reveal ao rolar | nenhum | 1 reveal discreto por seção (≤ 8px, ≤ 400 ms, uma vez, sem cascata) | idem | idem |
+| Reveal ao rolar | nenhum | reveal discreto nas seções-chave, com entrada que varia conforme o conteúdo (≤ 8px, ≤ 400 ms, uma vez, sem cascata) | idem | idem |
 | Momentos animados por página | **0** | **1** (hero **ou** CTA/seção) | **até 3** | sem teto fixo: 1 por seção no máximo |
-| Cascata (stagger 70–100 ms) em galeria ou lista | não | só se for **o** momento | sim, conta como momento | sim |
+| Cascata (stagger 70 ms, teto total ~500 ms) em galeria ou lista | não | só se for **o** momento | sim, conta como momento | sim |
 | Número de KPI contando ao entrar | não | só se for o momento | sim (< 1 s, uma vez) | sim |
 | Scroll com pin/scrub (narrativa) | não | não | 1 seção | várias seções |
 | Efeito de cursor (rastro, spotlight, distorção no hover) | não | não | 1 efeito, com equivalente no toque ou nada no mobile | sim, com equivalente no toque ou nada no mobile |
@@ -46,8 +46,10 @@ Cada perfil inclui tudo o que o anterior permite.
   prazo/valor/botão de assinar (`segmento-juridico`), exame, dose e alerta (`segmento-saude`), orçamento e publicar
   (`segmento-publicidade`), CTA (`segmento-marca-pessoal`).
 - **`prefers-reduced-motion`**: troque deslocamento, escala e scrub por fade curto (≤ 150 ms) ou nada; mantenha o feedback de estado.
-- **Durações**: os tokens do `SKILL.md` (press 160 ms, painel 350 ms, sucesso 470 ms, reveal do momento ≤ 700 ms, cena ≤ 1,2 s).
-  Nenhum perfil autoriza animação de mais de 1 s que bloqueie a tarefa.
+- **Durações**: os tokens do `SKILL.md` (press 100–160 ms, overlay 100–150 ms, modal 200–250 ms, painel grande 350 ms,
+  saída ~60% da entrada com ease-out e sem cascata, sucesso 470 ms). **UI de trabalho ≤ 500 ms** em qualquer perfil; reveal
+  do momento ≤ 700 ms e cena ≤ 1,2 s só no momento de vitrine (comparativo 12/2026: plugin87). Nenhum perfil autoriza animação de
+  mais de 1 s que bloqueie a tarefa.
 - **Scroll**: o scroll do usuário manda; sem scroll-jacking. Pin/scrub segue o dedo e para quando ele para (§2 de `scroll-and-screen-transitions.md`).
 - **Performance**: só `transform` e `opacity`; 60 fps em celular médio; WebGL/vídeo ≤ 1 por página.
 

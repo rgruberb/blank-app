@@ -1,5 +1,10 @@
 # Glassmorphism — receita
 
+**Opcional.** O vidro não é a camada de profundidade padrão. Use só com **foto, mapa ou mídia** por trás e com função
+(sidebar ou painel sobre a foto, login sobre foto); em painel de trabalho aberto por horas, superfície sólida. Em iOS
+nativo, use os materiais do sistema e só na camada funcional (tab bar, toolbar, sheet), nunca em card de conteúdo
+(comparativo 12/2026: Apple HIG, unslop, impeccable, taste).
+
 Base: série @code.xr (Login V3 `DeoGCPlzKOs`, Dashboard V7 `DfHrMboTVDZ`, V8 `DfKPFDwz2aA`, Sidebar V5 `DfMH6YTTcwx`,
 V30 `Dfj_FGsTAVB`), série @felvrabr sobre foto aérea (`Dfui4V5BMbz`, `DfpCOjIB1Rb`, `Dfr9S5yhlvX`),
 smart home `DfrqAX9v59S` (frosted cinza) e a tela Settings de `Deoi1WhP83h` (opções Glass Clear/Tinted e
@@ -72,7 +77,7 @@ exceto as classes Tailwind citadas no snippet (`glass-card p-6 rounded-2xl`, `te
   color: var(--text-1);
 }
 .glass-card .label { font-size: 14px; color: var(--text-2); }       /* text-sm text-white/60 */
-.glass-card .value { font-size: 24px; font-weight: 700; }           /* text-2xl font-bold */
+.glass-card .value { font-size: 24px; font-weight: 600; }           /* reel: text-2xl font-bold; 600 em app, comparativo 12/2026 */
 .glass-card .delta { font-size: 14px; color: var(--pos); display: inline-flex; gap: 4px; }
 ```
 React (estrutura do snippet dos reels):
@@ -81,7 +86,7 @@ React (estrutura do snippet dos reels):
   <div className="flex items-center justify-between">
     <div>
       <p className="text-sm text-white/60">{title}</p>
-      <h3 className="text-2xl font-bold text-white">{value}</h3>
+      <h3 className="text-2xl font-semibold text-white">{value}</h3>
       <p className="flex items-center gap-1 text-sm text-emerald-400"><ArrowUpRight size={16}/> {change}%</p>
     </div>
     {/* ícone em quadrado com gradient */}
@@ -99,7 +104,7 @@ React (estrutura do snippet dos reels):
   border-radius: var(--radius-panel);
   display: flex; flex-direction: column; gap: 4px; padding: 14px;
 }
-.glass-sidebar .group-label { font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: rgba(255,255,255,.45); margin: 14px 10px 6px; }
+.glass-sidebar .group-label { font-size: 12px; font-weight: 500; color: rgba(255,255,255,.60); margin: 14px 10px 6px; } /* sentence case, tracking 0; reel: 10px caps .08em */
 .glass-sidebar a { display:flex; align-items:center; gap:10px; padding:9px 12px; border-radius:999px; color: rgba(255,255,255,.85); }
 .glass-sidebar a[aria-current="page"] {
   background: rgba(255,255,255,.16);

@@ -46,8 +46,10 @@ Imagens: escolha em `visual-index.md` antes de abrir qualquer uma.
 - Ponteiros: `ux-patterns/references/components-checklists.md` §2; `ui-motion/references/micro-interactions.md` §5–6.
 
 ## 3. Home e feed
-- **Saudação em duas camadas**: nome em branco/preto + pergunta ou resumo em cinza ("Hello, Denis! *You want to book
-  something?*"; "Good morning, Itachi") — `DVv7OOECewR`, `DfmwyDclA0Q`.
+- **Saudação em duas camadas** (galeria, não regra): nome em branco/preto + pergunta ou resumo em cinza ("Hello,
+  Denis! *You want to book something?*"; "Good morning, Itachi") — `DVv7OOECewR`, `DfmwyDclA0Q`. Só em app de
+  consumo (fitness, viagem, finanças pessoais), sem emoji e sem "!"; em app de trabalho o título nomeia a página ou o
+  período + resumo acionável (comparativo 12/2026: unslop, impeccable).
 - **Uma ação clara** no topo da home: score do dia + "Start Workout" (`DffCenmFASU`); "+ Add Money" (`DfmwyDclA0Q`);
   "Start a new trip" (`DVv7OOECewR`).
 - **Não abra com estado vazio**; mostre conteúdo útil (cartões com foto grande, preço, selo, nota), filtros em pílula
@@ -149,8 +151,12 @@ Imagens: escolha em `visual-index.md` antes de abrir qualquer uma.
   `dashboard-ui/references/domain-examples.md` §20.
 
 ## 10. Notificações, toasts e badges
-- Toast **no topo no mobile**, nunca centralizado; info **4 s**, warning **7 s**, erro até reconhecer; máx. **3** com
-  spring **180/20**; dispensável por **swipe**; ícone + **borda esquerda colorida** (6% não distinguem só pela cor) — `DXRpZTTMr9a`.
+- Toast **no topo no mobile**, nunca centralizado; info **6 s** (mín. 5 s; +1 s a cada ~120 palavras), warning **7 s**,
+  erro até reconhecer; toast **com ação nunca some sozinho**; máx. **3** com spring **180/20** e o 4º entra em fila;
+  pausa no toque/foco (`focusin`) e com o app em segundo plano (`blur`); dispensável por **swipe**; ícone + rótulo +
+  **borda inteira ou fundo tingido** por tipo, **sem** borda esquerda colorida (o `ext-impeccable` reprova barra num
+  lado só); `role="status"`, `aria-live="assertive"` só no erro — `DXRpZTTMr9a` (comparativo 12/2026: React Spectrum,
+  Radix).
 - Toast novo sobe **64px** e o anterior recua para **92%** (`DfgcqeMBPCU`).
 - Sino balança **±24°** e assenta em **760ms**, badge entra com pop (`DfTr-mwhZT3`); use só para algo novo de verdade.
 - Ilha de estado para modo ativo (foco, gravação, sync): pílula que expande + toast "notifications are held"

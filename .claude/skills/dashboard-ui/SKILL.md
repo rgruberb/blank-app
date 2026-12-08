@@ -18,7 +18,7 @@ Também use para: "tela de login com vidro", "dashboard gamificado", "painel do 
 
 ## Quando usar
 - Montar do zero um dashboard, painel admin, tela de analytics, kanban ou portal B2B.
-- Escolher entre tema escuro, claro ou glass para um app de dados.
+- Escolher entre tema escuro ou claro para um app de dados (glass só como opção sobre foto, mapa ou mídia).
 - Fazer cards, sidebar ou formulário de login em glassmorphism.
 - Prototipar um painel **gamificado** (progresso, metas, níveis, ranking) para gestor e/ou cliente —
   `references/layout-patterns.md` §7.
@@ -29,23 +29,35 @@ Também use para: "tela de login com vidro", "dashboard gamificado", "painel do 
 - Revisar um painel que parece genérico ("AI slop"): KPIs sem hierarquia, gradiente roxo aleatório, cards iguais.
 
 ## Padrões recorrentes (o que as referências têm em comum)
+É uma **galeria**: descreve o que as referências fazem, não é regra. Onde o padrão vira regra, está escrito "Regra:"
+(comparativo 12/2026: unslop, impeccable apontam saudação, sparkline em todo KPI, card tingido e "1 grande + 3" como
+sinal de template).
 1. **Estrutura fixa: navegação + header + canvas de cards.** Duas variantes:
    - *Rail de ícones* estreito à esquerda (varejo: pílula preta flutuante; tasks; SaaS) + **top nav em pílulas**
      com o item ativo preenchido (preto no claro, teal/verde no escuro).
-   - *Sidebar larga* com logo + workspace no topo, busca, grupos rotulados (MAIN / WORKSPACE) em caps pequenas,
+   - *Sidebar larga* com logo + workspace no topo, busca, grupos rotulados (Main / Workspace; nas referências em
+     caps pequenas; Regra: sentence case e tracking 0, caixa-alta só como assinatura de marca),
      badges de contagem à direita, card de usuário no rodapé (saúde, smart home, orçamento, sidebar V5).
 2. **Header de página = título grande + subtítulo de contexto + ações à direita** (filtros em pílula,
    período 7D/30D/90D em segmented control, CTA primário preenchido com a cor de destaque).
-   A home quase sempre é uma **saudação pelo nome** ("Good morning, Dana/Lin/Noa/Ines/Noor", "Good Afternoon, Sarah",
-   "Hello, ...") seguida de um resumo do dia ("23 cases need attention today").
-3. **Faixa de KPIs logo abaixo do header**, 3 a 6 itens: rótulo minúsculo em caps → número grande em peso
-   regular/medium → delta em chip colorido (verde ▲, vermelho ▼, âmbar "overdue"). Varejo destaca o
-   **KPI principal invertido** (card preto num tema claro) e põe sparkline em cada card.
+   Nas referências, a home costuma abrir com **saudação pelo nome** ("Good morning, Dana/Lin/Noa/Ines/Noor", "Good
+   Afternoon, Sarah", "Hello, ...") seguida de um resumo do dia ("23 cases need attention today"). **Regra:** o título
+   nomeia a página ou o período ("Outubro de 2026") + resumo acionável; saudação pelo nome só em app de consumo
+   (fitness, finanças pessoais), sem emoji e sem "!".
+3. **Faixa de KPIs logo abaixo do header**, 3 a 6 itens: rótulo pequeno (caps nas referências; **Regra:** sentence
+   case, tracking 0) → número grande em peso regular/medium (400/500/600, nunca 700+ em painel) → delta em chip
+   colorido (verde ▲, vermelho ▼, âmbar "overdue"). Varejo destaca o **KPI principal invertido** (card preto num tema
+   claro) e põe sparkline em cada card. **Regra:** sparkline só onde a tendência é a informação (preço de ativo,
+   §8 de `layout-patterns.md`); no KPI comum, rótulo + número + variação "vs período".
 4. **Grid assimétrico abaixo dos KPIs**: um gráfico largo (~2/3) + coluna estreita (~1/3) com breakdown,
-   gauge ou lista. Depois uma linha de tabela/lista + card de insight (assistente de IA, na saúde).
+   gauge ou lista. Depois uma linha de tabela/lista + card de insight (assistente de IA, na saúde). **Regra:** o
+   gráfico principal é claramente o maior; o 2º bloco de dados é de **outro tipo** (lista, tabela, breakdown), nunca
+   outro gráfico do mesmo tamanho. "1 métrica grande + 3 pequenas" só quando aquele número é **o** dado da tela.
 5. **Uma cor de destaque só**, aplicada a: item ativo, CTA, série principal do gráfico, chips positivos.
    Barras/séries secundárias em tons neutros do próprio fundo (barras cinza-escuro com a barra atual em mint).
-   Exceção consciente: KPI cards **tingidos cada um com um tom terroso** (seguros: teal, marrom, azul-acinzentado, ferrugem).
+   KPI cards **tingidos cada um com um tom terroso** (seguros: teal, marrom, azul-acinzentado, ferrugem) ficam como
+   exceção de vitrine. **Regra:** no painel de trabalho, superfície neutra (croma ≤ ~2%); a cor vai no acento, nos
+   gráficos e no momento.
 6. **Kanban é o layout dominante em apps de trabalho** (tasks, campanha "Spring Launch" do varejo, pipeline de seguros):
    colunas com cabeçalho (ponto colorido + nome + contagem), cards com tag de projeto colorida, título,
    barra de progresso fina, avatar e data.
@@ -99,7 +111,8 @@ Também use para: "tela de login com vidro", "dashboard gamificado", "painel do 
   destaque único (mint `~#2fb58f`, azul `#3b82f6` ou magenta `#d12777`). Texto secundário ~55% de opacidade.
 - **Escuro com glow ambiente** (SaaS azul `#0a1530`→`#1d3aa8`, seguros teal `#04161a` com ondas e brilho âmbar,
   orçamento verde musgo `#1c2a1e` com acento menta `#8af1b6`):
-  um radial-gradient grande e desfocado atrás do conteúdo; cards translúcidos por cima.
+  um radial-gradient grande e desfocado atrás do conteúdo; cards translúcidos por cima nas referências (no painel de
+  trabalho, cards sólidos: vidro só sobre foto, mapa ou mídia).
 - **Claro monocromático** (varejo): fundo `#eceeed`, cards brancos e cinza-claro `#e2e4e3`, cards-destaque pretos
   `#111`, sombra mínima; a única cor são os deltas verdes. Seguros (detalhe) usa claro com névoa teal `#e6f7f8`.
 - **Monocromático quente** (CRM de interiores `DfeT74YvQaD`): só tons de café/sépia `#261e13`–`#4b3f2f`, ativo em pílula creme.
@@ -120,8 +133,11 @@ Também use para: "tela de login com vidro", "dashboard gamificado", "painel do 
 - Ofereça os dois temas quando o painel for uso diário (varejo e seguros mostram dark + light do mesmo produto,
   com a troca animada): web app com seletor Claro/Escuro/Sistema; app nativo/PWA segue o sistema (`mobile-app-ui` §14).
 
-## Receita de glassmorphism (série @code.xr + smart home)
-Funciona **só sobre um fundo com conteúdo** (foto de interior, ondas 3D, gradiente vivo). Sobre fundo liso vira cinza.
+## Receita de glassmorphism (série @code.xr + smart home) — opcional
+**Opcional, não é a profundidade padrão.** Use só com **foto, mapa ou mídia** por trás e com função (sidebar ou painel
+sobre a foto aérea, login sobre foto). Em painel de trabalho aberto por horas, superfície sólida. Em iOS nativo, os
+materiais do sistema, só na camada funcional (tab bar, toolbar, sheet), nunca em card de conteúdo (comparativo
+12/2026: Apple HIG, unslop, impeccable). Sobre fundo liso ou gradiente vira cinza.
 ```css
 .glass {
   background: rgba(255,255,255,.08);          /* escuro: .06–.12 | tingido quente: rgba(60,45,38,.45) */
@@ -143,7 +159,7 @@ Versão completa (login com cantos chanfrados, botão neon, item ativo em pílul
 - **Cor como único sinal**: ponto verde/vermelho sem palavra, delta sem +/−, legenda de cores longe das séries,
   heatmap sem número/faixa rotulada.
 - Gráfico 100% saturado em todas as barras: as referências deixam o histórico neutro e destacam só o "agora".
-- Glass sobre fundo chapado, blur > 40px, texto pequeno sobre vidro claro sem contraste (WCAG AA).
+- Glass como estilo padrão do painel ou sobre fundo chapado/gradiente (sem foto, mapa ou mídia atrás), blur > 40px, texto pequeno sobre vidro claro sem contraste (WCAG AA).
 - Cards todos do mesmo tamanho num grid 3x3 — as referências usam grid assimétrico.
 - Animação em tudo; nas referências anima-se troca de tema, item ativo, troca de página e o elemento-assunto
   (rota, gauge, contagem de números) — nunca loops decorativos permanentes.
@@ -158,13 +174,15 @@ Versão completa (login com cantos chanfrados, botão neon, item ativo em pílul
 1. Defina domínio e a **pergunta principal** do painel (ex.: "quais casos vencem primeiro?" → ordenar por prazo, não por data, como na saúde).
 2. Escolha a referência mais próxima pela tabela de `references/visual-index.md` e leia o trecho dela em
    `references/domain-examples.md`.
-3. Escolha estrutura (rail + top nav ou sidebar larga) e tema (claro / escuro / glass) — `references/layout-patterns.md`.
+3. Escolha estrutura (rail + top nav ou sidebar larga) e tema (claro / escuro; glass só sobre foto/mídia) —
+   `references/layout-patterns.md`.
 4. Defina tokens: fundo, superfície, borda, texto 1/2/3, **uma** cor de destaque, verde/vermelho/âmbar semânticos.
 5. Monte: header → faixa de KPIs → gráfico principal + coluna lateral → tabela/lista → card de insight.
 6. Para cada card, escreva a pergunta e escolha a forma pelo critério do padrão 17 (`layout-patterns.md` §11).
    Cores e marcas de gráfico: carregue a skill **`dataviz`** antes de escrever o código dos gráficos.
 7. Revise contra os anti-padrões acima e, para AI slop em dashboards, contra **`ux-patterns`** (do projeto).
-   Para acabamento visual geral use **`ext-impeccable`** (audit/polish) e **`ext-taste-skill`** (anti-slop).
+   Para acabamento visual geral use **`ext-impeccable`** (audit/polish). O `ext-taste-skill` (desde a 2.5.0) só faz
+   site de empresa: use-o só no site de marketing do produto, nunca no painel.
 
 ## Quando abrir as imagens
 Cada imagem custa contexto. Não abra todas: escolha 1–2 pela coluna "quando abrir" do índice.
@@ -205,7 +223,8 @@ descritos em `domain-examples.md` §14–21.
 - `references/glassmorphism.md` — receita CSS completa da série glass.
 
 ## Skills externas (dependências)
-Esta skill pode delegar para: `ext-taste-skill`, `ext-impeccable`. Elas **não** fazem parte da repo; são instaladas por `scripts/install-external-skills.sh`.
+Esta skill pode delegar para: `ext-impeccable` (e `ext-taste-skill` só no site de marketing do produto: desde a 2.5.0
+ele só faz site de empresa, comparativo 12/2026). Elas **não** fazem parte da repo; são instaladas por `scripts/install-external-skills.sh`.
 1. Antes de delegar, confira se a pasta existe em `.claude/skills/<nome>/` ou `~/.claude/skills/<nome>/`.
 2. Se faltar, **pergunte ao usuário** antes de instalar e, com o ok, rode `./scripts/install-external-skills.sh` (ou `--global`). Depois da instalação, o Claude Code normalmente já enxerga as skills novas; se alguma não aparecer, leia o `SKILL.md` instalado com Read e siga as instruções dele.
 3. Se o usuário não quiser instalar, siga sem elas usando as references desta skill.

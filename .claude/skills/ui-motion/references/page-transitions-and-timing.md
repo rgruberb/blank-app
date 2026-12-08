@@ -8,6 +8,7 @@
 - Comparação lado a lado no fim: Too slow **2,4 s** · Too fast **0,1 s** · Right **0,7 s**.
 - **Regra** (tela): **Press 0,16 s · Reveal 0,7 s · Scene 1,2 s** — press = o botão Menu reagindo; reveal = o menu abrindo; scene = a troca completa para a página "Work" (grid de cards). "Um press leva um piscar, um reveal menos de um segundo, uma cena completa pouco mais de um."
 - "Bom motion nunca é algo que você espera. Acaba exatamente quando você o percebe."
+- **Menu do site: ≤ 350 ms.** Os 0,7 s do reel ficam para o reveal do momento de vitrine; UI de trabalho fica ≤ 500 ms (comparativo 12/2026: oil, taste).
 
 **Primeira tela: título primeiro — Dfy7ig_B-FL (@theglidestudio, rodada 3A).** "Uma página em branco por dois segundos parece uma hora." Renderize o título (e o CTA) já no primeiro paint e deixe o resto entrar em cascata (no exemplo, os cartões do calendário). Para o reveal desse resto use `--dur-reveal` (~700 ms) e stagger de 70–100 ms. Reforça o skeleton e o progresso psicológico de `loaders-and-refresh.md`.
 
@@ -17,10 +18,11 @@ Outras durações das fontes: card expand 350 ms; success 470 ms; add to cart 50
 Interação contínua (arrastar, scroll, pull) **não tem duração**: segue o dedo 1:1 (photo viewer) ou com resistência (35%), e só a soltura usa spring.
 
 ## Easing vs. spring
-- **Ease-out** (rápido → devagar) para algo que entra/expande: card expand 350 ms (DfP6EoLBtgg mostra a curva contra a linear).
+- **Ease-out** (rápido → devagar) é a curva padrão: entradas, expansões e saídas de UI. Card expand 350 ms (DfP6EoLBtgg mostra a curva contra a linear); modal 200–250 ms; tooltip, menu e popover 100–150 ms.
 - **S-curve / ease-in-out** para coisas que vão de um estado a outro inteiro: card flip 180°, success tick, checkout line (curvas S nas telas).
-- **Spring com overshoot** para respostas físicas: press (95% → 100% passando um pouco), estrelas com pop, unlock (34% overshoot), números rolando.
+- **Spring com overshoot** para respostas físicas: press (0,95 / 0,97 / 0,99 → 100% passando um pouco no microelemento), estrelas com pop, unlock (34% overshoot), números rolando.
 - **Spring subamortecido (oscilante)** só para chamar atenção: sino ±24° assentando em 760 ms; map pin com 2 quiques.
+- **Sem bounce na saída.** Overshoot só na entrada e proporcional à área (painel e tela ≤ 1–2%; badge e check até ~10%). A saída dura ~60% da entrada, com ease-out e sem cascata; ease-in só no que sai da tela inteira (comparativo 12/2026: transitions-polish, Modern, antd).
 - iOS: damping 0.8 → **~1.5% de overshoot** (De4B0UxPXIk). Toasts: **stiffness 180, damping 20** (DXRpZTTMr9a).
 - Linear: só para progresso mecânico ou loops (spinner). Movimento de UI linear "para seco como máquina" (o "sem" do reel: linear 300 ms).
 

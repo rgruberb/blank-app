@@ -24,7 +24,8 @@ detalhe. Conhecimento geral (Apple HIG macOS, Fluent/Windows, WCAG, prática de 
  220–260px (rail 56–64px recolhido)
 ```
 - **Sidebar larga 220–260px** ou **rail 56–64px**. Na sidebar: logo + workspace (+ botão recolher), busca com `⌘K`,
-  grupos rotulados em caps pequenas cinza, ícone 16–18px + label + badge de contagem, card de usuário/tema no rodapé.
+  grupos rotulados em sentence case cinza (caixa-alta só como assinatura de marca), ícone 16–18px + label + badge de
+  contagem, card de usuário/tema no rodapé.
 - **Colapso** (`DfMH6YTTcwx`, Glassy SideBar V5): rail com tooltip em cada ícone e badges; expande para a sidebar
   completa com sub-itens e linha-guia vertical. **(complemento)**: atalho `⌘\` / `Ctrl+\` (ou `⌘B`) para alternar,
   estado salvo por usuário, abaixo de 1024px recolhe sozinho.
@@ -71,7 +72,8 @@ position).
   Monitoring), delta com sinal e cor pelo sentido bom/ruim (`dashboard-ui` padrão 16; contraexemplo MediCore
   `DfUWa0jAed7_1` com alerta subindo em verde).
 - **(complemento)**: cabeçalho fixo e 1ª coluna fixa em tabelas largas; scroll horizontal só dentro da tabela;
-  colunas redimensionáveis e ocultáveis com preferência salva; densidade compacta 32–36px / confortável 44–48px;
+  colunas redimensionáveis e ocultáveis com preferência salva; altura de linha compacta 36–40px / regular 44–48 /
+  espaçosa 52–56, cabeçalho 40 (tabela única, `SKILL.md` §4);
   linha inteira clicável abre o inspector, ações da linha em `⋯` + hover; edição inline com `Enter` salva, `Esc`
   cancela; seleção por checkbox com barra de ações em massa.
 - **Estados**: skeleton das linhas na carga, "nenhum resultado" com o filtro que causou e botão de limpar, erro com
@@ -139,15 +141,22 @@ resto, `De1j52PFdpL`).
 
 **Fontes:** `ui-motion` `micro-interactions.md` §9 (`DXRpZTTMr9a`), `css-recipes.md` §9; `ux-patterns`
 `components-checklists.md` §8; `dashboard-ui` `layout-patterns.md` §6 ("ação → estado no objeto", ilha de estado).
-- Desktop: **canto inferior direito**, nunca centralizado. Info **4s**, warning **7s**, erro **até reconhecer**.
-- Máx. **3 visíveis**, novos empurram com spring damping 20 / stiffness 180; o anterior recua a 92%.
-- Sempre dispensável, **pausa no hover**; ícone + borda esquerda colorida por tipo (não só fundo tingido).
+- Desktop: **canto inferior direito**, nunca centralizado. Info **6s** (mín. 5s; +1s a cada ~120 palavras), warning
+  **7s**, erro **até reconhecer**. Toast **com ação nunca some sozinho** (comparativo 12/2026: React Spectrum, Radix).
+- Máx. **3 visíveis**, o 4º entra em **fila** (não é apagado); novos empurram com spring damping 20 / stiffness 180; o
+  anterior recua a 92%.
+- Sempre dispensável; o tempo **pausa no hover, no foco (`focusin`) e com a janela sem foco (`blur`)**. Visual: ícone
+  + rótulo + **borda inteira ou fundo tingido** por tipo, **sem** a borda esquerda colorida (o `ext-impeccable` reprova
+  barra num lado só).
+- Acessibilidade: `role="status"` sempre, com `aria-live="assertive"` só no erro e `polite` no resto; `role="alert"`
+  só em banner inline persistente. Região rotulada **"Notificações (F8)"**: F8 leva o foco aos toasts; a ação do toast
+  tem alternativa fora dele; ao fechar com foco dentro, o foco volta à região (Radix).
 - Quando a ação muda algo visível, prefira **mudar o estado no próprio objeto** ("✓ Irrigating · 40 min") em vez de
   toast (`layout-patterns.md` §6, série @felvrabr).
 - Modo ativo global (foco, gravação, sync) → **ilha de estado** fixa no topo (tasks `Deoi1WhP83h`).
 - **(complemento)**: toast de ação destrutiva com "Desfazer" em vez de diálogo de confirmação; centro de notificações
   com badge para o que precisa de histórico; em app nativo, notificação do SO só para eventos com a janela fora de
-  foco e com opção de desligar; `aria-live="polite"` para toasts.
+  foco e com opção de desligar.
 
 ## 9. Estados vazio, carregando e erro
 
@@ -171,8 +180,8 @@ Vaulto (card de onboarding no rodapé da sidebar, `layout-patterns.md` §10), ho
 (padrão 2), card de IA com frase acionável (`layout-patterns.md` §5).
 - Progresso nunca começa do zero; checklist segmentado "3/4" (padrão 10 de `dashboard-ui`).
 - Card de onboarding ou upgrade no rodapé da sidebar, não modal bloqueante.
-- Home com saudação + **resumo acionável** ("23 cases need attention today"), não "Welcome back 👋" genérico
-  (`dark-patterns.md` §B).
+- Home com título de contexto (página ou período) + **resumo acionável** ("23 cases need attention today"), não
+  "Welcome back 👋" genérico (`dark-patterns.md` §B). Saudação pelo nome só em app de consumo, sem emoji e sem "!".
 - **NN/g (9B)**: onboarding instrucional raramente ajuda; prefira **empty state** que diz o estado do sistema, ensina
   a função e oferece o botão da 1ª tarefa (ou dados de demonstração); "Sem registros" exibido durante a carga é pior
   que vazio. Não peça integrações/contas conectadas antes de a pessoa ver valor (níveis de compromisso).

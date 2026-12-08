@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T18:08:51Z",
+ "generated_at": "2026-12-08T16:26:34Z",
  "theme_skills": [
   "design-direction",
   "dashboard-ui",
@@ -58,7 +58,7 @@
     "priority": "1. Skill de app específico (se houver) > 2. segmento (esta) > 3. plataforma (`desktop-app-ui`, `mobile-app-ui`, `website-ui`) > 4. tema (`dashboard-ui`, `ux-patterns`, `ui-motion`, `design-direction`) > 5. skills de terceiros (`ext-*`: só implementação, com os valores acima). Esta skill decide cor, densidade, números do funil, o que não animar e o que a LGPD pede; shell, breakpoints e teclado vêm de `desktop-app-ui`. Densidade alta não reduz alvos: no mobile continuam 44pt/48dp com 8px entre…",
     "tone": "Eficiente, denso, neutro, rápido, previsível. O usuário quer controle e velocidade em trabalho repetitivo (inferência). - Confiança = dado correto e histórico auditável (quem alterou, quando) (inferência); Salesforce destaca \"Trust\" no rodapé do design system.",
     "palette": "1. Paleta — neutros frios em quase todo o espaço; cor só para ação e estado. Medidos (10B): - Evite (inferência): fundo saturado em tabela; verde/vermelho como único diferenciador de status. Azul Salesforce: não medido. Hex de marketing podem diferir do produto logado.",
-    "typography": "2. Tipografia. Inter domina (Attio `Inter`/`Inter Display`, Linear `Inter Variable`, Pipedrive `Inter` + `Haffer`; HubSpot `HubSpot Sans` + `HubSpot Serif`) + mono para IDs e códigos (`JetBrains Mono`, `Berkeley Mono`). - Corpo 16px (escala geral de app, decisão do projeto). Linha de tabela densa 13–14px, alinhada às células do `desktop-app-ui` (decisão do usuário, por legibilidade em uso prolongado), com modo compacto opcional de 12px (densidade compacta/confortável escolhida pelo usuário; 12px é o piso). Escala 1,2 (`desktop-app-ui` regra 3). `tabular-nums` em valores, contagens e datas em coluna; valores…",
+    "typography": "2. Tipografia. Inter domina (Attio `Inter`/`Inter Display`, Linear `Inter Variable`, Pipedrive `Inter` + `Haffer`; HubSpot `HubSpot Sans` + `HubSpot Serif`) + mono para IDs e códigos (`JetBrains Mono`, `Berkeley Mono`). - Corpo 14px no app (grupo Trabalho, `desktop-app-ui` regra 3; 16px em formulário longo e leitura). Linha de tabela densa 13–14px, alinhada às células do `desktop-app-ui` (decisão do usuário, por legibilidade em uso prolongado), com modo compacto opcional de 12px (densidade compacta/confortável escolhida pelo usuário; 12px é o piso). Escala 1,2 (`desktop-app-ui` regra 3). `tabular-nums` em…",
     "density": "3. Densidade: alta. Muitos registros por sessão; trocar de contexto custa (inferência). Salesforce SLDS 2: UI flexível com temas e caminho para dark mode (✅). Abrir registro sem perder o contexto (painel lateral, não página nova) (`desktop-app-ui/references/desktop-patterns.md` §7; NN/g data-tables em `ux-patterns`).",
     "motion": "4. Motion. Perfil de animação sugerido: Médio (`ui-motion/references/animation-profiles.md`). Aceitável: arrastar cartão no kanban, abrir painel lateral, destacar linha atualizada (tokens de `ui-motion`: painel 350 ms, reorder com lift 105%). Nunca animar (inferência): reordenar linhas enquanto o usuário lê; contadores do pipeline ao filtrar; nada que atrase atalho de teclado. Durações nos produtos: não verificado.",
     "never_animate": "reordenar linhas enquanto o usuário lê; contadores do pipeline ao filtrar; nada que atrase atalho de teclado. Durações nos produtos: não verificado.",
@@ -409,8 +409,8 @@
    "font_body": "Inter",
    "font_mono": "JetBrains Mono",
    "scale": {
-    "body": 16,
-    "note": "16 (13–14 na tabela)"
+    "body": 14,
+    "note": "14 (16 em formulário longo e leitura); controle 32 (28 compacto, 36 confortável)"
    },
    "radius": 8,
    "pill": false,
@@ -478,8 +478,8 @@
    "font_body": "Inter",
    "font_mono": "JetBrains Mono",
    "scale": {
-    "body": 16,
-    "note": "16 (13–14 na tabela)"
+    "body": 14,
+    "note": "14 (16 em formulário longo e leitura); controle 32 (28 compacto, 36 confortável)"
    },
    "radius": 6,
    "pill": false,
@@ -1452,7 +1452,7 @@
    "platforms": [
     "desktop"
    ],
-   "description": "rótulo em caixa-alta (\"EM ABERTO\") → valor total grande → barra empilhada por faixa de atraso (a vencer, 1–30, 31–60, 60+ dias) → legenda com valor de cada faixa.",
+   "description": "rótulo em sentence case (\"Em aberto\"; a referência usa caixa-alta, que aqui não se copia) → valor total grande → barra empilhada por faixa de atraso (a vencer, 1–30, 31–60, 60+ dias) → legenda com valor de cada faixa.",
    "anatomy": "",
    "states": "sem atraso (1 faixa só), faixa selecionada filtra a lista abaixo.",
    "rules": "cada faixa tem rótulo e valor em texto, não só cor; a faixa mais atrasada usa a cor de erro do projeto; a barra não cresce animada ao entrar na tela (§4 do `SKILL.md`; inferência).",
@@ -1463,23 +1463,26 @@
    ],
    "source_file": ".claude/skills/segmento-financeiro/references/componentes.md",
    "date_added": "2026-11-30T19:41:48Z",
-   "screens": [],
+   "screens": [
+    "detalhe"
+   ],
    "ref_codes": [
     "REF-0187"
    ],
    "ref_related": [
-    "REF-0067",
-    "REF-0081",
     "REF-0028",
     "REF-0042",
-    "REF-0044",
-    "REF-0206"
+    "REF-0226",
+    "REF-0067",
+    "REF-0081",
+    "REF-0044"
    ],
    "tags": [
     "FIN",
     "componente",
     "dados",
-    "desktop"
+    "desktop",
+    "detalhe"
    ]
   },
   {
@@ -1535,7 +1538,7 @@
    "description": "abas Todos / Entradas / Saídas → filtro + busca → tabela (data, descrição, categoria, status, valor à direita) → rodapé \"Mostrando 1–2 de 2\".",
    "anatomy": "",
    "states": "buscando (a lista filtra a cada tecla), sem resultado (frase + limpar busca), carregando.",
-   "rules": "cabeçalho em caixa-alta pequena; valores `tabular-nums` com sinal; entrada nova aparece no topo com cross-fade ≤ 200 ms, sem contagem de números (inferência). Detalhe de linha em `CMP-FIN-02`.",
+   "rules": "cabeçalho em sentence case, tracking 0, peso 500 (caixa-alta só como assinatura de marca; comparativo 12/2026); valores `tabular-nums` com sinal; entrada nova aparece no topo com cross-fade ≤ 200 ms, sem contagem de números (inferência). Detalhe de linha em `CMP-FIN-02`.",
    "refs": "`11_ventus_R3-05.jpg` (Transactions com busca).",
    "ref_images": [
     "11_ventus_R3-05.jpg"
@@ -18158,7 +18161,7 @@
     }
    ],
    "note": "\"fine\" → \"now it's a Y Combinator startup\"",
-   "brand_only": false,
+   "brand_only": true,
    "source": "Dfc-Q-0yy0W",
    "source_ids": [
     "Dfc-Q-0yy0W"
@@ -21385,10 +21388,15 @@
     {
      "role": "ação",
      "name": "",
-     "hex": "#27A644"
+     "hex": "#5E6AD2"
     },
     {
      "role": "ação",
+     "name": "",
+     "hex": "#27A644"
+    },
+    {
+     "role": "estado",
      "name": "",
      "hex": "#F34E52"
     }
@@ -21404,18 +21412,18 @@
     "muted": "#D0D6E0",
     "border": "#2F3031",
     "dark": true,
-    "action": "#27A644",
-    "on_action": "#111111",
-    "action_text": "#27A644",
-    "accent2": "#F34E52"
+    "action": "#5E6AD2",
+    "on_action": "#FFFFFF",
+    "action_text": "#6E79D6",
+    "accent2": "#27A644"
    },
    "contrast": {
     "text": 17.9,
     "muted": 13.0,
-    "action": 6.0,
-    "on_action": 6.0
+    "action": 4.1,
+    "on_action": 4.7
    },
-   "adjusted": false,
+   "adjusted": true,
    "from_template": "TPL-CRM-01",
    "ref_codes": [
     "REF-0091"
@@ -21430,6 +21438,7 @@
     "#D0D6E0",
     "#8A8F98",
     "#62666D",
+    "#5E6AD2",
     "#27A644",
     "#F34E52"
    ],
@@ -21438,6 +21447,7 @@
     "#08090A",
     "#0F1011",
     "#27A644",
+    "#5E6AD2",
     "#62666D",
     "#8A8F98",
     "#D0D6E0",

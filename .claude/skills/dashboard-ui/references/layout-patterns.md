@@ -23,7 +23,8 @@ visuais; os que não vêm das imagens estão marcados "(complemento)".
 
 ### B. Sidebar larga (saúde `DfV39ohhwAC`, smart home `DfrqAX9v59S`, orçamento `DfkNvnePItL`, V8, sidebar V5)
 - 220–260px. Topo: logo + nome do produto/workspace (+ botão recolher). Busca com atalho (`⌘K`).
-- Grupos rotulados em caps pequenas e cinza (MAIN, WORKSPACE). Itens: ícone 16–18px + label + badge à direita.
+- Grupos rotulados em cinza (Main, Workspace): nas referências em caps pequenas; use sentence case e tracking 0
+  (caixa-alta só como assinatura de marca; comparativo 12/2026). Itens: ícone 16–18px + label + badge à direita.
 - Item ativo: **pílula** (branca sobre glass cinza; translúcida com borda clara na V5; menta no orçamento).
 - Sub-itens com ponto colorido e linha-guia vertical (Projects na V5).
 - Rodapé: toggle de tema e/ou card do usuário (avatar, nome, e-mail, menu).
@@ -63,15 +64,19 @@ nome + noites; nova reserva entra na cor do acento (menta) enquanto as existente
 ocupação (heatmap de células) + área de receita por noite com tooltip. Bom para qualquer alocação recurso × tempo.
 
 ## 2. KPI cards — anatomia
-1. Rótulo: 11–12px, caps ou sentence case, cinza (60% opacidade), às vezes com ícone de 14px.
+1. Rótulo: 12–13px, sentence case e tracking 0 (caps só como assinatura de marca), cinza (60% opacidade), às vezes
+   com ícone de 14px.
 2. Valor: 28–36px, peso regular/medium (saúde usa peso leve), tabular nums (complemento: `font-variant-numeric: tabular-nums`). **No celular de 375px: uma linha (`white-space: nowrap`) e teto de ~30px** — €5.3M a 48px quebra (@designmotionhq `Deq_kvJBI3g`, "FIX 2 · BIG NUMBERS", print `Deq_kvJBI3g_1.jpg`, rodada 10A). Não contradiz os 28–36px: o teto vale para a largura do celular.
 3. Delta: chip pequeno com fundo tingido (verde/vermelho/âmbar) — ou texto verde simples (varejo).
-4. Opcional: sparkline de 1px embaixo (varejo), ou unidade pequena ao lado do número ("3.4 d", "807 hours", "25 min").
+4. Opcional: sparkline de 1px embaixo **só quando a tendência é a informação** (preço de ativo, §8; o varejo põe em
+   todos, o que é sinal de template segundo unslop e impeccable), ou unidade pequena ao lado do número ("3.4 d", "807 hours", "25 min").
 
 Variações vistas:
 - **KPI-mestre invertido** (card preto no tema claro) — varejo; no Dashboard do varejo **cada KPI tem um mini-visual
   diferente** (mini-barras, linha, anel, barras) escolhido pela natureza da métrica.
-- **KPI cards tingidos** em tons terrosos diferentes (teal, marrom, azul-acinzentado, ferrugem) com sparkline — seguros.
+- **KPI cards tingidos** em tons terrosos diferentes (teal, marrom, azul-acinzentado, ferrugem) com sparkline — app de
+  seguros. Exceção de vitrine: no painel de trabalho a superfície fica neutra (croma ≤ ~2%) e a cor vai no acento e
+  nos gráficos.
 - **1º KPI em material diferente** (vidro âmbar enquanto os outros são escuros) — glass V7.
 - **KPIs sem caixa** em faixa, separados só por espaço — saúde e tasks. Menos ruído, mais densidade.
 - **Mini-KPIs dentro do card do gráfico** (Submitted / Decided / Backlog change) — saúde.
@@ -94,7 +99,7 @@ Variações vistas:
 | tipo | onde | estilo |
 |---|---|---|
 | Área + linha, 2 séries | varejo | linha escura 1.5px + área cinza clara, curva suave, grid quase invisível |
-| Sparkline | varejo (todos os KPIs) | linha fina sem eixo |
+| Sparkline | varejo (todos os KPIs; use só onde a tendência é a informação) | linha fina sem eixo |
 | Barras verticais com destaque | saúde "Requests vs decisions" | todas cinza-escuro, só a barra atual em mint |
 | Duas linhas com faixa entre elas | saúde (estado 2) | linhas mint/cinza claro, fita preenchida translúcida, coluna destacada + tooltip com marcadores |
 | Gauge semicircular de ticks | saúde "On time decisions" | ~40 ticks, mint → âmbar no fim, valor grande no centro + legenda "x of y" |
@@ -150,6 +155,8 @@ Regras que se repetem: histórico em neutro + destaque no "agora"; nenhum gráfi
 tabular; eixos mínimos. Para cores e marcas, use a skill `dataviz`.
 **Ressalva (rodada 9B):** a tabela acima registra o que as referências fazem, não o que é mais legível. Antes de copiar
 um gauge, donut ou anel, passe pelo critério do §11 (arco só para 1 número com meta; comparar → barras; tendência → linha).
+**Hierarquia (comparativo 12/2026: unslop):** um gráfico principal claramente maior; o 2º bloco de dados é de **outro
+tipo** (lista, tabela, breakdown), nunca outro gráfico do mesmo tamanho. Um acento por gráfico, o resto em neutros.
 
 ## 4. Densidade e heros de domínio
 - Heros que não são gráfico aparecem quando o objeto do domínio é visual: cartão de crédito 3D (orçamento),
@@ -362,6 +369,7 @@ Fonte: Qwash (`DX_bA4rCWf0`), WayLoo (`DVv7OOECewR`); descrições em `domain-ex
 - **Tab bar**: 5 abas com **botão central circular** para a ação principal (Qwash) ou **pílula flutuante** com aba ativa
   no acento (WayLoo, Markets).
 - **Saudação em duas camadas**: nome em branco/preto + pergunta em cinza ("Hello, Denis! *You want to book something?*").
+  Só em app de consumo, sem emoji e sem "!"; em app de trabalho o título nomeia a página ou o período.
 - Gradiente/acento de marca só no cabeçalho, botões e aba ativa; corpo neutro com cards arredondados.
 - Para apresentar: pares de telas que contam o fluxo inteiro (oferta → home → serviço → detalhe → agendamento → revisão).
 
@@ -376,7 +384,8 @@ fitness `DffCenmFASU`; descrições em `domain-examples.md` §22–23 e §29. Co
 3. Cards por ativo/moeda (com sparkline e delta) + **card tracejado "adicionar"** no fim da fileira.
 4. Gráfico principal com tooltip e seletor de período/dia.
 5. Lista de atividade ou tabela de transações; coluna lateral com **uma ação** (Convert) e **um monitor** (Watchlist).
-Sidebar com grupos em caps (GENERAL / TOOLS / INSIGHTS ou MAIN MENU / FINANCE OPS), badges de contagem, card de
+Sidebar com grupos (General / Tools / Insights ou Main menu / Finance ops; em caps nas referências, sentence case
+por padrão), badges de contagem, card de
 upgrade ou de onboarding no rodapé, barra de comando com atalho (⌘ Space, ⌘D "Ask AI").
 
 **Cor:** base quase preta + 1 acento de UI (laranja Vaulto, roxo Zentra, teal CareNest) + verde/vermelho só para

@@ -18,7 +18,7 @@ O exemplo é sempre "Add to cart". As seis decisões não envolvem a cor.
 
 ## 2. Botão: 6 regras (`DfemaTCBncA`, @designmotionhq)
 Partes do botão: shadow, fill, border, label e focus ring. Exemplo: "Create workspace".
-1. **Tap target ≥ 44px** mesmo que o visual seja menor. O frame mostra 32px visual e 44px de área de toque. Reforçado por `DfwojjrirKz` (@designmotionhq): 44pt iOS / 48dp Android, web com piso de 24px e meta 44, área por padding (20 + 12 + 12) e ~8px entre alvos. Detalhes em `typography-and-touch.md` §1.
+1. **Alvo: separe toque de mouse.** No **toque**, alvo ≥ 44px mesmo que o visual seja menor (o frame mostra 32px visual e 44px de área de toque); reforçado por `DfwojjrirKz` (@designmotionhq): 44pt iOS / 48dp Android, área por padding (20 + 12 + 12) e ~8px entre alvos. Com **mouse** (app desktop, painel denso): controle **32px** (compacto 28, confortável 36), área nunca < **24px**; 44px só na ação principal isolada e no site; escala ×1,25 com `@media not ((hover: hover) and (pointer: fine))` (`desktop-app-ui` §3; comparativo 12/2026: antd, shadcn, Spectrum). Detalhes em `typography-and-touch.md` §1.
 2. **O label diz a ação**: "Create workspace", não "Submit".
 3. **Um primário por tela**. Cancel fica como ghost, para o olho saber onde pousar.
 4. **Loading**: mantenha a largura, troque o label por spinner e **ignore o segundo clique**. O frame mostra "Requests sent: 1".

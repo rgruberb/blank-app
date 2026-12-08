@@ -14,6 +14,12 @@ Fórmula repetida em 4 reels (@niki.aroca x2, @pierredelcourr, @diego.a.does) e 
 4. **Quantidade: "a little", "a touch", "a hint", "one splash".** Na prática dos frames, o acento ocupa uma fração mínima da tela (estimativa (complemento): ~5–10% da área; o resto fica em base 1 + base 2).
 5. Uma combinação 2+1 funciona em contextos além de site: identidade de marca, packaging, social (Dfa860wIQn4 mostra grids de marca e embalagem).
 6. **Violeta/lilás não entra em sugestão padrão** quando o cliente não tem marca (decisão do usuário: foge do visual genérico "de IA"). As paletas com violeta/lilás/roxo abaixo estão marcadas **(só com marca/escolha)**: use só quando a cor vem da marca do cliente, do segmento ou quando o usuário escolheu essa paleta. Ver a linha "Violeta/lilás" da tabela de prioridade em `SKILL.md`.
+7. **"Default de IA" também não entra em sugestão padrão** (comparativo 12/2026: Anthropic `frontend-design`, oil-ui,
+   apple-design-skill). Três looks dominam as interfaces geradas: **creme + tinta + laranja/terracota**, **preto (ou
+   quase preto) + 1 acento ácido** (acid lime, neon green, vermelhão) e **preto + dourado** (`branding-identity.md` §3).
+   As linhas desses looks no catálogo estão marcadas **(default de IA: só com marca/escolha)**, com o mesmo tratamento
+   do violeta. As outras combinações de preto + neon (Midnight Black + Neon Green, Deep Charcoal + Acid Lime) caem na
+   mesma cautela.
 
 ## Catálogo completo das combinações citadas
 
@@ -30,13 +36,13 @@ Hex = aproximado, amostrado dos swatches nos frames (vídeo comprimido; os rótu
 | Obsidian Black `#12121A` | Ice Grey `#E0E5E9` | Racing Red `#DF0A40` — logo X, controle, pulseira do relógio, fundos de 2 tiles | "clean but cold" → "the whole brand has energy" | Dfa860wIQn4 |
 | Deep Charcoal `#1C171E` | Electric Violet `#7226F8` **(só com marca/escolha)** | Acid Lime `#BDFF07` — gradiente no logo, "Aa" do specimen, tile do símbolo, tela do celular | "now try scrolling past it" | Dfa860wIQn4 |
 | Raspberry Pink `#B10050` | Pale Pink `#FBCAE0` | Butter Yellow `#F7E86B` | "soft and playful" → packaging chama atenção | Dfa860wIQn4 |
-| Cream `#F4EEE0` | Ink Black `#10120F` | Burnt Orange `#CD481D` — CTA, sublinhado em "*never sleeps*", bloco atrás do card | "fine" → "now it's a Y Combinator startup" | Dfc-Q-0yy0W |
+| Cream `#F4EEE0` **(default de IA: só com marca/escolha)** | Ink Black `#10120F` | Burnt Orange `#CD481D` — CTA, sublinhado em "*never sleeps*", bloco atrás do card | "fine" → "now it's a Y Combinator startup" | Dfc-Q-0yy0W |
 | Navy `#0D1838` | White `#FFFFFD` | Hot Pink `#EF2289` — CTA + badge circular | "corporate" → "now people screenshot it" | Dfc-Q-0yy0W |
 | Charcoal `#1E1F1A` | Sand `#D1CAB0` | Electric Blue `#3564F2` — CTA, barra de anúncio no topo, linha do gráfico | "calm" → "now it's Series A" | Dfc-Q-0yy0W |
 | Midnight Black `#060606` | Electric Blue `#1236D2` | Neon Green `#63F24B` — CTA + faíscas verdes no orbe 3D | "clean" → "you can't look away" | DfVlIwHISSv |
 | Deep Purple `#572DB7` **(só com marca/escolha)** | Soft Teal `#42CA98` | Aurora Light `#66ACC5` — usado como **luz** (aurora azul-teal atrás do blob 3D), não como cor chapada | "cool" → "now it's a movie" | DfVlIwHISSv |
 | Sky Blue `#3D5DCA` | Grass Green `#2C6835` | Sunset Peach `#DC9F8D` — pôr do sol/brilho na tela da TV antiga (objeto + luz) | "now it's a memory" | DfVlIwHISSv |
-| Preto (dark UI) | cinza/branco do texto | Acid Lime `#C7F44F` | "now it has a personality" | DfSIP2iBuFI |
+| Preto (dark UI) **(default de IA: só com marca/escolha)** | cinza/branco do texto | Acid Lime `#C7F44F` | "now it has a personality" | DfSIP2iBuFI |
 | Midnight Navy `~#0B2A4A` | Soft Blue `~#BDE0F3` | Coral Orange `~#FF6B5E` — toques nos mockups de tênis/bolsa/boné | marca de tênis "Repalo" | DfmovsHjtmH (@pierredelcourr via @dailywebdesign) |
 | Deep Burgundy `~#7A1F2B` | Pale Pink/creme `~#F7E8D8` | Mustard `~#F2B01E` | restaurante "Woofers" | DfmovsHjtmH |
 | Neon Black `~#111111` | Powder Blue `~#B5D8F0` | Poppy Red `~#E5262D` | marca com Helvetica | DfmovsHjtmH |
@@ -52,7 +58,7 @@ marca. Detalhes, tipografia e antes/depois de paleta em `branding-identity.md`.
 ## Padrões que se repetem nas combinações
 
 - **Base escura + base saturada fria, acento quente/neon**: charcoal+royal blue → laranja; onyx+indigo → mint; deep charcoal+violet → lime; black+electric blue → neon green.
-- **Base clara neutra + base escura, acento quente saturado**: cream+ink → burnt orange; navy+white → hot pink; obsidian+ice grey → racing red.
+- **Base clara neutra + base escura, acento quente saturado**: cream+ink → burnt orange (default de IA, regra 7); navy+white → hot pink; obsidian+ice grey → racing red.
 - **Duas bases da mesma família (monocromático), acento complementar**: raspberry+pale pink → butter yellow; seal blue+navy → crimson pink.
 - **O acento pode ser luz em vez de cor chapada** (Aurora Light como brilho atrás do objeto; Sunset Peach como pôr do sol) — ver `layers-and-trust-layout.md`.
 - Nos antes/depois, o reel às vezes mostra primeiro **só a base 1** (ex.: só Mandarin Orange, só Aqua Jade = site todo preto/laranja) → base 2 entra → acento por último: o acento é sempre o último toque.
@@ -173,8 +179,8 @@ lime como texto sobre o fundo claro não passa de 3:1 (use-o como fundo de chip,
 
 - Ferramenta: https://coolors.co/contrast-checker (texto × fundo → razão + nota por tamanho). O print mostra
   `#112A46` sobre `#ACC8E5` = **8,42** ("Very good").
-- Limiares que a página descreve (WCAG): **AA = 4,5:1** texto normal e **3:1** texto grande (≥ 18 pt ou negrito);
-  **AAA = 7:1** normal e **4,5:1** grande.
+- Limiares que a página descreve (WCAG): **AA = 4,5:1** texto normal e **3:1** texto grande (≥ 24px, ou ≥ 18,66px
+  em negrito; "ou negrito" sozinho deixaria 16px bold passar); **AAA = 7:1** normal e **4,5:1** grande.
 - Uso nesta skill (complemento): rode o par **texto sobre acento** (CTA), **texto-2 sobre superfície** e **borda de
   campo sobre fundo** (3:1, regra de @designmotionhq em `ux-patterns`) nos temas claro **e** escuro.
 - Limite: o gerador de paletas do Coolors entrega cores bonitas, não **papéis** (fundo/superfície/texto/acento); mapeie
