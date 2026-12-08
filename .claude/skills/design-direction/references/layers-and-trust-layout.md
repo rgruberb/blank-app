@@ -106,3 +106,6 @@ desta skill usam luz/glow (atrás de vidro só quando há mídia por trás, §1)
 receita glass da `dashboard-ui` usa `box-shadow: 0 8px 32px rgba(0,0,0,.35)` (preto, blur 4× o Y). Ela é para vidro
 escuro sobre foto, onde a sombra precisa separar o painel da imagem; a regra da @gg.designhub vale para superfícies
 claras e chapadas. Não misture as duas na mesma tela.
+
+**Camadas de superfície:** página → container → elevado (`surface.page`, `surface.container`, `surface.elevated`).
+Container e elevado se distinguem pela sombra tingida, não por outra cor (antd; `tokens.md` §5).

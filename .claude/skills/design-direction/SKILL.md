@@ -46,15 +46,28 @@ lançamento no Claude Design", "limite do Claude Design acabou", "o logo está r
 
 ## Workflow
 
-1. **Contexto**: produto, público, mood desejado (1 frase) e se precisa transmitir confiança.
-2. **Referências**: peça 2–5 sites/imagens ao usuário. Se houver URL, rode `ext-extract-design` para extrair tokens reais. Sem referência, proponha 2–3 combinações do catálogo (`references/color-palettes.md`) e deixe o usuário escolher.
-3. **Defina a direção por escrito** (curto): `--base-1`, `--base-2`, `--accent` com hex (e a rampa de tons das bases); onde o acento aparece (≤10% da área); par tipográfico, no máximo 2 famílias (`typography-pairing.md`); sombra tingida, luz ou foto; o único CTA; qual é a "terceira camada" (cor, luz ou objeto/cena).
-4. **Layout primeiro, sem enfeite**: estrutura com espaço, alinhamento e 1 CTA (checklist em `references/layers-and-trust-layout.md` §2).
-5. **Camada 1 – identidade** (cores + tipografia). Valide.
-6. **Camada 2 – profundidade** (luz/glow, sombra tingida ou foto; frosted glass só com foto/mapa/mídia por trás, regra 4). Valide.
-7. **Camada 3 – movimento**, um efeito por vez (implementação: `ui-motion`, `ext-gsap-scrolltrigger`, `ext-gsap-*`). Respeite `prefers-reduced-motion`.
-8. **Se o pedido for marca/identidade**: siga o workflow de `references/branding-identity.md` §8 (pesquisa e faixa de preço → paleta → par tipográfico → logo testado pequeno e em P&B → 5 pontos de contato).
-9. **Crítica final** com `ext-impeccable` (design system/critique) e `ext-taste-skill` (anti-slop); cheque contraste do acento (AA 4.5:1; texto grande e bordas 3:1) no Coolors contrast checker (`color-palettes.md`, fim).
+1. **Contexto**: produto, público, mood desejado (1 frase) e se precisa transmitir confiança. Marque as **5 escalas de tom** de 1 a 5: energia (calmo↔barulhento), acabamento (cru↔refinado), densidade, peso e seriedade; pelo menos uma fica numa ponta (`references/direction-brief.md` §2).
+2. **Direção em 5 linhas**: produto, caráter, mundo (dá o tom dos neutros), momentos e assinatura (1 detalhe que só este produto teria). *Clean*, *modern*, *sleek*, *minimal* e *premium* são proibidos como caráter; adjetivo do usuário vira decisão observável pela tabela de `direction-brief.md` §3 (premium, limpo, moderno, ousado, sofisticado) (comparativo 12/2026: unslop, oil).
+3. **Referências**: peça 2–5 sites/imagens ao usuário. Se houver URL, rode `ext-extract-design` para extrair tokens reais. Sem referência, proponha 2–3 combinações do catálogo (`references/color-palettes.md`) e deixe o usuário escolher.
+4. **Defina a direção por escrito** (curto): `--base-1`, `--base-2`, `--accent` com hex (e a rampa de tons das bases); onde o acento aparece (≤10% da área); par tipográfico, no máximo 2 famílias (`typography-pairing.md`); sombra tingida, luz ou foto; o único CTA; qual é a "terceira camada" (cor, luz ou objeto/cena). Os tokens seguem a seção "Tokens".
+5. **Autocrítica do plano**: rode o mesmo pedido como brief genérico; se ele chega no mesmo plano, o plano é o default. Troque o eixo (cor, tipografia, hero ou momento) por um que venha do mundo, da assinatura ou da escala na ponta, e **diga ao usuário o que trocou e por quê**. Sinais de página gerada: `ux-patterns/references/dark-patterns.md` § "D. Sinais de página gerada" (`direction-brief.md` §4; comparativo 12/2026: Anthropic `frontend-design`, oil).
+6. **Layout primeiro, sem enfeite**: estrutura com espaço, alinhamento e 1 CTA (checklist em `references/layers-and-trust-layout.md` §2).
+7. **Camada 1 – identidade** (cores + tipografia). Valide.
+8. **Camada 2 – profundidade** (luz/glow, sombra tingida ou foto; frosted glass só com foto/mapa/mídia por trás, regra 4). Valide.
+9. **Camada 3 – movimento**, um efeito por vez (implementação: `ui-motion`, `ext-gsap-scrolltrigger`, `ext-gsap-*`). Respeite `prefers-reduced-motion`.
+10. **Se o pedido for marca/identidade**: siga o workflow de `references/branding-identity.md` §8 (pesquisa e faixa de preço → paleta → par tipográfico → logo testado pequeno e em P&B → 5 pontos de contato).
+11. **Crítica final** com `ext-impeccable` (design system/critique) e `ext-taste-skill` (anti-slop); cheque contraste do acento (AA 4.5:1; texto grande e bordas 3:1) no Coolors contrast checker (`color-palettes.md`, fim).
+
+## Tokens
+
+Detalhe e exemplo DTCG em `references/tokens.md` (comparativo 12/2026: plugin87, ui-ux-pro-max, antd, Material 3).
+
+- **3 camadas: primitivo → semântico → componente**, em formato DTCG (`$type`/`$value`). O componente aponta para o semântico, nunca para hex. **O tema escuro e a marca/tenant trocam só a camada semântica.** O `ext-extract-design` já exporta tokens W3C (DTCG): use como primitivos de partida.
+- **Nomes por intenção**: `action.destructive` ≠ `action.primary` (um "Excluir" azul é bug); status também é semântico, nunca cor crua no componente.
+- **Papéis de cor completos**: além de fundo, superfície, texto e ação, declare texto sobre a ação (`action.on-primary`), erro (`status.danger`), foco/anel (`focus.ring`), destrutivo (`action.destructive`) e sobre o destrutivo (`action.on-destructive`). As tabelas de `color-palettes.md` não mudam; os papéis se preenchem ao gerar os tokens.
+- **Texto por opacidade**: 88 / 65 / 45 / 25% (primário, secundário, terciário, desabilitado) sobre o fundo, no claro e no escuro; cheque 4,5:1 nos dois primeiros, sobre cada superfície.
+- **3 camadas de superfície**: página, container e elevado. Container e elevado se distinguem por **sombra**, não por cor (sombra tingida só no que flutua, regra 15).
+- **Opacidades de estado como tokens**: hover 8%, focus 10% (+ anel), pressed 10%, drag 16%, disabled 38% (no conteúdo) e scrim 60%. Tabela por componente: `ux-patterns/references/components-checklists.md` § "Anel de foco e camadas de estado".
 
 ## Referências — quando abrir
 
@@ -66,6 +79,8 @@ lançamento no Claude Design", "limite do Claude Design acabou", "o logo está r
 | `references/branding-identity.md` | For criar/revisar **marca**: logo (6 erros), embalagem × faixa de preço, os 5 pontos de contato julgados em 3 s, movimento do logo, sistemas de marca da Ramotion (paleta + par tipográfico + ordem do brand book), antes/depois de paleta e direção de arte de páginas de marca (scroll-storytelling 3D, foto PB com 1 cor, 404). |
 | `references/claude-web-design-workflow.md` | For escrever prompts de web design, orientar o usuário a dar referências, planejar o processo com o Claude, escolher **bibliotecas de componentes/skills/ícones para IA** (teste dos 4 estados), **apresentar o design em mockup** (device → plano → recorte 3D), usar os **5 prompts de auditoria** e as 5 skills de design por fase (rodada 10A), ou consultar os **16 repositórios citados (não instalados)**. |
 | `references/claude-design-course.md` | For usar o **Claude Design** (app da Anthropic): criar design system/brand, pitch deck, wireframe vs. high-fidelity de landing, protótipo de app mobile, vídeo de lançamento com HyperFrames, levar para Claude Code → GitHub → Vercel, ou economizar o limite de sessão do Design. |
+| `references/direction-brief.md` | For escrever a **direção em 5 linhas**, marcar as **5 escalas de tom**, traduzir adjetivo do usuário em **decisão observável** ou fazer a **autocrítica do plano** (workflow, passos 1, 2 e 5). |
+| `references/tokens.md` | For gerar **tokens**: 3 camadas em DTCG, nomes por intenção, papéis de cor completos, texto por opacidade, 3 superfícies e opacidades de estado. |
 | `references/typography-pairing.md` | For escolher **par de fontes**: 12 pares display + corpo com tom de uso, 4 regras (no máximo 2 famílias, contraste, pesos 400/500/600, consistência), os pares com fontes batidas marcados e como o antigo trio sans/serif/mono e o display + Inter da Ramotion se encaixam. |
 | `references/learning-sources.md` | Perguntarem **onde continuar aprendendo** ou **quem seguir**: Top 15 do Instagram (foco/risco), inativos para não reavaliar, 15 canais de YouTube, 10 do Facebook (página × grupo, como usar), 10 newsletters/comunidades, galerias de benchmarking (Mobbin, Dribbble, Behance, Awwwards, Land-book, SiteInspire, Coolors, Typewolf) e lacunas (PT-BR, motion de UI). |
 | `references/reference-apis.md` | Precisar **buscar referências por programa** (Claude chamando um MCP/API/feed): tabela de Mobbin, Refero, ScreensDesign, Figma, Pinterest, Dribbble, Behance, Land-book, SiteInspire, Awwwards, Page Flows, Godly/recent.design; ranking das 5 melhores; **o conector Mobbin exige plano pago (Pro)**. |

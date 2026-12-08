@@ -62,7 +62,8 @@ Lista completa por categoria: os nomes ficam nas pastas `src/content/<Categoria>
    - Componentes em `gsap`: use `gsap.matchMedia()` com `(prefers-reduced-motion: reduce)`. Licença do GSAP: gratuita, mas própria (**"Standard No Charge"**, não MIT; proíbe uso em ferramenta no-code concorrente do Webflow).
 4. **WebGL tem orçamento.** Os componentes Backgrounds, Glass e os 3D usam canvas WebGL. Regras:
    - no máximo 1 canvas por página;
-   - pausar quando sair da tela;
+   - pausar quando sair da tela (`IntersectionObserver`) e com a aba oculta (`visibilitychange`); com loop > 5 s, botão de pausa (`animation-profiles.md`);
+   - DPR ≤ 2: `renderer.setPixelRatio(Math.min(devicePixelRatio, 2))` (58 de 68 Backgrounds já limitam; comparativo 12/2026);
    - fallback estático (gradiente CSS) em mobile fraco;
    - medir o FPS com `ext-playwright-cli` ou com o DevTools.
 5. **Não misture libs de animação à toa.** Se o projeto já usa `motion`, prefira componentes em `motion`; se usa GSAP, use os que dependem de `gsap` e siga `ext-gsap-react`.

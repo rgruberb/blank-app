@@ -15,7 +15,7 @@ Motion é metade de como uma interface "parece". Apps premium não são mais rá
 - Reels, vídeo de produto/demo de site, logo animado e carrossel educativo (`references/motion-for-social-video.md`).
 
 ## Regras centrais (com números das fontes)
-1. **Responda no touchdown, 0 ms.** Feedback no `pointerdown`, nunca no release (o "sem" do reel tinha 120 ms de atraso). O press dura **100–160 ms**, mas começa em 0 ms (comparativo 12/2026: antd, Spectrum).
+1. **Responda no touchdown, 0 ms.** Feedback no `pointerdown`, nunca no release (o "sem" do reel tinha 120 ms de atraso). O press dura **100–160 ms**, mas começa em 0 ms (comparativo 12/2026: antd, Spectrum). **Vale também pelo teclado:** Enter e Espaço no elemento focado dão o mesmo press (`micro-interactions.md` §24; comparativo 12/2026: motion).
 2. **Press graduado pelo tamanho.** **0,95** em ícone e botão redondo ≤ 64px; **0,97** em botão comum; **0,99** em card e botão largo (≥ 200px). Volta para `1` em 100–160 ms; o leve overshoot fica só no microelemento. Card largo a 95% "afunda" demais (comparativo 12/2026: Modern, oil, unslop, taste).
 3. **Ease-out por padrão; spring onde há física.** Curva padrão: `cubic-bezier(0.22, 1, 0.36, 1)` (`--ease-out`). Spring na **soltura de gesto com velocidade**, no **microelemento com bounce** (press, badge, check) e na **interrupção**. **Overshoot proporcional à área:** painel e tela ≤ 1–2%; badge e check até ~10%; **nunca na saída**. Referência iOS: damping ~0.8, overshoot ~1.5%. Pilha de toasts: **damping 20, stiffness 180** (comparativo 12/2026: oil, unslop, impeccable, transitions-polish).
 4. **Toda animação é interrompível.** Se o usuário fecha um painel no meio da abertura, ele inverte de onde está — nunca espere 180 ms terminar.
@@ -36,6 +36,10 @@ Motion é metade de como uma interface "parece". Apps premium não são mais rá
 19. **Faixa e frequência** (rodada 10A, @samro_ai `DgI3UF_k_-G`, "19 regras de animação"): a maior parte do motion de componente fica em **100–500 ms** (NN/g) e a resposta chega em **≤ 400 ms** (Doherty); ação repetida **~100×/dia não anima** (Emil Kowalski), só muda de estado. Os tokens desta skill já caem na faixa; `--dur-reveal` (700 ms) e `--dur-scene` (1,2 s) ficam acima porque são de reveal de site e troca de cena, não de componente: **valem os tokens** (heurística × token da skill). Detalhes em `micro-interactions.md` §14.
 20. **Motion segue o visitante** (@theglidestudio `DgEyy8nRybB`, "Follow, don't lead"): o efeito ligado ao scroll avança com o polegar e **para quando ele para**. Reforça "sem scroll-jacking" (`scroll-and-screen-transitions.md` §2).
 21. **Texto animado < 1 s** (@ale.uiux `DgQYY6OpZMB`): typewriter (notas, busca), word stream (resposta de IA), scramble (senha, código), retype (hero), typing dots (chat), letter rise (boas-vindas). Escolha 1 pelo contexto (`micro-interactions.md` §17).
+22. **Hover só com ponteiro fino:** entrada **150 ms**, saída **120 ms**, nunca atrase o hover-out. O card fica parado e um filho sobe **2px** (foto: zoom **1,03**), para não tremer na borda (`micro-interactions.md` §22; comparativo 12/2026: taste, impeccable, transitions.dev, React Aria).
+23. **Superfície nasce do gatilho:** pré-escala modal **0,96**, menu **0,97**, tooltip **0,98** (abaixo de 0,9 vira zoom), deslocamento de **4, 8 ou 12px** a partir do lado do gatilho, com `transform-origin` nele. Blur só de 2–3px e nunca em fade simples nem em troca de tema (`micro-interactions.md` §23; comparativo 12/2026: transitions-polish, shadcn, antd).
+24. **Loop com mais de 5 s tem botão de pausa** (WCAG 2.2.2). Carrossel e faixa de logos param no foco e no hover; todo loop para fora da tela e com a aba oculta (`animation-profiles.md`, "Valem em qualquer perfil").
+25. **Motion também pelo teclado:** reordenar com Espaço, setas, Home/End e Esc; ação irreversível pode pedir **segurar para confirmar** (1–2 s). Detalhes em `micro-interactions.md` §24.
 
 ## Tokens de motion recomendados
 
@@ -46,14 +50,19 @@ Motion é metade de como uma interface "parece". Apps premium não são mais rá
 | `--press-scale-wide` | 0.99 (card e botão largo ≥ 200px) | comparativo 12/2026: Modern |
 | `--lift-scale` (drag/long press) | 1.05 | DfP6EoLBtgg, DfWjKQPhUbn |
 | `--dur-press` | 100–160 ms (início do feedback: 0 ms) | Dfvja0XCyIi, De4B0UxPXIk; antd, Spectrum |
+| `--dur-hover-in` / `--dur-hover-out` | 150 ms / 120 ms; só com `(hover: hover) and (pointer: fine)`; nunca atrasar o hover-out | comparativo 12/2026: taste, transitions.dev |
+| `--hover-lift` / `--hover-zoom` | 2px (um filho sobe, o card fica parado) / 1,03 (foto) | comparativo 12/2026: taste, impeccable |
 | `--dur-toggle` (switch, checkbox) | 100 ms ease-out; sobrescreve os 350 ms com bounce de `ext-transitions-dev` | DgR4kPmCYbk |
 | `--dur-overlay` (tooltip, menu, dropdown, popover) | 100–150 ms | comparativo 12/2026: antd, shadcn |
 | `--dur-modal` (modal, dialog) | 200–250 ms | comparativo 12/2026: antd, shadcn, transitions.dev; §19 mediu 120–200 |
+| `--scale-modal` / `--scale-menu` / `--scale-tooltip` | 0.96 / 0.97 / 0.98 de pré-escala na entrada; abaixo de 0,9 vira zoom; `transform-origin` no gatilho | comparativo 12/2026: transitions-polish |
+| `--shift-swap` / `--enter-distance` / `--shift-reveal` | 4px (troca de texto) / 8px (padrão) / 12px (texto revelado no componente; reveal de seção fica ≤ 8px), a partir do lado do gatilho; > 40px só em drawer. Blur 2–3px, nunca em fade simples nem em troca de tema | comparativo 12/2026: transitions-polish, shadcn |
 | `--dur-reorder` (outros abrem espaço) | 200 ms | DfP6EoLBtgg (tela) |
 | `--dur-morph-icon` | 300–400 ms | DfVOGNnzR_D |
 | `--dur-expand` | 350 ms ease-out, só painel grande e card que expande | DfP6EoLBtgg |
 | `--dur-exit` (fechar painel, sheet, modal) | ~60% da entrada, **ease-out**; ease-in só no que sai da tela inteira; **sem cascata** e sem overshoot | DgR4kPmCYbk; comparativo 12/2026: transitions.dev, Modern, antd |
 | `--dur-success` (círculo → tick) | 470 ms | DfP6EoLBtgg, DfZkZZ4hkuV |
+| `--dur-hold-confirm` (segurar para confirmar) | 1–2 s com progresso visível; cancela ao soltar ou mover > 8px. Long press (400–500 ms) é outra coisa | comparativo 12/2026: motion, React Bits |
 | teto de UI de trabalho | **≤ 500 ms** | comparativo 12/2026: plugin87 |
 | `--dur-nav-site` (menu e navegação do site) | ≤ 350 ms | comparativo 12/2026: oil, taste |
 | `--dur-reveal` | ~700 ms (sempre < 1 s), só no momento de vitrine | Dfvja0XCyIi |
@@ -81,13 +90,13 @@ Curvas CSS equivalentes (complemento): ease-out `cubic-bezier(0.22, 1, 0.36, 1)`
 6. **Verifique no browser** a 1× e em câmera lenta (DevTools → Animations a 25%, como os reels mostram "¼ speed").
 
 ## Quando abrir cada reference
-- `references/micro-interactions.md` — catálogo completo (~45 interações: botões, listas, ícones, formulários, toasts, drag/upload, detalhes iOS, tab bar líquida, foco em dashboard) com valores e porquê; §14–18 (rodada 10A): 19 regras de animação, os **42 nomes do "ABC of UI"** como checklist de inventário, linhas arrastáveis, texto animado e componentes "com física" (The Kitchen). Abra ao implementar qualquer componente específico.
+- `references/micro-interactions.md` — catálogo completo (~45 interações: botões, listas, ícones, formulários, toasts, drag/upload, detalhes iOS, tab bar líquida, foco em dashboard) com valores e porquê; §14–18 (rodada 10A): 19 regras de animação, os **42 nomes do "ABC of UI"** como checklist de inventário, linhas arrastáveis, texto animado e componentes "com física" (The Kitchen); §22–24: hover, entrada de superfícies (escala, distância, blur) e motion pelo teclado (press, reordenar, segurar para confirmar). Abra ao implementar qualquer componente específico.
 - `references/loaders-and-refresh.md` — 8 loaders, 3 truques de percepção, 8 formas de atualizar página, regras de upload. Abra para estados de espera/feed.
 - `references/page-transitions-and-timing.md` — durações, easing vs spring, shared element card→página, menus, side menu, large title. Abra para navegação ou dúvidas de "quanto tempo".
 - `references/animation-profiles.md` — **perfis de animação** Baixo / Médio / Alto / Muito alto (o que cada um libera, grupos Vitrine e Trabalho, perfil sugerido por segmento para cada grupo, o que vale em todos). Abra quando o usuário escolher um perfil ou pedir "mais/menos animação".
 - `references/scroll-and-screen-transitions.md` — **diretriz do usuário**: scroll e transição de telas para dar vida aos componentes, *avaliando onde faz sentido*. Tem tabela onde sim/onde não, checklist de decisão, implementação (CSS `animation-timeline`, View Transitions, ScrollTrigger), a regra de **um momento animado por página** (§5) e os **5 padrões de motion de site** com o fluxo para pedir ao Claude (§6). Abra sempre que o pedido envolver scroll, reveal, parallax, header que encolhe, troca de tela ou "animar o site".
 - `references/motion-for-social-video.md` — texto de reel, logo animado, título primeiro em vídeo de site, scroll-storytelling (RWB Porsche), carrossel educativo (capa com promessa numerada, 1 ideia por slide, CTA), reel de "fixes" e reel de demo com cursor e código. Abra para qualquer motion de marketing/redes sociais.
-- `references/css-recipes.md` — snippets CSS/JS prontos (press, spring `linear()`, pull-to-refresh, stagger, rolling number, View Transitions, FLIP, toast stack, reduced-motion).
+- `references/css-recipes.md` — snippets CSS/JS prontos (press, spring `linear()`, pull-to-refresh, stagger, rolling number, View Transitions, FLIP, toast stack, reduced-motion; §15: guard de hover, superfície com pré-escala e origem, botão de pausa de loop e press no `keydown`).
 - `references/react-bits.md` — componentes React animados prontos (React Bits) mapeados para cada padrão desta skill, com comando de instalação, dependências e regras (ajustar valores, WebGL ≤ 1 por página); no fim, **outras bibliotecas** (Bencho, BoardUI, Transitions.dev, Beautiful UI, Skiper UI, Kokonut UI, Cult UI, Animata…), o teste **vazio/carregando/erro/texto longo** antes de adotar e curadorias de ícones e skills de motion. Abra quando o padrão já existir pronto ou o pedido for "qual biblioteca de componentes usar".
 - `references/official-motion-guidelines.md` — **Apple HIG** (princípios; não publica ms/curvas; regras de Reduce Motion), **Material 3 Expressive** (springs desde maio/2025, tabela web cubic-bezier + duração, legado não mantido), **Carbon** (70–700 ms, productive/expressive), **Atlassian** (50–150/150–400 ms), **Motion for React** (React 18.2+, defaults, `reducedMotion` padrão `"never"`), GSAP/Lottie, e tabela **tokens da skill × oficiais** (onde batem e divergem, sem mudar os tokens). Abra quando pedirem "o que o Material/Carbon/Apple diz", para calibrar algo que a skill não cobre (saídas, hover) ou para justificar um valor.
 - `references/visual-index.md` — qual imagem mostra o quê, e no fim a tabela **Perfis avaliados** (ativo?, nota, o que aproveitar).

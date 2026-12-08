@@ -62,10 +62,16 @@ contraste (docs ✅).
 
 **4. Motion.** **Perfil de animação sugerido: Baixo** (`ui-motion/references/animation-profiles.md`). Aceitável: transição curta de estado, confirmação de sucesso, carregamento de saldo (tokens em
 `ui-motion`). **Nunca animar** (inferência): valor monetário contando na tela de confirmação, botão de confirmar que se
-move, aviso de custo/risco. **Evite também** valor monetário contando **ao entrar na tela** (saldo, total em aberto,
+move, aviso de custo/risco, alerta pulsando. **Evite também** valor monetário contando **ao entrar na tela** (saldo, total em aberto,
 KPI): os demos da rodada 11 levam de 0,6 a 1,5 s para mostrar o número final (`11_ventus_R3-08`, `11_invelo_R4-18`).
 Troque o valor direto ou com cross-fade ≤ 200 ms (`ui-motion` `micro-interactions.md` §19). Contador ao vivo só em marketing e rotulado (Ramp, `10C_FIN_ramp_…`). Durações nos
 produtos: não verificado.
+- **Catálogos genéricos** (`ui-ux-pro-max`: Financial Dashboard, Banking, Fintech) recomendam animar número e pulsar
+  alerta em finanças: **não siga**, vale esta regra.
+- `ext-transitions-dev`: o **pop-in** (que cita preço e saldo) e o **spinning counter** nunca se usam com dinheiro; o
+  **subtle change** só com duração ≤ 200 ms e sem deslocamento.
+- Este segmento **vence o kind "software"** do `ext-taste-skill`, que põe fintech/banco como software, com shader,
+  efeito, contador e página escura (comparativo 12/2026: a02 C1, a06 C6, a04 C21).
 
 **5. Dados, números e precisão.**
 - R$ com separador brasileiro e **sempre 2 casas**; moeda estrangeira com código explícito (USD, EUR) e, se houver
@@ -124,7 +130,7 @@ grandes na confirmação (44pt/48dp, `mobile-app-ui` regra 1); siglas explicadas
 - Pré-selecionar seguro/upsell; botão de cancelar escondido; contagem regressiva falsa (inferência; catálogo geral em
   `../ux-patterns/references/dark-patterns.md`).
 - Pedir CPF, renda ou documentos antes de mostrar valor/segurança (NN/g, Prominence-Interpretation, via busca).
-- Animar valor na confirmação; Buy maior que Sell (`dashboard-ui` §8); selo que o produto não tem direito de usar.
+- Animar valor na confirmação ou pulsar alerta; Buy maior que Sell (`dashboard-ui` §8); selo que o produto não tem direito de usar.
 - Cor de marca em fundo de tabela; vermelho de CTA = vermelho de alerta; número de KPI quebrando linha.
 - Citar a Res. CMN 3.517/2007 (revogada) como base do CET.
 

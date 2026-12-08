@@ -133,7 +133,7 @@ Grade 6×7 com nome padronizado por célula (print `DgFUOPxtOJK_1.jpg`; animaç�
 Lição da legenda: "ninguém nota o detalhe bem feito; sem ele o produto inteiro parece chapado". Não é licença para animar tudo: a regra de **um momento animado por página** continua valendo (o resto é feedback funcional).
 
 ## 16. Linhas arrastáveis — DgM5twdsInO (@theglidestudio, rodada 10A)
-"Nada diz que elas se movem, então ninguém tenta." Três correções na mesma lista (frame: lista "Today" com alças à direita): **(1) mostre uma alça**, **(2) erga a linha** ao pegar, **(3) abra um espaço** onde ela vai cair. Reforça os tokens já existentes: lift **105%** e os outros abrindo espaço em **200 ms** (`css-recipes.md` §10). Desktop: alça aparece no hover e o cursor vira `grab` (complemento).
+"Nada diz que elas se movem, então ninguém tenta." Três correções na mesma lista (frame: lista "Today" com alças à direita): **(1) mostre uma alça**, **(2) erga a linha** ao pegar, **(3) abra um espaço** onde ela vai cair. Reforça os tokens já existentes: lift **105%** e os outros abrindo espaço em **200 ms** (`css-recipes.md` §10). Desktop: alça aparece no hover e o cursor vira `grab` (complemento). Pelo teclado: §24.
 
 ## 17. Texto animado: 6 formas — DgQYY6OpZMB (@ale.uiux, rodada 10A)
 Regra da legenda: **cada animação de texto dura menos de 1 s**, para não atrasar a leitura.
@@ -218,3 +218,62 @@ Relatório em `docs/achados/rodada-13.md`. Anúncio com 3 dashboards (Orbit escu
 - **Não copie:** números de funil mudando sozinhos e pontos contando (8.906 → 12.406) são "contadores ao vivo". Ficam
   fora de telas de trabalho (`segmento-crm`, `segmento-financeiro` §4); contagem de pontos (não é dinheiro) só em
   vitrine, uma vez e em menos de 1 s.
+
+## 22. Hover
+Comparativo 12/2026: taste `motion.md`, impeccable `animate.md`, transitions.dev, React Aria. Código em `css-recipes.md` §15.
+- **Tempos:** entrada **150 ms** (`--dur-hover-in`), saída **120 ms** (`--dur-hover-out`), ease-out. **Nunca atrase o
+  hover-out** nem um fechamento: se houver atraso de intenção, ele fica só na entrada (no seletor `:hover`).
+- **Quanto mexe:** o card sobe **2px** (`--hover-lift`); a foto dá zoom de **1,03** (`--hover-zoom`), dentro de um
+  contêiner com `overflow: hidden`. O taste usa 600 ms na entrada e 400 na saída para a foto; isso é de vitrine. Em
+  tela de trabalho, fique em 150/120 ms.
+- **Não treme:** o card (a área de clique) fica parado e um filho carrega o movimento (a superfície interna sobe −2px).
+  Se o próprio card sobe, o ponteiro na borda sai dele, o hover cai e o card pisca. O hover nunca empurra um vizinho
+  nem rouba o alvo dele.
+- **Só com ponteiro fino:** `@media (hover: hover) and (pointer: fine)`. No toque, o `:hover` pode não disparar ou ficar
+  "grudado". A media query falha em notebook com tela de toque e em iPad com trackpad; no React, `useHover` do React
+  Aria (filtra `pointerType === 'mouse'`). Nunca efeito de hover em card de lista no mobile, e nada que só o hover revela.
+- **Estado, não momento:** hover é feedback funcional e não conta como o momento da página. As opacidades da camada de
+  estado (hover 8%) ficam em `ux-patterns/references/components-checklists.md` § "Anel de foco e camadas de estado".
+- **Tooltip:** atraso, saída e vizinho estão em `ux-patterns/references/components-checklists.md` § "Overlays
+  acessíveis". Aqui só a entrada visual (§23).
+
+## 23. Entrada de superfícies: escala, distância e blur
+Comparativo 12/2026: transitions-polish, shadcn, antd. Código em `css-recipes.md` §15.
+| Superfície | Pré-escala | Deslocamento | Duração |
+|---|---|---|---|
+| Modal, dialog | `--scale-modal` **0,96** | 8px ou nenhum (centrado) | `--dur-modal` 200–250 ms |
+| Menu, dropdown, popover | `--scale-menu` **0,97** | 4–8px a partir do lado do gatilho | `--dur-overlay` 100–150 ms |
+| Tooltip | `--scale-tooltip` **0,98** | 4–8px a partir do lado do gatilho | `--dur-overlay`; regras de abrir e fechar em `ux-patterns/references/components-checklists.md` § "Overlays acessíveis" |
+| Drawer, sheet | nenhuma | a própria largura/altura (o único caso > 40px) | `--dur-expand` 350 ms |
+- **Escala:** a superfície entra de 0,96–0,98 para 1. **Abaixo de ~0,9 vira zoom** e parece que veio de longe. Não
+  confunda com o press (0,95–0,99), que é do elemento tocado.
+- **Distância:** **4px** em troca de texto (`--shift-swap`), **8px** padrão (`--enter-distance`), **12px** em texto
+  revelado dentro de um componente (`--shift-reveal`). O reveal de seção continua ≤ 8px. Mais de ~40px parece lento:
+  só drawer.
+- **Origem:** o deslocamento parte do **lado do gatilho** (menu abaixo do botão desce 4–8px; acima, sobe) e o
+  `transform-origin` fica no gatilho (`top left` para menu ancorado à esquerda e embaixo). Realiza a regra 11 ("menus
+  nascem do botão").
+- **Blur:** **2–3px** em troca de conteúdo (ícone, texto, painel que troca), só na entrada. **Nunca** em fade simples,
+  em mudança de cor ou de tema, nem com reduced motion. A exceção é a troca de página da §21 (≤ 8px, só no contêiner).
+- **Saída:** ~60% da entrada (`--dur-exit`), ease-out, volta para a mesma escala e origem, sem overshoot.
+
+## 24. Motion pelo teclado
+Comparativo 12/2026: motion (`press`, `Reorder` 14.6–14.10), React Bits `HoldButton`. Teclado por widget (tab stop,
+roving tabindex, typeahead) fica em `desktop-app-ui` § "Teclado por widget".
+- **Press:** Enter e Espaço no elemento focado dão o mesmo press do ponteiro (0,95 / 0,97 / 0,99, 0 ms no início). O
+  `whileTap` do Motion já faz isso e torna o elemento focável; em CSS, `:active` mais uma classe no `keydown`
+  (`css-recipes.md` §15). Sem auto-repeat: ignore `event.repeat`.
+- **Reordenar** (lista da §16 e `css-recipes.md` §10):
+  | Tecla | Ação | Motion |
+  |---|---|---|
+  | **Espaço** no item focado | pega | lift **105%** |
+  | **↑/↓** (lista vertical) ou **←/→** (horizontal), pela ordem que a pessoa vê | move uma posição | os outros abrem espaço em **200 ms** |
+  | **Home / End** | vai para o início / o fim | idem |
+  | **Espaço** | solta | volta a 100% |
+  | **Esc** | cancela e volta para o lugar de origem | `--dur-reorder` |
+  Anuncie "pegou", a posição nova e "soltou" numa região `aria-live` (complemento). O foco fica no item que se moveu.
+- **Segurar para confirmar** (ação irreversível: excluir, publicar): **1–2 s** (`--dur-hold-confirm`) com **progresso
+  visível** (anel ou barra que enche). **Cancela ao soltar** ou ao **mover mais de 8px**; ao cancelar, o progresso
+  volta em ~200 ms (`releaseTime` do HoldButton). Pelo teclado, segurar Enter ou Espaço faz o mesmo. Com reduced
+  motion, o progresso continua (é estado), sem escala.
+- **Long press é outra coisa:** 400–500 ms para **entrar num modo** (seleção, arrastar; §4), sem confirmar nada.
