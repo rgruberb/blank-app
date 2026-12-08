@@ -78,7 +78,7 @@ app desktop / web app. Caminhos relativos à pasta da skill (`desktop-app-ui/`),
 
 | Caminho | Autor | O que mostra | Quando abrir |
 |---|---|---|---|
-| `../ui-motion/assets/visual-refs/DXRpZTTMr9a.jpg` | @designmotionhq | Toasts: posições desktop/mobile/centro, timing 4s/7s/até ack, stacking spring 180/20, borda colorida | **Toasts no desktop** |
+| `../ui-motion/assets/visual-refs/DXRpZTTMr9a.jpg` | @designmotionhq | Toasts: posições desktop/mobile/centro, timing 4s/7s/até ack e borda colorida no post (regra atual: info 6s, sem borda esquerda, `desktop-patterns.md` §8), stacking spring 180/20 | **Toasts no desktop** |
 | `../ui-motion/assets/visual-refs/DZ2Dp5wt0pJ.jpg` | @designmotionhq | Drop zone com borda/glow/"Release to upload", progresso honesto, retry de 90%, fila de arquivos | **Drag-and-drop / upload** |
 | `../ui-motion/assets/visual-refs/DUEjWRukT_2.jpg` | @designmotionhq | Blank vs skeleton, like otimista 142→143, barra linear vs psicológica | Justificar skeleton e optimistic UI |
 | `../ui-motion/assets/visual-refs/De1j52PFdpL.jpg` | @moxen.studio | Dashboard "Instrumental": tooltip no hover, painel que cresce com spring e escurece o resto | Foco em painel/gráfico num dashboard |

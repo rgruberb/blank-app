@@ -41,7 +41,7 @@ references. Descrição completa de cada uma no `visual-index.md` da skill de or
 
 | Caminho | Autor | O que mostra | Quando abrir |
 |---|---|---|---|
-| `../ui-motion/assets/visual-refs/Dfvja0XCyIi.jpg` | @theglidestudio | Site "Example" abrindo menu fullscreen com régua: 2,4 s lento, 0,1 s rápido, 0,7 s certo; Press 0,16 / Reveal 0,7 / Scene 1,2 s | Duração de menu e reveal em site |
+| `../ui-motion/assets/visual-refs/Dfvja0XCyIi.jpg` | @theglidestudio | Site "Example" abrindo menu fullscreen com régua: 2,4 s lento, 0,1 s rápido, 0,7 s certo (o nosso menu hoje é ≤ 350 ms; 0,7 s só no reveal de vitrine); Press 0,16 / Reveal 0,7 / Scene 1,2 s | Duração de menu e reveal em site |
 | `../ui-motion/assets/visual-refs/DfwhC1riuuO.jpg` | @theglidestudio | Loja (Orb, Halo…): "Tap. Cut." vs "Don't cut. Carry." card → página de produto; menu nascendo do hambúrguer | Transição vitrine → produto, menu da navbar |
 | `../ui-motion/assets/visual-refs/Dff1uulGoxb_2.jpg` | @mobileeditingclub | Slide "/micro-interactions" com mockup de site de cosméticos | Os 5 padrões de motion de site e como pedir ao Claude |
 | `../ui-motion/assets/visual-refs/De_J0aOl9SJ_1.jpg` | @noahelhadedy | Hero da Skiper UI: fumaça WebGL azul-ciano como único momento animado, título grande, comando + CTA | Hero com **um** momento animado (regra 1 por página) |

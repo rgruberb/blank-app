@@ -82,7 +82,7 @@ Não são perfis do Instagram: são fontes com estudo ou guia oficial, lidas no 
 |---|---|---|---|
 | Nielsen Norman Group (nngroup.com) | Pesquisa de usabilidade, 17 artigos lidos | 5* | Onboarding, tabs 4–5, alvo 1 cm, empty states, formulários, dashboards (diverge de `dashboard-ui`), confiança, permissões, HEART × CASTLE (`nng-research.md`). Vários estudos de 2015–2019; sem motion e sem PT-BR |
 | Apple HIG (Accessibility, Typography) | Guia oficial | 5* | Alvo 44pt (mín. 28pt), corpo 17pt (mín. 11pt), sem pesos finos, texto até 200% (`typography-and-touch.md` §1b e §2c) |
-| Material 3 (Accessibility, Typography) | Guia oficial | 5* | Alvo 48dp + 8dp; escala Major Second 1,125 base 14 (diverge de 1,2/1,25); medida 40–60 car. |
+| Material 3 (Accessibility, Typography) | Guia oficial | 5* | Alvo 48dp + 8dp; escala fixa do M3, body 16 (diverge de 1,2/1,25); medida 40–60 car. |
 
 Os prints `9B_*` vieram das imagens dos próprios artigos do NN/g; as telas pertencem às empresas mostradas (Datadog, Venmo, Slack, Target, Google): uso só como referência de estudo. Não foram copiados: tab bar Facebook e formulário Hotel Tonight (cabem em `mobile-app-ui`). Prints da 9A (tab bar e sheet iOS, layouts canônicos M3) ficam nas skills de plataforma.
 

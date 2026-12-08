@@ -5,33 +5,50 @@ Código próprio implementando os padrões das fontes. Os valores vêm das fonte
 ## 0. Tokens
 ```css
 :root {
-  --press-scale: 0.95;            /* DfP6EoLBtgg */
+  /* press graduado (comparativo 12/2026: Modern, oil, unslop) */
+  --press-scale-icon: 0.95;       /* ícone e botão redondo ≤ 64px; DfP6EoLBtgg */
+  --press-scale: 0.97;            /* botão comum */
+  --press-scale-wide: 0.99;       /* card e botão largo ≥ 200px */
   --lift-scale: 1.05;             /* drag / long press */
-  --dur-press: 160ms;             /* Dfvja0XCyIi */
+  --dur-press: 160ms;             /* 100–160 ms; feedback em 0 ms; Dfvja0XCyIi */
+  --dur-toggle: 100ms;            /* switch/checkbox; sobrescreve os 350 ms com bounce de ext-transitions-dev */
+  --dur-overlay: 150ms;           /* tooltip, menu, dropdown, popover: 100–150 ms */
+  --dur-modal: 220ms;             /* modal e dialog: 200–250 ms */
+  --dur-exit: 130ms;              /* ~60% da entrada, ease-out, sem cascata (modal 220 → 130) */
   --dur-reorder: 200ms;
   --dur-icon: 300ms;
-  --dur-expand: 350ms;            /* ease-out */
+  --dur-expand: 350ms;            /* ease-out; só painel grande e card que expande */
   --dur-success: 470ms;
-  --dur-reveal: 700ms;
+  --dur-nav-site: 350ms;          /* menu e navegação do site: teto */
+  --dur-reveal: 700ms;            /* só o momento de vitrine; UI de trabalho ≤ 500 ms */
   --stagger-tight: 70ms;
-  --stagger: 100ms;
-  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --stagger: 100ms;               /* só lista curta */
+  --stagger-max: 7;               /* teto ~500 ms: 7 × 70 ms; o resto entra junto */
+  --enter-distance: 8px;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);       /* curva padrão, entrada e saída */
+  --ease-in: cubic-bezier(0.55, 0, 1, 0.45);        /* só o que sai da tela inteira (complemento) */
   --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
-  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);  /* overshoot leve */
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1); /* overshoot leve: só microelemento, nunca na saída */
 }
 @media (prefers-reduced-motion: reduce) {
-  :root { --press-scale: 1; --lift-scale: 1; --stagger: 0ms; --stagger-tight: 0ms; }
-  *, *::before, *::after {
-    animation-duration: 1ms !important; animation-iteration-count: 1 !important;
-    transition-duration: 120ms !important; scroll-behavior: auto !important;
-  }
+  /* Zere deslocamento, escala e loops; mantenha só a opacidade em ≤ 150 ms (comparativo 12/2026: oil-motion).
+     Não use `animation-duration: 1ms !important` + `transition-duration: 120ms !important` em `*`:
+     o transform continua animando em 120 ms e o fade some. */
+  :root { --press-scale-icon: 1; --press-scale: 1; --press-scale-wide: 1; --lift-scale: 1;
+          --enter-distance: 0px; --stagger: 0ms; --stagger-tight: 0ms; }
+  *, *::before, *::after { animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
 }
+@keyframes fade-in { from { opacity: 0; } }
 ```
+Com reduced motion, componente com `@keyframes` de deslocamento ou escala troca a própria animação por `fade-in 150ms`
+dentro do `@media` (exemplo em `micro-interactions.md` §21). Ao zerar `scale`/`translate` individuais, use `none`, não `1`.
 
-## 1. Press / squish (0 ms no touchdown, 95%, volta com spring)
+## 1. Press / squish (0 ms no touchdown, graduado pelo tamanho)
 ```css
-.btn { transition: transform var(--dur-press) var(--ease-spring); touch-action: manipulation; }
-.btn:active, .btn.is-pressed { transform: scale(var(--press-scale)); transition-duration: 0ms; }
+.btn { --s: var(--press-scale); transition: transform var(--dur-press) var(--ease-out); touch-action: manipulation; }
+.btn--icon { --s: var(--press-scale-icon); transition-timing-function: var(--ease-spring); } /* ≤ 64px: overshoot leve */
+.btn--wide, .card-press { --s: var(--press-scale-wide); }                                    /* ≥ 200px */
+.btn:active, .btn.is-pressed { transform: scale(var(--s)); transition-duration: 0ms; }
 ```
 `:active` atrasa em alguns browsers mobile; garanta com `pointerdown`:
 ```js
@@ -57,6 +74,7 @@ function springEasing({ stiffness = 180, damping = 20, mass = 1, samples = 60 } 
 const { easing, duration } = springEasing();          // toast stack
 el.animate([{ transform: 'translateY(16px)' }, { transform: 'none' }], { duration, easing });
 ```
+Os springs do Material 3 já convertidos para este formato estão em `official-motion-guidelines.md` §2.
 Springs CSS não são interrompíveis com velocidade preservada; para drag/fling use uma lib de spring (Motion/Framer Motion, react-spring) ou GSAP. (complemento)
 
 ## 3. Pull-to-refresh com resistência (dedo 100% → lista 35%)
@@ -82,9 +100,11 @@ Rubber band estilo iOS (overscroll): `f(x) = (1 - 1 / (x * 0.55 / d + 1)) * d`. 
 
 ## 4. Cascade / stagger (70 ms)
 ```css
-.list > * { opacity: 0; transform: translateY(8px);
+.list > * { opacity: 0; transform: translateY(var(--enter-distance));
   animation: rise var(--dur-expand) var(--ease-out) forwards;
-  animation-delay: calc(var(--i) * var(--stagger-tight)); }
+  animation-delay: calc(min(var(--i), var(--stagger-max)) * var(--stagger-tight)); }  /* teto ~500 ms */
+/* saída sem cascata: o grupo sai junto, em --dur-exit com ease-out */
+@media (prefers-reduced-motion: reduce) { .list > * { animation-duration: 150ms; } }  /* só fade, ≤ 150 ms */
 @keyframes rise { to { opacity: 1; transform: none; } }
 ```
 ```js
@@ -151,23 +171,51 @@ Voltar deve fazer o inverso até a posição original do card.
 ```
 (280 + 190 = 470 ms; a divisão é complemento.)
 
-## 9. Toast stack (máx. 3, spring 180/20, pausa no hover)
+## 9. Toast stack (máx. 3 + fila, spring 180/20, pausa no hover, no foco e com a janela sem foco)
+Comparativo 12/2026 (React Spectrum, Radix, impeccable): info 6 s, ação nunca some sozinha, `role="status"` sempre.
+```html
+<div class="toast-stack" role="region" aria-label="Notificações (F8)" tabindex="-1"></div>
+```
 ```js
-const LIMITS = { info: 4000, warning: 7000, error: Infinity };
-function toast(type, msg) {
-  const el = Object.assign(document.createElement('div'), { className: `toast toast--${type}`, role: type === 'error' ? 'alert' : 'status', textContent: msg });
+const LIMITS = { info: 6000, warning: 7000, error: Infinity };    // info: +1 s a cada ~120 palavras
+const MAX = 3, queue = [];
+addEventListener('keydown', e => { if (e.key === 'F8') stack.focus(); });
+function toast(type, msg, action) {                                // action: <button> com alternativa fora do toast
+  if (stack.children.length >= MAX) { queue.push([type, msg, action]); return; }  // o 4º espera; nada é apagado
+  const el = Object.assign(document.createElement('div'), { className: `toast toast--${type}`, role: 'status', textContent: msg });
+  el.setAttribute('aria-live', type === 'error' ? 'assertive' : 'polite');        // role="alert" só em banner inline
+  const x = Object.assign(document.createElement('button'), { type: 'button', className: 'toast-close', textContent: '×' });
+  x.setAttribute('aria-label', 'Fechar');
+  if (action) el.append(action);
+  el.append(x);
   stack.prepend(el);
-  [...stack.children].slice(3).forEach(n => n.remove());               // máx 3 visíveis
   el.animate([{ transform: 'translateY(-100%)', opacity: 0 }, { transform: 'none', opacity: 1 }], springEasing({ stiffness: 180, damping: 20 }));
-  let left = LIMITS[type], t0 = Date.now(), id;
-  const run = () => { if (left !== Infinity) id = setTimeout(() => el.remove(), left); };
-  el.onmouseenter = () => { clearTimeout(id); left -= Date.now() - t0; };
-  el.onmouseleave = () => { t0 = Date.now(); run(); };
+  const words = msg.trim().split(/\s+/).length;
+  let left = action ? Infinity : type === 'info' ? LIMITS.info + Math.floor(words / 120) * 1000 : LIMITS[type];
+  let t0, id; const paused = new Set();
+  const run = () => { t0 = Date.now(); if (left !== Infinity) id = setTimeout(close, left); };
+  const pause = why => { if (!paused.size) { clearTimeout(id); left -= Date.now() - t0; } paused.add(why); };
+  const resume = why => { if (paused.delete(why) && !paused.size) run(); };
+  const onBlur = () => pause('window'), onFocus = () => resume('window');
+  function close() {
+    clearTimeout(id); removeEventListener('blur', onBlur); removeEventListener('focus', onFocus);
+    if (el.contains(document.activeElement)) stack.focus();       // o foco não se perde
+    el.remove();
+    if (queue.length) toast(...queue.shift());
+  }
+  x.onclick = close;
+  el.addEventListener('mouseenter', () => pause('hover'));
+  el.addEventListener('mouseleave', () => resume('hover'));
+  el.addEventListener('focusin', () => pause('focus'));
+  el.addEventListener('focusout', e => { if (!el.contains(e.relatedTarget)) resume('focus'); });
+  addEventListener('blur', onBlur); addEventListener('focus', onFocus);
   run();
+  if (!document.hasFocus()) pause('window');
 }
 ```
 ```css
-.toast { border-left: 4px solid var(--c); }   /* + ícone por tipo; não só tingir o fundo */
+/* ícone + rótulo por tipo, com borda inteira ou fundo tingido; sem barra num lado só (o ext-impeccable reprova) */
+.toast { border: 1px solid var(--c); background: color-mix(in oklch, var(--c) 8%, var(--surface, #fff)); }
 .toast-stack { position: fixed; right: 16px; bottom: 16px; }
 @media (max-width: 640px) { .toast-stack { top: 16px; bottom: auto; left: 16px; } }
 ```
@@ -198,19 +246,36 @@ Regras da Apple HIG (Accessibility) e da doc do Motion; detalhes em `official-mo
 ```jsx
 import { MotionConfig } from "motion/react";   // exige React 18.2+
 export function App({ children }) {
-  return <MotionConfig reducedMotion="user">{children}</MotionConfig>;  // desliga transform/layout, mantém opacity e cor
+  return (
+    <MotionConfig
+      reducedMotion="user"                                        // desliga transform/layout, mantém opacity e cor
+      transition={{ type: "spring", bounce: 0.2, visualDuration: 0.35 }}  // bounce 0,2 = ζ 0,8 = spring "UI"
+    >
+      {children}
+    </MotionConfig>
+  );
 }
 ```
+O `transition` na raiz é obrigatório também: sem ele, o spring padrão do Motion em x/y (stiffness 500, damping 25,
+ζ ≈ 0,56) dá ~12% de overshoot, 8 vezes o nosso (comparativo 12/2026: motion `default-transitions.ts`).
 Onde precisar de lógica própria (complemento):
 ```jsx
 const reduce = useReducedMotion();
 const enter = reduce ? { opacity: 1 } : { opacity: 1, y: 0 };                 // x/y/z → fade
 const spring = reduce ? { type: "spring", bounce: 0 }                           // spring mais firme, sem bounce
-                      : { type: "spring", visualDuration: 0.35, bounce: 0.15 };
+                      : { type: "spring", visualDuration: 0.35, bounce: 0.2 };
 // sem filter: blur() animado, sem scale de profundidade, sem autoplay/parallax
 ```
 **CSS:** além do §0, nada de `filter: blur()` animado, `translateZ`/`perspective` ou zoom de fundo dentro de `prefers-reduced-motion: reduce`; drag/swipe continua 1:1 com o dedo, mas sem inércia nem rubber band (complemento).
-**GSAP:** `gsap.matchMedia().add("(prefers-reduced-motion: reduce)", () => { /* fades */ })` (ver `ext-gsap-core`).
+**GSAP:** no ramo reduzido, `autoAlpha` em 0,15 s, sem `x`/`y`/`scale`. Não use o `duration: 0` de `ext-gsap-core`
+(comparativo 12/2026):
+```js
+const mm = gsap.matchMedia();
+mm.add({ reduce: "(prefers-reduced-motion: reduce)", full: "(prefers-reduced-motion: no-preference)" }, ({ conditions }) => {
+  if (conditions.reduce) gsap.from(".reveal", { autoAlpha: 0, duration: 0.15 });           // só opacidade
+  else gsap.from(".reveal", { autoAlpha: 0, y: 8, duration: 0.4, ease: "power4.out", stagger: 0.07 });
+});
+```
 
 ## 14. Ajustes finos de CSS (rodada 10A: `Df5pCOhmYuP` @fabianocarvalhojr, `Deq_kvJBI3g` @designmotionhq)
 Itens da legenda "10 ajustes finos de design"; valores entre parênteses são complemento.

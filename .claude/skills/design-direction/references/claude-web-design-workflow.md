@@ -17,10 +17,11 @@ Fontes: @thearseniodev (Dd9nhiOyrZU, DfVlIwHISSv — legendas), @thedzianis (DfS
 1. **Colete referências concretas** (2–5): URLs, screenshots, um componente que já funciona. Se for URL, rode `ext-extract-design` para obter cores/fontes/espaçamento reais.
 2. **Defina a direção em decisões, não adjetivos**:
    - paleta 2+1 com hex (ver `color-palettes.md`);
-   - trio tipográfico (sans / serif itálico de ênfase / mono para labels) ou equivalente;
+   - par tipográfico, no máximo 2 famílias (mono só em dado/código; serif itálico de ênfase só como opção editorial
+     com motivo), pesos 400–600 e rótulos em sentence case (`typography-pairing.md`);
    - hierarquia: qual é o único CTA, qual o headline;
    - qual é a "terceira camada" (cor, luz, objeto/cena).
-3. **Construa em camadas** sobre o mesmo layout: zero design → identidade → profundidade (luz, frosted glass) → movimento. Valide cada camada antes da próxima.
+3. **Construa em camadas** sobre o mesmo layout: zero design → identidade → profundidade (luz, sombra tingida ou foto; frosted glass só com mídia por trás) → movimento. Valide cada camada antes da próxima.
 4. **Movimento: um efeito por vez**, passando visuais + cores + descrição do movimento; teste desktop e mobile.
 5. **Critique** com `ext-impeccable` / `ext-taste-skill` (anti-slop) e cheque confiança (espaço, alinhamento, ritmo calmo — ver `layers-and-trust-layout.md`).
 
@@ -30,7 +31,11 @@ Ruim:
 > "Make my landing page look premium and modern."
 
 Bom (baseado nos princípios das fontes):
-> "Landing page para [produto]. Mood: escuro, técnico, calmo. Paleta: base #0A0A0A + texto #E6E6E6, acento único #C7F44F usado só no CTA primário e no badge do logo. Tipografia: headline sans, segunda linha em serif itálico, labels em mono. Referência de layout: [screenshot/URL] — copie a estrutura do hero (headline à esquerda, diagrama de workflow à direita). Camada de profundidade: um feixe de luz verde atrás de cards em frosted glass. Não adicione movimento ainda."
+> "Landing page para [produto]. Mood: escuro, técnico, calmo. Paleta: base #1E1F1A + Sand #D1CAB0 em superfícies e texto 2, acento único #3564F2 usado só no CTA primário e na linha do gráfico. Tipografia: uma sans em 2 pesos (título 500–600, hierarquia por tamanho), rótulos em sentence case, sem eyebrow, mono só nos números da tabela. Referência de layout: [screenshot/URL] — copie a estrutura do hero (headline à esquerda, diagrama de workflow à direita). Camada de profundidade: luz suave atrás do diagrama e sombra tingida, sem vidro. Não adicione movimento ainda."
+
+O prompt original do reel usava preto + acid lime `#C7F44F`, segunda linha em serif itálico, labels em mono e cards em
+frosted glass. Hoje esses são os "defaults de IA" mais citados (comparativo 12/2026; `layers-and-trust-layout.md` §1):
+use só com marca ou escolha.
 
 Movimento (Dff1kjUiR4o):
 > "Adicione só um headline reveal: o título entra palavra por palavra em ~600ms, sutil e legível. Cores da marca: [...]. Depois me mostre em desktop e mobile antes do próximo efeito."
@@ -48,7 +53,7 @@ Site "Relay" dark gerado com essa abordagem, seção por seção:
 - "You pay for runs, not *for seats*." — slider de volume + pricing $29 / $89 / $290, plano do meio destacado (badge + botão lime).
 - CTA final: card de fundo lime "Pick the task you *hate* most." + footer.
 
-Padrão: **todo título de seção usa uma palavra em serif itálico** e o lime aparece 1–2 vezes por seção (CTA, dado-chave). Útil como referência de **consistência do acento e da tipografia ao longo de várias seções**.
+Padrão: **todo título de seção usa uma palavra em serif itálico** e o lime aparece 1–2 vezes por seção (CTA, dado-chave). Útil como referência de **consistência do acento e da tipografia ao longo de várias seções**. Não copie o recurso: a palavra em serif itálico em todo título e o lime são "defaults de IA" (comparativo 12/2026); copie só a constância do acento.
 
 ## Dar à IA peças reais: componentes, skills, ícones (rodadas 1 e 5)
 
@@ -130,8 +135,8 @@ Lidos na legenda e em parte dos slides; **nenhum repositório foi instalado**.
   **Web Design Guidelines** (Vercel, `vercel-labs/agent-skills`, ~840 mil) para auditar acessibilidade, usabilidade e
   responsivo antes do handoff; **Taste Skill** (`Leonxlnx/taste-skill`, ~750 mil) para direção de arte — **já instalada
   aqui como `ext-taste-skill`**; **UI/UX Pro Max** (`nextlevelbuilder/ui-ux-pro-max-skill`, ~442 mil) para paletas,
-  pares de fontes e padrões; **Impeccable** (`pbakaus/impeccable`, ~393 mil) para polimento — **já instalada como
-  `ext-impeccable`**. Lição: uma skill por fase (construir, auditar, direção, descoberta, polimento). Valores continuam
+  pares de fontes e padrões; **Impeccable** (`pbakaus/impeccable`, ~393 mil) para crítica, auditoria e polish (também cria do zero) —
+  **já instalada como `ext-impeccable`**. Lição: uma skill por fase (construir, auditar, direção, descoberta, polimento). Valores continuam
   vindo das skills do projeto (ver "Prioridade entre skills" no `SKILL.md`).
 - **hallmark** (@cirogestor, `DfyBOaVDEar`; Together AI, MIT, "51 mil+ estrelas" segundo o autor, não conferido):
   escolhe 3 temas entre 50, monta a página em torno do que o visitante veio fazer, confere num navegador real em

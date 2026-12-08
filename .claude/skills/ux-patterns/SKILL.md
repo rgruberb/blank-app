@@ -29,7 +29,8 @@ Regras de UX que dá para testar numa tela real, tiradas de 14 reels (@motion_ui
 - Goal gradient: progresso nunca começa do zero. Peak-end: a última tela é desenhada de propósito.
 
 **Botão primário**
-- Altura ≥ **44px** (alvo 48), padding lateral 24px, área de toque ≥ 44px mesmo que o visual seja menor.
+- Altura ≥ **44px** (alvo 48), padding lateral 24px, área de toque ≥ 44px mesmo que o visual seja menor. Com mouse (app
+  desktop): controle 32px, área ≥ 24, 44 só na ação principal isolada (`desktop-app-ui` §3).
 - Label 16 ou 19px semibold (escala 1,2; a fonte usa 17), sentence case, **verbo + objeto** ("Add to cart", nunca "Submit/OK").
 - Contraste do label ≥ **4.5:1** e da borda ≥ **3:1**. Fill cinza a 1.6:1 some.
 - Um primário por tela; Cancel como ghost. Pill: radius = altura ÷ 2; no máximo 1 ícone, a 10px do label.
@@ -38,7 +39,7 @@ Regras de UX que dá para testar numa tela real, tiradas de 14 reels (@motion_ui
 
 **Alvos e tipografia** (`references/typography-and-touch.md`)
 - Toque: **44pt** iOS, **48dp** Android; web piso **24px**, meta **44**. Cresça por padding (**20 + 12 + 12 = 44**), **~8px** entre alvos pequenos.
-- Fonte: **uma** escala por projeto: `16 × 1,2^n` (16, 19, 23, 28, 33, 40, 48) para produto denso **ou** Major Third `16 × 1,25^n` (12,8, 16, 20, 25, 31, 39, 49) para site/editorial (a divisão por tipo de produto é complemento). Line-height **1,5** no corpo caindo até **1,1** nos títulos grandes; tracking **−0,02em** em títulos, **+0,05–0,06em** em caps; linha de **45–75** caracteres (45–60 em formulários), token `--measure: 50ch` (`typography-and-touch.md` §2b).
+- Fonte: **uma** escala por projeto: `16 × 1,2^n` (16, 19, 23, 28, 33, 40, 48) para produto denso (em app desktop e painel denso, a mesma razão a partir do corpo 14: `desktop-app-ui` regra 3) **ou** Major Third `16 × 1,25^n` (12,8, 16, 20, 25, 31, 39, 49) para site/editorial (a divisão por tipo de produto é complemento). Line-height **1,5** no corpo caindo até **1,1** nos títulos grandes; tracking **−0,02em** em títulos, **+0,05–0,06em** em caps; linha de **45–75** caracteres (45–60 em formulários), token `--measure: 50ch` (`typography-and-touch.md` §2b).
 - Espaçamento: grade de **8** (8, 16, 24, 32, 48, 64), **4** só para micro; nada de 13 ou 27px.
 - Arraste que muda valor mostra o resultado antes de soltar ("Drag to extend · 4 nights", `components-checklists.md` §8).
 - Contraste: texto e placeholder **4,5:1**; texto grande (24px ou 19px bold), ícones e bordas **3:1**; scrim em texto sobre foto.
@@ -69,7 +70,7 @@ Regras de UX que dá para testar numa tela real, tiradas de 14 reels (@motion_ui
 
 **Toolbar**: 3–5 tools diários · 1 accent · label sob cada ícone · raros em More · grupos por tarefa · atalhos para experts.
 
-**Anti "AI slop"** (`references/dark-patterns.md` §B–C): um accent chapado sem gradiente · número é o herói, sem tiles pastel · 1 métrica primária e 3 secundárias · bordas hairline, sombra só no que flutua · período nomeado, tabular digits, sparkline · fonte do mundo do produto, carregada de verdade, 1 família com 2 pesos.
+**Anti "AI slop"** (`references/dark-patterns.md` §B–C): um accent chapado sem gradiente · número é o herói, sem tiles pastel · 1 métrica primária e 3 secundárias só quando é o dado da tela · bordas hairline, sombra só no que flutua · período nomeado (sem saudação), tabular digits, sparkline só onde a tendência é a informação · fonte do mundo do produto, carregada de verdade, 1 família (máx. 2), pesos 400/500/600 em app, rótulo em sentence case.
 
 **Dark patterns** (`references/dark-patterns.md` §A): trial que cobra sem aviso, social proof falso, anúncio disfarçado, nagging sem "não", decoy de preço, X falso. Sempre proponha a versão honesta.
 
@@ -95,7 +96,7 @@ Regras de UX que dá para testar numa tela real, tiradas de 14 reels (@motion_ui
 |---|---|
 | `references/ux-laws.md` | Precisar da definição, falha e correção de qualquer uma das 18 leis, ou citar o número da demonstração |
 | `references/components-checklists.md` | For mexer em botão, settings, paginação, chat, ⌘K, toolbar, micro-interações (sheet, tooltip, toast, file drop, pagamento), tela de decisão (comprar/vender), fluxo de pedido, home com estado vazio, ou os padrões da rodada 10A (§13: accordion, header fixo, arrastar, permissão de notificação, número grande em 375px, 5 fixes antes de recomeçar) |
-| `references/typography-and-touch.md` | Precisar de alvo de toque (inclui Apple 44/28pt, Material 48dp + 8dp, NN/g 1 cm), escala e tamanhos de fonte (1,2 vs 1,25 vs Material 1,125; Apple 17/11pt), line-height, tracking, medida de linha, grade de espaçamento de 8, números em matriz de pontos, contraste mínimo ou dark mode |
+| `references/typography-and-touch.md` | Precisar de alvo de toque (inclui Apple 44/28pt, Material 48dp + 8dp, NN/g 1 cm), escala e tamanhos de fonte (1,2 vs 1,25 vs escala fixa do Material 3; Apple 17/11pt), line-height, tracking, medida de linha, grade de espaçamento de 8, números em matriz de pontos, contraste mínimo ou dark mode |
 | `references/dark-patterns.md` | Houver fluxo de assinatura, preço, ads ou popups, ou o app "parecer feito por IA" (dashboard ou fonte) |
 | `references/perceived-performance.md` | O app parecer lento, ou ao revisar app de vibe coding antes de lançar |
 | `references/nng-research.md` | Onboarding, tab bar/tabs, empty state, formulário e erros, login, dashboard (barras × donut/gauge), tabela de dados, confiança, permissões, métricas HEART/CASTLE, ou quando precisar citar estudo do NN/g e suas lacunas |
@@ -115,13 +116,13 @@ São folhas de contato 4×3 com frames antes/depois. **Cada uma custa bastante c
 ## Skills complementares
 - `ext-impeccable`: audit, critique e polish de interface.
 - `ext-playwright-cli`: abrir e testar o app no browser (verificação).
-- `design:accessibility-review`: auditoria WCAG 2.1 AA (contraste, foco, touch targets).
+- `design:accessibility-review`: auditoria WCAG 2.2 AA (contraste, foco, touch targets e os critérios novos: 2.4.11, 2.5.7, 2.5.8, 3.2.6, 3.3.7, 3.3.8).
 
 ## Notas de fidelidade
 - `DfgcqeMBPCU`: a legenda é sobre dark patterns, mas o vídeo mostra micro-interações. As versões honestas são **(complemento)**.
 - A série de leis tem 4 partes; a parte 3 não está nas fontes.
 - Divergências registradas: escala 1,2 vs a hierarquia 40/24/18/14 de `DfPJo9UBJ7D` e o label de 17px (`typography-and-touch.md` §2); escala 1,2 (`DfjxqzkCrUI`) vs 1,25 do **mesmo autor** (`DfRucYFjrac`) e do @gg.designhub, com caps +0,06 vs +0,05em e medida 60ch vs 50ch (§2b); grade de 8 vs chat 18px e ícone a 10px (§6); "um primário por tela" vs Buy/Sell de mesmo peso (§9); botão central da tab bar vs Serial position (§10).
-- Divergências das rodadas 9A/9B: NN/g evita pizza/donut/gauge e `dashboard-ui` usa donut/gauge/anéis (critério em `nng-research.md` §6); Material usa escala 1,125 base 14 vs 1,2/1,25 base 16 desta skill (`typography-and-touch.md` §2c); mínimo Apple 28pt vs padrão 44pt (§1b).
+- Divergências das rodadas 9A/9B: NN/g evita pizza/donut/gauge e `dashboard-ui` usa donut/gauge/anéis (critério em `nng-research.md` §6); Material usa escala fixa (11–57px, body 16) vs 1,2/1,25 desta skill (`typography-and-touch.md` §2c); mínimo Apple 28pt vs padrão 44pt (§1b).
 - O "kit" de performance e o plugin "UX Engine" mencionados nos reels não estão incluídos.
 
 ## Skills externas (dependências)

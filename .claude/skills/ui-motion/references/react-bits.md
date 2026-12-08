@@ -2,9 +2,9 @@
 
 > Outras bibliotecas (Bencho, BoardUI, Transitions.dev, Beautiful UI, Skiper UI, Animata…), o teste vazio/carregando/erro/texto longo e curadorias de ícones e skills de motion estão no fim do arquivo.
 
-[React Bits](https://reactbits.dev) ([repo](https://github.com/DavidHDev/react-bits)) é uma biblioteca com cerca de 210 componentes React animados, divididos em 5 categorias: TextAnimations, Animations, Backgrounds, Components e Micro. **Não é uma skill.** Você instala componente por componente, e o código-fonte fica dentro do seu projeto, onde dá para editar.
+[React Bits](https://reactbits.dev) ([repo](https://github.com/DavidHDev/react-bits)) é uma biblioteca com mais de 215 componentes React animados (comparativo 12/2026: README), divididos em 5 categorias: TextAnimations, Animations, Backgrounds, Components e Micro. **Não é uma skill.** Você instala componente por componente, e o código-fonte fica dentro do seu projeto, onde dá para editar.
 
-Use quando o projeto for **React/Next.js** e o padrão de motion já existir pronto. Antes de instalar, ajuste o componente aos valores desta skill (durações, springs, `prefers-reduced-motion`).
+Use quando o projeto for **React/Next.js** e o padrão de motion já existir pronto. Há ports oficiais para **Vue** (vue-bits.dev), **Svelte** (sveltebits.xyz) e **Solid** (solid-bits.dev); não descarte a biblioteca nesses projetos. Antes de instalar, ajuste o componente aos valores desta skill (durações, springs, `prefers-reduced-motion`).
 
 Licença: MIT + Commons Clause. Pode usar em projetos, inclusive comerciais. Não pode revender a biblioteca em si.
 
@@ -38,18 +38,18 @@ Na tabela, os nomes estão como aparecem no registry. Quando a dependência foi 
 
 | Necessidade (ver `micro-interactions.md` / `SKILL.md`) | Componentes React Bits | Observações |
 |---|---|---|
-| **Press/squish, toggle, checkbox** | `SquishSwitch` (motion), `SpringCheck` (motion), `HoldButton`, `RubberSegment` (motion), `JellyRadio` | Ajuste a escala do press para 0,95 e use spring sem overshoot exagerado |
-| **Toasts e linhas com swipe** | `SwipeToast` (motion), `SwipeRow` (motion) | Siga as 5 regras de toast desta skill (empilhar, pausar no hover, origem fixa) |
+| **Press/squish, toggle, checkbox** | `SquishSwitch` (motion), `SpringCheck` (motion), `HoldButton`, `RubberSegment` (motion), `JellyRadio` | Ajuste a escala do press pelo tamanho (0,95 ícone ≤ 64px, 0,97 botão, 0,99 card largo) e o toggle para 100 ms, sem overshoot exagerado |
+| **Toasts e linhas com swipe** | `SwipeToast` (motion), `SwipeRow` (motion) | Siga as regras de toast desta skill (`micro-interactions.md` §9: info 6 s, fila no 4º, pausa no hover, no foco e com a janela sem foco, `role="status"`, origem fixa) |
 | **Números que mudam** | `CountUp` (motion), `Counter`, `CodeSlots` | Use para KPIs e totais; a contagem roda uma vez, quando o elemento entra na tela |
 | **Estado de IA, loaders e espera** | `ThoughtLine` (motion), `LatticeLoader`, `PromptBar` (motion), `ShinyText` | Spinner só para esperas < 3 s; acima disso use skeleton ou progresso (`loaders-and-refresh.md`) |
 | **Status e feedback** | `StatusMark` (motion), `PulseHeart`, `BellToggle`, `WarmTooltip` (motion) | Sucesso em ~470 ms (círculo→tick) |
-| **Seleção e menus** | `GlideSelect`, `PillNav`, `StaggeredMenu` (gsap), `CardNav`, `Dock`, `FlowingMenu` | Menus nascem do botão que os abre, com stagger de 70–100 ms |
+| **Seleção e menus** | `GlideSelect`, `PillNav`, `StaggeredMenu` (gsap; sem reduced motion, envolva com `matchMedia`), `CardNav`, `Dock`, `FlowingMenu` | Menus nascem do botão que os abre, com stagger de 70–100 ms |
 | **Títulos e texto** | `SplitText` (gsap), `BlurText` (motion), `RotatingText` (motion), `TextType` (gsap), `DecryptedText` (motion), `GradientText`, `ShinyText` | Reveal ≤ 700 ms, uma vez; em app de uso diário, prefira não animar texto |
 | **Reveal no scroll** | `AnimatedContent` (gsap), `FadeContent` (gsap), `ScrollReveal` (gsap), `ScrollFloat` (gsap), `ScrollStack`, `ScrollExpand` | Antes, passe pelo checklist de `scroll-and-screen-transitions.md` |
-| **Cards e grids** | `SpotlightCard`, `TiltedCard`, `MagicBento`, `BorderGlow`, `AnimatedList` | Hover sutil; tilt e glow só em landing ou vitrine, nunca em tabelas de trabalho |
-| **Vidro (glassmorphism)** | `GlassSurface`, `FluidGlass`, `GlassIcons` | WebGL; precisa de fundo rico por trás (ver `dashboard-ui/references/glassmorphism.md`) |
+| **Cards e grids** | `SpotlightCard`, `TiltedCard`, `MagicBento`, `BorderGlow` (sem reduced motion, envolva com `matchMedia`), `AnimatedList` | Hover sutil; tilt e glow só em landing ou vitrine, nunca em tabelas de trabalho |
+| **Vidro (glassmorphism)** | `GlassSurface` (sem reduced motion, envolva com `matchMedia`), `FluidGlass`, `GlassIcons` | WebGL; precisa de fundo rico por trás (ver `dashboard-ui/references/glassmorphism.md`) |
 | **Fundos de hero** | `Aurora`, `SoftAurora`, `Silk`, `Grainient`, `DarkVeil`, `LightRays`, `DotGrid`, `Particles`, `Iridescence` | WebGL; **no máximo 1 por página**, só em hero ou landing |
-| **Cursor e efeitos de clique** | `ClickSpark`, `Magnet`, `GlareHover`, `StarBorder`, `GradualBlur` | Decorativo; use com parcimônia e desligue em touch |
+| **Cursor e efeitos de clique** | `ClickSpark`, `Magnet`, `GlareHover`, `StarBorder`, `GradualBlur` (sem reduced motion, envolva com `matchMedia`) | Decorativo; use com parcimônia e desligue em touch |
 
 Lista completa por categoria: os nomes ficam nas pastas `src/content/<Categoria>/` do repo, e as demos em reactbits.dev.
 
@@ -57,8 +57,8 @@ Lista completa por categoria: os nomes ficam nas pastas `src/content/<Categoria>
 
 1. **Cada componente cumpre uma função.** Escolha pelo que o motion comunica (feedback, origem, progresso, mudança de valor), não pelo efeito. Se o componente for só "bonito", corte.
 2. **Ajuste os valores aos desta skill.** Os defaults da biblioteca costumam ser mais longos e chamativos. Troque `duration`/`delay`/`stiffness`/`damping` pelos tokens da tabela do `SKILL.md`.
-3. **Use `prefers-reduced-motion` sempre.** Nem todo componente trata isso. Envolva o componente ou passe props estáticas quando `matchMedia('(prefers-reduced-motion: reduce)')` for verdadeiro.
-   - Componentes em `motion`: **envolva o app em `<MotionConfig reducedMotion="user">`**. O padrão do Motion é `"never"`, ou seja, sem isso o Reduce Motion do sistema é ignorado (rodada 9D; `css-recipes.md` §13). O Motion exige **React 18.2+** e tem defaults próprios (spring em `x`/`scale`, tween de **0,3 s** em `opacity`, `bounce` 0,25): sobrescreva com os tokens da skill.
+3. **Use `prefers-reduced-motion` sempre.** Quase todos os componentes já tratam (~227 de ~240 pastas, com `useReducedMotion` ou `matchMedia`) (comparativo 12/2026). **Faltam 13:** `GradualBlur`*, `PixelTrail`, `Ribbons` (Animations); `ColorBends`, `EvilEye` (Backgrounds); `BorderGlow`*, `BubbleMenu`, `CurvedInput`, `DomeGallery`, `GlassSurface`*, `LineSidebar`, `OptionWheel`, `StaggeredMenu`* (Components). * = está na tabela acima. Nesses, envolva o componente ou passe props estáticas quando `matchMedia('(prefers-reduced-motion: reduce)')` for verdadeiro, ou troque por outro.
+   - Componentes em `motion`: **envolva o app em `<MotionConfig reducedMotion="user">`**. O padrão do Motion é `"never"`, ou seja, sem isso o Reduce Motion do sistema é ignorado (rodada 9D; `css-recipes.md` §13). O Motion exige **React 18.2+** e tem defaults próprios (spring em `x`/`scale`, tween de **0,3 s** em `opacity`; em x/y, spring 500/25 com ~12% de overshoot): sobrescreva com os tokens da skill, de preferência na raiz: `<MotionConfig reducedMotion="user" transition={{ type: "spring", bounce: 0.2, visualDuration: 0.35 }}>`.
    - Componentes em `gsap`: use `gsap.matchMedia()` com `(prefers-reduced-motion: reduce)`. Licença do GSAP: gratuita, mas própria (**"Standard No Charge"**, não MIT; proíbe uso em ferramenta no-code concorrente do Webflow).
 4. **WebGL tem orçamento.** Os componentes Backgrounds, Glass e os 3D usam canvas WebGL. Regras:
    - no máximo 1 canvas por página;

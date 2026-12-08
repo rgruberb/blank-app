@@ -18,7 +18,20 @@ Os últimos frames mostram que as mesmas camadas continuam nas outras seções (
 
 Ordem prática: **identidade → profundidade → movimento**. Não pule para movimento sem identidade definida.
 
-Tipografia da camada 1 (visto no card "Acid Lime" do reel): trio `Aa` sans / `Aa` serif itálico / `Aa` mono. Uso: sans no headline, serif itálico em 1 palavra/linha de ênfase, mono em labels/eyebrows/metadados.
+Tipografia da camada 1 (visto no card "Acid Lime" do reel): trio `Aa` sans / `Aa` serif itálico / `Aa` mono. Uso no reel: sans no headline, serif itálico em 1 palavra/linha de ênfase, mono em labels/eyebrows/metadados.
+
+**O reel é a fonte do método, não o modelo a copiar** (comparativo 12/2026: Anthropic `frontend-design`, oil-ui,
+impeccable, taste, unslop, Apple HIG). Preto + acid lime, o trio sans/serif itálico/mono, o eyebrow em mono e o vidro
+como camada 2 são hoje os "defaults de IA" mais citados. Ao aplicar as camadas:
+- **Exemplo-modelo da camada 1:** Charcoal `#1E1F1A` + Sand `#D1CAB0` + Electric Blue `#3564F2` só no CTA e na linha
+  do gráfico (`Dfc-Q-0yy0W`, "now it's Series A"; ou a paleta da marca); título sans em 500–600 com hierarquia por
+  tamanho, corpo na mesma família ou numa sans neutra (no máximo 2 famílias), rótulos em sentence case, mono só se
+  houver dado tabular ou código. Preto + lima fica no catálogo marcado "default de IA: só com marca ou escolha".
+- **Camada 2 sem vidro por padrão:** luz, sombra tingida (§4) ou a própria foto. **Vidro é opcional**: só com foto,
+  mapa ou mídia por trás e com função (separar uma camada sobre conteúdo rico). Em loja, café, serviço e clínica, a
+  profundidade vem da foto; em iOS nativo, use os materiais do sistema (`mobile-app-ui`).
+- A palavra em serif itálico é opção editorial com motivo (marca pessoal, agência, bem-estar, editorial), nunca em app
+  ou painel (`typography-pairing.md` §3).
 
 DfVlIwHISSv reforça com "every site here is just three layers": **2 cores base + 1 elemento de destaque**, onde o terceiro "layer" pode ser:
 - uma cor (black + electric blue + **neon green `#63F24B`** no CTA e em faíscas do orbe),
@@ -89,7 +102,7 @@ Print `De_FtT3k-tT_3.jpg` ("Kill Pure Black Shadows"):
 ```
 
 Como encaixa nas camadas: a sombra tingida é a versão "clara" da camada 2 (profundidade). Em tema escuro, as referências
-desta skill usam luz/glow atrás de vidro em vez de sombra (§1); a sombra quase some sobre preto. **Divergência:** a
+desta skill usam luz/glow (atrás de vidro só quando há mídia por trás, §1) em vez de sombra; a sombra quase some sobre preto. **Divergência:** a
 receita glass da `dashboard-ui` usa `box-shadow: 0 8px 32px rgba(0,0,0,.35)` (preto, blur 4× o Y). Ela é para vidro
 escuro sobre foto, onde a sombra precisa separar o painel da imagem; a regra da @gg.designhub vale para superfícies
 claras e chapadas. Não misture as duas na mesma tela.

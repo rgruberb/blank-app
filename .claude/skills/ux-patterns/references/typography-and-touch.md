@@ -46,7 +46,7 @@ Gancho: "Random font sizes are a quick tell of a generated UI." O "antes" tem 6 
 |---|---|---|
 | 1 | Uma escala modular, uma razão | `size = 16 × 1,2^n`, arredondado e guardado como token: **16, 19, 23, 28, 33, 40, 48px** |
 | 2 | Line-height cai conforme o tamanho cresce (sem unidade) | Corpo **16/24 = 1,5** · título **28/34 = 1,2** · display **48/53 = 1,1** |
-| 3 | Tracking segue o tamanho | Títulos grandes **−0,02em**; corpo **0**; rótulos em caixa-alta **+0,06em** (ex.: 14px). Comece aí e ajuste a olho |
+| 3 | Tracking segue o tamanho | Títulos grandes **−0,02em**; corpo **0**; rótulos em caixa-alta **+0,06em** (ex.: 14px), quando houver: por padrão, rótulo em sentence case e tracking 0 (caixa-alta só como assinatura de marca). Comece aí e ajuste a olho |
 | 4 | Medida de linha | **45 a 75 caracteres**, `p { max-width: 60ch; }`. Conte na sua fonte |
 
 Tokens da fonte (resumidos): `--text-0: 16px` … `--text-6: 48px`; `body` 16/1,5; `h2` 28/1,2; `h1` 48/1,1 com `letter-spacing: -0.02em`.
@@ -86,9 +86,9 @@ Leitura: o mesmo perfil publicou as duas razões, então nenhuma é "a regra" de
 
 ### 2c. Escalas oficiais: Apple e Material 3 (rodada 9A)
 - **Apple HIG (iOS/iPadOS)**: corpo padrão **17 pt**, mínimo **11 pt** (macOS 13/10; watchOS 16/12; visionOS 17/12). Texto deve poder crescer **200%**. Evitar pesos **Ultralight, Thin e Light**; preferir Regular, Medium, Semibold, Bold; fonte fina pede tamanho maior. Tracking do SF Pro varia por tamanho (17 pt −26/1000 em; 28 pt +14; 11 pt +6). Tabela capturada só no tamanho "xSmall" de Dynamic Type (Large Title 31, Body 14), **não** no padrão "Large": não use como escala.
-- **Material 3**: escala **Major Second (1,125)** com base **14**, 30 estilos (15 baseline + 15 emphasized), Roboto, web em `rem` (16px = 1rem). Linha de texto **40–60 caracteres**. Line-height cresce ~7% em CJK/árabe e ~30% em birmanês/telugu.
+- **Material 3**: escala **fixa** (11, 12, 14, 16, 22, 24, 28, 32, 36, 45, 57px; body 16/24, title-large 22/28, label 11–14 Medium), sem razão única (o "Major Second 1,125 base 14" estava errado, comparativo 12/2026: tokens do material-web), 30 estilos (15 baseline + 15 emphasized), Roboto, web em `rem` (16px = 1rem). Linha de texto **40–60 caracteres**. Line-height cresce ~7% em CJK/árabe e ~30% em birmanês/telugu.
 
-**DIVERGÊNCIA registrada (não apagar):** Material usa **1,125 base 14**; esta skill usa **1,2** (produto denso) ou **1,25** (site), base **16** (§2 e §2b). Apple não publica razão: usa estilos nomeados com corpo 17. **(complemento)** Mantenha 1,2/1,25 base 16 por padrão; adote 1,125/14 só se o projeto seguir o Material à risca (app Android/Material You). O corpo 17pt da Apple já foi tratado em §2 (label 17px do botão: escala nativa iOS não se mistura com a modular). O mínimo de **11pt** (Apple) vale como piso para caption/legenda; na web, não use texto de leitura abaixo de 12px **(complemento)**. Medida: Material 40–60 car. × skill 45–75: a interseção é **45–60 caracteres**. Atenção: `50ch` ≈ 66–71 caracteres na fonte de §2b, então fica dentro de 45–75 mas **acima** dos 40–60 do Material; conte caracteres na sua fonte em vez de confiar no `ch`.
+**DIVERGÊNCIA registrada (não apagar):** Material usa **escala fixa, body 16**; esta skill usa **1,2** (produto denso) ou **1,25** (site), base **16** (§2 e §2b). Apple não publica razão: usa estilos nomeados com corpo 17. **(complemento)** Mantenha 1,2/1,25 base 16 por padrão; adote a escala do M3 só se o projeto seguir o Material à risca (app Android/Material You). O corpo 17pt da Apple já foi tratado em §2 (label 17px do botão: escala nativa iOS não se mistura com a modular). O mínimo de **11pt** (Apple) vale como piso para caption/legenda; na web, não use texto de leitura abaixo de 12px **(complemento)**. Medida: Material 40–60 car. × skill 45–75: a interseção é **45–60 caracteres**. Atenção: `50ch` ≈ 66–71 caracteres na fonte de §2b, então fica dentro de 45–75 mas **acima** dos 40–60 do Material; conte caracteres na sua fonte em vez de confiar no `ch`.
 
 ---
 

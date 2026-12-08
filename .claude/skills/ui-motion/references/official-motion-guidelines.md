@@ -40,7 +40,18 @@ Equivalente web **(complemento)**: `@media (prefers-reduced-motion: reduce)` em 
 - Tokens `md.sys.motion.spring.{fast|default|slow}.{spatial|effects}`.
   - **Spatial** (posição, rotação, tamanho, cantos) pode ultrapassar o valor final. **Effects** (cor, opacidade) **sem overshoot**.
   - **fast** = componentes pequenos (switch, botão); **default** = parte da tela (bottom sheet); **slow** = tela inteira.
-- Valores numéricos de stiffness/damping: **não especificado** no texto (ficam num módulo recolhido).
+- Valores numéricos (`_md-sys-motion.scss`, versão atual) (comparativo 12/2026: material-web):
+
+| Token | Stiffness | Razão de amortecimento (ζ) | `damping` para o `springEasing` de `css-recipes.md` §2 (massa 1, c = 2ζ√k) |
+|---|---|---|---|
+| spatial fast | 1400 | 0,9 | **67** |
+| spatial default | 700 | 0,9 | **48** |
+| spatial slow | 300 | 0,9 | **31** |
+| effects fast | 3800 | 1 | **123** |
+| effects default | 1600 | 1 | **80** |
+| effects slow | 800 | 1 | **57** |
+
+ζ 0,9 dá overshoot de ≈ 0,15%, 10 vezes menor que o do nosso spring "UI" (ζ 0,8, ≈ 1,5%). Effects (ζ 1) não passa do valor final.
 - Recomendação oficial: **spring quando há gesto ou interrupção**; curva + duração só em animação sem interrupção.
 
 ### 2.1 Tabela oficial: springs convertidas para web (cubic-bezier + duração)
@@ -91,14 +102,23 @@ y > 1 na curva = overshoot em CSS. Standard spatial (y 1,06) ≈ overshoot leve;
 - **4 curvas:** ease-out bold `cubic-bezier(0, 0.4, 0, 1)` (Panel/Flag entrando) · ease-in-out bold `cubic-bezier(0.4, 0, 0, 1)` (escalar modal) · ease-in practical `cubic-bezier(0.6, 0, 0.8, 0.6)` (saídas) · ease-out practical `cubic-bezier(0.4, 1, 0.6, 1)` (popup e fade de hover).
 - Reduced motion: com a preferência ativa, motion **desligado e instantâneo**.
 
-Outros sistemas lidos na 9D: Fluent 2 (princípios e modo "sem motion", sem números), Ant Design (tokens existem, valores padrão não especificados), Polaris e Primer (página de motion não existe mais). Pouco a aproveitar.
+Outros sistemas lidos na 9D: Fluent 2 (princípios e modo "sem motion", sem números), Polaris e Primer (página de motion não existe mais). Pouco a aproveitar. O Ant Design tem números: §4.1.
+
+### 4.1 Ant Design (v6) (comparativo 12/2026: antd `seed.ts`, `genCommonMapToken.ts`, `DESIGN.md`)
+- **Durações** (`motionUnit` 0,1 s): `motionDurationFast` **100 ms** (hover, foco, press) · `motionDurationMid` **200 ms**
+  (collapse, fade, dropdown) · `motionDurationSlow` **300 ms** (entrada de modal, drawer). Tooltip entra em 100 ms.
+- **8 curvas nomeadas:** `motionEaseOutCirc` `(0.08, 0.82, 0.17, 1)` · `motionEaseInOutCirc` `(0.78, 0.14, 0.15, 0.86)` ·
+  `motionEaseOut` `(0.215, 0.61, 0.355, 1)` · `motionEaseInOut` `(0.645, 0.045, 0.355, 1)` · `motionEaseOutBack`
+  `(0.12, 0.4, 0.29, 1.46)` · `motionEaseInBack` `(0.71, -0.46, 0.88, 0.6)` · `motionEaseInQuint` `(0.755, 0.05, 0.855, 0.06)` ·
+  `motionEaseOutQuint` `(0.23, 1, 0.32, 1)` (mesma família do nosso `--ease-out`).
+- Regras: não invente `cubic-bezier`; na dúvida, `motionEaseInOut`. Lista **sai sem atraso entre itens** (o grupo sai junto).
 
 ---
 
 ## 5. Motion for React (biblioteca; rodada 9D)
 
 - **Exige React 18.2+.** Import `motion/react` (em Framer: `framer-motion`). MIT; Motion+ é pago.
-- **Defaults:** propriedades físicas (`x`, `scale`) usam **spring**; visuais (`opacity`) usam **tween**. Tween padrão **0,3 s** (0,8 s com vários keyframes). Spring por duração: `bounce` padrão **0,25** (0 = criticamente amortecido). Spring físico: `damping` padrão 10, `mass` 1 (a doc lista `stiffness` padrão "1", provável erro: confira no código). `visualDuration` incorpora a velocidade de um gesto interrompido.
+- **Defaults:** propriedades físicas (`x`, `scale`) usam **spring**; visuais (`opacity`) usam **tween**. Tween padrão **0,3 s** com `ease: [0.25, 0.1, 0.35, 1]` (0,8 s com vários keyframes). Spring por duração: `bounce` padrão **0,25** (0 = criticamente amortecido). Spring físico: `stiffness` padrão **100** no código (`spring.ts`; a doc dizia "1"), `damping` 10, `mass` 1. A doc diz `bounce` 0,25, mas o gerador usa **0,3**. Spring real de transform: x/y **500/25** (ζ ≈ 0,56, ~12% de overshoot), `scale` **550/30** (ζ ≈ 0,64, ~7%) (comparativo 12/2026: motion `default-transitions.ts`). Por isso a raiz leva `transition={{ type: "spring", bounce: 0.2, visualDuration: 0.35 }}` (`css-recipes.md` §13). `visualDuration` incorpora a velocidade de um gesto interrompido.
 - **`MotionConfig reducedMotion` tem padrão `"never"`**: o Reduce Motion do sistema é **ignorado** até você configurar. **Regra obrigatória desta skill:** envolver a raiz do app em `<MotionConfig reducedMotion="user">` (snippet em `css-recipes.md` §13). Com isso ativo, o Motion desliga transform e layout e mantém opacity e backgroundColor (exatamente o "troque x/y/z por fade" da Apple).
 - `useReducedMotion()` para casos que precisam de lógica própria (trocar transform de elementos grandes por opacity, desligar autoplay e parallax).
 - Performance: 16,7 ms por frame a 60 fps, 8 ms a 120 fps; anime `transform` e `opacity`; `filter: drop-shadow` em vez de `boxShadow`; `clipPath: inset(0 round Npx)` em vez de `borderRadius`; variável CSS animada não tem aceleração de hardware.
@@ -113,14 +133,15 @@ Outros sistemas lidos na 9D: Fluent 2 (princípios e modo "sem motion", sem núm
 
 ---
 
-## 7. Tokens da skill × sistemas oficiais (os tokens da skill NÃO mudam)
+## 7. Tokens da skill × sistemas oficiais (tokens revistos no comparativo 12/2026)
 
 | Token da skill | Valor | Material 3 | Carbon | Atlassian | Leitura |
 |---|---|---|---|---|---|
-| `--dur-press` | 160 ms (feedback em 0 ms) | fast effects 150 ms | fast-01 **70 ms**; micro **90–120 ms** | interação 50–150 ms; frequente **< 150 ms** | **Diverge**: a skill é mais longa. Os 160 ms incluem o retorno com spring; o início é 0 ms no touchdown, o que cumpre o "feedback imediato" de todos. Mantenha 160 ms (prioridade). **(complemento)** hover/feedback de cor sem spring pode usar 70–120 ms (`transitions-dev` micro 80 / quick 150) |
+| `--dur-press` | 100–160 ms (feedback em 0 ms); escala 0,95 / 0,97 / 0,99 | fast effects 150 ms | fast-01 **70 ms**; micro **90–120 ms** | interação 50–150 ms; frequente **< 150 ms** | **Diverge**: a skill é mais longa. Os 160 ms incluem o retorno com spring; o início é 0 ms no touchdown, o que cumpre o "feedback imediato" de todos. A faixa 100–160 ms encosta no antd Fast (100) e no Spectrum `duration-200` (160). **(complemento)** hover/feedback de cor sem spring pode usar 70–120 ms (`transitions-dev` micro 80 / quick 150) |
+| `--dur-overlay` / `--dur-modal` | 100–150 / 200–250 ms | fast/default effects 150/200 ms | moderate-01 150 / moderate-02 240 | dropdown 150 / modal 250 ms | **Bate**; antd: tooltip 100, dropdown 200, modal 300 ms |
 | `--dur-reorder` | 200 ms | short4 / default effects 200 ms | moderate-02 240 ms | transição 150–400 ms | **Bate** |
 | `--dur-morph-icon` | 300–400 ms | medium2–4 300–400 ms | slow-01 400 ms | 150–400 ms | **Bate** (no teto do Atlassian) |
-| `--dur-expand` | 350 ms ease-out | fast spatial 350 ms; legado medium3 350 | moderate-02 240 (expansão) / slow-01 400 (grande) | 150–400 ms | **Bate** (entre pequena e grande expansão) |
+| `--dur-expand` | 350 ms ease-out (só painel grande e card que expande) | fast spatial 350 ms; legado medium3 350 | moderate-02 240 (expansão) / slow-01 400 (grande) | 150–400 ms | **Bate** (entre pequena e grande expansão) |
 | `--dur-success` | 470 ms | long1 450 / default spatial 500 | slow-01 400 | acima de 400 | **Bate** com M3; acima de Carbon/Atlassian, aceitável por ser evento raro (regra de frequência) |
 | `--dur-reveal` | ~700 ms (< 1 s) | extra-long1 700 | slow-02 700 (só escurecer fundo) | teto 400 | **Diverge em app**: 700 ms é motion de **site** (1 momento por página). **(complemento)** em painel/app de uso diário, prefira ≤ 400 ms |
 | `--dur-scene` | ~1,2 s | teto 1000 (carrossel ambiente) | — | — | **Fora dos sistemas**: só marketing/vídeo |
@@ -128,12 +149,12 @@ Outros sistemas lidos na 9D: Fluent 2 (princípios e modo "sem motion", sem núm
 | ease-out `cubic-bezier(0.22, 1, 0.36, 1)` | entradas | emphasized decelerate `(0.05, 0.7, 0.1, 1)` | entrance `(0, 0, 0.38, 0.9)` / `(0, 0, 0.3, 1)` | ease-out bold `(0, 0.4, 0, 1)` | **Mesma família** (desacelera); a da skill é mais "rápida no começo" |
 | ease-in-out `cubic-bezier(0.65, 0, 0.35, 1)` | flips | standard `(0.2, 0, 0, 1)` | standard expressive `(0.4, 0.14, 0.3, 1)` | ease-in-out bold `(0.4, 0, 0, 1)` | **Família próxima**; a skill é simétrica, os sistemas terminam mais suave |
 | spring overshoot `cubic-bezier(0.34, 1.56, 0.64, 1)` | press, pop | expressive fast spatial `(0.42, 1.67, 0.21, 0.90)` 350 ms | sem spring | sem spring | **Bate** com M3 expressive fast |
-| spring "UI" damping 0.8 (~1,5% overshoot) | geral | standard spatial (bounce mínimo, y 1,06) | — | — | **Bate** com M3 standard; Motion default `bounce` 0,25 é mais elástico: configure |
+| spring "UI" damping 0.8 (~1,5% overshoot) | gesto, microelemento, interrupção | standard spatial ζ 0,9 (≈ 0,15%) | — | — | **Diverge**: o nosso é mais vivo que o M3 standard (overshoot 10 vezes maior). Em produto utilitário, use ζ 0,9 (§2). O spring padrão do Motion em x/y (ζ ≈ 0,56) é ainda mais elástico: configure (§5) |
 | spring toast 180/20 | pilhas | — | toast 240 ms (tween) | — | **Diverge em forma** (spring × tween); duração equivalente |
 | reduced motion: fade ≤ 150 ms ou corte | — | fast effects 150 | fast-02 fade 110 | desliga (instantâneo) | **Bate** |
-| Saída | `--dur-exit` 200 ms ease-in (rodada 12) | accelerate `(0.3, 0, 1, 1)` | exit `(0.2, 0, 1, 0.9)` | ease-in practical `(0.6, 0, 0.8, 0.6)` | **(complemento)**: saídas mais curtas que entradas e com ease-in |
+| Saída | `--dur-exit` ~60% da entrada, **ease-out**, sem cascata | accelerate `(0.3, 0, 1, 1)` | exit `(0.2, 0, 1, 0.9)` | ease-in practical `(0.6, 0, 0.8, 0.6)` | **Diverge na curva**: os sistemas usam ease-in no que sai de vez; a skill usa ease-in só no que sai da tela inteira e ease-out no resto, como transitions.dev, Modern e antd (comparativo 12/2026) |
 
-Resumo: onde a skill tem número, ele cai **dentro** das faixas oficiais, exceto o press (mais longo que Carbon/Atlassian, por causa do spring) e o reveal/cena (motion de site/vídeo, fora do escopo dos sistemas de produto). Onde a skill não tem número (hover, fade simples), use o token de `transitions-dev` (micro 80 ms, quick 150 ms, fast 250 ms), como manda a tabela "Prioridade entre skills" do `SKILL.md`; Carbon e Atlassian servem de checagem.
+Resumo: onde a skill tem número, ele cai **dentro** das faixas oficiais, exceto o press no teto de 160 ms (mais longo que Carbon/Atlassian, por causa do spring), o spring "UI" (mais vivo que o M3 standard) e o reveal/cena (motion de site/vídeo, fora do escopo dos sistemas de produto). Onde a skill não tem número (hover, fade simples), use o token de `transitions-dev` (micro 80 ms, quick 150 ms, fast 250 ms), como manda a tabela "Prioridade entre skills" do `SKILL.md`; Carbon e Atlassian servem de checagem.
 
 ## 8. Checklist (complemento)
 - [ ] App React com Motion: `<MotionConfig reducedMotion="user">` na raiz.

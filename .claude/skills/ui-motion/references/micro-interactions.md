@@ -16,7 +16,7 @@ Os reels de @motion_ui_interface mostram cada interação a 1× e a ¼ de veloci
 ## 2. Apps premium — DfP6EoLBtgg
 | Interação | Valores | Por que |
 |---|---|---|
-| Button press | afunda para **95%**, volta com spring (curva: queda, overshoot, assenta) | o "squish" confirma que o toque pegou |
+| Button press | afunda para **95%**, volta com spring (curva: queda, overshoot, assenta). Na skill, o press é graduado: 0,95 em ícone e botão redondo ≤ 64px, 0,97 em botão, 0,99 em card largo (comparativo 12/2026) | o "squish" confirma que o toque pegou |
 | Pull to refresh | dedo **100%** → lista **35%** (curva sublinear vs. linha diagonal do dedo) | resistência parece física |
 | Rolling number | dígitos rolam um após o outro, **100 ms** de intervalo; curva com leve overshoot | o olho vê a mudança em vez de perdê-la |
 | Drag to reorder | item sobe e cresce para **105%**, os outros deslizam (**200 ms**, tela) | parece mover um cartão real |
@@ -28,7 +28,7 @@ Os reels de @motion_ui_interface mostram cada interação a 1× e a ¼ de veloci
 |---|---|---|
 | Add to cart | item voa em **arco** até o carrinho, **500 ms**, badge pula (+1) | você vê para onde foi |
 | Submit button | pílula → spinner → tick, uma forma só (**260 → 64 px**, **270 ms** na tela) | o olho nunca perde o objeto |
-| List load | linhas chegam **70 ms** separadas | cascata parece rápida e calma |
+| List load | linhas chegam **70 ms** separadas; **teto total ~500 ms** (da 8ª linha em diante, entram juntas) e saída sem cascata (comparativo 12/2026) | cascata parece rápida e calma |
 | Swipe away | segue o dedo, inclina **12°**, sai com velocidade (flick) | como um cartão na mão |
 | Card flip | gira **180°**, sobe **8%** no meio do giro (curva S) | profundidade = físico |
 | Notification bell | balança **±24°**, oscilação amortecida, assenta em **760 ms**; badge entra com pop | chama atenção sem irritar |
@@ -85,10 +85,11 @@ Os reels de @motion_ui_interface mostram cada interação a 1× e a ¼ de veloci
 
 ## 9. Toasts — DXRpZTTMr9a (5 regras)
 1. **Posição**: desktop canto inferior direito; mobile no topo; **nunca centralizado** (bloqueia o conteúdo).
-2. **Timing**: info **4 s**, warning **7 s**, erro **até o usuário reconhecer**. Timer fixo é bug. (Tela mostra barra de progresso de tempo dentro do toast.)
-3. **Stacking**: máx. **3 visíveis**; novos empurram os antigos com spring **damping 20, stiffness 180**.
-4. **Sempre dispensável**: botão fechar, swipe no mobile, **pausa no hover**. Se não dá para escapar, é modal.
-5. **Cor**: ícone + **borda esquerda colorida** por tipo; só tingir o fundo não basta — **6%** dos usuários não distinguem.
+2. **Timing**: info **6 s** (mínimo 5 s; +1 s a cada ~120 palavras), aviso **7 s**, erro **até o usuário reconhecer**. **Toast com ação nunca some sozinho.** Timer fixo é bug. (Tela mostra barra de progresso de tempo dentro do toast.) O reel usava info 4 s (comparativo 12/2026: React Spectrum).
+3. **Stacking**: máx. **3 visíveis**; novos empurram os antigos com spring **damping 20, stiffness 180**. O 4º entra em **fila** e aparece quando um sai; nunca é apagado sem ser visto.
+4. **Sempre dispensável**: botão fechar, swipe no mobile. O tempo **pausa no hover, no `focusin`** (foco de teclado dentro do toast) **e com a janela sem foco** (`blur`) (WCAG 2.2.1). Se não dá para escapar, é modal.
+5. **Cor**: ícone + rótulo por tipo, com **borda inteira** ou **fundo tingido**. Nada de borda esquerda colorida (o `ext-impeccable` reprova barra num lado só). Só a cor não basta: **6%** dos usuários não distinguem; o ícone e o rótulo resolvem.
+6. **Acessibilidade** (comparativo 12/2026: Radix, React Spectrum): `role="status"` sempre, com `aria-live="assertive"` só no erro e `polite` no resto (`role="alert"` gagueja no leitor de tela; fica para banner inline persistente). Região rotulada **"Notificações (F8)"**, com F8 levando o foco a ela. A ação do toast tem alternativa fora dele. Ao fechar com foco dentro, o foco volta para a região.
 
 ## 10. Drag-and-drop / upload — DZ2Dp5wt0pJ
 - Drop zone responde **antes** do drop com **3 sinais**: borda, glow, mudança de copy ("Release to upload").
@@ -111,7 +112,7 @@ Dashboard escuro de API ("Monitorea sin perder detalle"): medidores de linha, ag
 ## 13. Pílula de navegação que desliza — Code & Chill (@_code_and_chill_, Facebook, rodada 6)
 Reels de ~5 s em loop (dashboards "SaaS revenue analytics" e "Private credit loan management"): a **pílula do item ativo desliza** na sidebar até o item clicado e a tela troca com uma **transição curta**; 4 telas em ~5 s (Funnels → Campaigns → Cohorts; Property → Portfolio → Risk). O painel de código mostra `slidePill(pill, target)` com `gsap.to(…, { ease: 'power3.out' })` (leitura aproximada; duração não legível). Os KPIs fazem contagem entre frames.
 - Princípio: o indicador **viaja** de um item ao outro (mesma regra do "morph, não swap"); não some num e reaparece no outro.
-- **(complemento)** Valores: 250–350 ms com ease-out forte (`power3.out` ≈ `cubic-bezier(0.22, 1, 0.36, 1)`), interrompível (clique no meio parte da posição atual), só `transform` (translate/scale da pílula, medidos com FLIP). Troca de conteúdo ≤ 200–300 ms com fade + deslocamento curto; em `prefers-reduced-motion` a pílula pula direto. Pronto: `ext-transitions-dev` ("sliding tabs", "segmented control") ou `PillNav` em `react-bits.md`. Indicador líquido alternativo: §11.
+- **(complemento)** Valores: 250–350 ms com ease-out forte (`power4.out` ≈ `cubic-bezier(0.22, 1, 0.36, 1)`; o `power3.out` do vídeo ≈ `cubic-bezier(0.25, 1, 0.5, 1)`), interrompível (clique no meio parte da posição atual), só `transform` (translate/scale da pílula, medidos com FLIP). Troca de conteúdo ≤ 200–300 ms com fade + deslocamento curto; em `prefers-reduced-motion` a pílula pula direto. Pronto: `ext-transitions-dev` ("sliding tabs", "segmented control") ou `PillNav` em `react-bits.md`. Indicador líquido alternativo: §11.
 
 ## 14. 19 regras de animação de UI — DgI3UF_k_-G (@samro_ai, rodada 10A)
 Reel "19 UI animation rules that make apps feel expensive": cada regra é uma cena com **dois celulares lado a lado, sem × com a regra** (frame visto: "Exaggeration", princípio Disney, checkout). Só a legenda e 1 frame foram lidos; a lista completa das 19 **não foi verificada**.
@@ -156,7 +157,7 @@ Medição quadro a quadro, com passo de 40–50 ms (±40 ms). As curvas são só
 | Interação | Medido | Token desta skill que cobre | Print |
 |---|---|---|---|
 | Troca de área pela navegação | **corte seco ≈ 80 ms** (Pitchlark, Crextio); fade ≈ 300–450 ms (Ventus); 350–500 ms (Invelo) | Em app de trabalho, prefira o corte ou um fade ≤ 200 ms; troca de página padrão **não** conta como momento (`scroll-and-screen-transitions.md` §5) | `11_pitchlark_R1-01` |
-| Modal abrindo (opacidade + escala leve, fundo escurece) | **120–200 ms** | dentro da faixa de 100–500 ms; fechar mais rápido que abrir | `11_pitchlark_R1-10`, `11_ventus_R3-09` |
+| Modal abrindo (opacidade + escala leve, fundo escurece) | **120–200 ms** | `--dur-modal` 200–250 ms; fechar em ~60% da entrada, com ease-out | `11_pitchlark_R1-10`, `11_ventus_R3-09` |
 | Ranking reordenando ao trocar o critério | **≈ 280 ms**, sem overshoot, ≤ 40 ms entre linhas | `--dur-reorder` 200 ms + FLIP (`css-recipes.md`) | `11_pitchlark_R1-11` |
 | Pílula de aba/filtro deslizando | **≈ 250 ms** | §13 (pílula que desliza) | `11_invelo_R4-18` |
 | Card decidido sai e os vizinhos se reacomodam | **≈ 500 ms** no total, com pico em ~100 ms; os contadores dos filtros descem junto | saída curta + `--dur-reorder`; o contador troca direto | `11_invelo_R4-15` |
@@ -173,14 +174,17 @@ Medição quadro a quadro, com passo de 40–50 ms (±40 ms). As curvas são só
 ## 20. Rodada 12 (01/12/2026): tempos por tamanho, modais, exclusão, especificação
 Relatório em `docs/achados/rodada-12.md`.
 - **Tempo pelo tamanho do movimento** (`DgR4kPmCYbk`, @uxbrainy, "Motion is not 1000ms"): switch/checkbox **100 ms**
-  ease-out; sheet/popup **entrando 300 ms** ease-out e **saindo 200 ms** ease-in (token `--dur-exit`); movimento de tela grande **400 ms**;
+  ease-out; sheet/popup **entrando 300 ms** ease-out e **saindo 200 ms** ease-in na fonte; aqui a saída usa `--dur-exit`
+  (~60% da entrada, **ease-out**; ease-in só no que sai da tela inteira) (comparativo 12/2026: transitions.dev, antd); movimento de tela grande **400 ms**;
   maior movimento de UI **500 ms**. A 1 s até um switch parece lento. Bate com os tokens do `SKILL.md`: micro 80–160 ms,
-  painel 350 ms (300 da fonte cabe), **sair mais rápido que entrar**, e a faixa 100–500 ms (§14). O reveal de até 700 ms
+  painel grande 350 ms (300 da fonte cabe), **sair mais rápido que entrar**, e a faixa 100–500 ms (§14). O reveal de até 700 ms
   continua só para o momento de site (`scroll-and-screen-transitions.md` §5).
 - **8 formas de abrir um modal** (`DgZ7gWltPDc`, @ale.uiux): escolha pela situação. Confirmação calma → scale & fade;
   ação no celular → bottom sheet; sucesso → spring pop; aviso que não pode bloquear → banner no topo; manter contexto →
   zoom a partir do toque ou morph do botão; pedido de permissão → blur in; recompensa → flip 3D (só em perfil Alto ou
-  acima, `animation-profiles.md`). A fonte usa entradas de 0,3–0,6 s; aqui vale o token: abrir com `--dur-expand` (350 ms) ease-out, fechar com `--dur-exit` (200 ms) e nunca passar de 500 ms.
+  acima, `animation-profiles.md`). A fonte usa entradas de 0,3–0,6 s; aqui vale o token: abrir modal e dialog com `--dur-modal` (**200–250 ms**) ease-out,
+  tooltip, menu e popover com `--dur-overlay` (100–150 ms), e fechar com `--dur-exit` (~60% da entrada, ease-out). O
+  `--dur-expand` (350 ms) fica para painel grande e card que expande. Nunca passe de 500 ms (comparativo 12/2026: antd, shadcn).
 - **6 animações de exclusão** (`DgXdjzSJmE4`, @ale.uiux): deslizar para apagar em listas; deslizar para dispensar
   notificação; **snackbar com desfazer** quando não houve confirmação antes; "para a lixeira" para mostrar para onde foi;
   chip de filtro que sai e reflui; grade que fecha o vão. Regra: **anime o vão se fechando**, para a pessoa não perder o

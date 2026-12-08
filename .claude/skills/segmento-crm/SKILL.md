@@ -39,7 +39,7 @@ secundário, não a área clicável.
 | Produto | Ação/marca | Estado | Texto / neutros |
 |---|---|---|---|
 | Attio | azul `#266DF0`, roxo `#9B69FF` | verde `#007D53` / `#E0FCED` | `#242629`, `#101112`, `#505155`, `#75777C`, `#CDCED2`, `#ECECED` |
-| Linear (escuro) | — | verde `#27A644`, vermelho `#F34E52` | fundos `#0F1011`, `#08090A`; texto `#F7F8F8`, `#D0D6E0`, `#8A8F98`, `#62666D` |
+| Linear (escuro) | lavanda `#5E6AD2` (violeta: pela regra das skills só entra com marca) | verde `#27A644` (só status), vermelho `#F34E52` | fundos `#0F1011`, `#08090A`; texto `#F7F8F8`, `#D0D6E0`, `#8A8F98`, `#62666D` |
 | Pipedrive | roxo `#6861F2`, amarelo `#FFDE00` | verde `#017737`, `#D7F9D3`, `#F3FCF2` | `#192435`, azul-petróleo `#27455C` |
 | HubSpot | laranja `#FF4800` | — | `#1F1F1F`; verde-escuro `#061C1D`, `#124548`; fundos `#FCFCFA`, `#F8F5EE` |
 - **Evite** (inferência): fundo saturado em tabela; verde/vermelho como único diferenciador de status. Azul Salesforce:
@@ -47,7 +47,8 @@ secundário, não a área clicável.
 
 **2. Tipografia.** **Inter** domina (Attio `Inter`/`Inter Display`, Linear `Inter Variable`, Pipedrive `Inter` +
 `Haffer`; HubSpot `HubSpot Sans` + `HubSpot Serif`) + **mono para IDs e códigos** (`JetBrains Mono`, `Berkeley Mono`).
-- Corpo **16px** (escala geral de app, decisão do projeto). Linha de tabela densa **13–14px**, alinhada às células do
+- Corpo **14px** no app (grupo Trabalho, `desktop-app-ui` regra 3; **16px** em formulário longo e leitura). Linha de
+  tabela densa **13–14px**, alinhada às células do
   `desktop-app-ui` (decisão do usuário, por legibilidade em uso prolongado), com **modo compacto opcional de 12px**
   (densidade compacta/confortável escolhida pelo usuário; 12px é o piso). Escala **1,2**
   (`desktop-app-ui` regra 3). `tabular-nums` em valores, contagens e datas em coluna; valores alinhados à direita.
@@ -90,7 +91,7 @@ necessário (art. 6º). Marketing por e-mail/WhatsApp: **não verificado**.
 ## Templates (direções visuais) — tokens em `references/templates.md`
 | Código | Nome | Base |
 |---|---|---|
-| `TPL-CRM-01` | Produtividade escura | `#0F1011`, texto `#F7F8F8`/`#D0D6E0`, acento verde `#27A644`, Inter Variable + mono (Linear) |
+| `TPL-CRM-01` | Produtividade escura | `#0F1011`, texto `#F7F8F8`/`#D0D6E0`, acento `#5E6AD2` (violeta, só com marca) ou o do cliente; verde `#27A644` só em status; Inter Variable + mono (Linear) |
 | `TPL-CRM-02` | Clara e fluida | branco/`#ECECED`, texto `#242629`, azul `#266DF0`, roxo `#9B69FF`, Inter + mono (Attio) |
 | `TPL-CRM-03` | Funil amigável | branco, texto `#192435`, roxo `#6861F2`, verde `#017737`, kanban em destaque (Pipedrive) |
 | `TPL-CRM-04` | Plataforma corporativa | neutros + laranja `#FF4800` (HubSpot) ou azul Salesforce (não medido); muitos módulos |

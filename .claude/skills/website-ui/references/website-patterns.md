@@ -12,8 +12,9 @@ prova (números/depoimentos) → pricing → FAQ → CTA final → footer**. Cor
 ## 0. Navbar
 - Logo à esquerda, **3–5 links**, **1 CTA** colorido à direita; o resto neutro (`DYpD5C7zwx6`, @rish_designs).
   Versão "segura" do glide: nav reduzida a logo + "Sign in" (`DfyFShTounu`).
-- Menu mobile/fullscreen nasce do botão hambúrguer, fundo escurece (`DfwhC1riuuO`); abertura **~0,7 s**, press
-  **0,16 s**; 2,4 s = lento, 0,1 s = "pisca" (`Dfvja0XCyIi`).
+- Menu mobile/fullscreen nasce do botão hambúrguer, fundo escurece (`DfwhC1riuuO`); abertura **≤ 350 ms** (o reel
+  dizia ~0,7 s; comparativo 12/2026: taste 200 ms, oil ≤ 500 ms), press **0,1–0,16 s**; 2,4 s = lento, 0,1 s =
+  "pisca" (`Dfvja0XCyIi`).
 - (complemento) Sticky com fundo sólido ou vidro após o primeiro scroll; altura 56–72px; item ativo com
   `aria-current="page"`; menu com foco preso e `Esc` fecha; alvo do hambúrguer ≥ 44px.
 - Tema: `ui-motion/references/page-transitions-and-timing.md`; `design-direction/references/layers-and-trust-layout.md` §2.
@@ -23,11 +24,16 @@ prova (números/depoimentos) → pricing → FAQ → CTA final → footer**. Cor
   + 1 visual (produto real, objeto 3D, luz, vídeo). Layout split (texto à esquerda, visual à direita) ou empilhado.
 - **Acento só no CTA** (e no máximo 1 palavra/badge): "get along = the whole page / doesn't = the button"
   (`Dfc-Q-0yy0W`). Sequências base → base → acento em `DfIaULMIRC-`, `DfKxflroHj3`.
-- **Terceira camada** do hero: uma cor, uma **luz** atrás de frosted glass, ou **um objeto/cena** ("every site here is
-  just three layers", `DfVlIwHISSv`; camadas em `DfSIP2iBuFI`).
-- **Tipografia:** sans no headline, **1 palavra em serif itálico** ("The handoffs run *themselves.*"), mono em
-  eyebrow/labels. Display condensado + serif itálico também funciona (`DfKxflroHj3`). Outline + sólido para hierarquia
-  sem trocar de fonte (`DYpD5C7zwx6`).
+- **Terceira camada** do hero: uma cor, uma **luz**, a **foto** do produto ou do lugar, ou **um objeto/cena** ("every
+  site here is just three layers", `DfVlIwHISSv`; camadas em `DfSIP2iBuFI`). Frosted glass é opcional: só com foto,
+  mapa ou mídia por trás e com função; em loja, café, serviço e clínica, a profundidade vem da foto.
+- **Tipografia:** no máximo 2 famílias; título em 400–600 com hierarquia por tamanho (700+ só em display ou quando a
+  marca exige). **Sem eyebrow** por padrão: só quando carrega informação e com motivo (o `ext-impeccable` reprova
+  todo eyebrow); rótulos em sentence case; mono só em dado tabular e código, nunca em eyebrow ou label decorativo.
+  **Opção editorial com motivo** (marca pessoal, agência, bem-estar, editorial): 1 palavra em serif itálico ("The
+  handoffs run *themselves.*") ou display condensado + serif itálico (`DfKxflroHj3`). Outline + sólido para
+  hierarquia sem trocar de fonte (`DYpD5C7zwx6`). (comparativo 12/2026: Anthropic `frontend-design`, impeccable,
+  taste, unslop)
 - **Primeiro paint:** título e CTA visíveis já no load ("2 s em branco parecem uma hora", `Dfy7ig_B-FL`); se o hero for
   o "momento animado", headline reveal palavra por palavra em **~600 ms** (prompt em `claude-web-design-workflow.md`),
   total < 1 s.
@@ -53,8 +59,9 @@ prova (números/depoimentos) → pricing → FAQ → CTA final → footer**. Cor
   depois do conteúdo, não em pop-up na chegada; cadastro só quando o próximo passo exige; dados financeiros por último.
 
 ## 3. Features / benefícios
-- **Uma ideia por seção**, título de seção com 1 palavra em serif itálico, acento **1–2 vezes por seção** (padrão do
-  "Relay", `Dd9nhiOyrZU`, `claude-web-design-workflow.md`).
+- **Uma ideia por seção**, acento **1–2 vezes por seção** (padrão do "Relay", `Dd9nhiOyrZU`,
+  `claude-web-design-workflow.md`). Título de seção com 1 palavra em serif itálico só na opção editorial com motivo
+  (§1), nunca acima de todo título e sem eyebrow por padrão.
 - Cards de feature com ícone no acento, **um set de ícones de grade única (24×24)** e mesmo traço
   (`claude-web-design-workflow.md`, ícones).
 - Mostre o produto real (screenshot/mock de app) em vez de ilustração genérica (`Dfc-Q-0yy0W`; anti-slop em
@@ -63,8 +70,9 @@ prova (números/depoimentos) → pricing → FAQ → CTA final → footer**. Cor
   `layers-and-trust-layout.md` §2).
 - Carrossel de features/depoimentos: deixe **32%** do próximo card espiar (Closure, **0% vs 32%**, `ux-laws.md` parte 4).
 - "Como funciona": passos numerados ligados por uma linha (Uniform connectedness) e tempo de setup por passo (Tally).
-- Scroll reveal discreto aqui (1 por seção: opacidade + ≤ 8px, ≤ 400 ms, uma vez, sem stagger; não conta como momento);
-  cascata de 70–100 ms só se esta seção for o momento animado da página
+- Scroll reveal discreto aqui, se for seção-chave (entrada conforme o conteúdo, nunca a mesma em toda seção:
+  opacidade + ≤ 8px, ≤ 400 ms, uma vez, sem stagger; não conta como momento); cascata de 70 ms (teto total ~500 ms)
+  só se esta seção for o momento animado da página
   (`ui-motion/references/scroll-and-screen-transitions.md` §1, §5).
 
 ## 4. Pricing
@@ -143,8 +151,8 @@ prova (números/depoimentos) → pricing → FAQ → CTA final → footer**. Cor
   (o 18 não é degrau da escala 1,25: use só no corpo do artigo). Line-height **1,5**, medida `--measure: 50ch` (45–75 caracteres), escala **1,25** com line-height por
   degrau (`DfRucYFjrac_1/_2`, `ux-patterns/references/typography-and-touch.md` §2b).
 - Par editorial: Lora + Open Sans (blog/educação), Playfair Display + Montserrat (editorial), Fraunces + Inter
-  (`typography-pairing.md` §2). Tom editorial: serifa fina grande + menu mono caixa-alta pequeno
-  (`branding-identity.md` §7).
+  (`typography-pairing.md` §2; são fontes "batidas" em vitrine: escreva o motivo ou troque). Tom editorial: serifa
+  fina grande + menu mono caixa-alta pequeno (`branding-identity.md` §7), só como assinatura de marca com motivo.
 - Índice de posts: paginação com total, `?page=` na URL, "Load more, then stop" para o footer existir
   (`components-checklists.md` §4).
 - Nada de reveal atrasando o texto que a pessoa veio ler (`scroll-and-screen-transitions.md` §2).

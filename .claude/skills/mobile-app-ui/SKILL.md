@@ -1,6 +1,6 @@
 ---
 name: mobile-app-ui
-description: UI/UX de app mobile (iOS e Android nativo, React Native, Flutter, PWA instalável e a versão mobile de web apps) com números concretos — alvos 44pt/48dp e 8px entre alvos, zona do polegar, tab bar de 3–5 itens, stack, modal e bottom sheet, safe areas, Dynamic Type, gestos e haptics, press 95%, pull-to-refresh 35%, springs, large title 34→18, teclado e formulários, estados offline/carregando, listas e infinite scroll, rodapé fixo com total, Buy/Sell fixos, convenções HIG vs Material (sheet detents, navigation rail), PWA vs nativo, permissões e onboarding (NN/g), 60fps e dark mode. Aponta para as references e imagens de ui-motion, ux-patterns, dashboard-ui e design-direction. Use quando falarem em "app de celular", "app mobile", "iOS", "Android", "React Native", "Flutter", "PWA", "tab bar", "bottom sheet", "tela de app", "gestos", "swipe", "safe area", "notch", "Dynamic Island", "haptic", "onboarding do app", "checkout no app", "app fitness/finanças" ou "versão mobile".
+description: UI/UX de app mobile (iOS e Android nativo, React Native, Flutter, PWA instalável e a versão mobile de web apps) com números concretos — alvos 44pt/48dp e 8px entre alvos, zona do polegar, tab bar de 3–5 itens, stack, modal e bottom sheet, safe areas, Dynamic Type, gestos e haptics, press graduado (95–99%), pull-to-refresh 35%, springs, large title 34→18, teclado e formulários, estados offline/carregando, listas e infinite scroll, rodapé fixo com total, Buy/Sell fixos, convenções HIG vs Material (sheet detents, navigation rail), PWA vs nativo, permissões e onboarding (NN/g), 60fps e dark mode. Aponta para as references e imagens de ui-motion, ux-patterns, dashboard-ui e design-direction. Use quando falarem em "app de celular", "app mobile", "iOS", "Android", "React Native", "Flutter", "PWA", "tab bar", "bottom sheet", "tela de app", "gestos", "swipe", "safe area", "notch", "Dynamic Island", "haptic", "onboarding do app", "checkout no app", "app fitness/finanças" ou "versão mobile".
 ---
 
 # Mobile App UI
@@ -209,7 +209,7 @@ segundo o HIG (9A). Bibliotecas e camada iOS própria: `references/component-lib
 - [ ] Sheet com snap e backdrop; card → detalhe sem corte seco; modal só para tarefa autocontida.
 - [ ] Nada sob notch/Dynamic Island/home indicator; status bar não cobre conteúdo.
 - [ ] Uma escala tipográfica; Dynamic Type/font scale testados em 200% sem cortar texto.
-- [ ] Feedback no touchdown (0 ms), press 0,95, springs interrompíveis, momentos lúdicos conforme o perfil do grupo de tela (Médio: 1 por tela).
+- [ ] Feedback no touchdown (0 ms), press graduado (0,95/0,97/0,99), springs interrompíveis, momentos lúdicos conforme o perfil do grupo de tela (Médio: 1 por tela).
 - [ ] Teclado certo por campo, `autocomplete`, campo focado visível acima do teclado.
 - [ ] Estados vazio/carregando/erro/texto longo/offline desenhados; skeleton sem layout shift.
 - [ ] Lista: pull-to-refresh, back restaura posição, "End of results", virtualização.

@@ -85,7 +85,8 @@ com "Reduce transparency"; ilha de estado no topo para um modo ativo (foco, grav
 `stroke-dasharray` para revelar a linha percorrida, `duration` ~1.3s (leitura aproximada), `ease: 'power3.inOut'`, e no `onUpdate` reposiciona o barco.
 
 **Copiar:** metáfora do domínio aplicada a componentes funcionais (stepper-rota, transição de ondas) e não espalhada
-em tudo; KPI cards tingidos com tons terrosos (alternativa a "todos iguais"); cotador com feedback imediato.
+em tudo; KPI cards tingidos com tons terrosos (alternativa a "todos iguais", só em vitrine: painel de trabalho fica
+neutro); cotador com feedback imediato.
 
 ---
 
@@ -178,7 +179,8 @@ barras de ticks subindo.
 
 **Ideia do autor (legenda):** "Sorted by clock, not by date, so the riskiest case is always on top."
 
-**Copiar:** saudação com o que importa; KPIs sem caixa; histórico neutro e "agora" destacado; gauge com contexto ao
+**Copiar:** título com o que importa ("23 cases need attention today"; saudação pelo nome só em app de consumo); KPIs
+sem caixa; histórico neutro e "agora" destacado; gauge com contexto ao
 lado; card de IA com uma recomendação concreta + CTA + dispensar; ordenar por risco.
 
 ---
@@ -331,7 +333,7 @@ verde, vermelho) só em gráficos. Marca no canto lida como "Amplo" (pequena, in
   `slidePill(pill, target)` com `gsap.to(..., { [lead]: ..., duration ~0.3, ease: 'power3.out' })` e trail
   `~0.55, 'power3.inOut'`; o conteúdo some e volta entre páginas.
 
-**Copiar:** saudação + gasto que conta; anel de distribuição com orbe como "assinatura" visual; reports por canal em
+**Copiar:** título de contexto + gasto que conta; anel de distribuição com orbe como "assinatura" visual; reports por canal em
 barras horizontais; faixa de aprovações pendentes acima da lista; toggle lista/board.
 
 ---
