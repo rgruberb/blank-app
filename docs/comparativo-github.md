@@ -14,7 +14,8 @@ Data: 08/12/2026. Nada foi mudado nas skills ainda. Este documento é a base da 
   - reinstalação das `ext-*` (impeccable 4.13.1; ui-generation com transform, generation, scan e analyze);
   - `CLAUDE.md` com a política de relatórios locais do impeccable;
   - catálogo regenerado (PAL-046 ganhou o acento `#5E6AD2`; PAL-010 creme passou a "só com marca").
-- **Pendente de decisão:** D10a–D10k, todas as lacunas da Parte 3 e o Olive Luxe (`color-palettes.md`, quase-preto +
+- **Lacunas A aplicadas:** L-UX-1 a 5, L-MO-1 a 4, L-DE-1 e 2, L-DD-1 e 2, L-SG-1 e 2.
+- **Pendente de decisão:** D10a–D10k, as lacunas B e C da Parte 3 e o Olive Luxe (`color-palettes.md`, quase-preto +
   dourado), que não foi marcado como "default de IA".
 
 ## Método
