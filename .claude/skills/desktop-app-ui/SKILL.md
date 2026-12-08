@@ -31,20 +31,20 @@ Se o projeto é de um setor, abra primeiro a skill `segmento-*` correspondente.
 
 | Conflito | Vale | Em vez de |
 |---|---|---|
-| **Quantidade de animação** | Segue o **perfil de animação** de cada grupo de tela (**Vitrine**: site, landing, portfólio, onboarding; **Trabalho**: tabela, formulário, painel, settings). O usuário escolhe qualquer nível para qualquer grupo; sem escolha, vale o sugerido pelo segmento (`ui-motion/references/animation-profiles.md`). No perfil **Médio** (padrão): **1 momento animado por página**: a entrada do hero **ou** um momento no CTA/seção, nunca os dois. Página longa também fica com 1. Não contam: micro-feedback funcional (press, hover, foco, sucesso), o reveal discreto de seção (linha "Scroll reveal") e a transição de navegação padrão (fade/slide). Transição **expressiva** (shared element, morph, card→página) **conta** | `design-taste-frontend`: entrada do hero + 1 momento por página (2 em página longa) |
-| **Durações** | Os tokens de `ui-motion`: press **160 ms** (feedback em 0 ms), stagger **70–100 ms**, expandir card/abrir painel **350 ms**, sucesso **470 ms**, reveal do momento **≤ 700 ms** (reveal discreto de seção **≤ 400 ms**). Onde `ui-motion` não tem número, use o token de `transitions-dev` (micro 80 ms, quick 150 ms, fast 250 ms) | `transitions-dev`: stagger 40 ms, panel open 400 ms, success check 500 ms |
-| **Sombras** | Seções e blocos se separam por **espaço ou mudança de fundo**, sem sombra (as duas fontes concordam). **Sombra tingida** (cor do fundo, blur = 2× Y, ~8%) **só em elementos que flutuam**: dropdown, popover, modal, card arrastável, toast | `design-taste-frontend` sem sombras em nada; e sombra preta genérica |
-| **Motion em app nativo/RN** | Os mesmos tokens de `ui-motion` (press **0,95 em 160 ms**, painel **350 ms**, sucesso **470 ms**); as skills `expo` (como `expo-animation`) entram só com a implementação (Reanimated na thread de UI, springs, haptics) | `expo-animation`: press 0,97 em 100–150 ms e tudo < 300 ms; ECC `motion-foundations` (não instalada): fast 180 / normal 350 / slow 600 ms |
-| **Scroll reveal** | **1 reveal discreto por seção** é permitido e **não conta** como momento: opacidade + deslocamento **≤ 8px**, **≤ 400 ms**, uma vez, **sem stagger/cascata**. Cascata (stagger **70–100 ms**) em galeria ou lista só quando ela for **o** momento da página. Esta regra supera o veto de fade-in no scroll | `design-taste-frontend`: nenhum fade-in de card/seção no scroll |
+| **Quantidade de animação** | Segue o **perfil de animação** de cada grupo de tela (**Vitrine**: site, landing, portfólio, onboarding; **Trabalho**: tabela, formulário, painel, settings). O usuário escolhe qualquer nível para qualquer grupo; sem escolha, vale o sugerido pelo segmento (`ui-motion/references/animation-profiles.md`). No perfil **Médio** (padrão): **1 momento animado por página**: a entrada do hero **ou** um momento no CTA/seção, nunca os dois. Página longa também fica com 1. Não contam: micro-feedback funcional (press, hover, foco, sucesso), o reveal discreto de seção (linha "Scroll reveal") e a transição de navegação padrão (fade/slide). Transição **expressiva** (shared element, morph, card→página) **conta** | `design-taste-frontend` 2.5.1: entrada do hero **e** 1 momento por página (2 em página longa = ≥ 8 seções), obrigatórios: o hook `Stop` do gate reprova a página sem hero-enter **e** sem momento. No perfil Baixo/Médio, registre waiver em `.taste-skill/waivers.json` (máx. 5, motivo = perfil) ou não arme o gate. Desde a 2.5.0 o taste só faz site de empresa (comparativo 12/2026: a04) |
+| **Durações** | Os tokens de `ui-motion`: press **graduado** (0,95 em ícone e botão redondo ≤ 64px, 0,97 em botão comum, 0,99 em card e botão largo ≥ 200px; **100–160 ms**, feedback em 0 ms), stagger **70 ms** (100 só em lista curta) com **teto total ~500 ms**, overlay pequeno (tooltip, menu, dropdown, popover) **100–150 ms**, modal e dialog **200–250 ms**, **350 ms** só em painel grande e card que expande, saída **~60% da entrada**, ease-out e sem cascata, sucesso **470 ms**, toggle **100 ms**. UI de trabalho **≤ 500 ms**; reveal do momento **≤ 700 ms** só em vitrine (reveal discreto de seção **≤ 400 ms**). Onde `ui-motion` não tem número, use o token de `transitions-dev` (micro 80 ms, quick 150 ms, fast 250 ms) (comparativo 12/2026: antd, shadcn, Spectrum) | `transitions-dev`: stagger 40 ms, panel open 400 ms, success check 500 ms, toggle 350 ms com bounce |
+| **Sombras** | Seções e blocos se separam por **espaço ou mudança de fundo**, sem sombra (as duas fontes concordam). **Sombra tingida** (cor do fundo, blur = 2× Y, ~8%) **só em elementos que flutuam**: dropdown, popover, modal, card arrastável, toast | `design-taste-frontend`: sem sombra em seção, botão, nav e foto; sombra suave só no hover de card (tech: também na janela de app); e sombra preta genérica |
+| **Motion em app nativo/RN** | Os mesmos tokens de `ui-motion` (press **graduado** 0,95 / 0,97 / 0,99 em **100–160 ms**, modal **200–250 ms**, painel **350 ms**, sucesso **470 ms**; spring na soltura de gesto com velocidade, em microelemento com bounce e em interrupção); as skills `expo` (como `expo-animation`) entram só com a implementação (Reanimated na thread de UI, springs, haptics) | `expo-animation`: press 0,97 em tudo e tudo < 300 ms; ECC `motion-foundations` (não instalada): fast 180 / normal 350 / slow 600 ms |
+| **Scroll reveal** | Reveal discreto **nas seções-chave**, com entrada que varia conforme o conteúdo, é permitido e **não conta** como momento: opacidade + deslocamento **≤ 8px**, **≤ 400 ms**, uma vez, **sem stagger/cascata**; nunca o mesmo efeito em todas as seções. Cascata (stagger **70 ms**, teto ~500 ms) em galeria ou lista só quando ela for **o** momento da página. Esta regra supera o veto de fade-in no scroll | `design-taste-frontend`, Anthropic `frontend-design` e `ext-impeccable`: nenhum fade-in de card/seção no scroll (a crítica deles vai apontar isso; vale esta linha) |
 | **Stack de app mobile** | App novo **só de celular** (sem web app ou painel gêmeo) → **Expo/React Native**: a implementação fica com as skills `expo` (plugin opcional), mas os tokens de motion de `ui-motion` e as regras de UX das skills do projeto continuam valendo em RN. Produto com **web app/painel gêmeo** → **PWA → Capacitor** com o mesmo código React DOM. Projeto existente mantém o stack que já tem, e a skill de app específico pode fixar outro (passo 1 do workflow de `mobile-app-ui`). Não migre um web app para Expo por iniciativa própria | `expo-web-to-native`: "transformar site em app" = migrar para Expo/RN |
-| **Violeta/lilás** | **Evite como cor padrão** quando o cliente não tem marca: as sugestões padrão de paleta saem sem violeta/lilás, para fugir do visual genérico "de IA". **Permitido** quando vem da marca, do segmento (lilás Linktree em `segmento-marca-pessoal`, roxo Attio/Pipedrive em `segmento-crm`) ou de uma paleta escolhida em `design-direction` (as paletas violeta lá estão marcadas "só com marca/escolha"); nunca em gradiente roxo→azul (`ux-patterns` `dark-patterns.md`) | `design-taste-frontend`: nunca violeta ou lilás na página, nem com marca |
+| **Violeta/lilás** | **Evite como cor padrão** quando o cliente não tem marca: as sugestões padrão de paleta saem sem violeta/lilás, para fugir do visual genérico "de IA". **Permitido** quando vem da marca, do segmento (lilás Linktree em `segmento-marca-pessoal`, roxo Attio/Pipedrive em `segmento-crm`) ou de uma paleta escolhida em `design-direction` (as paletas violeta lá estão marcadas "só com marca/escolha"); nunca em gradiente roxo→azul (`ux-patterns` `dark-patterns.md`) | `design-taste-frontend`: nunca violeta ou lilás na página, nem na paleta da marca (logos reais mantêm as cores) |
 
 ## Regras específicas de desktop
 
 **1. App shell: navegação + topbar + conteúdo (+ painel lateral)**
 - Duas variantes vistas nas referências (`dashboard-ui` `layout-patterns.md` §1A/§1B):
   - *Rail de ícones* **56–64px** + top nav em pílulas (varejo `De12lc1vUmr`, SaaS `DffBnb2vlUn`).
-  - *Sidebar larga* **220–260px**: logo + workspace, busca com `⌘K`, grupos em caps pequenas, ícone 16–18px + label +
+  - *Sidebar larga* **220–260px**: logo + workspace, busca com `⌘K`, grupos com rótulo em sentence case e tracking 0 (caixa-alta só como assinatura de marca), ícone 16–18px + label +
     badge, usuário no rodapé (saúde `DfV39ohhwAC`, Vaulto `DfcdrhgFFMR_1`).
   - *Top bar sem sidebar* (rodada 11): uma **cápsula de pílulas com rótulo** (Crextio, 8 áreas,
     `11_crextio_R2-03`) ou uma **cápsula de ícones em que só o ativo expande e mostra o rótulo** (Invelo,
@@ -92,17 +92,25 @@ Se o projeto é de um setor, abra primeiro a skill `segmento-*` correspondente.
   em formulários**, token `--measure: 50ch` (`ux-patterns` `typography-and-touch.md` §2b).
 
 **3. Densidade**
-- Escala tipográfica **16 × 1,2^n** (16, 19, 23, 28, 33, 40, 48) para produto denso; 1,25 fica para site/editorial
-  (`ux-patterns` `typography-and-touch.md` §2). Labels e células podem usar **13–14px** **(complemento)**.
+- **Corpo 14px** no grupo Trabalho e em painel denso (STY-04/05, back-office); **16px** em formulário longo e leitura.
+  Escala **× 1,2** a partir do corpo (14, 17, 20, 24, 29, 35; com corpo 16: 16, 19, 23, 28, 33, 40, 48); 1,25 fica
+  para site/editorial (`ux-patterns` `typography-and-touch.md` §2). Labels e células **12–14px**. Pesos **400/500/600**,
+  hierarquia por tamanho e cor; 700+ só quando a marca exige (comparativo 12/2026: antd v6, shadcn).
 - Painel operacional: padding de card **16–20px**, gap **12–16px**, 5 KPIs + 2 gráficos + tabela na 1ª dobra;
   executivo: padding ~24px (`dashboard-ui` `layout-patterns.md` §4). Espaçamento na grade de 8, 4 só em micro.
-- Ofereça densidade *compacta/confortável* em tabelas e listas **(complemento)**.
-- Alvo com mouse: piso WCAG **24px**, meta **44px** para ações principais (`typography-and-touch.md` §1); ícones de
-  toolbar crescem por padding (20 + 12 + 12).
+- **Controle 32px** (compacto **28**, confortável **36**) em botão, input e select da mesma linha. Área de clique
+  **nunca < 24px** (WCAG 2.5.8). **44px** só na ação principal isolada, no toque e no site
+  (`typography-and-touch.md` §1); ícones de toolbar crescem por padding (20 + 6 + 6 = 32).
+- **Toque:** escala **× 1,25** quando o ponteiro não é fino, com `@media not ((hover: hover) and (pointer: fine))`
+  (controle 32 → 40, ação principal ≥ 44) (Spectrum, SAP Fiori).
+- **Compacto** = controle −4px, padding −1 degrau na escala de 4, fonte −2px (mín. 12), linha de tabela −8px. Ofereça
+  *compacto/regular* em tabelas e listas (comparativo 12/2026: antd v6 controle 32, fonte 14, compacto 28; shadcn
+  36/32/28).
 
 **4. Tabelas e listas grandes**
 - Cabeçalho fixo, dígitos tabulares e números alinhados à direita, chips de status com texto e não só cor
-  **(complemento)**. Altura de linha 32–36px compacta / 44–48px confortável **(complemento)**.
+  **(complemento)**. Altura de linha (tabela única das skills): compacta **36–40px**, regular **44–48**, espaçosa
+  **52–56**, cabeçalho **40** (comparativo 12/2026: antd ≈ 55/47/39, shadcn ≈ 37 + cabeçalho 40).
 - Paginação contada ("Page 3 of 48 · 1,187 results"), estado em `?page=&sort=` e back que restaura scroll e linha
   (`ux-patterns` `components-checklists.md` §4). Acima de alguns milhares de linhas: **virtualização** (item 23 de
   `perceived-performance.md`). Detalhes e escolha paginação × virtualização em `references/desktop-patterns.md` §3.
@@ -158,7 +166,9 @@ Se o projeto é de um setor, abra primeiro a skill `segmento-*` correspondente.
   usa curva standard, não exit (`../ui-motion/references/official-motion-guidelines.md`).
 - Telas de trabalho repetitivo (tabela, formulário, settings): só feedback de estado, sem scroll reveal
   (`ui-motion` `scroll-and-screen-transitions.md` §2, complemento). Toasts: canto **inferior direito** no desktop,
-  info 4s, warning 7s, erro até reconhecer, máx. 3, pausa no hover (`micro-interactions.md` §9).
+  info **6 s** (mín. 5 s; +1 s a cada ~120 palavras), aviso 7 s, erro até reconhecer; **com ação nunca some
+  sozinho**; máx. 3 visíveis e o 4º entra em fila; pausa no hover, no foco (`focusin`) e com a janela sem foco
+  (`blur`) (`micro-interactions.md` §9; comparativo 12/2026: React Spectrum, Radix).
 
 **10. Cor: acento só para alerta e ação**
 - Tela de sala de controle aberta por horas: dark + **um** acento para alertas, botões e pontos de status
@@ -209,7 +219,8 @@ Se o projeto é de um setor, abra primeiro a skill `segmento-*` correspondente.
 ## Checklist (desktop)
 - [ ] Shell definido: rail 56–64 ou sidebar 220–260, colapso com tooltip, topbar com 1 CTA e busca/⌘K.
 - [ ] Testado em 1024, 1280, 1440 e 1920; nada de scroll horizontal da página (só dentro da tabela).
-- [ ] Uma escala tipográfica (1,2), espaçamento na grade de 8, densidade coerente com o uso.
+- [ ] Uma escala tipográfica (1,2), corpo 14 e controle 32 no Trabalho (×1,25 no toque), espaçamento na grade de 8,
+      densidade coerente com o uso.
 - [ ] Tabela: cabeçalho fixo, total visível, estado na URL, back restaura posição, virtualização se precisar.
 - [ ] Tudo alcançável por Tab, foco visível, `Esc` fecha, ⌘K funciona, atalhos aparecem no tooltip.
 - [ ] Ações de hover e de clique direito também existem num botão visível.

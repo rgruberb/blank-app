@@ -17,10 +17,11 @@ Outras durações das fontes: card expand 350 ms; success 470 ms; add to cart 50
 Interação contínua (arrastar, scroll, pull) **não tem duração**: segue o dedo 1:1 (photo viewer) ou com resistência (35%), e só a soltura usa spring.
 
 ## Easing vs. spring
-- **Ease-out** (rápido → devagar) para algo que entra/expande: card expand 350 ms (DfP6EoLBtgg mostra a curva contra a linear).
+- **Ease-out** (rápido → devagar) é a curva padrão: entradas, expansões e saídas de UI. Card expand 350 ms (DfP6EoLBtgg mostra a curva contra a linear); modal 200–250 ms; tooltip, menu e popover 100–150 ms.
 - **S-curve / ease-in-out** para coisas que vão de um estado a outro inteiro: card flip 180°, success tick, checkout line (curvas S nas telas).
 - **Spring com overshoot** para respostas físicas: press (95% → 100% passando um pouco), estrelas com pop, unlock (34% overshoot), números rolando.
 - **Spring subamortecido (oscilante)** só para chamar atenção: sino ±24° assentando em 760 ms; map pin com 2 quiques.
+- **Sem bounce na saída.** Overshoot só na entrada e proporcional à área (painel e tela ≤ 1–2%; badge e check até ~10%). A saída dura ~60% da entrada, com ease-out e sem cascata; ease-in só no que sai da tela inteira (comparativo 12/2026: transitions-polish, Modern, antd).
 - iOS: damping 0.8 → **~1.5% de overshoot** (De4B0UxPXIk). Toasts: **stiffness 180, damping 20** (DXRpZTTMr9a).
 - Linear: só para progresso mecânico ou loops (spinner). Movimento de UI linear "para seco como máquina" (o "sem" do reel: linear 300 ms).
 
