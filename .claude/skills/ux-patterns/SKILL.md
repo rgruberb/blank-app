@@ -35,7 +35,8 @@ Regras de UX que dá para testar numa tela real, tiradas de 14 reels (@motion_ui
 - Contraste do label ≥ **4.5:1** e da borda ≥ **3:1**. Fill cinza a 1.6:1 some.
 - Um primário por tela; Cancel como ghost. Pill: radius = altura ÷ 2; no máximo 1 ícone, a 10px do label.
 - Latência: resposta em **≤ 100ms** e estado final/spinner em **≤ 300ms** (prazo do sistema, não duração de animação; a animação segue `ui-motion`: press 160 ms, feedback em 0 ms). Loading mantém a largura e ignora o 2º clique.
-- Focus ring visível (nunca `outline: none`). Disabled diz o porquê.
+- Focus ring visível (nunca `outline: none`): 2–3px, offset 2px, ≥ 3:1, só em `:focus-visible` (`components-checklists.md` "Anel de foco e camadas de estado"). Disabled diz o porquê.
+- Destrutivo com variante própria, a mesma cor de perigo no gatilho e no diálogo ("Overlays acessíveis").
 
 **Alvos e tipografia** (`references/typography-and-touch.md`)
 - Toque: **44pt** iOS, **48dp** Android; web piso **24px**, meta **44**. Cresça por padding (**20 + 12 + 12 = 44**), **~8px** entre alvos pequenos.
@@ -56,6 +57,12 @@ Regras de UX que dá para testar numa tela real, tiradas de 14 reels (@motion_ui
 - Confiança: 5 níveis de compromisso; não peça login/dados antes de entregar valor. Permissão em contexto com motivo (**+12%** de aceite).
 - Métricas: HEART para consumo, **CASTLE** para ferramenta de trabalho.
 
+**Acessibilidade e overlays** (`references/components-checklists.md`)
+- "WCAG 2.2 AA": foco não encoberto (`scroll-padding-top`), alternativa a arrastar, ajuda no mesmo lugar, não pedir de novo, login com colar, gerenciador de senha e passkey.
+- "Overlays acessíveis": tooltip 700 ms (vizinho sem atraso por 300 ms), nunca no toque, Esc fecha; modal com foco preso, `inert`, foco volta ao gatilho; destrutivo com `alertdialog` e foco em Cancelar.
+- "Anel de foco e camadas de estado": anel 2–3px + offset 2px; camadas hover 8%, focus 10%, pressed 10%, drag 16%, disabled 38%.
+- "Formulário depois do erro": resumo focável no topo, manter o que foi digitado, CPF, CNPJ, CEP e telefone com ou sem pontuação, nunca bloquear colar.
+
 **Tela de decisão** (`components-checklists.md` §9): só sinais imediatos e contexto mínimo; as duas ações opostas com o mesmo peso no rodapé; tirar atrito, não somar features.
 
 **Fluxo de pedido** (§10): progresso em etapas nomeadas igual na home e no detalhe; rodapé fixo com total + primário; o valor do botão bate com o total.
@@ -70,7 +77,7 @@ Regras de UX que dá para testar numa tela real, tiradas de 14 reels (@motion_ui
 
 **Toolbar**: 3–5 tools diários · 1 accent · label sob cada ícone · raros em More · grupos por tarefa · atalhos para experts.
 
-**Anti "AI slop"** (`references/dark-patterns.md` §B–C): um accent chapado sem gradiente · número é o herói, sem tiles pastel · 1 métrica primária e 3 secundárias só quando é o dado da tela · bordas hairline, sombra só no que flutua · período nomeado (sem saudação), tabular digits, sparkline só onde a tendência é a informação · fonte do mundo do produto, carregada de verdade, 1 família (máx. 2), pesos 400/500/600 em app, rótulo em sentence case.
+**Anti "AI slop"** (`references/dark-patterns.md` §B–D; página inteira em §D "Sinais de página gerada": 5 clusters, sinais por grupo, teste de trocar o nome, copy sem "!"/hype/ponto final, "→" e "A · B · C", emoji como ícone): um accent chapado sem gradiente · número é o herói, sem tiles pastel · 1 métrica primária e 3 secundárias só quando é o dado da tela · bordas hairline, sombra só no que flutua · período nomeado (sem saudação), tabular digits, sparkline só onde a tendência é a informação · fonte do mundo do produto, carregada de verdade, 1 família (máx. 2), pesos 400/500/600 em app, rótulo em sentence case.
 
 **Dark patterns** (`references/dark-patterns.md` §A): trial que cobra sem aviso, social proof falso, anúncio disfarçado, nagging sem "não", decoy de preço, X falso. Sempre proponha a versão honesta.
 
@@ -81,7 +88,7 @@ Regras de UX que dá para testar numa tela real, tiradas de 14 reels (@motion_ui
 1. **Auditar**
    - Identifique os componentes presentes na tela ou no código.
    - Para cada um, passe o checklist acima e anote: problema, lei violada, número atual vs alvo e arquivo:linha.
-   - Para uma crítica mais ampla, rode `ext-impeccable` (audit/critique). Para WCAG (contraste, foco, alvos), rode `design:accessibility-review`.
+   - Para uma crítica mais ampla, rode `ext-impeccable` (audit/critique). Para WCAG 2.2 AA (contraste, foco, alvos), use a seção "WCAG 2.2 AA" de `components-checklists.md` e rode `design:accessibility-review`.
 2. **Corrigir**
    - Comece pelo que é mais caro para o usuário: escopo de settings, back que perde a posição, botão sem feedback, cobrança enganosa.
    - Depois vem hierarquia e ruído (Hick, Von Restorff, AI slop) e por fim o polish.
@@ -95,9 +102,9 @@ Regras de UX que dá para testar numa tela real, tiradas de 14 reels (@motion_ui
 | Arquivo | Abra quando |
 |---|---|
 | `references/ux-laws.md` | Precisar da definição, falha e correção de qualquer uma das 18 leis, ou citar o número da demonstração |
-| `references/components-checklists.md` | For mexer em botão, settings, paginação, chat, ⌘K, toolbar, micro-interações (sheet, tooltip, toast, file drop, pagamento), tela de decisão (comprar/vender), fluxo de pedido, home com estado vazio, ou os padrões da rodada 10A (§13: accordion, header fixo, arrastar, permissão de notificação, número grande em 375px, 5 fixes antes de recomeçar) |
+| `references/components-checklists.md` | For mexer em botão, settings, paginação, chat, ⌘K, toolbar, micro-interações (sheet, tooltip, toast, file drop, pagamento), tela de decisão (comprar/vender), fluxo de pedido, home com estado vazio, ou os padrões da rodada 10A (§13: accordion, header fixo, arrastar, permissão de notificação, número grande em 375px, 5 fixes antes de recomeçar), WCAG 2.2 AA, overlays (tooltip, modal, diálogo destrutivo), anel de foco e camadas de estado, formulário depois do erro |
 | `references/typography-and-touch.md` | Precisar de alvo de toque (inclui Apple 44/28pt, Material 48dp + 8dp, NN/g 1 cm), escala e tamanhos de fonte (1,2 vs 1,25 vs escala fixa do Material 3; Apple 17/11pt), line-height, tracking, medida de linha, grade de espaçamento de 8, números em matriz de pontos, contraste mínimo ou dark mode |
-| `references/dark-patterns.md` | Houver fluxo de assinatura, preço, ads ou popups, ou o app "parecer feito por IA" (dashboard ou fonte) |
+| `references/dark-patterns.md` | Houver fluxo de assinatura, preço, ads ou popups, ou o app ou a página "parecer feito por IA" (dashboard, fonte, §D sinais de página gerada) |
 | `references/perceived-performance.md` | O app parecer lento, ou ao revisar app de vibe coding antes de lançar |
 | `references/nng-research.md` | Onboarding, tab bar/tabs, empty state, formulário e erros, login, dashboard (barras × donut/gauge), tabela de dados, confiança, permissões, métricas HEART/CASTLE, ou quando precisar citar estudo do NN/g e suas lacunas |
 | `references/visual-index.md` | Antes de abrir qualquer imagem, para escolher qual |
@@ -116,7 +123,7 @@ São folhas de contato 4×3 com frames antes/depois. **Cada uma custa bastante c
 ## Skills complementares
 - `ext-impeccable`: audit, critique e polish de interface.
 - `ext-playwright-cli`: abrir e testar o app no browser (verificação).
-- `design:accessibility-review`: auditoria WCAG 2.2 AA (contraste, foco, touch targets e os critérios novos: 2.4.11, 2.5.7, 2.5.8, 3.2.6, 3.3.7, 3.3.8).
+- `design:accessibility-review`: auditoria WCAG 2.2 AA (contraste, foco, touch targets e os critérios novos: 2.4.11, 2.5.7, 2.5.8, 3.2.6, 3.3.7, 3.3.8; checklist com teste por critério em `components-checklists.md` "WCAG 2.2 AA").
 
 ## Notas de fidelidade
 - `DfgcqeMBPCU`: a legenda é sobre dark patterns, mas o vídeo mostra micro-interações. As versões honestas são **(complemento)**.

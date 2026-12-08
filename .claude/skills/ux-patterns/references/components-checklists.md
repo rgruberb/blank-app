@@ -75,7 +75,7 @@ Gancho: "Find the crop tool. Found it yet?" Uma barra de 12 ícones parece lenta
 ## 8. Micro-interações em slow-mo (vídeo de `DfgcqeMBPCU`)
 O áudio e os frames deste reel mostram "More smooth details, in slow-mo (part 6)". A legenda fala de dark patterns (veja `dark-patterns.md`). Valores exibidos nos frames:
 - **Bottom sheet**: segue o dedo e faz snap em **146px** com **overshoot de 7px**; a página escurece.
-- **Tooltip**: cresce da seta, escala **50% → 100%** a partir da seta.
+- **Tooltip**: cresce da seta, com `transform-origin` na seta. O reel mostra 50% → 100%; a regra atual é a pré-escala **0,98 → 1** (abaixo de 0,9 vira zoom), ver `ui-motion` → `micro-interactions.md` §23 e "Overlays acessíveis" abaixo.
 - **Typing dots**: 3 pontos em onda, **100ms** de defasagem; depois a bolha se abre na mensagem.
 - **Toast**: entra subindo **64px**; o anterior recua para **92%** e forma uma pilha.
 - **File drop**: o arquivo sobe a **110%**, a zona brilha e ele pousa a **55%**.
@@ -182,3 +182,91 @@ Fix 2 "Big numbers": **uma linha, tamanho com teto** — `white-space: nowrap; f
   (CSS `corner-shape: squircle` onde houver suporte; senão, SVG).
 - **Onboarding por convite e dicas em sequência** (`DgX7LReu6JN`): convite com 3 formas de entrar; tooltips numerados
   "n de 3" sobre as ações rápidas da home. Restante do vídeo é falado e não foi verificado.
+
+## WCAG 2.2 AA
+A régua das skills é **WCAG 2.2 AA**. Os critérios novos da 2.2, cada um com um teste rápido (comparativo 12/2026:
+ui-ux-pro-max, plugin87). Contraste e alvo de 24px já estão em `typography-and-touch.md`; anel de foco na seção
+"Anel de foco e camadas de estado" abaixo.
+
+| Critério | Regra | Teste |
+|---|---|---|
+| **2.4.11 Foco não encoberto** | Header fixo, banner de cookie, chat flutuante e overlay não escondem o controle focado. `scroll-padding-top` com a altura do header fixo | Tab pela página inteira com o header fixo e o banner abertos: o anel aparece sempre |
+| **2.5.7 Arrastar** | Todo arraste feito pelo autor tem alternativa de **um ponteiro e de teclado**: setas, "Mover para cima/baixo" no menu da linha, `select` | Reordenar, mover card e ajustar slider sem arrastar |
+| **2.5.8 Tamanho do alvo** | Piso de **24px** (meta 44) | `typography-and-touch.md` §1 |
+| **3.2.6 Ajuda consistente** | Ajuda, contato ou chat ficam **no mesmo lugar** em todas as telas do fluxo | Percorrer o fluxo e conferir a posição do link de ajuda |
+| **3.3.7 Não pedir de novo** | O que a pessoa já informou no mesmo processo vem preenchido ou selecionável ("Mesmo endereço da entrega") | Passar do checkout ao pagamento sem digitar nada duas vezes |
+| **3.3.8 Login acessível** | Colar liberado, gerenciador de senha funcionando (`autocomplete` certo), **passkey** ou link por e-mail, botão "Mostrar senha", sem CAPTCHA de quebra-cabeça | Entrar colando a senha do gerenciador e usando passkey |
+
+Arraste com alternativa deixa de ser complemento: é critério AA. Login e formulário: veja também "Formulário depois do
+erro" (colar e formato tolerante).
+
+## Overlays acessíveis
+Tooltip, modal/sheet e diálogo destrutivo (comparativo 12/2026: Radix, plugin87, shadcn, antd, oil). O motion de
+entrada (pré-escala, distância, origem) está em `ui-motion` → `micro-interactions.md` §23.
+
+**Tooltip**
+- [ ] Atraso de **700 ms** no primeiro; o vizinho abre **sem atraso** enquanto a janela de **300 ms** está aberta
+  (Radix). Em ícone sem rótulo pode ser **300–500 ms**.
+- [ ] Animação **≤ 100–150 ms** (`--dur-overlay`); saída imediata, **≤ 50 ms**.
+- [ ] Abre no foco **por teclado** (não no foco por clique); fecha no blur, no clique, ao rolar e com **Esc**.
+- [ ] O mouse pode passar por cima do tooltip sem ele sumir (WCAG 1.4.13: dispensável, "hoverable", persistente).
+- [ ] **Nunca no toque**: no mobile use rótulo visível.
+- [ ] Nada interativo nem essencial dentro; se precisa de link ou botão, é **popover**. `aria-describedby` no gatilho;
+  largura máx. **~240px**.
+
+**Modal e sheet com fundo**
+- [ ] Foco **preso** dentro; o resto da página `inert` (ou `aria-hidden`); scroll do fundo **travado**.
+- [ ] Foco inicial no primeiro elemento tabulável, ignorando links.
+- [ ] **Esc fecha** e o foco **volta ao gatilho** (guarde o `lastTrigger`; nunca deixe o foco cair no `body`).
+- [ ] **Título obrigatório**, ligado por `aria-labelledby`.
+- [ ] Feche por `transitionend` ou máquina de estados, não por `setTimeout` com a duração da animação.
+- [ ] Um primitivo de modal reutilizado no app todo, não um por tela.
+
+**Diálogo destrutivo**
+- [ ] `role="alertdialog"`, com **foco inicial em Cancelar**; nunca foque o botão destrutivo.
+- [ ] **Clique fora não fecha**; Esc equivale a Cancelar.
+- [ ] O destrutivo tem variante própria, com **a mesma cor de perigo em todo lugar** (gatilho e diálogo); nunca a cor do
+  primário. "Excluir" azul é bug.
+- [ ] Irreversível de alto impacto (apagar workspace): pedir para **digitar o nome**. Se a ação é reversível, prefira
+  "Desfazer" no toast a confirmar antes.
+
+## Anel de foco e camadas de estado
+**Anel de foco** (comparativo 12/2026: Material 3, Spectrum S2, plugin87)
+- [ ] Espessura **2–3px** (Spectrum 2, Material 3), **offset 2px**, contraste **≥ 3:1** com o fundo adjacente.
+- [ ] Só em `:focus-visible`: aparece no teclado, não no clique. Continua igual com reduced motion.
+- [ ] Nunca `outline: none` sem substituto.
+- [ ] Header fixo não cobre o foco: `scroll-padding-top` com a altura do header (2.4.11). Em scroller horizontal,
+  `scroll-padding-inline` (§14, abas roláveis).
+
+```css
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; } /* --focus com ≥ 3:1 sobre o fundo */
+html { scroll-padding-top: var(--header-h); }
+```
+
+**Camadas de estado** (Material 3, `_md-sys-state.scss`): a cor do conteúdo sobre a superfície, com esta opacidade. O
+mesmo token em toda a UI.
+
+| Estado | Camada | Junto com |
+|---|---|---|
+| Hover | **8%** | só com `@media (hover: hover) and (pointer: fine)` |
+| Focus | **10%** | + anel de foco |
+| Pressed | **10%** | + press graduado (`ui-motion`) |
+| Drag | **16%** | + lift **105%** |
+| Disabled | **38%** no conteúdo | + o porquê (§2, regra 6) |
+
+Atenção: a versão antiga do M3 usava 12% em focus e pressed; hoje são **10%**. Estado nunca só pela cor de fundo: o anel
+e o texto também mudam.
+
+## Formulário depois do erro
+Complementa o checklist de formulário do §12 (validação no blur, erro ao lado do campo). Fonte: comparativo 12/2026,
+ui-ux-pro-max (`keep-input-on-error`, `error-summary`, `forgiving-formats`, `allow-paste`).
+- [ ] Ao enviar com erro, um **resumo focável no topo** ("2 campos precisam de correção") com **link para cada campo**,
+  e o foco vai para ele.
+- [ ] **Manter tudo o que foi digitado**: nunca limpar nem resetar o formulário depois do erro.
+- [ ] **Formato tolerante**: ignorar espaços, pontos, traços, barras e parênteses em número e código. Aceitar **CPF**
+  (`123.456.789-09` ou `12345678909`), **CNPJ** (`12.345.678/0001-95` ou `12345678000195`), **CEP** (`01310-100` ou
+  `01310100`) e **telefone** (`(11) 91234-5678`, `11 912345678` ou `+55 11 91234-5678`) **com ou sem pontuação**.
+  Normalize ao salvar e formate ao exibir (Postel, `ux-laws.md`). Máscara não pode rejeitar o que foi colado.
+- [ ] **Nunca bloquear colar**: senha, confirmação de e-mail, código de verificação, chave e código Pix.
+- [ ] Avisar antes de sair com alterações não salvas.
+- [ ] O erro diz **como corrigir** ("Use 8 dígitos do CEP"), sem culpar a pessoa.

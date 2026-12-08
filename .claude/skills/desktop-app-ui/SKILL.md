@@ -57,7 +57,8 @@ Se o projeto é de um setor, abra primeiro a skill `segmento-*` correspondente.
   1440px, o contexto vira painel lateral recolhível (breakpoints abaixo). **Master-detail** (Invelo `11_invelo_R4-12`)
   é a versão de 2 colunas: lista ≈ 1/3 e o documento editável ≈ 2/3, sem sair da lista.
 - **Modal só para decisão curta** (escolher 1 de N, confirmar 1 ação, 1 campo): ≈ 440–480px, 2 botões (cancelar +
-  ação). Tudo o que dá para fazer na tela fica na tela (Pitchlark, Crextio, Ventus).
+  ação). Tudo o que dá para fazer na tela fica na tela (Pitchlark, Crextio, Ventus). Foco, `inert`, Esc e título do
+  modal seguem `../ux-patterns/references/components-checklists.md` § "Overlays acessíveis".
 - **Colapso**: sidebar larga ↔ rail com tooltip em cada ícone e badges preservados (`DfMH6YTTcwx`). Lembre a escolha
   do usuário entre sessões **(complemento)**.
 - Topbar: título da página + subtítulo de contexto à esquerda; filtros, período e **um** CTA à direita; busca/comando
@@ -123,7 +124,8 @@ Se o projeto é de um setor, abra primeiro a skill `segmento-*` correspondente.
 
 **5. Hover, foco e estados**
 - Hover é sinal de clicável e lugar de ações secundárias da linha, **nunca o único caminho** para uma ação
-  **(complemento)**. Tooltips em ícones sem label.
+  **(complemento)**. Tooltips em ícones sem label; tempo, teclado e toque do tooltip em
+  `components-checklists.md` § "Overlays acessíveis".
 - **Focus ring sempre visível**, nunca `outline: none` (`components-checklists.md` §2); use `:focus-visible`
   **(complemento)**. Disabled explica o porquê.
 - Todo componente com estados vazio, carregando (skeleton), erro, texto longo e "nenhum resultado"
@@ -137,12 +139,30 @@ Se o projeto é de um setor, abra primeiro a skill `segmento-*` correspondente.
   menus; `?` abre a lista de atalhos **(complemento)**. Não roube atalhos do sistema/navegador (⌘W, ⌘T, Ctrl+F)
   **(complemento)**.
 
+### Teclado por widget
+Cada widget composto é **1 tab stop**: Tab entra e sai do widget, as setas andam dentro dele. Use **roving
+tabindex** (o item ativo tem `tabindex="0"`, os outros `-1`) ou `aria-activedescendant`. Typeahead: digitar leva ao
+item que começa com as letras e o buffer **zera depois de 1 s** sem tecla. `Esc` fecha o que abriu e devolve o foco ao
+gatilho (comparativo 12/2026: a07 L4, Radix, padrões APG do plugin87).
+
+| Widget | Setas | Home/End | Typeahead | Enter/Espaço | Esc |
+|---|---|---|---|---|---|
+| **Tabs** | ←/→ trocam a aba; **ativação automática** por padrão, com loop do fim ao início. **Ativação manual** (seta só move o foco) quando o painel é caro de carregar | 1ª / última aba | — | ativa a aba no modo manual | — |
+| **Menu** | ↑/↓ entre itens com loop; → abre submenu, ← fecha | 1º / último (PageUp/PageDown também) | sim | executa o item | fecha e volta ao gatilho |
+| **Listbox / Select** | ↑/↓ movem a opção | 1ª / última | sim | escolhe a opção | fecha sem mudar (Select) |
+| **Combobox** | o foco fica no input; ↓ abre a lista e move, ↑ volta | no input, movem o cursor do texto | é o próprio texto digitado | escolhe a opção | fecha a lista |
+| **Toolbar** | ←/→ entre os controles | 1º / último | — | aciona o controle | — |
+| **Tree** | ↑/↓ entre nós visíveis; → expande ou entra no filho, ← recolhe ou sobe ao pai | 1º / último nó visível | sim | ativa o nó | — |
+| **Grid / tabela** | setas entre células | início / fim da linha | — | ativa ou edita a célula | sai da edição |
+| **Slider** | ±1 passo; **Shift+seta ou PageUp/PageDown = 10×** | mínimo / máximo | — | — | — |
+| **Radio** | setas movem **e** marcam; o grupo é 1 tab stop | — | — | Espaço marca | — |
+
 **7. Menus de contexto, drag-and-drop, multi-seleção**
 - Clique direito replica ações que já existem em outro lugar (botão `⋯` na linha) **(complemento)**.
 - Drag-and-drop: drop zone reage antes do drop (borda, glow, "Release to upload"), progresso honesto com % e tempo,
   fila independente, retry inline (`ui-motion` `micro-interactions.md` §10). Arraste que muda valor mostra o
   resultado em tempo real ("Drag to extend · 4 nights") (`components-checklists.md` §8). Sempre com alternativa por
-  teclado/menu **(complemento)**.
+  teclado/menu, como "Mover para cima/baixo" no menu da linha (WCAG 2.2 AA 2.5.7; comparativo 12/2026: a07 L12).
 - Multi-seleção: checkbox na linha, Shift+clique para intervalo, ⌘/Ctrl+clique para alternar, barra de ações em
   massa com contagem ("3 selected") e desfazer **(complemento)**.
 
@@ -222,7 +242,8 @@ Se o projeto é de um setor, abra primeiro a skill `segmento-*` correspondente.
 - [ ] Uma escala tipográfica (1,2), corpo 14 e controle 32 no Trabalho (×1,25 no toque), espaçamento na grade de 8,
       densidade coerente com o uso.
 - [ ] Tabela: cabeçalho fixo, total visível, estado na URL, back restaura posição, virtualização se precisar.
-- [ ] Tudo alcançável por Tab, foco visível, `Esc` fecha, ⌘K funciona, atalhos aparecem no tooltip.
+- [ ] Tudo alcançável por Tab, 1 tab stop por widget com setas dentro (§6 "Teclado por widget"), foco visível,
+      `Esc` fecha, ⌘K funciona, atalhos aparecem no tooltip.
 - [ ] Ações de hover e de clique direito também existem num botão visível.
 - [ ] Vazio, carregando, erro, texto longo e "nenhum resultado" desenhados.
 - [ ] Cobertura completa (kit de 30 telas, rodada 14 `14_fieldnote`): 404 dentro do shell, modal, menu de contexto,

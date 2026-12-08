@@ -11,6 +11,10 @@ Código próprio implementando os padrões das fontes. Os valores vêm das fonte
   --press-scale-wide: 0.99;       /* card e botão largo ≥ 200px */
   --lift-scale: 1.05;             /* drag / long press */
   --dur-press: 160ms;             /* 100–160 ms; feedback em 0 ms; Dfvja0XCyIi */
+  --dur-hover-in: 150ms;          /* hover: entrada; só com ponteiro fino (§15) */
+  --dur-hover-out: 120ms;         /* hover: saída; nunca atrasar */
+  --hover-lift: -2px;             /* um filho sobe 2px; o card fica parado */
+  --hover-zoom: 1.03;             /* foto dentro de overflow: hidden */
   --dur-toggle: 100ms;            /* switch/checkbox; sobrescreve os 350 ms com bounce de ext-transitions-dev */
   --dur-overlay: 150ms;           /* tooltip, menu, dropdown, popover: 100–150 ms */
   --dur-modal: 220ms;             /* modal e dialog: 200–250 ms */
@@ -19,12 +23,18 @@ Código próprio implementando os padrões das fontes. Os valores vêm das fonte
   --dur-icon: 300ms;
   --dur-expand: 350ms;            /* ease-out; só painel grande e card que expande */
   --dur-success: 470ms;
+  --dur-hold-confirm: 2000ms;     /* segurar para confirmar: 1–2 s (HoldButton 2000); cancela ao soltar ou mover > 8px */
   --dur-nav-site: 350ms;          /* menu e navegação do site: teto */
   --dur-reveal: 700ms;            /* só o momento de vitrine; UI de trabalho ≤ 500 ms */
   --stagger-tight: 70ms;
   --stagger: 100ms;               /* só lista curta */
   --stagger-max: 7;               /* teto ~500 ms: 7 × 70 ms; o resto entra junto */
-  --enter-distance: 8px;
+  --scale-modal: 0.96;            /* pré-escala de entrada; < 0,9 vira zoom (comparativo 12/2026: transitions-polish) */
+  --scale-menu: 0.97;             /* menu, dropdown, popover */
+  --scale-tooltip: 0.98;
+  --shift-swap: 4px;              /* troca de texto */
+  --enter-distance: 8px;          /* padrão; reveal de seção ≤ 8px */
+  --shift-reveal: 12px;           /* texto revelado dentro de componente; > 40px só drawer */
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);       /* curva padrão, entrada e saída */
   --ease-in: cubic-bezier(0.55, 0, 1, 0.45);        /* só o que sai da tela inteira (complemento) */
   --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
@@ -35,7 +45,9 @@ Código próprio implementando os padrões das fontes. Os valores vêm das fonte
      Não use `animation-duration: 1ms !important` + `transition-duration: 120ms !important` em `*`:
      o transform continua animando em 120 ms e o fade some. */
   :root { --press-scale-icon: 1; --press-scale: 1; --press-scale-wide: 1; --lift-scale: 1;
-          --enter-distance: 0px; --stagger: 0ms; --stagger-tight: 0ms; }
+          --enter-distance: 0px; --stagger: 0ms; --stagger-tight: 0ms;
+          --hover-lift: 0px; --hover-zoom: 1; --scale-modal: 1; --scale-menu: 1; --scale-tooltip: 1;
+          --shift-swap: 0px; --shift-reveal: 0px; }
   *, *::before, *::after { animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
 }
 @keyframes fade-in { from { opacity: 0; } }
@@ -294,3 +306,76 @@ Itens da legenda "10 ajustes finos de design"; valores entre parênteses são co
 .carousel { mask-image: linear-gradient(90deg, transparent, #000 24px, #000 calc(100% - 24px), transparent); }
 ```
 Outros itens da mesma lista, sem código: espessura do traço do ícone combinando com o peso da fonte; desfoque curto na troca de ícone (SKILL regra 10); superfícies **mais claras** para elevar no modo escuro (igual a `ux-patterns` → `typography-and-touch.md` §4).
+
+## 15. Hover, superfície, loop e teclado (comparativo 12/2026)
+Regras em `micro-interactions.md` §22–24 e `animation-profiles.md` ("Valem em qualquer perfil").
+
+**Guard de hover:** o card fica parado e o filho se move; entrada 150 ms, saída 120 ms, sem atraso na saída.
+```css
+.card__surface { transition: transform var(--dur-hover-out) var(--ease-out); }   /* saída: estado base */
+.card__media img { transition: transform var(--dur-hover-out) var(--ease-out); }
+@media (hover: hover) and (pointer: fine) {
+  .card:hover .card__surface { transform: translateY(var(--hover-lift)); transition-duration: var(--dur-hover-in); }
+  .card:hover .card__media img { transform: scale(var(--hover-zoom)); transition-duration: var(--dur-hover-in); }
+}
+.card__media { overflow: hidden; }
+```
+A media query falha em notebook com toque e iPad com trackpad; no React, `useHover` do React Aria (`pointerType === 'mouse'`).
+Atraso de intenção, se houver, só dentro do `:hover` (`transition-delay`), nunca no estado base.
+
+**Superfície com pré-escala e origem:** entra do lado do gatilho. `data-side` é o lado em que a superfície abriu
+(Radix e Floating UI expõem algo assim).
+```css
+.menu    { --s: var(--scale-menu);    --d: var(--enter-distance); --t: var(--dur-overlay); }
+.tooltip { --s: var(--scale-tooltip); --d: var(--shift-swap);     --t: var(--dur-overlay); }
+.modal   { --s: var(--scale-modal);   --d: 0px;                   --t: var(--dur-modal); transform-origin: center; }
+.menu, .tooltip, .modal {
+  opacity: 0; transform: translate(var(--x, 0), var(--y, 0)) scale(var(--s));
+  transition: opacity var(--dur-exit) var(--ease-out), transform var(--dur-exit) var(--ease-out);
+}
+[data-side="bottom"] { --y: calc(var(--d) * -1); transform-origin: top; }    /* abaixo do gatilho: desce */
+[data-side="top"]    { --y: var(--d);            transform-origin: bottom; } /* acima: sobe */
+[data-side="right"]  { --x: calc(var(--d) * -1); transform-origin: left; }
+[data-side="left"]   { --x: var(--d);            transform-origin: right; }
+.is-open { opacity: 1; transform: none; transition-duration: var(--t); }
+```
+Para alinhar ao canto do botão, combine (`transform-origin: top left`). Sem blur aqui: blur de 2–3px só em troca de
+conteúdo, nunca em fade simples nem em troca de tema.
+
+**Botão de pausa e loop que para:** loop > 5 s com botão (≥ 32px, WCAG 2.2.2); para no foco e no hover
+(carrossel, faixa de logos), fora da tela e com a aba oculta; parado com reduced motion.
+```html
+<div class="marquee" data-loop>
+  <button class="loop-toggle" type="button" aria-pressed="false">Pausar</button>
+  <div class="marquee__track">…</div>
+</div>
+```
+```css
+.marquee__track { animation: marquee 30s linear infinite; }
+.marquee[data-paused] .marquee__track,
+.marquee:hover .marquee__track, .marquee:focus-within .marquee__track { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .marquee__track { animation: none; } }
+.loop-toggle { min-width: 32px; min-height: 32px; }   /* no toque, o alvo de ux-patterns (44pt/48dp) */
+```
+```js
+document.querySelectorAll('[data-loop]').forEach(el => {
+  let user = false, visible = true;
+  const btn = el.querySelector('.loop-toggle');
+  const sync = () => el.toggleAttribute('data-paused', user || !visible || document.hidden);
+  btn.addEventListener('click', () => {
+    user = !user; btn.setAttribute('aria-pressed', user); btn.textContent = user ? 'Continuar' : 'Pausar'; sync();
+  });
+  new IntersectionObserver(([e]) => { visible = e.isIntersecting; sync(); }).observe(el);   // fora da tela
+  document.addEventListener('visibilitychange', sync);                                       // aba oculta
+});
+```
+Em WebGL, o mesmo `sync` para o `requestAnimationFrame`, e `renderer.setPixelRatio(Math.min(devicePixelRatio, 2))`.
+
+**Press no `keydown`:** Enter e Espaço dão o mesmo press do §1.
+```js
+const KEYS = ['Enter', ' '];
+btn.addEventListener('keydown', e => { if (KEYS.includes(e.key) && !e.repeat) btn.classList.add('is-pressed'); });
+['keyup', 'blur'].forEach(t => btn.addEventListener(t, () => btn.classList.remove('is-pressed')));
+```
+No Motion, `whileTap` já responde a Enter e torna o elemento focável. Em `<div role="button">`, o clique pelo teclado é
+com você (complemento).

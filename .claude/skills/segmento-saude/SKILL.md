@@ -84,6 +84,7 @@ Linguagem: frase curta, uma instrução por vez, sem jargão clínico sem explic
 **Acessibilidade (público idoso e ansioso)**
 - Corpo 19px a partir de 641px / 16px abaixo (NHS ✅); contraste forte (4,5:1 mínimo, `ux-patterns`); botões grandes
   (≥ 44pt/48dp; ação primária ~2 cm, NN/g); instruções passo a passo; alternativa por telefone (inferência).
+- WCAG 2.2 AA (`ux-patterns` → `components-checklists.md` § "WCAG 2.2 AA"): login e código de confirmação aceitam colar; não peça de novo dado já informado (CPF, convênio); foco nunca coberto por barra fixa.
 - Rótulo sempre fora do campo; erro ao lado do campo com texto (NN/g §5). Verificação de contraste dos produtos
   citados: **não feita**.
 

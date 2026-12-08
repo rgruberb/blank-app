@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T16:26:34Z",
+ "generated_at": "2026-12-08T19:36:17Z",
  "theme_skills": [
   "design-direction",
   "dashboard-ui",
@@ -28,17 +28,17 @@
     "palette": "1. Paleta — fundo branco/quase branco, texto quase preto, UMA cor de marca para ação. Medidos (10B): - Evite (inferência): verde/vermelho puros como único sinal de ganho/perda; cor de marca saturada como fundo de área cheia de números; CTA vermelho igual à cor de alerta. Marca verde? Diferencie do verde semântico (`../dashboard-ui/references/layout-patterns.md` §8). - Hex são de páginas de marketing; o produto logado pode diferir (não medido).",
     "typography": "2. Tipografia e números. Sans neutra/geométrica, com display próprio para títulos e neutra para texto (Inter em Wise, Revolut e Inter; famílias próprias em Nubank, Stripe `sohne-var`, Itaú). Pares sugeridos em `design-direction/references/typography-pairing.md`. - `font-variant-numeric: tabular-nums` em todo valor em coluna ou que muda; KPI em uma linha (`white-space: nowrap`) e ≤ ~30px no celular (`10A_Deq_kvJBI3g_1.jpg`: \"€5.3M\" quebrava em 48px). Uso de tabular nos produtos medidos: não verificado. - Corpo mínimo 16px no mobile (inferência). Valores alinhados à direita em tabela (`desktop-app-ui` regra 4).",
     "density": "3. Densidade. Média-baixa no varejo (uma ação por tela: Nubank, Wise, Revolut); média-alta em painel de negócio (Stripe Dashboard: listas, filtros, detalhe de objeto). Stripe Apps limita personalização de cor para manter contraste (docs ✅).",
-    "motion": "4. Motion. Perfil de animação sugerido: Baixo (`ui-motion/references/animation-profiles.md`). Aceitável: transição curta de estado, confirmação de sucesso, carregamento de saldo (tokens em `ui-motion`). Nunca animar (inferência): valor monetário contando na tela de confirmação, botão de confirmar que se move, aviso de custo/risco. Evite também valor monetário contando ao entrar na tela (saldo, total em aberto, KPI): os demos da rodada 11 levam de 0,6 a 1,5 s para mostrar o número final (`11_ventus_R3-08`, `11_invelo_R4-18`). Troque o valor direto ou com cross-fade ≤ 200 ms (`ui-motion` `micro-interactions.md`…",
-    "never_animate": "valor monetário contando na tela de confirmação, botão de confirmar que se move, aviso de custo/risco. Evite também valor monetário contando ao entrar na tela (saldo, total em aberto, KPI): os demos da rodada 11 levam de 0,6 a 1,5 s para mostrar o número final (`11_ventus_R3-08`, `11_invelo_R4-18`). Troque o valor…",
+    "motion": "4. Motion. Perfil de animação sugerido: Baixo (`ui-motion/references/animation-profiles.md`). Aceitável: transição curta de estado, confirmação de sucesso, carregamento de saldo (tokens em `ui-motion`). Nunca animar (inferência): valor monetário contando na tela de confirmação, botão de confirmar que se move, aviso de custo/risco, alerta pulsando. Evite também valor monetário contando ao entrar na tela (saldo, total em aberto, KPI): os demos da rodada 11 levam de 0,6 a 1,5 s para mostrar o número final (`11_ventus_R3-08`, `11_invelo_R4-18`). Troque o valor direto ou com cross-fade ≤ 200 ms (`ui-motion`…",
+    "never_animate": "valor monetário contando na tela de confirmação, botão de confirmar que se move, aviso de custo/risco, alerta pulsando. Evite também valor monetário contando ao entrar na tela (saldo, total em aberto, KPI): os demos da rodada 11 levam de 0,6 a 1,5 s para mostrar o número final (`11_ventus_R3-08`, `11_invelo_R4-18`).…",
     "data": "5. Dados, números e precisão. - R$ com separador brasileiro e sempre 2 casas; moeda estrangeira com código explícito (USD, EUR) e, se houver conversão, original e convertida lado a lado (Stripe Invoicing `€29,99 | $31,88`). - Crédito: taxa % a.m. e % a.a. + CET % a.a. antes do botão principal. - Rentabilidade: data da cota, período (mín. 12 meses para avaliar, exemplo Sicredi), \"líquida de taxas, não de impostos\" quando for o caso e \"rentabilidade passada não representa garantia de rentabilidade futura\". - Toda variação com sinal (+/−) além da cor; todo número com data/fonte; \"taxa variável\" sempre rotulada…",
     "trust": "6. Confiança. Bloco de segurança visível (Nubank \"Segurança é prioridade\", \"Me roubaram\"); faixa de 3 provas — volume, regulador com link, suporte 24/7 (Wise); selos só se verificáveis e de direito do produto (Monzo: prêmio + proteção de depósito); número de clientes (Nubank \"130 milhões\"). FGC \"onde couber\" é inferência.",
     "regulation": "7. Regulação (resumo; detalhe em `references/regulacao.md` — não é aconselhamento jurídico). CET em % a.a. na oferta/contratação de crédito (Res. CMN 4.881/2020; a 3.517/2007 está revogada); LGPD arts. 6º, 8º, 9º e 18 (finalidade, consentimento destacado, informação ostensiva, tela de direitos do titular); fundos: Res. CVM 175 (seção de material de divulgação, texto não lido); Anbima e CDC art. 54-B: não verificados.",
-    "accessibility": "8. Acessibilidade. Público amplo, inclui idosos e baixa literacia financeira (inferência): contraste alto nos valores (4,5:1 texto — `ux-patterns/references/typography-and-touch.md` §3); ganho/perda nunca só por cor; alvos grandes na confirmação (44pt/48dp, `mobile-app-ui` regra 1); siglas explicadas (CET, CDI, a.a., IOF).",
+    "accessibility": "8. Acessibilidade. WCAG 2.2 AA (`ux-patterns` → `components-checklists.md` § \"WCAG 2.2 AA\"): login com CPF, token e código Pix aceitam colar e gerenciador de senha (3.3.8), sem CAPTCHA de quebra-cabeça; não peça de novo o que já foi informado (3.3.7). Público amplo, inclui idosos e baixa literacia financeira (inferência): contraste alto nos valores (4,5:1 texto — `ux-patterns/references/typography-and-touch.md` §3); ganho/perda nunca só por cor; alvos grandes na confirmação (44pt/48dp, `mobile-app-ui` regra 1); siglas explicadas (CET, CDI, a.a., IOF).",
     "anti_patterns": [
      "Esconder tarifa/CET depois do botão principal; \"rentabilidade\" sem data nem período (inferência).",
      "Pré-selecionar seguro/upsell; botão de cancelar escondido; contagem regressiva falsa (inferência; catálogo geral em `../ux-patterns/references/dark-patterns.md`).",
      "Pedir CPF, renda ou documentos antes de mostrar valor/segurança (NN/g, Prominence-Interpretation, via busca).",
-     "Animar valor na confirmação; Buy maior que Sell (`dashboard-ui` §8); selo que o produto não tem direito de usar.",
+     "Animar valor na confirmação ou pulsar alerta; Buy maior que Sell (`dashboard-ui` §8); selo que o produto não tem direito de usar.",
      "Cor de marca em fundo de tabela; vermelho de CTA = vermelho de alerta; número de KPI quebrando linha.",
      "Citar a Res. CMN 3.517/2007 (revogada) como base do CET."
     ]
@@ -156,7 +156,7 @@
     "data": "Dados e números (inferência sobre a ficha) - Dose, data e hora sempre com unidade e fuso; datas completas `dd/mm/aaaa`; hora de início da teleconsulta. - Resultado de exame com faixa de referência e data da coleta; fora da faixa = cor + ícone + texto, nunca só cor. - Valor em risco em R$ junto do item (guia de convênio vencendo, 10A `DgAqhGGDBws`).",
     "trust": "Confiança - Profissional verificável: CRM e UF visíveis; política de privacidade; canal humano (telefone/chat). - Sem selo que sugira garantia de resultado (publicidade médica, via busca, 🔒). Sem urgência falsa. - Pedido de dado sensível só depois de entregar valor (NN/g nível 4, `ux-patterns/references/nng-research.md` §8).",
     "regulation": "Regulação (resumo; detalhe e status em `references/regulacao.md` — não é aconselhamento jurídico/médico) - LGPD art. 5º II: dado \"referente à saúde\" é sensível → trate toda informação clínica como sensível. ✅ - LGPD art. 11 I: consentimento \"de forma específica e destacada, para finalidades específicas\" → caixa própria, não embutida nos termos gerais, nunca pré-marcada. ✅ - LGPD art. 11 §4º: veda compartilhar dado de saúde entre controladores (há ressalvas não lidas) → nada de \"compartilhar com parceiros\" por padrão. ✅ parcial - CFM 2.314/2022 (telemedicina) e 2.336/2023 (publicidade): só por notícias 🔒 → termo…",
-    "accessibility": "Acessibilidade (público idoso e ansioso) - Corpo 19px a partir de 641px / 16px abaixo (NHS ✅); contraste forte (4,5:1 mínimo, `ux-patterns`); botões grandes (≥ 44pt/48dp; ação primária ~2 cm, NN/g); instruções passo a passo; alternativa por telefone (inferência). - Rótulo sempre fora do campo; erro ao lado do campo com texto (NN/g §5). Verificação de contraste dos produtos citados: não feita.",
+    "accessibility": "Acessibilidade (público idoso e ansioso) - Corpo 19px a partir de 641px / 16px abaixo (NHS ✅); contraste forte (4,5:1 mínimo, `ux-patterns`); botões grandes (≥ 44pt/48dp; ação primária ~2 cm, NN/g); instruções passo a passo; alternativa por telefone (inferência). - WCAG 2.2 AA (`ux-patterns` → `components-checklists.md` § \"WCAG 2.2 AA\"): login e código de confirmação aceitam colar; não peça de novo dado já informado (CPF, convênio); foco nunca coberto por barra fixa. - Rótulo sempre fora do campo; erro ao lado do campo com texto (NN/g §5). Verificação de contraste dos produtos citados: não feita.",
     "anti_patterns": [
      "Consentimento de compartilhamento pré-marcado ou dentro dos termos gerais (contraria art. 11 I).",
      "Esconder o termo da teleconsulta; \"antes e depois\" sem complicações; promessa de resultado.",
@@ -193,9 +193,38 @@
      "Juridiquês sem explicação; prazo só em cor; contagem regressiva falsa.",
      "Botão \"Assinar\" sem revisão do documento; tipo e efeito da assinatura escondidos.",
      "Site de escritório com preço/desconto como gancho, \"resultados garantidos\", vitórias e casos, logo da OAB, luxo.",
+     "Seguir template ou catálogo estrangeiro de \"law firm\" (`ui-ux-pro-max` e similares): eles pedem \"case results\" e dourado de autoridade (\"authority navy + trust gold\"). No Brasil, resultados e casos são proibidos…",
      "Animação em documento aberto, em prazo ou no botão de assinar.",
      "Assistente de IA no lugar do trabalho (Mara Bureau o põe ao lado, não por cima)."
     ]
+   }
+  },
+  {
+   "code": "CRI",
+   "name": "Criativo",
+   "skill": null,
+   "count": 17,
+   "counts": {
+    "templates": 0,
+    "components": 0,
+    "references": 17
+   },
+   "rules": {
+    "tone": "Referências criativas e fora do padrão (apps, sites e dashboards; parte são conceitos do Dribbble, marcados com a tag \"conceito\"). Servem de ideia de layout, forma e data viz, não de regra: aplique por cima as regras do segmento do produto e a identidade própria (paleta, fontes, ícones)."
+   }
+  },
+  {
+   "code": "APL",
+   "name": "Estilo Apple",
+   "skill": null,
+   "count": 4,
+   "counts": {
+    "templates": 0,
+    "components": 0,
+    "references": 4
+   },
+   "rules": {
+    "tone": "Referências no estilo Apple (iOS 26, macOS Tahoe, apps premiados no Apple Design Awards e sites com a linguagem de apple.com): hierarquia por tipografia, respiro, materiais e cor só no acento. SF Pro e SF Symbols só valem em app para plataforma Apple; na web, Android e Windows use fonte e ícones abertos."
    }
   },
   {
@@ -4750,13 +4779,6 @@
      "h": 1920,
      "t": 10.25,
      "orig": "referencias/reels/Dd9nhiOyrZU/frame-3.jpg"
-    },
-    {
-     "src": "media/REF-0002/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 16.25,
-     "orig": "referencias/reels/Dd9nhiOyrZU/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0002/1.jpg",
@@ -4796,7 +4818,7 @@
    "author": "@designmotionhq",
    "author_name": "UX Patterns · Design + Motion",
    "url": "https://www.instagram.com/reel/DXRpZTTMr9a/",
-   "what": "Toasts: posições desktop/mobile/centro, timing 4s/7s/até ack, stacking spring 180/20, borda colorida",
+   "what": "Toasts: posições desktop/mobile/centro, timing 4s/7s/até ack e borda colorida no post (regra atual: info 6s, sem borda esquerda, `desktop-patterns.md` §8), stacking spring 180/20",
    "when": "Layout e estados de toast",
    "caption": "Toasts make you app feel reactive. #motiondesign #design #uidesign",
    "segment": "GER",
@@ -4849,13 +4871,6 @@
      "h": 1280,
      "t": 30.25,
      "orig": "referencias/reels/DXRpZTTMr9a/frame-3.jpg"
-    },
-    {
-     "src": "media/REF-0012/4.jpg",
-     "w": 720,
-     "h": 1280,
-     "t": 42.25,
-     "orig": "referencias/reels/DXRpZTTMr9a/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0012/1.jpg",
@@ -5211,13 +5226,6 @@
      "h": 1920,
      "t": 74.25,
      "orig": "referencias/reels/De4B0UxPXIk/frame-3.jpg"
-    },
-    {
-     "src": "media/REF-0023/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 106.75,
-     "orig": "referencias/reels/De4B0UxPXIk/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0023/1.jpg",
@@ -5309,13 +5317,6 @@
      "h": 1920,
      "t": 9.75,
      "orig": "referencias/reels/Deoi1WhP83h/frame-3.jpg"
-    },
-    {
-     "src": "media/REF-0026/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 13.25,
-     "orig": "referencias/reels/Deoi1WhP83h/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0026/thumb.webp",
@@ -5788,13 +5789,6 @@
      "h": 1920,
      "t": 33.25,
      "orig": "referencias/reels/DfP6EoLBtgg/frame-3.jpg"
-    },
-    {
-     "src": "media/REF-0032/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 47.25,
-     "orig": "referencias/reels/DfP6EoLBtgg/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0032/1.jpg",
@@ -5882,13 +5876,6 @@
      "h": 1920,
      "t": 30.75,
      "orig": "referencias/reels/DfTr-mwhZT3/frame-3.jpg"
-    },
-    {
-     "src": "media/REF-0034/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 41.25,
-     "orig": "referencias/reels/DfTr-mwhZT3/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0034/1.jpg",
@@ -5983,13 +5970,6 @@
      "h": 1080,
      "t": 12.75,
      "orig": "referencias/reels/DfV39ohhwAC/frame-3.jpg"
-    },
-    {
-     "src": "media/REF-0035/4.jpg",
-     "w": 1080,
-     "h": 1080,
-     "t": 20.75,
-     "orig": "referencias/reels/DfV39ohhwAC/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0035/1.jpg",
@@ -6087,13 +6067,6 @@
      "h": 1920,
      "t": 25.75,
      "orig": "referencias/reels/DfVOGNnzR_D/frame-3.jpg"
-    },
-    {
-     "src": "media/REF-0036/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 38.25,
-     "orig": "referencias/reels/DfVOGNnzR_D/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0036/1.jpg",
@@ -6180,13 +6153,6 @@
      "h": 1920,
      "t": 33.25,
      "orig": "referencias/reels/DfWjKQPhUbn/frame-3.jpg"
-    },
-    {
-     "src": "media/REF-0037/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 41.25,
-     "orig": "referencias/reels/DfWjKQPhUbn/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0037/1.jpg",
@@ -6272,13 +6238,6 @@
      "h": 1920,
      "t": 29.25,
      "orig": "referencias/reels/DfZkZZ4hkuV/frame-3.jpg"
-    },
-    {
-     "src": "media/REF-0038/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 36.75,
-     "orig": "referencias/reels/DfZkZZ4hkuV/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0038/1.jpg",
@@ -6366,13 +6325,6 @@
      "h": 1920,
      "t": 35.75,
      "orig": "referencias/reels/DfcwOHLh76I/frame-3.jpg"
-    },
-    {
-     "src": "media/REF-0040/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 48.25,
-     "orig": "referencias/reels/DfcwOHLh76I/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0040/thumb.webp",
@@ -6561,13 +6513,6 @@
      "h": 1920,
      "t": 29.25,
      "orig": "referencias/reels/DfgcqeMBPCU/frame-3.jpg"
-    },
-    {
-     "src": "media/REF-0043/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 46.25,
-     "orig": "referencias/reels/DfgcqeMBPCU/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0043/thumb.webp",
@@ -6750,13 +6695,6 @@
      "h": 1920,
      "t": 49.25,
      "orig": "referencias/reels/Dflzxq5Bqfj/frame-3.jpg"
-    },
-    {
-     "src": "media/REF-0045/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 69.75,
-     "orig": "referencias/reels/Dflzxq5Bqfj/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0045/thumb.webp",
@@ -6932,13 +6870,6 @@
      "h": 1920,
      "t": 7.75,
      "orig": "referencias/reels/DfvAY82DSvD/frame-3.jpg"
-    },
-    {
-     "src": "media/REF-0048/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 9.75,
-     "orig": "referencias/reels/DfvAY82DSvD/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0048/thumb.webp",
@@ -7032,13 +6963,6 @@
      "h": 1920,
      "t": 7.75,
      "orig": "referencias/reels/DfwavjimeIa/frame-3.jpg"
-    },
-    {
-     "src": "media/REF-0050/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 10.25,
-     "orig": "referencias/reels/DfwavjimeIa/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0050/thumb.webp",
@@ -7288,13 +7212,6 @@
      "h": 1920,
      "t": 9.25,
      "orig": "referencias/reels/Dfui4V5BMbz/frame-3.jpg"
-    },
-    {
-     "src": "media/REF-0055/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 11.25,
-     "orig": "referencias/reels/Dfui4V5BMbz/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0055/thumb.webp",
@@ -7385,13 +7302,6 @@
      "h": 1920,
      "t": 9.25,
      "orig": "referencias/reels/DfpCOjIB1Rb/frame-3.jpg"
-    },
-    {
-     "src": "media/REF-0056/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 11.25,
-     "orig": "referencias/reels/DfpCOjIB1Rb/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0056/thumb.webp",
@@ -7762,13 +7672,6 @@
      "h": 1920,
      "t": 8.25,
      "orig": "referencias/reels/Dfr9S5yhlvX/frame-3.jpg"
-    },
-    {
-     "src": "media/REF-0060/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 13.75,
-     "orig": "referencias/reels/Dfr9S5yhlvX/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0060/thumb.webp",
@@ -14752,13 +14655,6 @@
      "h": 1920,
      "t": 22.25,
      "orig": "referencias/reels/DdgPH-poGbJ/frame-3.jpg"
-    },
-    {
-     "src": "media/REF-0192/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 27.75,
-     "orig": "referencias/reels/DdgPH-poGbJ/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0192/1.jpg",
@@ -15098,13 +14994,6 @@
      "h": 1280,
      "t": 6.75,
      "orig": "referencias/reels/DfcPYMcjdp3/frame-3.jpg"
-    },
-    {
-     "src": "media/REF-0200/4.jpg",
-     "w": 720,
-     "h": 1280,
-     "t": 10.25,
-     "orig": "referencias/reels/DfcPYMcjdp3/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0200/1.jpg",
@@ -15345,13 +15234,6 @@
      "h": 1920,
      "t": 9.25,
      "orig": "referencias/reels/Dfy7T4GI8l3/frame-3.jpg"
-    },
-    {
-     "src": "media/REF-0205/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 12.75,
-     "orig": "referencias/reels/Dfy7T4GI8l3/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0205/thumb.webp",
@@ -15792,13 +15674,6 @@
      "h": 1920,
      "t": 11.25,
      "orig": "referencias/reels/DgN4mqisMGQ/frame-3.jpg"
-    },
-    {
-     "src": "media/REF-0213/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 15.25,
-     "orig": "referencias/reels/DgN4mqisMGQ/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0213/thumb.webp",
@@ -16678,13 +16553,6 @@
      "h": 1920,
      "t": 7.75,
      "orig": "referencias/reels/DgZ7gWltPDc/frame-3.jpg"
-    },
-    {
-     "src": "media/REF-0234/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 11.25,
-     "orig": "referencias/reels/DgZ7gWltPDc/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0234/thumb.webp",
@@ -16773,13 +16641,6 @@
      "h": 1920,
      "t": 10.25,
      "orig": "referencias/reels/DgaSd-PT3g4/frame-3.jpg"
-    },
-    {
-     "src": "media/REF-0235/4.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 12.25,
-     "orig": "referencias/reels/DgaSd-PT3g4/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0235/1.jpg",
@@ -16956,13 +16817,6 @@
      "h": 240,
      "t": 4.65,
      "orig": "referencias/reels/WA20261203a/frame-3.jpg"
-    },
-    {
-     "src": "media/REF-0237/4.jpg",
-     "w": 392,
-     "h": 240,
-     "t": 6.05,
-     "orig": "referencias/reels/WA20261203a/frame-4.jpg"
     }
    ],
    "thumb": "media/REF-0237/1.jpg",
@@ -17456,6 +17310,1277 @@
     "GER",
     "autor não identificado",
     "desktop",
+    "lista/tabela",
+    "mobile",
+    "print",
+    "referência"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "15_c4-32",
+   "name": "Linear Insights — analytics de projetos",
+   "author": "Linear",
+   "author_name": "",
+   "url": "https://linear.app/insights",
+   "what": "Fundo quase preto com tabela de contagem em que uma célula selecionada tem borda azul, ao lado de um beeswarm de pontos coloridos por tempo de conclusão com tooltip da issue.",
+   "when": "",
+   "caption": "Beeswarm mostra cada item individual em vez de média; viz discreta que vira ação (clicar no ponto abre a issue).",
+   "segment": "CRI",
+   "segments": [
+    "CRI"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-08T18:19:11Z",
+   "date_source": "triagem",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "15_c4-32_1.jpg",
+    "15_c4-32_2.jpg"
+   ],
+   "image": "referencias/prints/15_c4-32_1.jpg",
+   "doc": "docs/achados/rodada-15.md",
+   "screens": [
+    "dashboard",
+    "lista/tabela"
+   ],
+   "code": "REF-0241",
+   "media": [
+    {
+     "src": "media/REF-0241/1.jpg",
+     "w": 1200,
+     "h": 750,
+     "t": null,
+     "orig": "referencias/prints/15_c4-32_1.jpg"
+    },
+    {
+     "src": "media/REF-0241/2.jpg",
+     "w": 1200,
+     "h": 750,
+     "t": null,
+     "orig": "referencias/prints/15_c4-32_2.jpg"
+    }
+   ],
+   "thumb": "media/REF-0241/1.jpg",
+   "thumb_w": 1200,
+   "thumb_h": 750,
+   "loop": null,
+   "tags": [
+    "CRI",
+    "Linear",
+    "carrossel",
+    "dashboard",
+    "desktop",
+    "lista/tabela",
+    "referência"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "print",
+   "id_post": "15_c1-03",
+   "name": "The Outsiders Fitness Tracker — progresso de treino semanal",
+   "author": "Gentler Stories",
+   "author_name": "",
+   "url": "https://apps.apple.com/us/app/the-outsiders-fitness-tracker/id6751584800",
+   "what": "Grade escura em que cada semana é uma linha de bolhas azuis de tamanho proporcional à carga do dia, com total e variação (+107%, −59%) alinhados à direita.",
+   "when": "",
+   "caption": "Finalista ADA 2026 (Interaction): troca o gráfico de barras por uma matriz de bolhas que mostra ritmo e volume de uma vez — padrão de 'heatmap de bolhas' reaproveitável.",
+   "segment": "CRI",
+   "segments": [
+    "CRI"
+   ],
+   "platforms": [
+    "mobile"
+   ],
+   "skills": [],
+   "date_added": "2026-12-08T18:19:32Z",
+   "date_source": "triagem",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "15_c1-03_1.jpg"
+   ],
+   "image": "referencias/prints/15_c1-03_1.jpg",
+   "doc": "docs/achados/rodada-15.md",
+   "screens": [
+    "lista/tabela"
+   ],
+   "code": "REF-0242",
+   "media": [
+    {
+     "src": "media/REF-0242/1.jpg",
+     "w": 554,
+     "h": 1200,
+     "t": null,
+     "orig": "referencias/prints/15_c1-03_1.jpg"
+    }
+   ],
+   "thumb": "media/REF-0242/1.jpg",
+   "thumb_w": 554,
+   "thumb_h": 1200,
+   "loop": null,
+   "tags": [
+    "CRI",
+    "Gentler Stories",
+    "gamificação",
+    "lista/tabela",
+    "mobile",
+    "print",
+    "referência"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "print",
+   "id_post": "15_c1-06",
+   "name": "Harvee: Watch Stress Monitor — home de nível de estresse",
+   "author": "Peak Labs Ltd",
+   "author_name": "",
+   "url": "https://apps.apple.com/us/app/harvee-watch-stress-monitor/id6746194884",
+   "what": "Topo com mascote 3D de pelúcia fazendo exercício numa cena fotorrealista; abaixo, nível 'Normal' num slider e cards de sono com barras coloridas.",
+   "when": "",
+   "caption": "Finalista ADA 2026 (Social Impact): o estado fisiológico vira personagem 3D com humor variável, trocando o anel de score por emoção.",
+   "segment": "CRI",
+   "segments": [
+    "CRI"
+   ],
+   "platforms": [
+    "mobile"
+   ],
+   "skills": [],
+   "date_added": "2026-12-08T18:19:45Z",
+   "date_source": "triagem",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "15_c1-06_1.jpg"
+   ],
+   "image": "referencias/prints/15_c1-06_1.jpg",
+   "doc": "docs/achados/rodada-15.md",
+   "screens": [
+    "lista/tabela"
+   ],
+   "code": "REF-0243",
+   "media": [
+    {
+     "src": "media/REF-0243/1.jpg",
+     "w": 555,
+     "h": 1200,
+     "t": null,
+     "orig": "referencias/prints/15_c1-06_1.jpg"
+    }
+   ],
+   "thumb": "media/REF-0243/1.jpg",
+   "thumb_w": 555,
+   "thumb_h": 1200,
+   "loop": null,
+   "tags": [
+    "3D",
+    "CRI",
+    "Peak Labs Ltd",
+    "gráfico",
+    "lista/tabela",
+    "mobile",
+    "print",
+    "referência"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "print",
+   "id_post": "15_c1-12",
+   "name": "Opal: Screen Time Control — home de foco",
+   "author": "Opal OS",
+   "author_name": "",
+   "url": "https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "what": "Uma pedra opala 3D iridescente sobre um pedestal numa caverna escura é o herói da home; abaixo, score 94, tempo de tela e ícones de apps bloqueados.",
+   "when": "",
+   "caption": "Finalista ADA 2025 (Social Impact): a métrica vira uma gema 3D que evolui — recompensa material e premium no lugar do anel de progresso.",
+   "segment": "CRI",
+   "segments": [
+    "CRI"
+   ],
+   "platforms": [
+    "mobile"
+   ],
+   "skills": [],
+   "date_added": "2026-12-08T18:20:01Z",
+   "date_source": "triagem",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "15_c1-12_1.jpg"
+   ],
+   "image": "referencias/prints/15_c1-12_1.jpg",
+   "doc": "docs/achados/rodada-15.md",
+   "screens": [
+    "dashboard",
+    "lista/tabela"
+   ],
+   "code": "REF-0244",
+   "media": [
+    {
+     "src": "media/REF-0244/1.jpg",
+     "w": 554,
+     "h": 1200,
+     "t": null,
+     "orig": "referencias/prints/15_c1-12_1.jpg"
+    }
+   ],
+   "thumb": "media/REF-0244/1.jpg",
+   "thumb_w": 554,
+   "thumb_h": 1200,
+   "loop": null,
+   "tags": [
+    "3D",
+    "CRI",
+    "Opal OS",
+    "dashboard",
+    "lista/tabela",
+    "mobile",
+    "print",
+    "referência"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "print",
+   "id_post": "15_c3-08",
+   "name": "PSP Production — home de produtora",
+   "author": "Lynksen",
+   "author_name": "",
+   "url": "https://www.awwwards.com/sites/psp-production",
+   "what": "Vídeo de lancha em tela cheia com uma lista de trabalhos recentes em barras salmão horizontais sobrepostas, como um gráfico de barras; nav entre colchetes e rótulo do projeto em bloco preto no rodapé.",
+   "when": "",
+   "caption": "A lista de projetos vira barras de dados sobre o vídeo, um índice com cara de gráfico em vez de menu.",
+   "segment": "CRI",
+   "segments": [
+    "CRI"
+   ],
+   "platforms": [
+    "website"
+   ],
+   "skills": [],
+   "date_added": "2026-12-08T18:20:52Z",
+   "date_source": "triagem",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "15_c3-08_1.jpg"
+   ],
+   "image": "referencias/prints/15_c3-08_1.jpg",
+   "doc": "docs/achados/rodada-15.md",
+   "screens": [
+    "lista/tabela"
+   ],
+   "code": "REF-0245",
+   "media": [
+    {
+     "src": "media/REF-0245/1.jpg",
+     "w": 1200,
+     "h": 750,
+     "t": null,
+     "orig": "referencias/prints/15_c3-08_1.jpg"
+    }
+   ],
+   "thumb": "media/REF-0245/1.jpg",
+   "thumb_w": 1200,
+   "thumb_h": 750,
+   "loop": null,
+   "tags": [
+    "CRI",
+    "Lynksen",
+    "gráfico",
+    "lista/tabela",
+    "print",
+    "referência",
+    "website"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "print",
+   "id_post": "15_a2-15",
+   "name": "Mercury Weather — janela escura + previsão na barra de menus",
+   "author": "Triple Glazed Studios",
+   "author_name": "",
+   "url": "https://apps.apple.com/us/app/mercury-weather/id1621800675?platform=mac",
+   "what": "Janela escura com card azul translúcido 'Vancouver 75°' e gráficos de temperatura; no canto superior, um menu bar extra com previsão por hora e diária e botão 'Show Mercury'.",
+   "when": "",
+   "caption": "Menu bar extra que repete o vocabulário da janela principal para consulta rápida sem abrir o app.",
+   "segment": "APL",
+   "segments": [
+    "APL"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-08T18:21:56Z",
+   "date_source": "triagem",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "15_a2-15_1.jpg"
+   ],
+   "image": "referencias/prints/15_a2-15_1.jpg",
+   "doc": "docs/achados/rodada-15.md",
+   "screens": [],
+   "code": "REF-0246",
+   "media": [
+    {
+     "src": "media/REF-0246/1.jpg",
+     "w": 1200,
+     "h": 750,
+     "t": null,
+     "orig": "referencias/prints/15_a2-15_1.jpg"
+    }
+   ],
+   "thumb": "media/REF-0246/1.jpg",
+   "thumb_w": 1200,
+   "thumb_h": 750,
+   "loop": null,
+   "tags": [
+    "APL",
+    "Triple Glazed Studios",
+    "botão",
+    "desktop",
+    "gráfico",
+    "print",
+    "referência"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "print",
+   "id_post": "15_a2-19",
+   "name": "Reeder — Settings (dark) com escolha visual de layout",
+   "author": "Silvio Rizzi",
+   "author_name": "",
+   "url": "https://apps.apple.com/us/app/reeder/id6475002485?platform=mac",
+   "what": "Janela de Settings escura sobreposta ao app: sidebar com General, Display & Layout, Default Apps; painel com pop-up Appearance e opções de avatar/layout como miniaturas selecionáveis com contorno amarelo.",
+   "when": "",
+   "caption": "Preferência mostrada como miniatura do resultado (não só texto), com o acento do app marcando a escolha.",
+   "segment": "APL",
+   "segments": [
+    "APL"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-08T18:22:01Z",
+   "date_source": "triagem",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "15_a2-19_1.jpg"
+   ],
+   "image": "referencias/prints/15_a2-19_1.jpg",
+   "doc": "docs/achados/rodada-15.md",
+   "screens": [
+    "dashboard"
+   ],
+   "code": "REF-0247",
+   "media": [
+    {
+     "src": "media/REF-0247/1.jpg",
+     "w": 1200,
+     "h": 750,
+     "t": null,
+     "orig": "referencias/prints/15_a2-19_1.jpg"
+    }
+   ],
+   "thumb": "media/REF-0247/1.jpg",
+   "thumb_w": 1200,
+   "thumb_h": 750,
+   "loop": null,
+   "tags": [
+    "APL",
+    "Silvio Rizzi",
+    "dark mode",
+    "dashboard",
+    "desktop",
+    "mobile",
+    "print",
+    "referência",
+    "sidebar"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "print",
+   "id_post": "15_a2-24",
+   "name": "OmniFocus 4 — perspectiva com inspector (dark)",
+   "author": "The Omni Group",
+   "author_name": "",
+   "url": "https://apps.apple.com/us/app/omnifocus-4/id1542143627?platform=mac",
+   "what": "Janela escura com rail de ícones coloridos e badges, lista 'High Priority' com chips de data (Tomorrow em amarelo, Yesterday em vermelho), linha selecionada em azul e inspector à direita com Defer, Planned, Due (+1d, +1w, +1m) e Repeat.",
+   "when": "",
+   "caption": "Inspector com atalhos de data (+1d/+1w/+1m) e chips semânticos por cor: densidade de app pro dentro do HIG.",
+   "segment": "APL",
+   "segments": [
+    "APL"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-08T18:22:06Z",
+   "date_source": "triagem",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "15_a2-24_1.jpg"
+   ],
+   "image": "referencias/prints/15_a2-24_1.jpg",
+   "doc": "docs/achados/rodada-15.md",
+   "screens": [
+    "lista/tabela"
+   ],
+   "code": "REF-0248",
+   "media": [
+    {
+     "src": "media/REF-0248/1.jpg",
+     "w": 1200,
+     "h": 750,
+     "t": null,
+     "orig": "referencias/prints/15_a2-24_1.jpg"
+    }
+   ],
+   "thumb": "media/REF-0248/1.jpg",
+   "thumb_w": 1200,
+   "thumb_h": 750,
+   "loop": null,
+   "tags": [
+    "APL",
+    "The Omni Group",
+    "dark mode",
+    "desktop",
+    "lista/tabela",
+    "print",
+    "referência"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "print",
+   "id_post": "15_a1-04",
+   "name": "Mapas — Lugares Visitados (iOS 26) — sheet com categorias e cidades em…",
+   "author": "Apple",
+   "author_name": "",
+   "url": "https://www.apple.com/newsroom/2025/06/apple-elevates-the-iphone-experience-with-ios-26/",
+   "what": "Sheet \"Visited Places\" com selo BETA e botão fechar circular; seções \"By Category\" (tiles coloridos Dining/Travel/Nature com contagem) e \"By City\" (fotos com nome sobreposto), lista \"All Visits\" e campo de busca em vidro no rodapé.",
+   "when": "",
+   "caption": "Hierarquia por seções com título + chevron + subtítulo cinza, e mistura de tiles de cor sólida com fotografia sem perder ordem.",
+   "segment": "APL",
+   "segments": [
+    "APL"
+   ],
+   "platforms": [
+    "mobile"
+   ],
+   "skills": [],
+   "date_added": "2026-12-08T18:22:27Z",
+   "date_source": "triagem",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "15_a1-04_1.jpg"
+   ],
+   "image": "referencias/prints/15_a1-04_1.jpg",
+   "doc": "docs/achados/rodada-15.md",
+   "screens": [
+    "lista/tabela",
+    "formulário"
+   ],
+   "code": "REF-0249",
+   "media": [
+    {
+     "src": "media/REF-0249/1.jpg",
+     "w": 653,
+     "h": 914,
+     "t": null,
+     "orig": "referencias/prints/15_a1-04_1.jpg"
+    }
+   ],
+   "thumb": "media/REF-0249/1.jpg",
+   "thumb_w": 653,
+   "thumb_h": 914,
+   "loop": null,
+   "tags": [
+    "APL",
+    "Apple",
+    "bottom sheet",
+    "botão",
+    "formulário",
+    "glassmorphism",
+    "lista/tabela",
+    "mobile",
+    "print",
+    "referência"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "print",
+   "id_post": "15_c2-02",
+   "name": "NASA Dashboard – Meteorite Analysis — dashboard de análise científica",
+   "author": "Sogaso / Orizon",
+   "author_name": "",
+   "url": "https://dribbble.com/shots/26719728-NASA-Dashboard-Meteorite-Analysis-Concept",
+   "what": "Painel em preto e branco com foto monocromática de um meteorito ocupando o centro, cruzes de mira e mini-painéis de distância, energia e ameaças nas bordas; único acento é um ciano pequeno.",
+   "when": "",
+   "caption": "O dado principal é uma imagem, não um gráfico: o objeto analisado vira o fundo do painel e os números orbitam em volta.",
+   "segment": "CRI",
+   "segments": [
+    "CRI"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-08T18:27:23Z",
+   "date_source": "triagem",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "15_c2-02_1.jpg"
+   ],
+   "image": "referencias/prints/15_c2-02_1.jpg",
+   "doc": "docs/achados/rodada-15.md",
+   "screens": [
+    "dashboard",
+    "marca/cor"
+   ],
+   "code": "REF-0250",
+   "media": [
+    {
+     "src": "media/REF-0250/1.jpg",
+     "w": 1200,
+     "h": 900,
+     "t": null,
+     "orig": "referencias/prints/15_c2-02_1.jpg"
+    }
+   ],
+   "thumb": "media/REF-0250/1.jpg",
+   "thumb_w": 1200,
+   "thumb_h": 900,
+   "loop": null,
+   "tags": [
+    "CRI",
+    "Sogaso / Orizon",
+    "conceito",
+    "dashboard",
+    "desktop",
+    "marca/cor",
+    "paleta",
+    "print",
+    "referência"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "print",
+   "id_post": "15_c2-17",
+   "name": "PELAGIC – Ocean Mission Control — mission control de restauração de…",
+   "author": "Syed / DigitalCloud",
+   "author_name": "",
+   "url": "https://dribbble.com/shots/27774372-PELAGIC-Ocean-Mission-Control-UI",
+   "what": "Foto submarina de recife com um drone em primeiro plano como hero do painel, KPIs em laranja coral, mapa de rota com pontos A/B e perfil de profundidade em linha; texto pequeno espaçado nas margens.",
+   "when": "",
+   "caption": "Foto real do ambiente monitorado em vez de ilustração genérica, e a paleta vem do assunto (azul-oceano + coral).",
+   "segment": "CRI",
+   "segments": [
+    "CRI"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-08T18:27:51Z",
+   "date_source": "triagem",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "15_c2-17_1.jpg"
+   ],
+   "image": "referencias/prints/15_c2-17_1.jpg",
+   "doc": "docs/achados/rodada-15.md",
+   "screens": [
+    "dashboard",
+    "landing",
+    "detalhe",
+    "marca/cor"
+   ],
+   "code": "REF-0251",
+   "media": [
+    {
+     "src": "media/REF-0251/1.jpg",
+     "w": 1200,
+     "h": 900,
+     "t": null,
+     "orig": "referencias/prints/15_c2-17_1.jpg"
+    }
+   ],
+   "thumb": "media/REF-0251/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 480,
+   "loop": null,
+   "tags": [
+    "CRI",
+    "Syed / DigitalCloud",
+    "conceito",
+    "dashboard",
+    "desktop",
+    "detalhe",
+    "landing",
+    "marca/cor",
+    "print",
+    "referência"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "print",
+   "id_post": "15_c2-23",
+   "name": "AeroSim – Engineering Simulation — software de simulação CFD",
+   "author": "Arounda",
+   "author_name": "",
+   "url": "https://dribbble.com/shots/27839816-UI-UX-Design-Product-Design-for-Engineering-Simulation-Software",
+   "what": "Carro 3D em corte com o fluxo de ar colorido (do amarelo ao azul) saindo das saídas de ventilação, painel lateral de parâmetros, régua de velocidade em gradiente e tag '3.180 m/s' flutuando sobre o modelo.",
+   "when": "",
+   "caption": "Software técnico de engenharia tratado com tipografia e cor de produto de consumo; o resultado da simulação é o centro da tela.",
+   "segment": "CRI",
+   "segments": [
+    "CRI"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-08T18:27:59Z",
+   "date_source": "triagem",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "15_c2-23_1.jpg"
+   ],
+   "image": "referencias/prints/15_c2-23_1.jpg",
+   "doc": "docs/achados/rodada-15.md",
+   "screens": [
+    "dashboard",
+    "marca/cor"
+   ],
+   "code": "REF-0252",
+   "media": [
+    {
+     "src": "media/REF-0252/1.jpg",
+     "w": 1200,
+     "h": 900,
+     "t": null,
+     "orig": "referencias/prints/15_c2-23_1.jpg"
+    }
+   ],
+   "thumb": "media/REF-0252/1.jpg",
+   "thumb_w": 1200,
+   "thumb_h": 900,
+   "loop": null,
+   "tags": [
+    "3D",
+    "Arounda",
+    "CRI",
+    "conceito",
+    "dashboard",
+    "desktop",
+    "marca/cor",
+    "print",
+    "referência"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "print",
+   "id_post": "15_c4-04",
+   "name": "Energy Data Visualization — painel de produção e consumo de energia",
+   "author": "George Railean (Fuselab Creative)",
+   "author_name": "",
+   "url": "https://dribbble.com/shots/27302608-Energy-Data-Visualization-Dashboard-UI",
+   "what": "Fundo preto com textura de partículas cor de brasa; gauge semicircular com dois números finos (1.03 produção / 0.94 consumo), scatter plot com quadrante vinho e barras de fonte de energia em gradiente laranja, branco e azul.",
+   "when": "",
+   "caption": "Paleta quente monocromática (preto + âmbar) e textura de fundo viva dão clima de painel \"ao vivo\" sem neon genérico.",
+   "segment": "CRI",
+   "segments": [
+    "CRI"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-08T18:28:11Z",
+   "date_source": "triagem",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "15_c4-04_1.jpg"
+   ],
+   "image": "referencias/prints/15_c4-04_1.jpg",
+   "doc": "docs/achados/rodada-15.md",
+   "screens": [
+    "dashboard",
+    "marca/cor"
+   ],
+   "code": "REF-0253",
+   "media": [
+    {
+     "src": "media/REF-0253/1.jpg",
+     "w": 1200,
+     "h": 900,
+     "t": null,
+     "orig": "referencias/prints/15_c4-04_1.jpg"
+    }
+   ],
+   "thumb": "media/REF-0253/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 480,
+   "loop": null,
+   "tags": [
+    "CRI",
+    "George Railean (Fuselab Creative)",
+    "conceito",
+    "dashboard",
+    "desktop",
+    "gráfico",
+    "marca/cor",
+    "print",
+    "referência",
+    "tipografia"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "print",
+   "id_post": "15_c4-11",
+   "name": "Silv — dashboard de wearable (saúde geral)",
+   "author": "HALO LAB",
+   "author_name": "",
+   "url": "https://dribbble.com/shots/27341855-Wearable-Health-Dashboard-UI-Design-Silv",
+   "what": "Fundo em degradê lilás-rosado; o score 89% fica dentro de uma guirlanda de flores fotográficas, com cards translúcidos de batimento, sono, recuperação e o anel inteligente em 3D.",
+   "when": "",
+   "caption": "Substitui o anel de progresso por um objeto orgânico (guirlanda) que dá emoção ao score de saúde.",
+   "segment": "CRI",
+   "segments": [
+    "CRI"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-08T18:28:22Z",
+   "date_source": "triagem",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "15_c4-11_1.jpg"
+   ],
+   "image": "referencias/prints/15_c4-11_1.jpg",
+   "doc": "docs/achados/rodada-15.md",
+   "screens": [
+    "dashboard"
+   ],
+   "code": "REF-0254",
+   "media": [
+    {
+     "src": "media/REF-0254/1.jpg",
+     "w": 1200,
+     "h": 900,
+     "t": null,
+     "orig": "referencias/prints/15_c4-11_1.jpg"
+    }
+   ],
+   "thumb": "media/REF-0254/1.jpg",
+   "thumb_w": 1200,
+   "thumb_h": 900,
+   "loop": null,
+   "tags": [
+    "3D",
+    "CRI",
+    "HALO LAB",
+    "conceito",
+    "dashboard",
+    "desktop",
+    "print",
+    "referência"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "15_c4-13",
+   "name": "NovaHealth — análise de saúde com corpo 3D",
+   "author": "Sogaso (Orizon)",
+   "author_name": "",
+   "url": "https://dribbble.com/shots/26765145-NovaHealth-Health-Analysis-Dashboard-Concept",
+   "what": "Esqueleto holográfico feito de partículas brancas em fundo azul-noite, com articulações destacadas em amarelo e vermelho marcando inflamação; sinais vitais e alertas em cards à esquerda e à direita.",
+   "when": "",
+   "caption": "O corpo é a navegação: o dado aparece onde está no corpo, um uso espacial com propósito.",
+   "segment": "CRI",
+   "segments": [
+    "CRI"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-08T18:28:31Z",
+   "date_source": "triagem",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "15_c4-13_1.jpg",
+    "15_c4-13_2.jpg"
+   ],
+   "image": "referencias/prints/15_c4-13_1.jpg",
+   "doc": "docs/achados/rodada-15.md",
+   "screens": [
+    "marca/cor"
+   ],
+   "code": "REF-0255",
+   "media": [
+    {
+     "src": "media/REF-0255/1.jpg",
+     "w": 1200,
+     "h": 900,
+     "t": null,
+     "orig": "referencias/prints/15_c4-13_1.jpg"
+    },
+    {
+     "src": "media/REF-0255/2.jpg",
+     "w": 1200,
+     "h": 900,
+     "t": null,
+     "orig": "referencias/prints/15_c4-13_2.jpg"
+    }
+   ],
+   "thumb": "media/REF-0255/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 480,
+   "loop": null,
+   "tags": [
+    "3D",
+    "CRI",
+    "Sogaso (Orizon)",
+    "branding",
+    "carrossel",
+    "conceito",
+    "desktop",
+    "gráfico",
+    "marca/cor",
+    "referência"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "print",
+   "id_post": "15_c4-15",
+   "name": "IndHub — overview de setor industrial (IoT)",
+   "author": "Xmethod",
+   "author_name": "",
+   "url": "https://dribbble.com/shots/27501289-Industrial-IoT-Dashboard",
+   "what": "Fundo grafite com uma refinaria em miniatura 3D preta soltando fumaça e brilho laranja no centro; gauge de temperatura 79 °C, frasco de reator \"enchendo\" em âmbar e alerta de emergência.",
+   "when": "",
+   "caption": "Gêmeo digital em escala de maquete torna o estado da planta legível de relance; a cor âmbar só aparece onde há risco.",
+   "segment": "CRI",
+   "segments": [
+    "CRI"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-08T18:28:37Z",
+   "date_source": "triagem",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "15_c4-15_1.jpg"
+   ],
+   "image": "referencias/prints/15_c4-15_1.jpg",
+   "doc": "docs/achados/rodada-15.md",
+   "screens": [],
+   "code": "REF-0256",
+   "media": [
+    {
+     "src": "media/REF-0256/1.jpg",
+     "w": 1200,
+     "h": 900,
+     "t": null,
+     "orig": "referencias/prints/15_c4-15_1.jpg"
+    }
+   ],
+   "thumb": "media/REF-0256/1.jpg",
+   "thumb_w": 1200,
+   "thumb_h": 900,
+   "loop": null,
+   "tags": [
+    "3D",
+    "CRI",
+    "Xmethod",
+    "conceito",
+    "desktop",
+    "print",
+    "referência"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "print",
+   "id_post": "15_c4-22",
+   "name": "Asian Games Cycling — painel ao vivo de prova de ciclismo",
+   "author": "NICKELFOX",
+   "author_name": "",
+   "url": "https://dribbble.com/shots/27787560-Asian-Games-Cycling-Live-Sports-Dashboard",
+   "what": "Foto do pelotão em tela cheia com título \"Men’s Cycling\" e selo LIVE vermelho; à direita, mapa do circuito com o traçado em neon, card vermelho do atleta líder e tabela de leaderboard em vidro escuro.",
+   "when": "",
+   "caption": "Painel esportivo ao vivo com cara de transmissão de TV: foto, traçado e ranking numa só cena.",
+   "segment": "CRI",
+   "segments": [
+    "CRI"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-08T18:29:14Z",
+   "date_source": "triagem",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "15_c4-22_1.jpg"
+   ],
+   "image": "referencias/prints/15_c4-22_1.jpg",
+   "doc": "docs/achados/rodada-15.md",
+   "screens": [
+    "dashboard",
+    "lista/tabela"
+   ],
+   "code": "REF-0257",
+   "media": [
+    {
+     "src": "media/REF-0257/1.jpg",
+     "w": 1200,
+     "h": 900,
+     "t": null,
+     "orig": "referencias/prints/15_c4-22_1.jpg"
+    }
+   ],
+   "thumb": "media/REF-0257/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 480,
+   "loop": null,
+   "tags": [
+    "CRI",
+    "NICKELFOX",
+    "conceito",
+    "dark mode",
+    "dashboard",
+    "desktop",
+    "glassmorphism",
+    "lista/tabela",
+    "print",
+    "referência"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "print",
+   "id_post": "15_c4-21",
+   "name": "Control — Policy Intelligence — mapa de rede de uma lei",
+   "author": "Tusher Sardar",
+   "author_name": "",
+   "url": "https://dribbble.com/shots/27815364-AI-Policy-Intelligence-Dashboard-Network-Map",
+   "what": "Painel escuro com manchete serifada em itálico (\"AI Accountability Act, and how it’s actually landing.\"), uma constelação de nós e arestas coloridas ligando órgãos e regras, e números grandes (+20, 2,318) na base.",
+   "when": "",
+   "caption": "Constelação de rede + manchete editorial transformam um documento jurídico em um sistema visível.",
+   "segment": "CRI",
+   "segments": [
+    "CRI"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-08T18:29:18Z",
+   "date_source": "triagem",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "15_c4-21_1.jpg"
+   ],
+   "image": "referencias/prints/15_c4-21_1.jpg",
+   "doc": "docs/achados/rodada-15.md",
+   "screens": [
+    "dashboard",
+    "landing",
+    "marca/cor"
+   ],
+   "code": "REF-0258",
+   "media": [
+    {
+     "src": "media/REF-0258/1.jpg",
+     "w": 1200,
+     "h": 900,
+     "t": null,
+     "orig": "referencias/prints/15_c4-21_1.jpg"
+    }
+   ],
+   "thumb": "media/REF-0258/1.jpg",
+   "thumb_w": 1200,
+   "thumb_h": 900,
+   "loop": null,
+   "tags": [
+    "CRI",
+    "IA",
+    "Tusher Sardar",
+    "conceito",
+    "dark mode",
+    "dashboard",
+    "desktop",
+    "landing",
+    "marca/cor",
+    "print",
+    "referência",
+    "tipografia"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "15_c7-04",
+   "name": "CleanMyMac — utilitário de manutenção do Mac",
+   "author": "MacPaw",
+   "author_name": "",
+   "url": "https://apps.apple.com/us/app/cleanmymac-by-macpaw/id1339170533?platform=mac",
+   "what": "Seis telas do CleanMyMac em que cada módulo tem a própria cor de fundo saturada: Smart Care roxo com cartões de tarefas, Cleanup verde com uma esfera 3D de vidro, Email Cleanup claro, Protection magenta com uma mão 3D, Performance laranja e Cloud Cleanup azul com nuvem 3D. Botão Scan redondo e luminoso no rodapé, barra lateral fina de ícones.",
+   "when": "",
+   "caption": "Troca o dashboard cinza de utilitário por um mundo de cor por seção e objetos 3D de vidro como ícone-herói, deixando cada tarefa memorável e fácil de reconhecer.",
+   "segment": "CRI",
+   "segments": [
+    "CRI"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-08T19:29:49Z",
+   "date_source": "triagem",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "15_c7-04_1.jpg",
+    "15_c7-04_2.jpg",
+    "15_c7-04_3.jpg",
+    "15_c7-04_4.jpg",
+    "15_c7-04_5.jpg",
+    "15_c7-04_6.jpg"
+   ],
+   "image": "referencias/prints/15_c7-04_1.jpg",
+   "doc": "docs/achados/rodada-15.md",
+   "screens": [
+    "dashboard"
+   ],
+   "code": "REF-0259",
+   "media": [
+    {
+     "src": "media/REF-0259/1.jpg",
+     "w": 1200,
+     "h": 750,
+     "t": null,
+     "orig": "referencias/prints/15_c7-04_1.jpg"
+    },
+    {
+     "src": "media/REF-0259/2.jpg",
+     "w": 1200,
+     "h": 750,
+     "t": null,
+     "orig": "referencias/prints/15_c7-04_2.jpg"
+    },
+    {
+     "src": "media/REF-0259/3.jpg",
+     "w": 1200,
+     "h": 750,
+     "t": null,
+     "orig": "referencias/prints/15_c7-04_3.jpg"
+    },
+    {
+     "src": "media/REF-0259/4.jpg",
+     "w": 1200,
+     "h": 750,
+     "t": null,
+     "orig": "referencias/prints/15_c7-04_4.jpg"
+    }
+   ],
+   "thumb": "media/REF-0259/1.jpg",
+   "thumb_w": 1200,
+   "thumb_h": 750,
+   "loop": null,
+   "tags": [
+    "3D",
+    "CRI",
+    "IA",
+    "MacPaw",
+    "botão",
+    "carrossel",
+    "dashboard",
+    "desktop",
+    "glassmorphism",
+    "referência",
+    "sidebar"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "15_c4-29",
+   "name": "Neka — monitor cardiovascular",
+   "author": "RonDesignLab",
+   "author_name": "",
+   "url": "https://dribbble.com/shots/27440482-Neka-UI-Health-Monitoring-Dashboard-Design",
+   "what": "Silhueta humana desfocada à esquerda e uma grade de tiles em degradês verde, amarelo, coral e cinza-azulado; cada tile tem um número fino (99, 0.5) e gráficos de linha branca como molas e arcos.",
+   "when": "",
+   "caption": "Gradiente por métrica e linhas finas \"respirando\" deixam o painel clínico calmo e tátil, longe do branco hospitalar.",
+   "segment": "CRI",
+   "segments": [
+    "CRI"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-08T19:31:33Z",
+   "date_source": "triagem",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "15_c4-29_1.jpg",
+    "15_c4-29_2.jpg"
+   ],
+   "image": "referencias/prints/15_c4-29_1.jpg",
+   "doc": "docs/achados/rodada-15.md",
+   "screens": [
+    "dashboard"
+   ],
+   "code": "REF-0260",
+   "media": [
+    {
+     "src": "media/REF-0260/1.jpg",
+     "w": 1200,
+     "h": 900,
+     "t": null,
+     "orig": "referencias/prints/15_c4-29_1.jpg"
+    },
+    {
+     "src": "media/REF-0260/2.jpg",
+     "w": 1200,
+     "h": 900,
+     "t": null,
+     "orig": "referencias/prints/15_c4-29_2.jpg"
+    }
+   ],
+   "thumb": "media/REF-0260/1.jpg",
+   "thumb_w": 1200,
+   "thumb_h": 900,
+   "loop": null,
+   "tags": [
+    "CRI",
+    "RonDesignLab",
+    "carrossel",
+    "conceito",
+    "dashboard",
+    "desktop",
+    "gráfico",
+    "referência"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "print",
+   "id_post": "15_c4-26",
+   "name": "AI OS — Data AI Device — grade de widgets de dados em celular dobrável",
+   "author": "Geex Arts",
+   "author_name": "",
+   "url": "https://dribbble.com/shots/26659172-Data-AI-Device",
+   "what": "Tela de iPhone dobrável preta com grade 4×3 de tiles quadrados, cada um com gradiente próprio (magenta, ciano, vermelho, oliva) e um número ou micro-visual (partículas, ondas, ponto).",
+   "when": "",
+   "caption": "Cada métrica ganha cor e textura próprias, como um painel de \"humores\" de dados; ideia para dashboard mobile sem lista.",
+   "segment": "CRI",
+   "segments": [
+    "CRI"
+   ],
+   "platforms": [
+    "mobile"
+   ],
+   "skills": [],
+   "date_added": "2026-12-08T19:31:44Z",
+   "date_source": "triagem",
+   "date_origin": null,
+   "duration": null,
+   "aliases": [
+    "15_c4-26_1.jpg"
+   ],
+   "image": "referencias/prints/15_c4-26_1.jpg",
+   "doc": "docs/achados/rodada-15.md",
+   "screens": [
+    "dashboard",
+    "lista/tabela"
+   ],
+   "code": "REF-0261",
+   "media": [
+    {
+     "src": "media/REF-0261/1.jpg",
+     "w": 1200,
+     "h": 900,
+     "t": null,
+     "orig": "referencias/prints/15_c4-26_1.jpg"
+    }
+   ],
+   "thumb": "media/REF-0261/1.jpg",
+   "thumb_w": 1200,
+   "thumb_h": 900,
+   "loop": null,
+   "tags": [
+    "CRI",
+    "Geex Arts",
+    "IA",
+    "conceito",
+    "dashboard",
     "lista/tabela",
     "mobile",
     "print",

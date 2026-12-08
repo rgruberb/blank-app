@@ -104,6 +104,9 @@ números de confiança · `12` Alternância de público · `13` Termo explicado 
 - Juridiquês sem explicação; prazo só em cor; contagem regressiva falsa.
 - Botão "Assinar" sem revisão do documento; tipo e efeito da assinatura escondidos.
 - Site de escritório com preço/desconto como gancho, "resultados garantidos", vitórias e casos, logo da OAB, luxo.
+- Seguir template ou catálogo estrangeiro de "law firm" (`ui-ux-pro-max` e similares): eles pedem **"case results"**
+  e **dourado de autoridade** ("authority navy + trust gold"). No Brasil, resultados e casos são proibidos (Provimento
+  OAB 205/2021, art. 4º §2º) e o dourado de luxo deve ser evitado (art. 6º, ostentação) (comparativo 12/2026: a02 C2).
 - Animação em documento aberto, em prazo ou no botão de assinar.
 - Assistente de IA no lugar do trabalho (Mara Bureau o põe **ao lado**, não por cima).
 

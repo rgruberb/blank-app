@@ -181,6 +181,8 @@ Se o projeto é de um setor, abra primeiro a skill `segmento-*` correspondente.
 - [ ] Estados desenhados: vazio, carregando, erro, texto longo; 404 dentro do sistema de marca.
 - [ ] Nenhum cadastro/dado pessoal pedido antes de o visitante ver valor (conteúdo, preço, prova).
 - [ ] Formulário em 1 coluna, rótulo visível, validação após o campo, erro ao lado com texto e ícone.
+- [ ] Depois do erro: resumo focável no topo, nada do que foi digitado se perde, CPF/CEP/telefone aceitos com ou sem pontuação, colar liberado (`ux-patterns` → `components-checklists.md` § "Formulário depois do erro").
+- [ ] WCAG 2.2 AA: foco não encoberto pelo header fixo (`scroll-padding-top`), anel 2–3px com offset 2px (`components-checklists.md` § "WCAG 2.2 AA").
 - [ ] Pares de cor medidos (Coolors/DevTools) em claro e escuro, não estimados.
 
 ## Workflow

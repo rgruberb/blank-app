@@ -40,8 +40,15 @@ SEGMENTS = [
     ("MPE", "Marca pessoal", "segmento-marca-pessoal"),
     ("SAU", "Saúde", "segmento-saude"),
     ("JUR", "Jurídico", "segmento-juridico"),
+    ("CRI", "Criativo", None),
+    ("APL", "Estilo Apple", None),
     ("GER", "Geral", None),
 ]
+# Segmentos só de referência (sem skill própria): texto do card de segmento.
+SEG_NOTES = {
+    "CRI": "Referências criativas e fora do padrão (apps, sites e dashboards; parte são conceitos do Dribbble, marcados com a tag \"conceito\"). Servem de ideia de layout, forma e data viz, não de regra: aplique por cima as regras do segmento do produto e a identidade própria (paleta, fontes, ícones).",
+    "APL": "Referências no estilo Apple (iOS 26, macOS Tahoe, apps premiados no Apple Design Awards e sites com a linguagem de apple.com): hierarquia por tipografia, respiro, materiais e cor só no acento. SF Pro e SF Symbols só valem em app para plataforma Apple; na web, Android e Windows use fonte e ícones abertos.",
+}
 SEG_BY_SKILL = {s: c for c, _, s in SEGMENTS if s}
 PLATFORM_SKILLS = {"mobile-app-ui": "mobile", "desktop-app-ui": "desktop", "website-ui": "website"}
 
@@ -1347,8 +1354,8 @@ def main():
 
     segs = []
     for code, name, skill in SEGMENTS:
-        rules = segment_rules(os.path.join(SKILLS, skill)) if skill else {
-            "tone": "Referências gerais das skills de tema e plataforma (design-direction, dashboard-ui, ui-motion, ux-patterns, mobile-app-ui, desktop-app-ui, website-ui). Valem para qualquer segmento, abaixo das regras do segmento."}
+        rules = segment_rules(os.path.join(SKILLS, skill)) if skill else ({"tone": SEG_NOTES[code]} if code in SEG_NOTES else {
+            "tone": "Referências gerais das skills de tema e plataforma (design-direction, dashboard-ui, ui-motion, ux-patterns, mobile-app-ui, desktop-app-ui, website-ui). Valem para qualquer segmento, abaixo das regras do segmento."})
         count = (sum(1 for t in templates if t["segment"] == code)
                  + sum(1 for c in components if c["segment"] == code)
                  + sum(1 for r in references if code in r["segments"]))

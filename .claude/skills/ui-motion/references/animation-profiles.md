@@ -51,7 +51,12 @@ Cada perfil inclui tudo o que o anterior permite.
   do momento ≤ 700 ms e cena ≤ 1,2 s só no momento de vitrine (comparativo 12/2026: plugin87). Nenhum perfil autoriza animação de
   mais de 1 s que bloqueie a tarefa.
 - **Scroll**: o scroll do usuário manda; sem scroll-jacking. Pin/scrub segue o dedo e para quando ele para (§2 de `scroll-and-screen-transitions.md`).
-- **Performance**: só `transform` e `opacity`; 60 fps em celular médio; WebGL/vídeo ≤ 1 por página.
+- **Performance**: só `transform` e `opacity`; 60 fps em celular médio; WebGL/vídeo ≤ 1 por página. WebGL com DPR ≤ 2
+  (`Math.min(devicePixelRatio, 2)`).
+- **Loop**: o que ainda se mexe depois de **5 s** (carrossel, faixa de logos, fundo animado, WebGL, vídeo) ganha
+  **botão de pausa** visível, de ≥ 32px (WCAG 2.2.2). Carrossel e faixa de logos **param no foco e no hover**. Todo loop
+  **para fora da tela** (`IntersectionObserver`) e **com a aba oculta** (`visibilitychange`), e fica parado em
+  `prefers-reduced-motion`. Receita em `css-recipes.md` §15 (comparativo 12/2026: taste, ui-ux-pro-max, impeccable, React Bits).
 
 ## Como pedir
 - Numa conversa: "use o **perfil Alto** de animação" (vale para os dois grupos) ou "vitrine Alto, trabalho Baixo".
