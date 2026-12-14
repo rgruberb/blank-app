@@ -2,7 +2,7 @@
 
 **Fonte:** 60 links da página de salvos, coletados pelo Claude no Chrome e colados no chat. **1 já tinha sido usado**
 (`Dg3io2ZCCOR`, rodada 16); os outros **59 são novos**. Conferido em `referencias/index.json`, `docs/`, nas skills e no
-histórico do git. Metadados e mídias baixados sem login (yt-dlp + CDN); **54 de 59** vieram, e 5 ficaram bloqueados
+histórico do git. Metadados e mídias baixados sem login (yt-dlp + CDN); **56 de 59** vieram; 3 continuam bloqueados
 pelo limite de acesso anônimo do Instagram (lista no fim).
 
 Referências de design em `rodada-17.json` (imagens em `referencias/prints/17_*.jpg`). Nada foi curtido, comentado,
@@ -62,7 +62,7 @@ vai contra a decisão D1 do comparativo.
 | `Dg0mIEvtMoC` | @griffinwooldridge1 | 9 bibliotecas de animação | só OrbUI era nova (registrada) |
 | `DgSofieovfw` | @pierredelcourr | site de componentes "premium" (recibo impresso, hold to delete, seletor de modelo) | site não identificado no vídeo; o estilo é o de The Kitchen, já listado |
 
-## 3. Referências de design (27, em `rodada-17.json`)
+## 3. Referências de design (28, em `rodada-17.json`)
 
 Fora da biblioteca: `DgRpWbHIDtm` e `DgaNNZXNp4I` (@ignat.designer) são o kit Mullion/Fieldnote, que já está na rodada 14.
 
@@ -95,6 +95,7 @@ Fora da biblioteca: `DgRpWbHIDtm` e `DgaNNZXNp4I` (@ignat.designer) são o kit M
 | `Df-dXR9MxV0` | Nacre — login com diafragma | @ignat.designer | CRI |
 | `DgSOPCPCIUC` | Awe — banco digital | @awedesign_studio | FIN |
 | `Dgn29ftvBEE` | Atelier — workspace criativo com IA | @rafanagatani | GER |
+| `DgXCBtntK9P` | Gloaming — dashboard B2B de receita e renovações (chegou depois do bloqueio) | @ignat.designer | CRM |
 
 Privacidade: as legendas de `Dg5sAwqBo3D`, `Dgr9HC_h8Je`, `Dgu-oG2y74f` e `DgjnDo2SUqj` trazem e-mail ou telefone de
 contato, e o último slide dos posts da Juice Lab traz um e-mail. Nada disso foi copiado para a biblioteca: os registros
@@ -120,7 +121,7 @@ usam a descrição, não a legenda, e os slides promocionais ficaram de fora.
 | `DeCGydHswCo` | @rodrigotadewald | processo de design com IA: design system em HTML → refinar → 3D/WebGL | já coberto por `claude-web-design-workflow.md`; sem regra nova |
 
 ## Não baixados (limite de acesso anônimo do Instagram)
-`Dgu_SUkEThn`, `Dgps6spmyTE`, `Dgkjal8FBbX`, `DgXCBtntK9P` (o `DfRGnfyH-75` veio depois: ver o adendo). Dá para tentar de novo mais tarde ou mandar
+`Dgu_SUkEThn`, `Dgps6spmyTE`, `Dgkjal8FBbX` (o `DfRGnfyH-75` e o `DgXCBtntK9P` vieram depois). Dá para tentar de novo mais tarde ou mandar
 prints.
 
 ## Adendo: `DfRGnfyH-75` (@vamshi.work, chegou depois do bloqueio)

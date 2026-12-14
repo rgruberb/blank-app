@@ -877,6 +877,38 @@
     "17_Dgn29ftvBEE_2.jpg",
     "17_Dgn29ftvBEE_3.jpg"
    ]
+  },
+  {
+   "id": "DgXCBtntK9P",
+   "id_post": "DgXCBtntK9P",
+   "segmento": "CRM",
+   "plataforma": "desktop",
+   "so": "web",
+   "app": "Gloaming",
+   "tela": "dashboard B2B de receita e renovações",
+   "autor": "@ignat.designer",
+   "autor_nome": "",
+   "conceito": true,
+   "o_que_mostra": "Dashboard escuro azul-marinho com resumo em frase no topo ('ARR is up 6% this month. Two December renewals need you.'). Card de ARR com linha brilhante e barras de luz verticais, marcos anotados e projeção pontilhada; closed-won em grade de blocos de vidro por semana; retenção líquida em matriz de coortes; previsão do trimestre com sliders (win rate, cobertura, expansão, churn) que mexem no total; lista 'Needs you' com contas em risco. Cada card fecha com uma frase de insight.",
+   "por_que": "Mostra como pôr o texto que resume o número junto de cada gráfico e como deixar a previsão manipulável por alavancas.",
+   "tags_extra": [
+    "receita",
+    "coortes",
+    "forecast",
+    "tema escuro",
+    "resumo em frase"
+   ],
+   "url": "https://www.instagram.com/reel/DgXCBtntK9P/",
+   "fonte_tipo": "instagram (salvos)",
+   "data_envio": "2026-12-14T16:00:00Z",
+   "data_envio_fonte": "chat",
+   "data_origem": "2026-11-30T09:00:33Z",
+   "marcada_em": "2026-12-14T16:00:00Z",
+   "arquivos": [
+    "17_DgXCBtntK9P_1.jpg",
+    "17_DgXCBtntK9P_2.jpg",
+    "17_DgXCBtntK9P_3.jpg"
+   ]
   }
  ]
 }

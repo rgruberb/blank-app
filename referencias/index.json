@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-14T16:03:34Z",
+ "gerado_em": "2026-12-14T16:09:13Z",
  "fontes": {
   "scratch": "<scratchpad da sessão>",
   "pastas": [
@@ -15632,6 +15632,64 @@
      }
     ],
     "imagem": "prints/17_DgSOPCPCIUC_1.jpg"
+   },
+   "fonte": "r17/jpg",
+   "doc": "docs/achados/rodada-17.md"
+  },
+  {
+   "id_post": "DgXCBtntK9P",
+   "tipo": "carrossel",
+   "autor": "@ignat.designer",
+   "autor_nome": "",
+   "nome": "Gloaming — dashboard B2B de receita e renovações",
+   "legenda": "Mostra como pôr o texto que resume o número junto de cada gráfico e como deixar a previsão manipulável por alavancas.",
+   "legenda_completa": "Mostra como pôr o texto que resume o número junto de cada gráfico e como deixar a previsão manipulável por alavancas.",
+   "url": "https://www.instagram.com/reel/DgXCBtntK9P/",
+   "data_envio": "2026-12-14T16:00:00Z",
+   "data_envio_fonte": "chat",
+   "data_origem": "2026-11-30T09:00:33Z",
+   "segmentos": [
+    "CRM"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "Dashboard escuro azul-marinho com resumo em frase no topo ('ARR is up 6% this month. Two December renewals need you.'). Card de ARR com linha brilhante e barras de luz verticais, marcos anotados e projeção pontilhada; closed-won em grade de blocos de vidro por semana; retenção líquida em matriz de coortes; previsão do trimestre com sliders (win rate, cobertura, expansão, churn) que mexem no total; lista 'Needs you' com contas em risco. Cada card fecha com uma frase de insight.",
+   "tags": [
+    "conceito",
+    "coortes",
+    "dark mode",
+    "dashboard",
+    "forecast",
+    "glassmorphism",
+    "gráfico",
+    "lista/tabela",
+    "receita",
+    "resumo em frase",
+    "tema escuro"
+   ],
+   "skills": [],
+   "conceito": true,
+   "so": "web",
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/17_DgXCBtntK9P_1.jpg",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/17_DgXCBtntK9P_2.jpg",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/17_DgXCBtntK9P_3.jpg",
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "imagem": "prints/17_DgXCBtntK9P_1.jpg"
    },
    "fonte": "r17/jpg",
    "doc": "docs/achados/rodada-17.md"
