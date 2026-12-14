@@ -36,7 +36,21 @@ seguido ou salvo.
 
 ## 2. Repositórios e ferramentas
 
-Veja a seção "Análise dos repositórios" abaixo.
+Análise completa (arquivo:linha dos dois lados) em [`comparativo-github/r17-repos.md`](../comparativo-github/r17-repos.md).
+Os clones foram só lidos; nada foi executado nem instalado.
+
+| Repositório | Licença | Veredito | Conflitos com as nossas regras |
+|---|---|---|---|
+| emilkowalski/skills | MIT | **englobar como `ext-emil-*`** (emil-design-eng, review-animations, interrupt-ui, mobile-native, break-ui) | R1: não animar ação de teclado × nosso press em Enter/Espaço; R2: modal até 500 ms × 200–250 ms; R3: stagger 30–80 ms × 70/100 ms |
+| jakubkrehel/skills (`better-ui`) | MIT | **copiar trechos** (raio concêntrico, contorno de imagem 1px a 10%, traço do ícone pelo peso do texto, ícone preenchido só no ativo, `overscroll-behavior: contain`) | R4: troca borda por sombra preta em camadas em todo card (mesma questão do C1); o `better-motion` dele contradiz os tokens |
+| vercel-labs/agent-skills (`web-design-guidelines`) | MIT (no README) | **copiar trechos** (~15 regras: `…` e aspas curvas, proibir `transition: all`, `min-w-0` para truncar, `color-scheme`/`theme-color`, `Intl.*`, `translate="no"`) | R5: Title Case em título e botão × nosso sentence case |
+| referodesign/refero_skill | MIT; busca ao vivo é paga | **só referenciar** (já em `reference-apis.md`); copiar "reference lock" e "não fazer média de referências" | instalada, se declara a skill padrão e passaria por cima da nossa precedência |
+| Leonxlnx/cinetic | MIT; usa Remotion | **copiar trechos** para um §8 de `motion-for-social-video.md` (formatos e durações, zona segura vertical, LUFS, sinais de vídeo de IA) | R6: proíbe cross-fade entre cenas × dissolve no §7; R7: 2,5 s para 6 palavras × nosso 1,2 s |
+| Tejashmakwana/motionmaxxing | Apache-2.0 | **só referenciar** (calibrar: 0,2 s por palavra; 1,7–2,0 s para 6–8 palavras) | R8: proíbe timecode, contador e barra de progresso × nossos formatos de reel. Alerta: o script `providers.sh` procura chaves de API em `.env` e `~/.claude.json`; a voz exige ElevenLabs pago |
+| NiazMorshed2007/reanimate | MIT | **só referenciar**; copiar o modelo de "motion spec" | não é vídeo de lançamento: clona animação de site; o modo "pixel-faithful" copia fontes e assets de outras marcas (direito autoral) |
+
+A análise também achou uma contradição interna nossa: `motion-for-social-video.md` §5 usa "eyebrow em mono", o que
+vai contra a decisão D1 do comparativo.
 
 | Post | Conta | O que lista | Situação |
 |---|---|---|---|
@@ -106,5 +120,16 @@ usam a descrição, não a legenda, e os slides promocionais ficaram de fora.
 | `DeCGydHswCo` | @rodrigotadewald | processo de design com IA: design system em HTML → refinar → 3D/WebGL | já coberto por `claude-web-design-workflow.md`; sem regra nova |
 
 ## Não baixados (limite de acesso anônimo do Instagram)
-`Dgu_SUkEThn`, `Dgps6spmyTE`, `Dgkjal8FBbX`, `DfRGnfyH-75`, `DgXCBtntK9P`. Dá para tentar de novo mais tarde ou mandar
+`Dgu_SUkEThn`, `Dgps6spmyTE`, `Dgkjal8FBbX`, `DgXCBtntK9P` (o `DfRGnfyH-75` veio depois: ver o adendo). Dá para tentar de novo mais tarde ou mandar
 prints.
+
+## Adendo: `DfRGnfyH-75` (@vamshi.work, chegou depois do bloqueio)
+Carrossel "Claude Skills for Designers", **grupo 2**. São 7 skills com o repositório que aparece no slide:
+- **Figma:** `figma-use` e `figma-generate-design` (figma/mcp-server-guide) e `audit-design-system` e
+  `apply-design-system` (edenspiekermann/Skills) só funcionam com o Figma conectado. O Figma MCP não está autorizado
+  nesta sessão, então não foram analisadas.
+- **`create-voice`** (redongreen/uSpec): gera a especificação para leitor de tela (VoiceOver, TalkBack e ARIA) na hora
+  de entregar o design. É uma lacuna nossa, e vale clonar e analisar na próxima rodada.
+- **`rad-spacing`** (nolanperk/rad-spacing): contêiner externo com mais espaço que os internos, em degraus de 8 e 4.
+  Já é a nossa regra (`ux-patterns` §15.5 e §6).
+- **`frontend-design`** (anthropics/skills): já está no comparativo.
