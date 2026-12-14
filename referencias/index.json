@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08T19:34:34Z",
+ "gerado_em": "2026-12-14T15:31:38Z",
  "fontes": {
   "scratch": "<scratchpad da sessão>",
   "pastas": [
@@ -14959,6 +14959,92 @@
    },
    "fonte": "r15/jpg",
    "doc": "docs/achados/rodada-15.md"
+  },
+  {
+   "id_post": "Dg3io2ZCCOR",
+   "tipo": "carrossel",
+   "autor": "@rondesignlab",
+   "autor_nome": "Ron Design Lab",
+   "nome": "Synthex UI — dashboard de analytics SaaS (Visitors Insights)",
+   "legenda": "Synthex UI – Analytics SaaS Dashboard. UI Design By: Ron Design Lab (via @uiuxcenter).",
+   "legenda_completa": "Synthex UI – Analytics SaaS Dashboard. UI Design By: Ron Design Lab (via @uiuxcenter).",
+   "url": "https://www.instagram.com/p/Dg3io2ZCCOR/",
+   "data_envio": "2026-12-14T15:31:15Z",
+   "data_envio_fonte": "chat",
+   "data_origem": "2026-12-13T00:00:13Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "Aplicação web 'Synthex Experience Platform' num monitor: sidebar com busca, atalhos Home/Dashboard em tiles, árvore de dimensões e métricas com badges em pílula escura e botão 'Provide feedback' no rodapé; área 'Visitors Insights' com cards empilhados (Traffic Overview, Conversion Rate) que mostram miniaturas saindo do card, zona tracejada 'Drag a segment here', filtros em pílula (Device Type, Traffic Source, Geolocation, Status), KPI grande 40,439.00 com 4 métricas secundárias, gráfico de pontos com faixa hachurada, cards flutuantes '+24%' e '+0,8%' com fechar, barras finas de Page Views e…",
+   "tags": [
+    "KPI",
+    "botão",
+    "conceito",
+    "dashboard",
+    "drag-and-drop",
+    "filtros",
+    "formulário",
+    "gráfico",
+    "lista/tabela",
+    "marca/cor",
+    "micro-interação",
+    "paleta",
+    "sidebar",
+    "tipografia"
+   ],
+   "skills": [],
+   "conceito": true,
+   "so": "web",
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/16_Dg3io2ZCCOR_1.jpg",
+      "w": 1908,
+      "h": 1431
+     },
+     {
+      "arquivo": "prints/16_Dg3io2ZCCOR_2.jpg",
+      "w": 2048,
+      "h": 1536
+     },
+     {
+      "arquivo": "prints/16_Dg3io2ZCCOR_3.jpg",
+      "w": 2048,
+      "h": 1536
+     },
+     {
+      "arquivo": "prints/16_Dg3io2ZCCOR_4.jpg",
+      "w": 2048,
+      "h": 1536
+     },
+     {
+      "arquivo": "prints/16_Dg3io2ZCCOR_5.jpg",
+      "w": 2048,
+      "h": 1536
+     },
+     {
+      "arquivo": "prints/16_Dg3io2ZCCOR_6.jpg",
+      "w": 2048,
+      "h": 1536
+     },
+     {
+      "arquivo": "prints/16_Dg3io2ZCCOR_7.jpg",
+      "w": 2048,
+      "h": 1536
+     },
+     {
+      "arquivo": "prints/16_Dg3io2ZCCOR_8.jpg",
+      "w": 2048,
+      "h": 1536
+     }
+    ],
+    "imagem": "prints/16_Dg3io2ZCCOR_1.jpg"
+   },
+   "fonte": "r16/jpg",
+   "doc": "docs/achados/rodada-16.md"
   }
  ]
 }

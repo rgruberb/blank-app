@@ -14,6 +14,7 @@ FONTES (dados de terceiros; lidos como dado, nunca executados). Caminhos relativ
   r10/jpg                                                      (10A e 10C)
   r11/jpg                                                      (rodada 11: 11_<app>_<print>.jpg, 1 referência por app)
   r12/jpg                                                      (rodada 12: 12_<ID>_<n>.jpg, carrosséis baixados em resolução cheia)
+  r<N>/jpg                                                     (rodadas 15+: metadados em docs/achados/rodada-<N>.json)
 E na repo:
   docs/achados/rodada-*.md, docs/sources.md, .claude/skills/*/references/visual-index.md
   .claude/skills/*/assets/visual-refs/*.jpg (só para casar ID → skill/segmento e data do git)
@@ -32,6 +33,7 @@ Idempotente: pula reels/prints já gerados; refaz um reel quando o vídeo de ori
 o vid_hd/<ID>.mp4). --force refaz tudo; --reels-only refaz só os reels (os prints vêm do cache) e
 reescreve o index.json. Requer ffmpeg/ffprobe (com libwebp) e Pillow.
 Uso:  python3 -I scripts/build-references.py [--force | --reels-only] [--only ID,...]
+      python3 -I scripts/build-references.py --merge-json   (só as rodadas JSON, juntando ao index.json atual)
 """
 import datetime
 import hashlib
@@ -65,7 +67,6 @@ FRAME_Q = 85
 LOOP_W = 540
 LOOP_LIMIT = 700 * 1024
 META_DIRS = ["ig/meta", "meta10", "ig/meta10", "ig/meta3"]
-R15_DIR = "r15/jpg"
 TR_DIR = "ig/tr"
 SRC_DIR = "sources"
 PRINT_DIRS = [
@@ -653,8 +654,82 @@ def build_print(src, fname, force=False):
         return {"arquivo": "prints/" + fname, "w": im.width, "h": im.height}
 
 
+def json_round_records(only=None, force=False):
+    """Rodadas com metadados em docs/achados/rodada-<N>.json (15 em diante) e imagens em <SCRATCH>/r<N>/jpg/.
+    Sem a imagem de origem (scratchpad de outra sessão), usa o print que já está em referencias/prints/."""
+    out = []
+    adir = os.path.join(ROOT, "docs", "achados")
+    for jf in sorted(f for f in os.listdir(adir) if re.match(r"^rodada-\d+\.json$", f)):
+        n = re.search(r"\d+", jf).group(0)
+        src_dir = "r%s/jpg" % n
+        with open(os.path.join(adir, jf), encoding="utf-8") as f:
+            itens = json.load(f).get("itens", [])
+        for it in itens:
+            key = it.get("id_post") or "%s_%s" % (n, it["id"])
+            if only and key not in only:
+                continue
+            imgs = []
+            for fn in it["arquivos"]:
+                src = sp(src_dir, fn)
+                if os.path.exists(src):
+                    imgs.append(build_print(src, fn, force))
+                elif os.path.exists(os.path.join(OUT, "prints", fn)):
+                    with Image.open(os.path.join(OUT, "prints", fn)) as im:
+                        imgs.append({"arquivo": "prints/" + fn, "w": im.width, "h": im.height})
+            if len(imgs) != len(it["arquivos"]):
+                continue
+            text = " ".join([it["app"], it["tela"], it["o_que_mostra"]])
+            leg = it.get("legenda") or it["por_que"]
+            out.append({
+                "id_post": key, "tipo": "carrossel" if len(imgs) > 1 else "print",
+                "autor": it["autor"] or re.sub(r"^www\.", "", re.sub(r"^https?://([^/]+).*$", r"\1", it["url"])),
+                "autor_nome": it.get("autor_nome", ""), "nome": "%s — %s" % (it["app"], it["tela"]),
+                "legenda": clean(leg, 160), "legenda_completa": clean(leg, 1200),
+                "url": it["url"], "data_envio": it.get("data_envio") or it["marcada_em"],
+                "data_envio_fonte": it.get("data_envio_fonte", "triagem"), "data_origem": it.get("data_origem"),
+                "segmentos": [it["segmento"]], "plataformas": [it["plataforma"]],
+                "o_que_mostra": clean(it["o_que_mostra"], 600),
+                "tags": sorted(set(infer_tags(text) + infer_screens(text) + list(it.get("tags_extra", [])) +
+                                   (["conceito"] if it["conceito"] else []))),
+                "skills": [], "conceito": it["conceito"], "so": it["so"],
+                "arquivos": {"imagens": imgs, "imagem": imgs[0]["arquivo"]},
+                "fonte": src_dir, "doc": "docs/achados/rodada-%s.md" % n,
+            })
+    return out
+
+
+def merge_json_rounds():
+    """--merge-json: gera só as rodadas em JSON e as junta ao index.json atual (substitui pelo id_post),
+    sem tocar nos outros registros nem apagar arquivos. Serve quando o scratchpad das rodadas antigas
+    não existe nesta sessão (o build completo dependeria dele)."""
+    p = os.path.join(OUT, "index.json")
+    with open(p, encoding="utf-8") as f:
+        idx = json.load(f)
+    new = json_round_records()
+    ids = {r["id_post"] for r in new}
+    recs = [r for r in idx["referencias"] if r["id_post"] not in ids] + new
+    try:
+        with open(os.path.join(OUT, "curadoria.json"), encoding="utf-8") as f:
+            cur = json.load(f).get("itens", {})
+    except (OSError, ValueError):
+        cur = {}
+    for r in recs:
+        r.pop("curadoria", None)
+        if r["id_post"] in cur:
+            r["curadoria"] = {"classe": cur[r["id_post"]]["classe"], "motivo": cur[r["id_post"]]["motivo"]}
+    recs.sort(key=lambda r: (r["data_envio"] is None, utc(r["data_envio"]) or "", r["id_post"]))
+    idx["referencias"] = recs
+    idx["gerado_em"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    with open(p, "w", encoding="utf-8") as f:
+        json.dump(idx, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+    print("rodadas JSON: %d registros  total no index: %d" % (len(new), len(recs)))
+
+
 # ------------------------------------------------------------------ main
 def main():
+    if "--merge-json" in sys.argv:
+        return merge_json_rounds()
     force = "--force" in sys.argv
     reels_force = force or "--reels-only" in sys.argv
     only = None
@@ -894,33 +969,7 @@ def main():
             "fonte": os.path.relpath(os.path.dirname(files[0][0]), SCRATCH),
             "doc": os.path.relpath(sec["doc"], ROOT) if sec.get("doc") else "",
         })
-    # Rodada 15 (triagem com checkbox): metadados em docs/achados/rodada-15.json, imagens em r15/jpg/.
-    r15 = os.path.join(ROOT, "docs", "achados", "rodada-15.json")
-    if os.path.exists(r15):
-        with open(r15, encoding="utf-8") as f:
-            itens = json.load(f).get("itens", [])
-        for it in itens:
-            key = "15_" + it["id"]
-            if only and key not in only:
-                continue
-            srcs = [sp(R15_DIR, fn) for fn in it["arquivos"]]
-            if not all(os.path.exists(s) for s in srcs):
-                continue
-            imgs = [build_print(s, fn, force) for s, fn in zip(srcs, it["arquivos"])]
-            text = " ".join([it["app"], it["tela"], it["o_que_mostra"]])
-            records.append({
-                "id_post": key, "tipo": "carrossel" if len(imgs) > 1 else "print",
-                "autor": it["autor"] or re.sub(r"^www\.", "", re.sub(r"^https?://([^/]+).*$", r"\1", it["url"])),
-                "autor_nome": "", "nome": "%s — %s" % (it["app"], it["tela"]),
-                "legenda": clean(it["por_que"], 160), "legenda_completa": clean(it["por_que"], 1200),
-                "url": it["url"], "data_envio": it["marcada_em"], "data_envio_fonte": "triagem", "data_origem": None,
-                "segmentos": [it["segmento"]], "plataformas": [it["plataforma"]],
-                "o_que_mostra": clean(it["o_que_mostra"], 600),
-                "tags": sorted(set(infer_tags(text) + infer_screens(text) + (["conceito"] if it["conceito"] else []))),
-                "skills": [], "conceito": it["conceito"], "so": it["so"],
-                "arquivos": {"imagens": imgs, "imagem": imgs[0]["arquivo"]},
-                "fonte": R15_DIR, "doc": "docs/achados/rodada-15.md",
-            })
+    records += json_round_records(only, force)
     records.sort(key=lambda r: (r["data_envio"] is None, utc(r["data_envio"]) or "", r["id_post"]))
     # curadoria (referencias/curadoria.json): marca o que saiu do catálogo e por quê
     try:

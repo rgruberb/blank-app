@@ -1,0 +1,44 @@
+{
+ "rodada": 16,
+ "descricao": "Post do Instagram enviado pelo usuário em 14/12/2026: carrossel de 8 imagens de um dashboard de analytics SaaS (Synthex UI).",
+ "itens": [
+  {
+   "id": "Dg3io2ZCCOR",
+   "id_post": "Dg3io2ZCCOR",
+   "segmento": "GER",
+   "plataforma": "desktop",
+   "so": "web",
+   "app": "Synthex UI",
+   "tela": "dashboard de analytics SaaS (Visitors Insights)",
+   "autor": "@rondesignlab",
+   "autor_nome": "Ron Design Lab",
+   "conceito": true,
+   "o_que_mostra": "Aplicação web 'Synthex Experience Platform' num monitor: sidebar com busca, atalhos Home/Dashboard em tiles, árvore de dimensões e métricas com badges em pílula escura e botão 'Provide feedback' no rodapé; área 'Visitors Insights' com cards empilhados (Traffic Overview, Conversion Rate) que mostram miniaturas saindo do card, zona tracejada 'Drag a segment here', filtros em pílula (Device Type, Traffic Source, Geolocation, Status), KPI grande 40,439.00 com 4 métricas secundárias, gráfico de pontos com faixa hachurada, cards flutuantes '+24%' e '+0,8%' com fechar, barras finas de Page Views e um gauge semicircular. Última imagem: paleta (#1B405B, #DFF3EB, #163144, #FFFFFF) e fonte Urbanist.",
+   "por_que": "Tema claro em gradiente azul-petróleo → menta com uma cor escura só para ação e estado; números grandes em peso leve (Urbanist), hachura no lugar de área preenchida e cards translúcidos que dão profundidade sem sombra pesada. Bom exemplo de dashboard denso que continua calmo.",
+   "legenda": "Synthex UI – Analytics SaaS Dashboard. UI Design By: Ron Design Lab (via @uiuxcenter).",
+   "tags_extra": [
+    "sidebar",
+    "filtros",
+    "KPI",
+    "paleta",
+    "tipografia"
+   ],
+   "url": "https://www.instagram.com/p/Dg3io2ZCCOR/",
+   "fonte_tipo": "instagram (@uiuxcenter)",
+   "data_envio": "2026-12-14T15:31:15Z",
+   "data_envio_fonte": "chat",
+   "data_origem": "2026-12-13T00:00:13Z",
+   "marcada_em": "2026-12-14T15:31:15Z",
+   "arquivos": [
+    "16_Dg3io2ZCCOR_1.jpg",
+    "16_Dg3io2ZCCOR_2.jpg",
+    "16_Dg3io2ZCCOR_3.jpg",
+    "16_Dg3io2ZCCOR_4.jpg",
+    "16_Dg3io2ZCCOR_5.jpg",
+    "16_Dg3io2ZCCOR_6.jpg",
+    "16_Dg3io2ZCCOR_7.jpg",
+    "16_Dg3io2ZCCOR_8.jpg"
+   ]
+  }
+ ]
+}

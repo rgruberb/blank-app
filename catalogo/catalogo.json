@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T19:36:17Z",
+ "generated_at": "2026-12-14T15:32:26Z",
  "theme_skills": [
   "design-direction",
   "dashboard-ui",
@@ -231,11 +231,11 @@
    "code": "GER",
    "name": "Geral",
    "skill": null,
-   "count": 63,
+   "count": 64,
    "counts": {
     "templates": 0,
     "components": 0,
-    "references": 63
+    "references": 64
    },
    "rules": {
     "tone": "Referências gerais das skills de tema e plataforma (design-direction, dashboard-ui, ui-motion, ux-patterns, mobile-app-ui, desktop-app-ui, website-ui). Valem para qualquer segmento, abaixo das regras do segmento."
@@ -18585,6 +18585,107 @@
     "mobile",
     "print",
     "referência"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "Dg3io2ZCCOR",
+   "name": "Synthex UI — dashboard de analytics SaaS (Visitors Insights)",
+   "author": "@rondesignlab",
+   "author_name": "Ron Design Lab",
+   "url": "https://www.instagram.com/p/Dg3io2ZCCOR/",
+   "what": "Aplicação web 'Synthex Experience Platform' num monitor: sidebar com busca, atalhos Home/Dashboard em tiles, árvore de dimensões e métricas com badges em pílula escura e botão 'Provide feedback' no rodapé; área 'Visitors Insights' com cards empilhados (Traffic Overview, Conversion Rate) que mostram miniaturas saindo do card, zona tracejada 'Drag a segment here', filtros em pílula (Device Type, Traffic Source…",
+   "when": "",
+   "caption": "Synthex UI – Analytics SaaS Dashboard. UI Design By: Ron Design Lab (via @uiuxcenter).",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-14T15:31:15Z",
+   "date_source": "chat",
+   "date_origin": "2026-12-13T00:00:13Z",
+   "duration": null,
+   "aliases": [
+    "16_Dg3io2ZCCOR_1.jpg",
+    "16_Dg3io2ZCCOR_2.jpg",
+    "16_Dg3io2ZCCOR_3.jpg",
+    "16_Dg3io2ZCCOR_4.jpg",
+    "16_Dg3io2ZCCOR_5.jpg",
+    "16_Dg3io2ZCCOR_6.jpg",
+    "16_Dg3io2ZCCOR_7.jpg",
+    "16_Dg3io2ZCCOR_8.jpg"
+   ],
+   "image": "referencias/prints/16_Dg3io2ZCCOR_1.jpg",
+   "doc": "docs/achados/rodada-16.md",
+   "screens": [
+    "dashboard",
+    "lista/tabela",
+    "formulário",
+    "motion",
+    "marca/cor"
+   ],
+   "code": "REF-0262",
+   "media": [
+    {
+     "src": "media/REF-0262/1.jpg",
+     "w": 1908,
+     "h": 1431,
+     "t": null,
+     "orig": "referencias/prints/16_Dg3io2ZCCOR_1.jpg"
+    },
+    {
+     "src": "media/REF-0262/2.jpg",
+     "w": 2048,
+     "h": 1536,
+     "t": null,
+     "orig": "referencias/prints/16_Dg3io2ZCCOR_2.jpg"
+    },
+    {
+     "src": "media/REF-0262/3.jpg",
+     "w": 2048,
+     "h": 1536,
+     "t": null,
+     "orig": "referencias/prints/16_Dg3io2ZCCOR_3.jpg"
+    },
+    {
+     "src": "media/REF-0262/4.jpg",
+     "w": 2048,
+     "h": 1536,
+     "t": null,
+     "orig": "referencias/prints/16_Dg3io2ZCCOR_4.jpg"
+    }
+   ],
+   "thumb": "media/REF-0262/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 480,
+   "loop": null,
+   "tags": [
+    "@rondesignlab",
+    "GER",
+    "KPI",
+    "botão",
+    "carrossel",
+    "conceito",
+    "dashboard",
+    "desktop",
+    "drag-and-drop",
+    "filtros",
+    "formulário",
+    "gráfico",
+    "lista/tabela",
+    "marca/cor",
+    "micro-interação",
+    "motion",
+    "paleta",
+    "referência",
+    "sidebar",
+    "tipografia"
    ],
    "cited_by": []
   }
