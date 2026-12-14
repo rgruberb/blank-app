@@ -53,3 +53,28 @@ Implementação: View Transitions API (`view-transition-name` igual no card e no
 Com `prefers-reduced-motion: reduce`: substitua zoom/slide/shared element por crossfade ≤ 150 ms ou corte; remova parallax, bounce e oscilação; mantenha mudanças de estado visíveis (cor, ícone, texto) e progresso (complemento).
 
 Regras da **Apple HIG (Accessibility, Reduce Motion)**, rodada 9A: (1) reduzir animações automáticas e repetitivas (zoom, scale, movimento periférico); (2) **apertar os springs** para reduzir o bounce; (3) a animação **segue o gesto** direto; (4) **evitar animar profundidade** (eixo z); (5) **trocar transições x/y/z por fade**; (6) **evitar entrar/sair de blur**. Carbon pede sempre uma versão reduzida/estática; Atlassian deixa motion desligado e instantâneo. No React com Motion, `<MotionConfig reducedMotion="user">` é obrigatório (o padrão é `"never"`). Código em `css-recipes.md` §13; comparação em `official-motion-guidelines.md`.
+
+## Motion spec: medir uma referência antes de recriar (rodada 17; `reanimate`, MIT, modelo traduzido)
+
+Quando o pedido é "faça igual a este site/vídeo", escreva a especificação antes de codar e mostre-a ao usuário:
+
+```markdown
+# <nome> — motion spec
+Alvo: <url + seletor | arquivo + trecho>   Viewport: 1440×900   Fps: 25
+Destino: <componente> (<stack>)
+Fidelidade: de movimento (padrão: ±80 ms, mesma família de easing) | de pixel (só se pedido e se o conteúdo for nosso)
+
+| # | elemento | propriedade | de → para | início ms | duração ms | easing | stagger | fonte do número |
+| 1 | h1 | opacity | 0 → 1 | 200 | 700 | ease-out | – | frames #5–#22 |
+
+Gatilho: load | entra na tela | hover | clique | ligado ao scroll | loop
+Duração total / última mudança visível: …
+```
+
+- **Como medir pelos quadros**: início = primeiro quadro que muda ÷ fps; duração = (último − primeiro + 1) ÷ fps. Se na
+  metade do tempo o elemento já andou mais da metade, é ease-out; menos de um quarto, ease-in; passou do fim e voltou,
+  spring. Stagger = distância entre os quadros de início de irmãos.
+- **Anote também o que não se move** e o que é fácil perder (fundo que esmaece, sombra que cresce, blur que limpa).
+- Os números típicos que se encontram em sites (fade-up de 16–48 px, 500–800 ms, stagger 60–150 ms) servem para
+  **reconhecer** o padrão, não para prescrever: ao implementar, valem os tokens desta skill (reveal discreto ≤ 8px e ≤ 400 ms).
+- Nunca copie fontes, imagens e marca de outra empresa ("pixel-faithful" de terceiro): é questão de direito autoral.

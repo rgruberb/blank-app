@@ -379,3 +379,47 @@ btn.addEventListener('keydown', e => { if (KEYS.includes(e.key) && !e.repeat) bt
 ```
 No Motion, `whileTap` já responde a Enter e torna o elemento focável. Em `<div role="button">`, o clique pelo teclado é
 com você (complemento).
+
+## 16. Entrada sem JS, clip-path, gesto e performance (rodada 17; `emil-design-eng`, MIT, trechos traduzidos)
+
+Os números de duração aqui são os da skill (tokens de `SKILL.md`); os do Emil ficam como exemplo.
+
+**Entrada com `@starting-style`** (substitui o `useEffect(() => setMounted(true))`):
+```css
+.toast {
+  opacity: 1; transform: translateY(0);
+  transition: opacity var(--dur-overlay) var(--ease-out), transform var(--dur-overlay) var(--ease-out);
+  @starting-style { opacity: 0; transform: translateY(8px); }
+}
+```
+Sem suporte no navegador-alvo, use o padrão antigo com `data-mounted`.
+
+**Clip-path como ferramenta**
+- **Aba com troca de cor perfeita**: duplique a lista de abas, estilize a cópia como ativa e recorte a cópia com
+  `clip-path: inset()` para mostrar só a aba ativa; anime o recorte na troca. Fica melhor que animar a cor de cada aba.
+- **Segurar para excluir**: camada colorida de `clip-path: inset(0 100% 0 0)` → `inset(0 0 0 0)` em ~2 s linear no
+  `:active`; ao soltar, volta em ~200 ms ease-out; botão com press de 0,97.
+- **Revelar imagem no scroll**: `inset(0 0 100% 0)` → `inset(0 0 0 0)` uma vez ao entrar na tela (conta como o momento
+  da página se for expressivo; o reveal discreto continua sendo opacidade + ≤ 8px).
+- **Slider de comparação**: duas imagens sobrepostas; a de cima com `clip-path: inset(0 50% 0 0)` e o inset direito
+  seguindo o arrasto. Sem elemento extra.
+
+**Gesto e arrasto**
+- **Dispensar pela velocidade**: dispense se passou da distância **ou** se `|deslocamento| / tempo > 0,11 px/ms`. Um
+  flick rápido basta.
+  ```js
+  const v = Math.abs(dy) / (performance.now() - dragStart);
+  if (Math.abs(dy) >= LIMIAR || v > 0.11) dismiss();
+  ```
+- **Amortecimento no limite**: além da borda, o elemento anda cada vez menos (atrito), em vez de parar numa parede.
+- **`setPointerCapture`** quando o arrasto começa, para continuar mesmo se o ponteiro sair do elemento.
+- **Um dedo só**: ignore toques extras depois que o arrasto começou (trocar de dedo faz o elemento pular).
+
+**Performance**
+- Variável CSS mudada no pai recalcula o estilo de **todos os filhos**: num drawer com muitos itens, escreva
+  `transform` direto no elemento, não `--swipe-amount` no container.
+- Motion (Framer) **antes da 14.2**: `x`/`y`/`scale` rodam na thread principal; use a string `transform`. Em qualquer
+  versão, `layout`/`layoutId`, `onUpdate`, inércia e valores dirigidos por frame rodam na thread principal.
+- Animação predeterminada (abre/fecha, aba) em **CSS** (`transform`/`opacity` no compositor) não perde quadros enquanto a
+  página carrega; JS fica para o que é dinâmico e interrompível. Blur abaixo de 20px (caro no Safari).
+- Para conferir se cada animação aguenta ser interrompida no meio, use `ext-emil-interrupt-ui`.
