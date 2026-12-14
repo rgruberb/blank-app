@@ -65,6 +65,7 @@ Se o projeto é de um setor, abra primeiro a skill `segmento-*` correspondente.
 
 **3. Breakpoints mobile-first** (complemento)
 - CSS base = **375px**; `min-width` em **768**, **1024**, **1280**, **1440**. Teste também 320 (sem scroll horizontal).
+- Onde um componente quebra fora desses pontos, acrescente um **breakpoint de componente** (`@container`) no ponto em que o conteúdo quebra, sem criar breakpoint de página por aparelho (rodada 17, C4, `DgiPAW0BL4o`).
 - No mobile: 1 coluna, CTA visível sem rolar, navegação em menu; nada de hover como única forma de revelar conteúdo.
 
 **4. Hero e "acima da dobra"**

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T15:32:26Z",
+ "generated_at": "2026-12-14T16:19:51Z",
  "theme_skills": [
   "design-direction",
   "dashboard-ui",
@@ -16,11 +16,11 @@
    "code": "FIN",
    "name": "Financeiro",
    "skill": "segmento-financeiro",
-   "count": 60,
+   "count": 63,
    "counts": {
     "templates": 5,
     "components": 20,
-    "references": 35
+    "references": 38
    },
    "rules": {
     "priority": "1. Skill de app específico (se o projeto tiver uma) > 2. segmento (esta) > 3. plataforma (`website-ui`, `desktop-app-ui`, `mobile-app-ui`) > 4. tema (`design-direction`, `ui-motion`, `ux-patterns`, `dashboard-ui`) > 5. skills de terceiros (`ext-*`: só implementação, com os valores das skills acima). Esta skill decide cor, tom, números, o que não animar e o que a regulação exige; layout, alvos e breakpoints vêm da plataforma.",
@@ -48,11 +48,11 @@
    "code": "CRM",
    "name": "CRM",
    "skill": "segmento-crm",
-   "count": 47,
+   "count": 49,
    "counts": {
     "templates": 4,
     "components": 19,
-    "references": 24
+    "references": 26
    },
    "rules": {
     "priority": "1. Skill de app específico (se houver) > 2. segmento (esta) > 3. plataforma (`desktop-app-ui`, `mobile-app-ui`, `website-ui`) > 4. tema (`dashboard-ui`, `ux-patterns`, `ui-motion`, `design-direction`) > 5. skills de terceiros (`ext-*`: só implementação, com os valores acima). Esta skill decide cor, densidade, números do funil, o que não animar e o que a LGPD pede; shell, breakpoints e teclado vêm de `desktop-app-ui`. Densidade alta não reduz alvos: no mobile continuam 44pt/48dp com 8px entre…",
@@ -91,7 +91,7 @@
     "palette": "Paleta (hex medidos com `getComputedStyle` em páginas públicas, 10B; produto logado não medido) - Meta Ads Manager: azul `#0064E0`; fundos `#FFFFFF` `#F1F4F7` `#F5F6F6`; texto `#1C1E21` `#1C2B33` `#465A69`. - Google Ads: azul `#1A73E8`; fundos `#F8F9FA` `#F8FAFD` `#E8F0FE`; texto `#202124` `#3C4043` `#5F6368`. - Awwwards (vitrine de agências): `#222222` `#F8F8F8` `#EDEDED`; destaque `#FFF083`; `#B42625`. - Padrão: azul + neutros claros na ferramenta. Evitar (inferência): paleta de UI saturada que brigue com o…",
     "typography": "Tipografia - Meta `Optimistic VF`; Google `Google Sans`/`Google Sans Text`; Awwwards `Inter Tight`. Tabular e mínimo: não verificados nos produtos. - Valor de KPI: uma linha, `tabular-nums`, `white-space: nowrap`, ~30px no máximo em card estreito; a 48px o valor quebra (10A `Deq_kvJBI3g`, \"One line, capped size\"). - Site/peça: escala 1,25 (16/20/25/31,25≈32), linha de 45–75 caracteres (10A `DfzcornCO73`, `DgOzQOLk5m9`).",
     "density": "Densidade - Alta na ferramenta (muitas campanhas, colunas, métricas); baixa no criativo (uma mensagem por peça). O gestor compara linhas; o anúncio é lido em segundos (inferência, 10B).",
-    "motion": "Motion - Perfil de animação sugerido: Alto (`ui-motion/references/animation-profiles.md`) no site e no criativo (grupo Vitrine) e Médio na ferramenta (gerenciador, painel de campanhas; grupo Trabalho). São sugestões: o usuário pode escolher qualquer nível para cada grupo. - Aceitável: prévia animada de anúncio, vídeo e carrossel (são o produto); transição de painel. A Meta recomenda \"movimento e som\" em anúncio de vídeo (Ads Guide). - Nunca animar (inferência): números de gasto/orçamento enquanto o usuário edita; botão de publicar. - Reel/carrossel: ≤ 6 palavras por tela, ~1,2 s cada…",
+    "motion": "Motion - Perfil de animação sugerido: Alto (`ui-motion/references/animation-profiles.md`) no site e no criativo (grupo Vitrine) e Médio na ferramenta (gerenciador, painel de campanhas; grupo Trabalho). São sugestões: o usuário pode escolher qualquer nível para cada grupo. - Aceitável: prévia animada de anúncio, vídeo e carrossel (são o produto); transição de painel. A Meta recomenda \"movimento e som\" em anúncio de vídeo (Ads Guide). - Nunca animar (inferência): números de gasto/orçamento enquanto o usuário edita; botão de publicar. - Reel/carrossel: ≤ 6 palavras por tela, ~0,2 s por palavra com piso de 1,2 s (6…",
     "never_animate": "números de gasto/orçamento enquanto o usuário edita; botão de publicar.",
     "data": "Dados e números - Meta, imagem no Feed: JPG/PNG, 4:5, 1440×1800 px, texto principal 50–150 caracteres, título 27, máx. 30 MB, mín. 600×750 em 4:5, tolerância de proporção 3%. Carrossel: até 10 cards. Outros posicionamentos e Google: não verificados. - Métrica isolada engana: custo por lead baixo com gancho/retenção ruins (Medium, secundária) → qualidade ao lado do custo. - Moeda e período explícitos; variação vs. período anterior; atribuição e janela rotuladas (inferência). - Confira coerência: no conceito Nebula, \"Spend $12,845 of $5,000 budget\" e \"Raos 48.7K\" (observação nossa da imagem) — dado de mock…",
     "trust": "Confiança - Anunciante: transparência de gasto e de atribuição. Público: anúncio identificável. - Prova social com número e origem: \"33.000+ reviews\" + Capterra/TrustRadius/G2 (Mailchimp); \"375.227 criadores, marcas e agências\" (Buffer).",
@@ -109,11 +109,11 @@
    "code": "MPE",
    "name": "Marca pessoal",
    "skill": "segmento-marca-pessoal",
-   "count": 32,
+   "count": 33,
    "counts": {
     "templates": 5,
     "components": 12,
-    "references": 15
+    "references": 16
    },
    "rules": {
     "priority": "skill de app específico (ex.: `marca-pessoal-app`) > segmento (esta) > plataforma > tema > terceiros (`ext-*`). Esta skill só sobrepõe o que diz explicitamente (paleta da pessoa, tom, densidade baixa, regulação); no resto valem plataforma e tema. Perfil de animação sugerido: Alto (`ui-motion/references/animation-profiles.md`): até 3 momentos por página em site, portfólio e link na bio (grupo Vitrine); no app de gestão (grupo Trabalho), o sugerido é Médio. São sugestões: o usuário pode escolher…",
@@ -139,11 +139,11 @@
    "code": "SAU",
    "name": "Saúde",
    "skill": "segmento-saude",
-   "count": 34,
+   "count": 36,
    "counts": {
     "templates": 4,
     "components": 13,
-    "references": 17
+    "references": 19
    },
    "rules": {
     "priority": "skill de app específico > segmento (esta) > plataforma > tema > skills de terceiros (`ext-*`). Esta skill só sobrepõe o que diz explicitamente; no resto valem plataforma e tema. Sobreposições explícitas: - Corpo 19px a partir de 641px (tablet e desktop) e 16px abaixo (celular) nas telas do paciente/público leigo, site ou app: sobrepõe o corpo 16 da escala geral (`ux-patterns` \"Alvos e tipografia\") porque o NHS usa parágrafo 19px em tela grande e 16px em tela pequena, e o tablet do NHS começa em…",
@@ -203,11 +203,11 @@
    "code": "CRI",
    "name": "Criativo",
    "skill": null,
-   "count": 17,
+   "count": 20,
    "counts": {
     "templates": 0,
     "components": 0,
-    "references": 17
+    "references": 20
    },
    "rules": {
     "tone": "Referências criativas e fora do padrão (apps, sites e dashboards; parte são conceitos do Dribbble, marcados com a tag \"conceito\"). Servem de ideia de layout, forma e data viz, não de regra: aplique por cima as regras do segmento do produto e a identidade própria (paleta, fontes, ícones)."
@@ -231,11 +231,11 @@
    "code": "GER",
    "name": "Geral",
    "skill": null,
-   "count": 64,
+   "count": 81,
    "counts": {
     "templates": 0,
     "components": 0,
-    "references": 64
+    "references": 81
    },
    "rules": {
     "tone": "Referências gerais das skills de tema e plataforma (design-direction, dashboard-ui, ui-motion, ux-patterns, mobile-app-ui, desktop-app-ui, website-ui). Valem para qualquer segmento, abaixo das regras do segmento."
@@ -916,12 +916,12 @@
     "REF-0081"
    ],
    "ref_related": [
+    "REF-0270",
     "REF-0067",
     "REF-0044",
     "REF-0154",
     "REF-0028",
-    "REF-0042",
-    "REF-0206"
+    "REF-0042"
    ],
    "tags": [
     "FIN",
@@ -955,12 +955,12 @@
    ],
    "ref_codes": [],
    "ref_related": [
+    "REF-0265",
+    "REF-0270",
+    "REF-0272",
     "REF-0088",
     "REF-0081",
-    "REF-0069",
-    "REF-0212",
-    "REF-0152",
-    "REF-0028"
+    "REF-0069"
    ],
    "tags": [
     "FIN",
@@ -1155,10 +1155,10 @@
    "ref_related": [
     "REF-0044",
     "REF-0081",
+    "REF-0270",
     "REF-0206",
     "REF-0212",
-    "REF-0226",
-    "REF-0154"
+    "REF-0226"
    ],
    "tags": [
     "FIN",
@@ -1204,7 +1204,7 @@
     "REF-0081",
     "REF-0028",
     "REF-0042",
-    "REF-0152"
+    "REF-0265"
    ],
    "tags": [
     "FIN",
@@ -1373,12 +1373,12 @@
     "REF-0154"
    ],
    "ref_related": [
+    "REF-0270",
     "REF-0067",
     "REF-0044",
     "REF-0081",
     "REF-0028",
-    "REF-0042",
-    "REF-0206"
+    "REF-0042"
    ],
    "tags": [
     "FIN",
@@ -1459,10 +1459,10 @@
    "ref_related": [
     "REF-0028",
     "REF-0042",
+    "REF-0270",
     "REF-0081",
     "REF-0226",
-    "REF-0067",
-    "REF-0154"
+    "REF-0067"
    ],
    "tags": [
     "FIN",
@@ -1501,10 +1501,10 @@
    "ref_related": [
     "REF-0028",
     "REF-0042",
+    "REF-0270",
     "REF-0226",
     "REF-0067",
-    "REF-0081",
-    "REF-0044"
+    "REF-0081"
    ],
    "tags": [
     "FIN",
@@ -1540,12 +1540,12 @@
     "REF-0187"
    ],
    "ref_related": [
+    "REF-0270",
     "REF-0081",
     "REF-0028",
     "REF-0042",
     "REF-0067",
-    "REF-0069",
-    "REF-0044"
+    "REF-0272"
    ],
    "tags": [
     "FIN",
@@ -1582,12 +1582,12 @@
     "REF-0189"
    ],
    "ref_related": [
+    "REF-0270",
     "REF-0081",
     "REF-0028",
     "REF-0042",
     "REF-0067",
-    "REF-0200",
-    "REF-0069"
+    "REF-0272"
    ],
    "tags": [
     "FIN",
@@ -1623,11 +1623,11 @@
    ],
    "ref_related": [
     "REF-0080",
+    "REF-0270",
     "REF-0206",
     "REF-0190",
     "REF-0189",
-    "REF-0081",
-    "REF-0067"
+    "REF-0081"
    ],
    "tags": [
     "FIN",
@@ -1706,8 +1706,8 @@
     "REF-0044",
     "REF-0200",
     "REF-0040",
-    "REF-0206",
-    "REF-0226"
+    "REF-0265",
+    "REF-0270"
    ],
    "tags": [
     "FIN",
@@ -1748,10 +1748,10 @@
    "ref_related": [
     "REF-0057",
     "REF-0021",
+    "REF-0267",
+    "REF-0273",
     "REF-0237",
-    "REF-0109",
-    "REF-0059",
-    "REF-0028"
+    "REF-0109"
    ],
    "tags": [
     "CRM",
@@ -1835,10 +1835,10 @@
    "ref_related": [
     "REF-0057",
     "REF-0021",
+    "REF-0267",
     "REF-0237",
     "REF-0028",
-    "REF-0029",
-    "REF-0035"
+    "REF-0029"
    ],
    "tags": [
     "CRM",
@@ -1978,10 +1978,10 @@
    "ref_related": [
     "REF-0237",
     "REF-0149",
+    "REF-0267",
     "REF-0236",
     "REF-0057",
-    "REF-0145",
-    "REF-0188"
+    "REF-0145"
    ],
    "tags": [
     "CRM",
@@ -2062,12 +2062,12 @@
     "REF-0145"
    ],
    "ref_related": [
+    "REF-0287",
     "REF-0029",
     "REF-0057",
     "REF-0030",
     "REF-0035",
-    "REF-0113",
-    "REF-0148"
+    "REF-0113"
    ],
    "tags": [
     "CRM",
@@ -2241,7 +2241,7 @@
     "REF-0148",
     "REF-0151",
     "REF-0030",
-    "REF-0237"
+    "REF-0267"
    ],
    "tags": [
     "CRM",
@@ -2323,8 +2323,8 @@
     "REF-0139",
     "REF-0035",
     "REF-0145",
-    "REF-0237",
-    "REF-0236"
+    "REF-0267",
+    "REF-0273"
    ],
    "tags": [
     "CRM",
@@ -2366,7 +2366,7 @@
     "REF-0057",
     "REF-0021",
     "REF-0151",
-    "REF-0237"
+    "REF-0267"
    ],
    "tags": [
     "CRM",
@@ -2494,7 +2494,7 @@
     "REF-0035",
     "REF-0147",
     "REF-0113",
-    "REF-0237"
+    "REF-0267"
    ],
    "tags": [
     "CRM",
@@ -3082,11 +3082,11 @@
    ],
    "ref_related": [
     "REF-0168",
+    "REF-0274",
     "REF-0002",
     "REF-0130",
     "REF-0132",
-    "REF-0092",
-    "REF-0170"
+    "REF-0092"
    ],
    "tags": [
     "MPE",
@@ -3163,7 +3163,7 @@
     "REF-0092",
     "REF-0081",
     "REF-0002",
-    "REF-0169"
+    "REF-0274"
    ],
    "tags": [
     "MPE",
@@ -3194,11 +3194,11 @@
    "ref_codes": [],
    "ref_related": [
     "REF-0002",
+    "REF-0274",
     "REF-0168",
     "REF-0092",
     "REF-0170",
-    "REF-0184",
-    "REF-0081"
+    "REF-0184"
    ],
    "tags": [
     "MPE",
@@ -3234,12 +3234,12 @@
     "REF-0134"
    ],
    "ref_related": [
+    "REF-0274",
     "REF-0168",
     "REF-0002",
     "REF-0130",
     "REF-0131",
-    "REF-0132",
-    "REF-0170"
+    "REF-0132"
    ],
    "tags": [
     "MPE",
@@ -3310,12 +3310,12 @@
    ],
    "ref_codes": [],
    "ref_related": [
+    "REF-0274",
     "REF-0130",
     "REF-0170",
     "REF-0072",
     "REF-0002",
-    "REF-0134",
-    "REF-0092"
+    "REF-0134"
    ],
    "tags": [
     "MPE",
@@ -3349,8 +3349,8 @@
     "REF-0072",
     "REF-0002",
     "REF-0200",
-    "REF-0168",
-    "REF-0184"
+    "REF-0274",
+    "REF-0168"
    ],
    "tags": [
     "MPE",
@@ -3430,7 +3430,7 @@
     "REF-0072",
     "REF-0002",
     "REF-0168",
-    "REF-0184"
+    "REF-0274"
    ],
    "tags": [
     "MPE",
@@ -3465,11 +3465,11 @@
    "ref_codes": [],
    "ref_related": [
     "REF-0002",
+    "REF-0274",
     "REF-0170",
     "REF-0184",
     "REF-0072",
-    "REF-0092",
-    "REF-0081"
+    "REF-0092"
    ],
    "tags": [
     "MPE",
@@ -3510,10 +3510,10 @@
    "ref_related": [
     "REF-0200",
     "REF-0168",
+    "REF-0274",
     "REF-0002",
     "REF-0130",
-    "REF-0092",
-    "REF-0081"
+    "REF-0092"
    ],
    "tags": [
     "MPE",
@@ -3554,9 +3554,9 @@
     "REF-0035",
     "REF-0077",
     "REF-0092",
+    "REF-0283",
     "REF-0179",
-    "REF-0055",
-    "REF-0235"
+    "REF-0055"
    ],
    "tags": [
     "SAU",
@@ -3600,10 +3600,10 @@
    "ref_related": [
     "REF-0123",
     "REF-0035",
+    "REF-0283",
     "REF-0180",
     "REF-0092",
-    "REF-0087",
-    "REF-0181"
+    "REF-0087"
    ],
    "tags": [
     "SAU",
@@ -3643,10 +3643,10 @@
    "ref_related": [
     "REF-0123",
     "REF-0092",
+    "REF-0283",
     "REF-0178",
     "REF-0182",
-    "REF-0087",
-    "REF-0035"
+    "REF-0087"
    ],
    "tags": [
     "SAU",
@@ -3682,11 +3682,11 @@
    "ref_codes": [],
    "ref_related": [
     "REF-0123",
+    "REF-0283",
     "REF-0178",
     "REF-0180",
     "REF-0182",
-    "REF-0092",
-    "REF-0087"
+    "REF-0092"
    ],
    "tags": [
     "SAU",
@@ -3725,10 +3725,10 @@
    "ref_related": [
     "REF-0077",
     "REF-0035",
+    "REF-0283",
     "REF-0177",
     "REF-0180",
-    "REF-0182",
-    "REF-0123"
+    "REF-0182"
    ],
    "tags": [
     "SAU",
@@ -3765,12 +3765,12 @@
     "REF-0124"
    ],
    "ref_related": [
+    "REF-0283",
     "REF-0055",
     "REF-0092",
     "REF-0087",
     "REF-0035",
-    "REF-0077",
-    "REF-0181"
+    "REF-0077"
    ],
    "tags": [
     "SAU",
@@ -3850,9 +3850,9 @@
     "REF-0178",
     "REF-0077",
     "REF-0035",
+    "REF-0283",
     "REF-0177",
-    "REF-0180",
-    "REF-0182"
+    "REF-0180"
    ],
    "tags": [
     "SAU",
@@ -3934,9 +3934,9 @@
     "REF-0077",
     "REF-0035",
     "REF-0092",
+    "REF-0283",
     "REF-0179",
-    "REF-0235",
-    "REF-0177"
+    "REF-0235"
    ],
    "tags": [
     "SAU",
@@ -3976,12 +3976,12 @@
     "REF-0035"
    ],
    "ref_related": [
+    "REF-0283",
     "REF-0055",
     "REF-0092",
     "REF-0077",
     "REF-0235",
-    "REF-0179",
-    "REF-0079"
+    "REF-0179"
    ],
    "tags": [
     "SAU",
@@ -4023,9 +4023,9 @@
     "REF-0179",
     "REF-0087",
     "REF-0077",
+    "REF-0283",
     "REF-0035",
-    "REF-0203",
-    "REF-0210"
+    "REF-0288"
    ],
    "tags": [
     "SAU",
@@ -4069,7 +4069,7 @@
     "REF-0235",
     "REF-0055",
     "REF-0092",
-    "REF-0087"
+    "REF-0283"
    ],
    "tags": [
     "SAU",
@@ -4571,7 +4571,7 @@
     "REF-0035",
     "REF-0165",
     "REF-0166",
-    "REF-0155"
+    "REF-0287"
    ],
    "tags": [
     "JUR",
@@ -4678,13 +4678,6 @@
      "h": 1920,
      "t": 2.25,
      "orig": "referencias/reels/DeoGCPlzKOs/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0001/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 5.25,
-     "orig": "referencias/reels/DeoGCPlzKOs/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0001/thumb.webp",
@@ -4772,13 +4765,6 @@
      "h": 1920,
      "t": 5.25,
      "orig": "referencias/reels/Dd9nhiOyrZU/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0002/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 10.25,
-     "orig": "referencias/reels/Dd9nhiOyrZU/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0002/1.jpg",
@@ -4864,13 +4850,6 @@
      "h": 1280,
      "t": 13.75,
      "orig": "referencias/reels/DXRpZTTMr9a/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0012/3.jpg",
-     "w": 720,
-     "h": 1280,
-     "t": 30.25,
-     "orig": "referencias/reels/DXRpZTTMr9a/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0012/1.jpg",
@@ -4950,13 +4929,6 @@
      "h": 1920,
      "t": 1.75,
      "orig": "referencias/reels/DbfG6fuPE9y/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0014/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 3.25,
-     "orig": "referencias/reels/DbfG6fuPE9y/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0014/1.jpg",
@@ -5039,13 +5011,6 @@
      "h": 1920,
      "t": 2.25,
      "orig": "referencias/reels/De12lc1vUmr/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0021/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 4.25,
-     "orig": "referencias/reels/De12lc1vUmr/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0021/thumb.webp",
@@ -5131,13 +5096,6 @@
      "h": 1920,
      "t": 2.75,
      "orig": "referencias/reels/De1j52PFdpL/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0022/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 4.25,
-     "orig": "referencias/reels/De1j52PFdpL/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0022/thumb.webp",
@@ -5219,13 +5177,6 @@
      "h": 1920,
      "t": 39.25,
      "orig": "referencias/reels/De4B0UxPXIk/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0023/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 74.25,
-     "orig": "referencias/reels/De4B0UxPXIk/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0023/1.jpg",
@@ -5310,13 +5261,6 @@
      "h": 1920,
      "t": 6.25,
      "orig": "referencias/reels/Deoi1WhP83h/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0026/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 9.75,
-     "orig": "referencias/reels/Deoi1WhP83h/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0026/thumb.webp",
@@ -5409,13 +5353,6 @@
      "h": 1920,
      "t": 2.75,
      "orig": "referencias/reels/DfCWtPgPcfP/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0028/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 4.25,
-     "orig": "referencias/reels/DfCWtPgPcfP/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0028/thumb.webp",
@@ -5503,13 +5440,6 @@
      "h": 1920,
      "t": 1.75,
      "orig": "referencias/reels/DfHrMboTVDZ/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0029/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 3.25,
-     "orig": "referencias/reels/DfHrMboTVDZ/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0029/thumb.webp",
@@ -5599,13 +5529,6 @@
      "h": 1920,
      "t": 2.25,
      "orig": "referencias/reels/DfKPFDwz2aA/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0030/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 3.75,
-     "orig": "referencias/reels/DfKPFDwz2aA/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0030/thumb.webp",
@@ -5694,13 +5617,6 @@
      "h": 1920,
      "t": 3.75,
      "orig": "referencias/reels/DfMH6YTTcwx/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0031/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 5.25,
-     "orig": "referencias/reels/DfMH6YTTcwx/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0031/1.jpg",
@@ -5782,13 +5698,6 @@
      "h": 1920,
      "t": 25.75,
      "orig": "referencias/reels/DfP6EoLBtgg/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0032/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 33.25,
-     "orig": "referencias/reels/DfP6EoLBtgg/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0032/1.jpg",
@@ -5869,13 +5778,6 @@
      "h": 1920,
      "t": 22.25,
      "orig": "referencias/reels/DfTr-mwhZT3/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0034/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 30.75,
-     "orig": "referencias/reels/DfTr-mwhZT3/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0034/1.jpg",
@@ -5963,13 +5865,6 @@
      "h": 1080,
      "t": 9.75,
      "orig": "referencias/reels/DfV39ohhwAC/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0035/3.jpg",
-     "w": 1080,
-     "h": 1080,
-     "t": 12.75,
-     "orig": "referencias/reels/DfV39ohhwAC/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0035/1.jpg",
@@ -6060,13 +5955,6 @@
      "h": 1920,
      "t": 15.75,
      "orig": "referencias/reels/DfVOGNnzR_D/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0036/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 25.75,
-     "orig": "referencias/reels/DfVOGNnzR_D/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0036/1.jpg",
@@ -6146,13 +6034,6 @@
      "h": 1920,
      "t": 16.25,
      "orig": "referencias/reels/DfWjKQPhUbn/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0037/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 33.25,
-     "orig": "referencias/reels/DfWjKQPhUbn/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0037/1.jpg",
@@ -6231,13 +6112,6 @@
      "h": 1920,
      "t": 20.25,
      "orig": "referencias/reels/DfZkZZ4hkuV/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0038/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 29.25,
-     "orig": "referencias/reels/DfZkZZ4hkuV/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0038/1.jpg",
@@ -6318,13 +6192,6 @@
      "h": 1920,
      "t": 17.75,
      "orig": "referencias/reels/DfcwOHLh76I/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0040/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 35.75,
-     "orig": "referencias/reels/DfcwOHLh76I/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0040/thumb.webp",
@@ -6412,13 +6279,6 @@
      "h": 1920,
      "t": 2.25,
      "orig": "referencias/reels/DffBnb2vlUn/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0042/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 4.75,
-     "orig": "referencias/reels/DffBnb2vlUn/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0042/thumb.webp",
@@ -6506,13 +6366,6 @@
      "h": 1920,
      "t": 18.25,
      "orig": "referencias/reels/DfgcqeMBPCU/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0043/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 29.25,
-     "orig": "referencias/reels/DfgcqeMBPCU/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0043/thumb.webp",
@@ -6599,13 +6452,6 @@
      "h": 1920,
      "t": 2.25,
      "orig": "referencias/reels/DfkNvnePItL/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0044/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 4.75,
-     "orig": "referencias/reels/DfkNvnePItL/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0044/thumb.webp",
@@ -6688,13 +6534,6 @@
      "h": 1920,
      "t": 26.25,
      "orig": "referencias/reels/Dflzxq5Bqfj/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0045/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 49.25,
-     "orig": "referencias/reels/Dflzxq5Bqfj/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0045/thumb.webp",
@@ -6775,13 +6614,6 @@
      "h": 1920,
      "t": 2.25,
      "orig": "referencias/reels/DfrqAX9v59S/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0047/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 3.75,
-     "orig": "referencias/reels/DfrqAX9v59S/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0047/thumb.webp",
@@ -6863,13 +6695,6 @@
      "h": 1920,
      "t": 5.25,
      "orig": "referencias/reels/DfvAY82DSvD/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0048/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 7.75,
-     "orig": "referencias/reels/DfvAY82DSvD/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0048/thumb.webp",
@@ -6956,13 +6781,6 @@
      "h": 1920,
      "t": 4.25,
      "orig": "referencias/reels/DfwavjimeIa/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0050/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 7.75,
-     "orig": "referencias/reels/DfwavjimeIa/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0050/thumb.webp",
@@ -7205,13 +7023,6 @@
      "h": 1920,
      "t": 4.75,
      "orig": "referencias/reels/Dfui4V5BMbz/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0055/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 9.25,
-     "orig": "referencias/reels/Dfui4V5BMbz/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0055/thumb.webp",
@@ -7295,13 +7106,6 @@
      "h": 1920,
      "t": 4.75,
      "orig": "referencias/reels/DfpCOjIB1Rb/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0056/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 9.25,
-     "orig": "referencias/reels/DfpCOjIB1Rb/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0056/thumb.webp",
@@ -7386,13 +7190,6 @@
      "h": 1920,
      "t": 2.25,
      "orig": "referencias/reels/Dfj_FGsTAVB/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0057/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 4.75,
-     "orig": "referencias/reels/Dfj_FGsTAVB/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0057/thumb.webp",
@@ -7483,13 +7280,6 @@
      "h": 640,
      "t": 2.25,
      "orig": "referencias/reels/DfXoXVFPBfd/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0058/3.jpg",
-     "w": 360,
-     "h": 640,
-     "t": 4.75,
-     "orig": "referencias/reels/DfXoXVFPBfd/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0058/1.jpg",
@@ -7576,13 +7366,6 @@
      "h": 1920,
      "t": 2.25,
      "orig": "referencias/reels/DfeT74YvQaD/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0059/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 4.75,
-     "orig": "referencias/reels/DfeT74YvQaD/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0059/thumb.webp",
@@ -7665,13 +7448,6 @@
      "h": 1920,
      "t": 4.75,
      "orig": "referencias/reels/Dfr9S5yhlvX/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0060/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 8.25,
-     "orig": "referencias/reels/Dfr9S5yhlvX/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0060/thumb.webp",
@@ -7750,13 +7526,6 @@
      "h": 1920,
      "t": 2.25,
      "orig": "referencias/reels/Dfct0mNvg3f/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0061/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 4.75,
-     "orig": "referencias/reels/Dfct0mNvg3f/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0061/thumb.webp",
@@ -14648,13 +14417,6 @@
      "h": 1920,
      "t": 10.25,
      "orig": "referencias/reels/DdgPH-poGbJ/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0192/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 22.25,
-     "orig": "referencias/reels/DdgPH-poGbJ/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0192/1.jpg",
@@ -14731,13 +14493,6 @@
      "h": 1920,
      "t": 3.75,
      "orig": "referencias/reels/De_78COzoPO/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0193/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 4.75,
-     "orig": "referencias/reels/De_78COzoPO/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0193/thumb.webp",
@@ -14815,13 +14570,6 @@
      "h": 1348,
      "t": 4.25,
      "orig": "referencias/reels/Df9xVKTMLA4/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0197/3.jpg",
-     "w": 1078,
-     "h": 1348,
-     "t": 6.25,
-     "orig": "referencias/reels/Df9xVKTMLA4/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0197/1.jpg",
@@ -14987,13 +14735,6 @@
      "h": 1280,
      "t": 5.25,
      "orig": "referencias/reels/DfcPYMcjdp3/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0200/3.jpg",
-     "w": 720,
-     "h": 1280,
-     "t": 6.75,
-     "orig": "referencias/reels/DfcPYMcjdp3/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0200/1.jpg",
@@ -15227,13 +14968,6 @@
      "h": 1920,
      "t": 5.75,
      "orig": "referencias/reels/Dfy7T4GI8l3/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0205/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 9.25,
-     "orig": "referencias/reels/Dfy7T4GI8l3/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0205/thumb.webp",
@@ -15403,13 +15137,6 @@
      "h": 1920,
      "t": 3.25,
      "orig": "referencias/reels/DgFkX4QPZLg/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0209/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 4.75,
-     "orig": "referencias/reels/DgFkX4QPZLg/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0209/thumb.webp",
@@ -15667,13 +15394,6 @@
      "h": 1920,
      "t": 8.25,
      "orig": "referencias/reels/DgN4mqisMGQ/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0213/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 11.25,
-     "orig": "referencias/reels/DgN4mqisMGQ/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0213/thumb.webp",
@@ -16031,13 +15751,6 @@
      "h": 1350,
      "t": 4.25,
      "orig": "referencias/reels/DgWRcKeIsAP/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0226/3.jpg",
-     "w": 1080,
-     "h": 1350,
-     "t": 6.25,
-     "orig": "referencias/reels/DgWRcKeIsAP/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0226/1.jpg",
@@ -16117,13 +15830,6 @@
      "h": 1920,
      "t": 2.25,
      "orig": "referencias/reels/DgWz7i7TRuV/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0227/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 3.75,
-     "orig": "referencias/reels/DgWz7i7TRuV/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0227/thumb.webp",
@@ -16281,13 +15987,6 @@
      "h": 1920,
      "t": 4.25,
      "orig": "referencias/reels/DgXdjzSJmE4/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0231/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 6.75,
-     "orig": "referencias/reels/DgXdjzSJmE4/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0231/thumb.webp",
@@ -16546,13 +16245,6 @@
      "h": 1920,
      "t": 5.25,
      "orig": "referencias/reels/DgZ7gWltPDc/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0234/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 7.75,
-     "orig": "referencias/reels/DgZ7gWltPDc/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0234/thumb.webp",
@@ -16634,13 +16326,6 @@
      "h": 1920,
      "t": 5.25,
      "orig": "referencias/reels/DgaSd-PT3g4/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0235/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 10.25,
-     "orig": "referencias/reels/DgaSd-PT3g4/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0235/1.jpg",
@@ -16719,13 +16404,6 @@
      "h": 1920,
      "t": 2.75,
      "orig": "referencias/reels/DgaZrYdzt1B/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0236/3.jpg",
-     "w": 1080,
-     "h": 1920,
-     "t": 3.75,
-     "orig": "referencias/reels/DgaZrYdzt1B/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0236/thumb.webp",
@@ -16810,13 +16488,6 @@
      "h": 240,
      "t": 2.65,
      "orig": "referencias/reels/WA20261203a/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0237/3.jpg",
-     "w": 392,
-     "h": 240,
-     "t": 4.65,
-     "orig": "referencias/reels/WA20261203a/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0237/1.jpg",
@@ -16897,13 +16568,6 @@
      "h": 240,
      "t": 2.8,
      "orig": "referencias/reels/WA20261203b/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0238/3.jpg",
-     "w": 392,
-     "h": 240,
-     "t": 4.45,
-     "orig": "referencias/reels/WA20261203b/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0238/1.jpg",
@@ -16980,13 +16644,6 @@
      "h": 240,
      "t": 2.8,
      "orig": "referencias/reels/WA20261203c/frame-2.jpg"
-    },
-    {
-     "src": "media/REF-0239/3.jpg",
-     "w": 392,
-     "h": 240,
-     "t": 4.6,
-     "orig": "referencias/reels/WA20261203c/frame-3.jpg"
     }
    ],
    "thumb": "media/REF-0239/1.jpg",
@@ -17132,174 +16789,6 @@
      "h": 397,
      "t": null,
      "orig": "referencias/prints/14_fieldnote_S08.jpg"
-    },
-    {
-     "src": "media/REF-0240/9.jpg",
-     "w": 464,
-     "h": 397,
-     "t": null,
-     "orig": "referencias/prints/14_fieldnote_S09.jpg"
-    },
-    {
-     "src": "media/REF-0240/10.jpg",
-     "w": 464,
-     "h": 397,
-     "t": null,
-     "orig": "referencias/prints/14_fieldnote_S10.jpg"
-    },
-    {
-     "src": "media/REF-0240/11.jpg",
-     "w": 464,
-     "h": 397,
-     "t": null,
-     "orig": "referencias/prints/14_fieldnote_S11.jpg"
-    },
-    {
-     "src": "media/REF-0240/12.jpg",
-     "w": 464,
-     "h": 397,
-     "t": null,
-     "orig": "referencias/prints/14_fieldnote_S12.jpg"
-    },
-    {
-     "src": "media/REF-0240/13.jpg",
-     "w": 464,
-     "h": 397,
-     "t": null,
-     "orig": "referencias/prints/14_fieldnote_S13.jpg"
-    },
-    {
-     "src": "media/REF-0240/14.jpg",
-     "w": 464,
-     "h": 397,
-     "t": null,
-     "orig": "referencias/prints/14_fieldnote_S14.jpg"
-    },
-    {
-     "src": "media/REF-0240/15.jpg",
-     "w": 464,
-     "h": 397,
-     "t": null,
-     "orig": "referencias/prints/14_fieldnote_S15.jpg"
-    },
-    {
-     "src": "media/REF-0240/16.jpg",
-     "w": 464,
-     "h": 397,
-     "t": null,
-     "orig": "referencias/prints/14_fieldnote_S16.jpg"
-    },
-    {
-     "src": "media/REF-0240/17.jpg",
-     "w": 464,
-     "h": 397,
-     "t": null,
-     "orig": "referencias/prints/14_fieldnote_S17.jpg"
-    },
-    {
-     "src": "media/REF-0240/18.jpg",
-     "w": 464,
-     "h": 397,
-     "t": null,
-     "orig": "referencias/prints/14_fieldnote_S18.jpg"
-    },
-    {
-     "src": "media/REF-0240/19.jpg",
-     "w": 464,
-     "h": 397,
-     "t": null,
-     "orig": "referencias/prints/14_fieldnote_S19.jpg"
-    },
-    {
-     "src": "media/REF-0240/20.jpg",
-     "w": 464,
-     "h": 397,
-     "t": null,
-     "orig": "referencias/prints/14_fieldnote_S20.jpg"
-    },
-    {
-     "src": "media/REF-0240/21.jpg",
-     "w": 464,
-     "h": 397,
-     "t": null,
-     "orig": "referencias/prints/14_fieldnote_S21.jpg"
-    },
-    {
-     "src": "media/REF-0240/22.jpg",
-     "w": 464,
-     "h": 397,
-     "t": null,
-     "orig": "referencias/prints/14_fieldnote_S22.jpg"
-    },
-    {
-     "src": "media/REF-0240/23.jpg",
-     "w": 464,
-     "h": 397,
-     "t": null,
-     "orig": "referencias/prints/14_fieldnote_S23.jpg"
-    },
-    {
-     "src": "media/REF-0240/24.jpg",
-     "w": 464,
-     "h": 397,
-     "t": null,
-     "orig": "referencias/prints/14_fieldnote_S24.jpg"
-    },
-    {
-     "src": "media/REF-0240/25.jpg",
-     "w": 464,
-     "h": 397,
-     "t": null,
-     "orig": "referencias/prints/14_fieldnote_S25.jpg"
-    },
-    {
-     "src": "media/REF-0240/26.jpg",
-     "w": 464,
-     "h": 397,
-     "t": null,
-     "orig": "referencias/prints/14_fieldnote_S26.jpg"
-    },
-    {
-     "src": "media/REF-0240/27.jpg",
-     "w": 464,
-     "h": 397,
-     "t": null,
-     "orig": "referencias/prints/14_fieldnote_S27.jpg"
-    },
-    {
-     "src": "media/REF-0240/28.jpg",
-     "w": 464,
-     "h": 397,
-     "t": null,
-     "orig": "referencias/prints/14_fieldnote_S28.jpg"
-    },
-    {
-     "src": "media/REF-0240/29.jpg",
-     "w": 464,
-     "h": 397,
-     "t": null,
-     "orig": "referencias/prints/14_fieldnote_S29.jpg"
-    },
-    {
-     "src": "media/REF-0240/30.jpg",
-     "w": 464,
-     "h": 397,
-     "t": null,
-     "orig": "referencias/prints/14_fieldnote_S30.jpg"
-    },
-    {
-     "src": "media/REF-0240/31.jpg",
-     "w": 484,
-     "h": 860,
-     "t": null,
-     "orig": "referencias/prints/14_fieldnote_W1.jpg"
-    },
-    {
-     "src": "media/REF-0240/32.jpg",
-     "w": 484,
-     "h": 860,
-     "t": null,
-     "orig": "referencias/prints/14_fieldnote_W2.jpg"
     }
    ],
    "thumb": "media/REF-0240/1.jpg",
@@ -18686,6 +18175,2130 @@
     "referência",
     "sidebar",
     "tipografia"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "Df-dXR9MxV0",
+   "name": "Nacre — Login web com diafragma de câmera",
+   "author": "@ignat.designer",
+   "author_name": "",
+   "url": "https://www.instagram.com/reel/Df-dXR9MxV0/",
+   "what": "Fluxo de login em preto com formulário à esquerda e, à direita, um diafragma de câmera em partículas iridescentes com escala de abertura. A cada passo (e-mail, senha, código 2FA, escolha de workspace) o diafragma abre mais e o progresso avança no arco, até virar um hexágono aberto em 'Welcome back, Maya'.",
+   "when": "",
+   "caption": "Ensina a amarrar o progresso de um fluxo de autenticação a uma metáfora visual única.",
+   "segment": "CRI",
+   "segments": [
+    "CRI"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-14T16:00:00Z",
+   "date_source": "chat",
+   "date_origin": "2026-11-20T19:58:07Z",
+   "duration": null,
+   "aliases": [
+    "17_Df-dXR9MxV0_1.jpg",
+    "17_Df-dXR9MxV0_2.jpg",
+    "17_Df-dXR9MxV0_3.jpg"
+   ],
+   "image": "referencias/prints/17_Df-dXR9MxV0_1.jpg",
+   "doc": "docs/achados/rodada-17.md",
+   "screens": [
+    "formulário"
+   ],
+   "code": "REF-0263",
+   "media": [
+    {
+     "src": "media/REF-0263/1.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": null,
+     "orig": "referencias/prints/17_Df-dXR9MxV0_1.jpg"
+    },
+    {
+     "src": "media/REF-0263/2.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": null,
+     "orig": "referencias/prints/17_Df-dXR9MxV0_2.jpg"
+    }
+   ],
+   "thumb": "media/REF-0263/1.jpg",
+   "thumb_w": 1080,
+   "thumb_h": 1920,
+   "loop": null,
+   "tags": [
+    "2FA",
+    "@ignat.designer",
+    "CRI",
+    "carrossel",
+    "conceito",
+    "desktop",
+    "diafragma",
+    "formulário",
+    "gamificação",
+    "login",
+    "partículas",
+    "progresso",
+    "referência",
+    "tema escuro"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "DfFC15ztulW",
+   "name": "Voyage — Dashboard de operações de viagem",
+   "author": "@buildindex.dev",
+   "author_name": "",
+   "url": "https://www.instagram.com/reel/DfFC15ztulW/",
+   "what": "Dashboard claro com acento verde-petróleo e contadores estilo flip no topo. Globo 3D animado com rotas de voo, lista de partidas, cartão de embarque com código de barras, cards de hotéis ilustrados com heatmap de ocupação e receita por rota. Abas Flights, Bookings, Hotels e Revenue.",
+   "when": "",
+   "caption": "Mostra como um globo interativo e contadores mecânicos dão personalidade a um painel operacional denso.",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-14T16:00:00Z",
+   "date_source": "chat",
+   "date_origin": "2026-10-29T12:50:02Z",
+   "duration": null,
+   "aliases": [
+    "17_DfFC15ztulW_1.jpg",
+    "17_DfFC15ztulW_2.jpg",
+    "17_DfFC15ztulW_3.jpg"
+   ],
+   "image": "referencias/prints/17_DfFC15ztulW_1.jpg",
+   "doc": "docs/achados/rodada-17.md",
+   "screens": [
+    "dashboard",
+    "lista/tabela",
+    "motion",
+    "marca/cor"
+   ],
+   "code": "REF-0264",
+   "media": [
+    {
+     "src": "media/REF-0264/1.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": null,
+     "orig": "referencias/prints/17_DfFC15ztulW_1.jpg"
+    },
+    {
+     "src": "media/REF-0264/2.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": null,
+     "orig": "referencias/prints/17_DfFC15ztulW_2.jpg"
+    }
+   ],
+   "thumb": "media/REF-0264/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 1138,
+   "loop": null,
+   "tags": [
+    "3D",
+    "@buildindex.dev",
+    "GER",
+    "carrossel",
+    "conceito",
+    "contador flip",
+    "dashboard",
+    "desktop",
+    "globo 3D",
+    "gráfico",
+    "lista/tabela",
+    "marca/cor",
+    "motion",
+    "paleta",
+    "referência",
+    "template Next.js",
+    "verde-petróleo",
+    "viagem"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "Dg0t2tXBYzw",
+   "name": "Billwren — Livro-razão de aluguéis com nota gravada",
+   "author": "@buildindex.dev",
+   "author_name": "",
+   "url": "https://www.instagram.com/reel/Dg0t2tXBYzw/",
+   "what": "App escuro com acento verde-dinheiro: saldo da conta num card estilo cédula gravada, totais em LED segmentado, lista de transações por dia, tela de pagamento a fornecedor e extrato de aluguel em papel carta com cupom destacável e QR. No vídeo o saldo rola na cédula e os LEDs se atualizam.",
+   "when": "",
+   "caption": "Metáforas de dinheiro físico (cédula, LED, cupom) deixam um razão financeiro memorável sem perder clareza.",
+   "segment": "FIN",
+   "segments": [
+    "FIN"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-14T16:00:00Z",
+   "date_source": "chat",
+   "date_origin": "2026-12-11T21:40:53Z",
+   "duration": null,
+   "aliases": [
+    "17_Dg0t2tXBYzw_1.jpg",
+    "17_Dg0t2tXBYzw_2.jpg",
+    "17_Dg0t2tXBYzw_3.jpg"
+   ],
+   "image": "referencias/prints/17_Dg0t2tXBYzw_1.jpg",
+   "doc": "docs/achados/rodada-17.md",
+   "screens": [
+    "lista/tabela",
+    "marca/cor"
+   ],
+   "code": "REF-0265",
+   "media": [
+    {
+     "src": "media/REF-0265/1.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": null,
+     "orig": "referencias/prints/17_Dg0t2tXBYzw_1.jpg"
+    },
+    {
+     "src": "media/REF-0265/2.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": null,
+     "orig": "referencias/prints/17_Dg0t2tXBYzw_2.jpg"
+    }
+   ],
+   "thumb": "media/REF-0265/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 1138,
+   "loop": null,
+   "tags": [
+    "@buildindex.dev",
+    "FIN",
+    "LED",
+    "aluguel",
+    "carrossel",
+    "conceito",
+    "cédula",
+    "dark mode",
+    "desktop",
+    "lista/tabela",
+    "marca/cor",
+    "mobile",
+    "paleta",
+    "razão",
+    "referência",
+    "tema escuro",
+    "template Next.js"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "Dg2gWmDEkHW",
+   "name": "REALTO — Dashboard de análise imobiliária",
+   "author": "@juicelab.uiux",
+   "author_name": "",
+   "url": "https://www.instagram.com/p/Dg2gWmDEkHW/",
+   "what": "Dashboard claro em vidro translúcido com acento amarelo-âmbar, mostrado em tablet, tela inteligente e monitor. Tem KPIs com mini-gráficos, planta baixa 3D do imóvel, snapshot de mercado com gauge e mapa, gráfico de área de distribuição de interesse e precisão de intenção do comprador.",
+   "when": "",
+   "caption": "Mostra como uma planta 3D pode ser o elemento central de um dashboard de setor, com um só acento quente.",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-14T16:00:00Z",
+   "date_source": "chat",
+   "date_origin": "2026-12-12T14:21:00Z",
+   "duration": null,
+   "aliases": [
+    "17_Dg2gWmDEkHW_1.jpg",
+    "17_Dg2gWmDEkHW_2.jpg",
+    "17_Dg2gWmDEkHW_3.jpg"
+   ],
+   "image": "referencias/prints/17_Dg2gWmDEkHW_1.jpg",
+   "doc": "docs/achados/rodada-17.md",
+   "screens": [
+    "dashboard",
+    "marca/cor"
+   ],
+   "code": "REF-0266",
+   "media": [
+    {
+     "src": "media/REF-0266/1.jpg",
+     "w": 3276,
+     "h": 4095,
+     "t": null,
+     "orig": "referencias/prints/17_Dg2gWmDEkHW_1.jpg"
+    },
+    {
+     "src": "media/REF-0266/2.jpg",
+     "w": 3276,
+     "h": 4095,
+     "t": null,
+     "orig": "referencias/prints/17_Dg2gWmDEkHW_2.jpg"
+    }
+   ],
+   "thumb": "media/REF-0266/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 800,
+   "loop": null,
+   "tags": [
+    "3D",
+    "@juicelab.uiux",
+    "GER",
+    "carrossel",
+    "conceito",
+    "dashboard",
+    "desktop",
+    "glassmorphism",
+    "gráfico",
+    "imobiliário",
+    "marca/cor",
+    "mockup de dispositivo",
+    "paleta",
+    "planta 3D",
+    "referência",
+    "vidro",
+    "âmbar"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "Dg2lv2-he1v",
+   "name": "Lenspact — CRM de vendas com lente de vidro",
+   "author": "@buildindex.dev",
+   "author_name": "",
+   "url": "https://www.instagram.com/reel/Dg2lv2-he1v/",
+   "what": "Dashboard de CRM em cards pretos sobre fundo cinza metálico, com dock inferior em pílula. Uma lente de vidro (loupe) segue a seleção: abas Today, Pipeline, Accounts e Forecast. No vídeo um follow-up é marcado, um deal voa para a próxima etapa e a lupa é arrastada sobre o gráfico de forecast.",
+   "when": "",
+   "caption": "Mostra como um único elemento de vidro pode virar a assinatura de movimento de um CRM sem poluir a densidade de dados.",
+   "segment": "CRM",
+   "segments": [
+    "CRM"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-14T16:00:00Z",
+   "date_source": "chat",
+   "date_origin": "2026-12-12T15:08:38Z",
+   "duration": null,
+   "aliases": [
+    "17_Dg2lv2-he1v_1.jpg",
+    "17_Dg2lv2-he1v_2.jpg",
+    "17_Dg2lv2-he1v_3.jpg"
+   ],
+   "image": "referencias/prints/17_Dg2lv2-he1v_1.jpg",
+   "doc": "docs/achados/rodada-17.md",
+   "screens": [
+    "dashboard",
+    "lista/tabela",
+    "motion",
+    "marca/cor"
+   ],
+   "code": "REF-0267",
+   "media": [
+    {
+     "src": "media/REF-0267/1.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": null,
+     "orig": "referencias/prints/17_Dg2lv2-he1v_1.jpg"
+    },
+    {
+     "src": "media/REF-0267/2.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": null,
+     "orig": "referencias/prints/17_Dg2lv2-he1v_2.jpg"
+    }
+   ],
+   "thumb": "media/REF-0267/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 1138,
+   "loop": null,
+   "tags": [
+    "@buildindex.dev",
+    "CRM",
+    "branding",
+    "carrossel",
+    "conceito",
+    "dashboard",
+    "desktop",
+    "glassmorphism",
+    "gráfico",
+    "lista/tabela",
+    "lupa",
+    "marca/cor",
+    "micro-interação",
+    "motion",
+    "pipeline",
+    "referência",
+    "template Next.js"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "Dg42KaLIRIv",
+   "name": "Merlot — Sidebar magenta com aba recortada",
+   "author": "@code.xr",
+   "author_name": "",
+   "url": "https://www.instagram.com/reel/Dg42KaLIRIv/",
+   "what": "Sidebar em gradiente magenta-vinho sobre fundo escuro, que se expande de trilho de ícones para menu completo. O item ativo vira uma aba branca que se funde com uma coluna branca à direita (efeito de recorte), com submenu Analyze, badges laranja, card 'Go Pro' e perfil. Abaixo aparece trecho de código React.",
+   "when": "",
+   "caption": "Ensina o padrão de item ativo 'conectado' ao conteúdo, com a forma branca escorrendo entre os itens.",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-14T16:00:00Z",
+   "date_source": "chat",
+   "date_origin": "2026-12-13T12:10:37Z",
+   "duration": null,
+   "aliases": [
+    "17_Dg42KaLIRIv_1.jpg",
+    "17_Dg42KaLIRIv_2.jpg",
+    "17_Dg42KaLIRIv_3.jpg"
+   ],
+   "image": "referencias/prints/17_Dg42KaLIRIv_1.jpg",
+   "doc": "docs/achados/rodada-17.md",
+   "screens": [
+    "detalhe"
+   ],
+   "code": "REF-0268",
+   "media": [
+    {
+     "src": "media/REF-0268/1.jpg",
+     "w": 552,
+     "h": 980,
+     "t": null,
+     "orig": "referencias/prints/17_Dg42KaLIRIv_1.jpg"
+    },
+    {
+     "src": "media/REF-0268/2.jpg",
+     "w": 552,
+     "h": 980,
+     "t": null,
+     "orig": "referencias/prints/17_Dg42KaLIRIv_2.jpg"
+    }
+   ],
+   "thumb": "media/REF-0268/1.jpg",
+   "thumb_w": 552,
+   "thumb_h": 980,
+   "loop": null,
+   "tags": [
+    "@code.xr",
+    "GER",
+    "IA",
+    "React",
+    "carrossel",
+    "conceito",
+    "dark mode",
+    "desktop",
+    "detalhe",
+    "gradiente",
+    "item ativo",
+    "magenta",
+    "referência",
+    "sidebar"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "Dg5sAwqBo3D",
+   "name": "ConstructIQ — Relatório diário de obra por voz",
+   "author": "@ui.iliasmiah000",
+   "author_name": "",
+   "url": "https://www.instagram.com/reel/Dg5sAwqBo3D/",
+   "what": "App claro com acento laranja: home com card escuro da concretagem do dia, atalhos e agenda. Um bottom sheet 'Capture' tem botão 'Hold to talk' e grade de ações (relatório, foto, ocorrência, inspeção). No vídeo a fala vira texto, o relatório se preenche de 6 fontes (efetivo com steppers, trabalho feito, atrasos) e o botão vira 'Submitted to Marcus'.",
+   "when": "",
+   "caption": "Mostra um fluxo de entrada por voz com preenchimento automático e confirmação clara, bom para apps de campo.",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "mobile"
+   ],
+   "skills": [],
+   "date_added": "2026-12-14T16:00:00Z",
+   "date_source": "chat",
+   "date_origin": "2026-12-12T20:00:02Z",
+   "duration": null,
+   "aliases": [
+    "17_Dg5sAwqBo3D_1.jpg",
+    "17_Dg5sAwqBo3D_2.jpg",
+    "17_Dg5sAwqBo3D_3.jpg"
+   ],
+   "image": "referencias/prints/17_Dg5sAwqBo3D_1.jpg",
+   "doc": "docs/achados/rodada-17.md",
+   "screens": [
+    "dashboard",
+    "formulário",
+    "marca/cor"
+   ],
+   "code": "REF-0269",
+   "media": [
+    {
+     "src": "media/REF-0269/1.jpg",
+     "w": 1080,
+     "h": 1080,
+     "t": null,
+     "orig": "referencias/prints/17_Dg5sAwqBo3D_1.jpg"
+    },
+    {
+     "src": "media/REF-0269/2.jpg",
+     "w": 1080,
+     "h": 1080,
+     "t": null,
+     "orig": "referencias/prints/17_Dg5sAwqBo3D_2.jpg"
+    }
+   ],
+   "thumb": "media/REF-0269/1.jpg",
+   "thumb_w": 1080,
+   "thumb_h": 1080,
+   "loop": null,
+   "tags": [
+    "@ui.iliasmiah000",
+    "GER",
+    "bottom sheet",
+    "botão",
+    "carrossel",
+    "conceito",
+    "construção",
+    "dark mode",
+    "dashboard",
+    "formulário",
+    "laranja",
+    "marca/cor",
+    "mobile",
+    "paleta",
+    "referência",
+    "tipografia",
+    "voz"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "Dg5tWvfJbdJ",
+   "name": "Tallylane — Dashboard de fluxo de caixa e faturas",
+   "author": "@buildindex.dev",
+   "author_name": "",
+   "url": "https://www.instagram.com/reel/Dg5tWvfJbdJ/",
+   "what": "App claro com sidebar e acento roxo: Cash forecast com gráfico de área roxo, simulador de pagamento atrasado e donut de saídas. Telas de pipeline de vendas em kanban, registro de faturas com donut 3D, modal de fatura e Financial overview com cofre que vira. No vídeo o atraso de 14 dias move a curva para abaixo da reserva.",
+   "when": "",
+   "caption": "Bom exemplo de cenário 'e se' em finanças: o usuário mexe numa variável e vê o efeito no saldo projetado.",
+   "segment": "FIN",
+   "segments": [
+    "FIN"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-14T16:00:00Z",
+   "date_source": "chat",
+   "date_origin": "2026-12-13T20:12:49Z",
+   "duration": null,
+   "aliases": [
+    "17_Dg5tWvfJbdJ_1.jpg",
+    "17_Dg5tWvfJbdJ_2.jpg",
+    "17_Dg5tWvfJbdJ_3.jpg"
+   ],
+   "image": "referencias/prints/17_Dg5tWvfJbdJ_1.jpg",
+   "doc": "docs/achados/rodada-17.md",
+   "screens": [
+    "dashboard",
+    "lista/tabela",
+    "marca/cor"
+   ],
+   "code": "REF-0270",
+   "media": [
+    {
+     "src": "media/REF-0270/1.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": null,
+     "orig": "referencias/prints/17_Dg5tWvfJbdJ_1.jpg"
+    },
+    {
+     "src": "media/REF-0270/2.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": null,
+     "orig": "referencias/prints/17_Dg5tWvfJbdJ_2.jpg"
+    }
+   ],
+   "thumb": "media/REF-0270/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 1138,
+   "loop": null,
+   "tags": [
+    "3D",
+    "@buildindex.dev",
+    "FIN",
+    "carrossel",
+    "conceito",
+    "dashboard",
+    "desktop",
+    "faturas",
+    "fluxo de caixa",
+    "forecast",
+    "gráfico",
+    "kanban",
+    "lista/tabela",
+    "marca/cor",
+    "mobile",
+    "paleta",
+    "referência",
+    "roxo",
+    "sidebar",
+    "template Next.js"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "Dg7tSsUklqh",
+   "name": "AgentOS — Landing page de plataforma de automação com IA",
+   "author": "@juicelab.uiux",
+   "author_name": "",
+   "url": "https://www.instagram.com/p/Dg7tSsUklqh/",
+   "what": "Landing escura em verde-esmeralda com hero centralizado, CTA verde neon e mock do dashboard (gauges, KPIs) logo abaixo. Seguem faixa de logos, bento de recursos, nuvem de ícones de integrações, três planos de preço, depoimentos, FAQ, CTA final e rodapé com wordmark gigante. Brilho verde radial dá profundidade às seções.",
+   "when": "",
+   "caption": "Bom molde de landing SaaS completa em tema escuro monocromático, com o produto real no hero e um só acento de cor.",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "website"
+   ],
+   "skills": [],
+   "date_added": "2026-12-14T16:00:00Z",
+   "date_source": "chat",
+   "date_origin": "2026-12-14T14:50:16Z",
+   "duration": null,
+   "aliases": [
+    "17_Dg7tSsUklqh_1.jpg",
+    "17_Dg7tSsUklqh_2.jpg",
+    "17_Dg7tSsUklqh_3.jpg",
+    "17_Dg7tSsUklqh_4.jpg"
+   ],
+   "image": "referencias/prints/17_Dg7tSsUklqh_1.jpg",
+   "doc": "docs/achados/rodada-17.md",
+   "screens": [
+    "dashboard",
+    "landing",
+    "marca/cor"
+   ],
+   "code": "REF-0271",
+   "media": [
+    {
+     "src": "media/REF-0271/1.jpg",
+     "w": 3276,
+     "h": 4095,
+     "t": null,
+     "orig": "referencias/prints/17_Dg7tSsUklqh_1.jpg"
+    },
+    {
+     "src": "media/REF-0271/2.jpg",
+     "w": 3276,
+     "h": 4095,
+     "t": null,
+     "orig": "referencias/prints/17_Dg7tSsUklqh_2.jpg"
+    }
+   ],
+   "thumb": "media/REF-0271/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 800,
+   "loop": null,
+   "tags": [
+    "@juicelab.uiux",
+    "GER",
+    "IA",
+    "SaaS de IA",
+    "bento",
+    "botão",
+    "branding",
+    "carrossel",
+    "conceito",
+    "dashboard",
+    "landing",
+    "landing page",
+    "marca/cor",
+    "pricing",
+    "referência",
+    "tema escuro",
+    "verde neon",
+    "website"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "DgSOPCPCIUC",
+   "name": "Awe (banco digital) — Saldo e transações de banco digital",
+   "author": "@awedesign_studio",
+   "author_name": "",
+   "url": "https://www.instagram.com/p/DgSOPCPCIUC/",
+   "what": "App escuro em roxo-ameixa com acento verde-lima: saldo grande, botões Send e Request, cards de entrada e saída, 'Send again' com avatares e transações recentes. A tela de transações tem gráfico de área com picos e tooltip, e um FAB lima flutua sobre a lista.",
+   "when": "",
+   "caption": "Referência compacta de home de banco escuro com um só acento e hierarquia clara do saldo.",
+   "segment": "FIN",
+   "segments": [
+    "FIN"
+   ],
+   "platforms": [
+    "mobile"
+   ],
+   "skills": [],
+   "date_added": "2026-12-14T16:00:00Z",
+   "date_source": "chat",
+   "date_origin": "2026-11-28T12:10:01Z",
+   "duration": null,
+   "aliases": [
+    "17_DgSOPCPCIUC_1.jpg",
+    "17_DgSOPCPCIUC_2.jpg",
+    "17_DgSOPCPCIUC_3.jpg"
+   ],
+   "image": "referencias/prints/17_DgSOPCPCIUC_1.jpg",
+   "doc": "docs/achados/rodada-17.md",
+   "screens": [
+    "lista/tabela",
+    "marca/cor"
+   ],
+   "code": "REF-0272",
+   "media": [
+    {
+     "src": "media/REF-0272/1.jpg",
+     "w": 2048,
+     "h": 1536,
+     "t": null,
+     "orig": "referencias/prints/17_DgSOPCPCIUC_1.jpg"
+    },
+    {
+     "src": "media/REF-0272/2.jpg",
+     "w": 1908,
+     "h": 1431,
+     "t": null,
+     "orig": "referencias/prints/17_DgSOPCPCIUC_2.jpg"
+    }
+   ],
+   "thumb": "media/REF-0272/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 480,
+   "loop": null,
+   "tags": [
+    "@awedesign_studio",
+    "FAB",
+    "FIN",
+    "banco digital",
+    "carrossel",
+    "conceito",
+    "dark mode",
+    "gráfico",
+    "lista/tabela",
+    "marca/cor",
+    "mobile",
+    "paleta",
+    "referência",
+    "roxo",
+    "saldo",
+    "transações"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "DgXCBtntK9P",
+   "name": "Gloaming — dashboard B2B de receita e renovações",
+   "author": "@ignat.designer",
+   "author_name": "",
+   "url": "https://www.instagram.com/reel/DgXCBtntK9P/",
+   "what": "Dashboard escuro azul-marinho com resumo em frase no topo ('ARR is up 6% this month. Two December renewals need you.'). Card de ARR com linha brilhante e barras de luz verticais, marcos anotados e projeção pontilhada; closed-won em grade de blocos de vidro por semana; retenção líquida em matriz de coortes; previsão do trimestre com sliders (win rate, cobertura, expansão, churn) que mexem no total; lista 'Needs you'…",
+   "when": "",
+   "caption": "Mostra como pôr o texto que resume o número junto de cada gráfico e como deixar a previsão manipulável por alavancas.",
+   "segment": "CRM",
+   "segments": [
+    "CRM"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-14T16:00:00Z",
+   "date_source": "chat",
+   "date_origin": "2026-11-30T09:00:33Z",
+   "duration": null,
+   "aliases": [
+    "17_DgXCBtntK9P_1.jpg",
+    "17_DgXCBtntK9P_2.jpg",
+    "17_DgXCBtntK9P_3.jpg"
+   ],
+   "image": "referencias/prints/17_DgXCBtntK9P_1.jpg",
+   "doc": "docs/achados/rodada-17.md",
+   "screens": [
+    "dashboard",
+    "lista/tabela"
+   ],
+   "code": "REF-0273",
+   "media": [
+    {
+     "src": "media/REF-0273/1.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": null,
+     "orig": "referencias/prints/17_DgXCBtntK9P_1.jpg"
+    },
+    {
+     "src": "media/REF-0273/2.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": null,
+     "orig": "referencias/prints/17_DgXCBtntK9P_2.jpg"
+    }
+   ],
+   "thumb": "media/REF-0273/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 1138,
+   "loop": null,
+   "tags": [
+    "@ignat.designer",
+    "CRM",
+    "carrossel",
+    "conceito",
+    "coortes",
+    "dark mode",
+    "dashboard",
+    "desktop",
+    "forecast",
+    "glassmorphism",
+    "gráfico",
+    "lista/tabela",
+    "receita",
+    "referência",
+    "resumo em frase",
+    "tema escuro"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "Dgeiw9sBQUX",
+   "name": "Folitox (template Pendulum) — Site-currículo com pêndulo animado",
+   "author": "@folitox_ai",
+   "author_name": "",
+   "url": "https://www.instagram.com/reel/Dgeiw9sBQUX/",
+   "what": "Site-CV de um CMO fictício com hero laranja e tipografia pesada condensada ('NEED PRODUCT-LED GROWTH?'). Um pingente 'DM' balança num fio como pêndulo e as frases do hero se alternam. Seguem seções Experience em timeline escura, Skills em chips e contato 'ASK DANIEL.', filmadas num notebook com teclado RGB.",
+   "when": "",
+   "caption": "Mostra como um único objeto físico animado no hero dá memória a um portfólio simples.",
+   "segment": "MPE",
+   "segments": [
+    "MPE"
+   ],
+   "platforms": [
+    "website"
+   ],
+   "skills": [],
+   "date_added": "2026-12-14T16:00:00Z",
+   "date_source": "chat",
+   "date_origin": "2026-12-03T07:00:05Z",
+   "duration": null,
+   "aliases": [
+    "17_Dgeiw9sBQUX_1.jpg",
+    "17_Dgeiw9sBQUX_2.jpg",
+    "17_Dgeiw9sBQUX_3.jpg"
+   ],
+   "image": "referencias/prints/17_Dgeiw9sBQUX_1.jpg",
+   "doc": "docs/achados/rodada-17.md",
+   "screens": [
+    "landing",
+    "detalhe",
+    "motion",
+    "marca/cor"
+   ],
+   "code": "REF-0274",
+   "media": [
+    {
+     "src": "media/REF-0274/1.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": null,
+     "orig": "referencias/prints/17_Dgeiw9sBQUX_1.jpg"
+    },
+    {
+     "src": "media/REF-0274/2.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": null,
+     "orig": "referencias/prints/17_Dgeiw9sBQUX_2.jpg"
+    }
+   ],
+   "thumb": "media/REF-0274/1.jpg",
+   "thumb_w": 1080,
+   "thumb_h": 1920,
+   "loop": null,
+   "tags": [
+    "@folitox_ai",
+    "CV",
+    "MPE",
+    "carrossel",
+    "conceito",
+    "detalhe",
+    "landing",
+    "laranja",
+    "marca/cor",
+    "motion",
+    "no-code",
+    "portfólio",
+    "pêndulo",
+    "referência",
+    "tipografia",
+    "tipografia pesada",
+    "website"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "DghqoKuBvf_",
+   "name": "Orbit — MRR como planeta de partículas",
+   "author": "@buildindex.dev",
+   "author_name": "",
+   "url": "https://www.instagram.com/reel/DghqoKuBvf_/",
+   "what": "Dashboard azul-noite em que o MRR é um planeta de partículas (cada ponto = US$ 64), dividido por plano. Ao redor ficam crescimento de MRR em área roxa, movimentos de receita em barras empilhadas, atividade ao vivo e quick ratio em gauge. O vídeo monta os cards em 3D com caixas de seleção e fecha no código do planeta.",
+   "when": "",
+   "caption": "Mostra uma data viz unitária (um ponto por valor) que faz o número abstrato virar objeto.",
+   "segment": "CRI",
+   "segments": [
+    "CRI"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-14T16:00:00Z",
+   "date_source": "chat",
+   "date_origin": "2026-12-04T12:07:31Z",
+   "duration": null,
+   "aliases": [
+    "17_DghqoKuBvf__1.jpg",
+    "17_DghqoKuBvf__2.jpg",
+    "17_DghqoKuBvf__3.jpg"
+   ],
+   "image": "referencias/prints/17_DghqoKuBvf__1.jpg",
+   "doc": "docs/achados/rodada-17.md",
+   "screens": [
+    "dashboard"
+   ],
+   "code": "REF-0275",
+   "media": [
+    {
+     "src": "media/REF-0275/1.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": null,
+     "orig": "referencias/prints/17_DghqoKuBvf__1.jpg"
+    },
+    {
+     "src": "media/REF-0275/2.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": null,
+     "orig": "referencias/prints/17_DghqoKuBvf__2.jpg"
+    }
+   ],
+   "thumb": "media/REF-0275/1.jpg",
+   "thumb_w": 1080,
+   "thumb_h": 1920,
+   "loop": null,
+   "tags": [
+    "3D",
+    "@buildindex.dev",
+    "CRI",
+    "MRR",
+    "azul-noite",
+    "carrossel",
+    "conceito",
+    "dashboard",
+    "data viz",
+    "desktop",
+    "gráfico",
+    "partículas",
+    "referência"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "DgjnDo2SUqj",
+   "name": "Resolva — Workspace de agentes IA de suporte",
+   "author": "@soidesmax",
+   "author_name": "",
+   "url": "https://www.instagram.com/reel/DgjnDo2SUqj/",
+   "what": "Dashboard escuro grafite com fundo de seda cinza: painel de resolução com KPIs em vidro, analytics de confiança e calendário de 30 dias, custo e economia em barras, CSAT com gauge, saúde da base de conhecimento e equipe em cards. Sidebar longa com muitas rotas.",
+   "when": "",
+   "caption": "Referência de admin escuro denso para suporte com IA, com custo e qualidade lado a lado.",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-14T16:00:00Z",
+   "date_source": "chat",
+   "date_origin": "2026-12-05T06:16:38Z",
+   "duration": null,
+   "aliases": [
+    "17_DgjnDo2SUqj_1.jpg",
+    "17_DgjnDo2SUqj_2.jpg",
+    "17_DgjnDo2SUqj_3.jpg"
+   ],
+   "image": "referencias/prints/17_DgjnDo2SUqj_1.jpg",
+   "doc": "docs/achados/rodada-17.md",
+   "screens": [
+    "dashboard"
+   ],
+   "code": "REF-0276",
+   "media": [
+    {
+     "src": "media/REF-0276/1.jpg",
+     "w": 720,
+     "h": 1280,
+     "t": null,
+     "orig": "referencias/prints/17_DgjnDo2SUqj_1.jpg"
+    },
+    {
+     "src": "media/REF-0276/2.jpg",
+     "w": 720,
+     "h": 1280,
+     "t": null,
+     "orig": "referencias/prints/17_DgjnDo2SUqj_2.jpg"
+    }
+   ],
+   "thumb": "media/REF-0276/1.jpg",
+   "thumb_w": 720,
+   "thumb_h": 1280,
+   "loop": null,
+   "tags": [
+    "@soidesmax",
+    "GER",
+    "IA",
+    "agentes IA",
+    "analytics",
+    "carrossel",
+    "conceito",
+    "dark mode",
+    "dashboard",
+    "desktop",
+    "glassmorphism",
+    "gráfico",
+    "referência",
+    "sidebar",
+    "suporte",
+    "tema escuro",
+    "template"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "DgkzTI_x2lN",
+   "name": "Fjora — Sistema de gestão de criação de salmão",
+   "author": "@felvrabr",
+   "author_name": "",
+   "url": "https://www.instagram.com/reel/DgkzTI_x2lN/",
+   "what": "Dashboard azul-petróleo sobre foto aérea de um tanque circular de salmão, com pins de sensores e alerta 'Pen 04 · Low oxygen'. Painéis de vidro com mix de estoque em anel, plano de colheita em barras, visão do site com biomassa, tanques numerados e gauge de sobrevivência. O vídeo dá zoom com desfoque de movimento e alterna camadas (oxigênio, temperatura).",
+   "when": "",
+   "caption": "Mostra um 'OS' de setor sobre foto aérea com alerta contextual no próprio mapa.",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-14T16:00:00Z",
+   "date_source": "chat",
+   "date_origin": "2026-12-05T17:21:31Z",
+   "duration": null,
+   "aliases": [
+    "17_DgkzTI_x2lN_1.jpg",
+    "17_DgkzTI_x2lN_2.jpg",
+    "17_DgkzTI_x2lN_3.jpg"
+   ],
+   "image": "referencias/prints/17_DgkzTI_x2lN_1.jpg",
+   "doc": "docs/achados/rodada-17.md",
+   "screens": [
+    "dashboard",
+    "landing"
+   ],
+   "code": "REF-0277",
+   "media": [
+    {
+     "src": "media/REF-0277/1.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": null,
+     "orig": "referencias/prints/17_DgkzTI_x2lN_1.jpg"
+    },
+    {
+     "src": "media/REF-0277/2.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": null,
+     "orig": "referencias/prints/17_DgkzTI_x2lN_2.jpg"
+    }
+   ],
+   "thumb": "media/REF-0277/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 1138,
+   "loop": null,
+   "tags": [
+    "@felvrabr",
+    "GER",
+    "aquicultura",
+    "azul-petróleo",
+    "carrossel",
+    "conceito",
+    "dashboard",
+    "desktop",
+    "foto aérea",
+    "glassmorphism",
+    "gráfico",
+    "landing",
+    "referência",
+    "sensores",
+    "vidro"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "Dgm_WwtNzGD",
+   "name": "Fogbow (Wrenfield) — Visão geral de suporte com agentes IA",
+   "author": "@ignat.designer",
+   "author_name": "",
+   "url": "https://www.instagram.com/reel/Dgm_WwtNzGD/",
+   "what": "Dashboard escuro grafite com cards de vidro e linhas finas brancas: taxa de resolução autônoma com gráfico de linha e tooltip, fontes das respostas em gauge, conversas de hoje vs previsão e fila 'Waiting for your team' em trilhas de pontos. Card 'Fogbow brief' resume em texto com mini-gráfico inline e botão cromado 'Review 6 drafts'. O vídeo faz zoom e troca de filtro.",
+   "when": "",
+   "caption": "Bom exemplo de resumo em linguagem natural acima dos gráficos e de botão metálico como único destaque.",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-14T16:00:00Z",
+   "date_source": "chat",
+   "date_origin": "2026-12-06T13:44:48Z",
+   "duration": null,
+   "aliases": [
+    "17_Dgm_WwtNzGD_1.jpg",
+    "17_Dgm_WwtNzGD_2.jpg",
+    "17_Dgm_WwtNzGD_3.jpg"
+   ],
+   "image": "referencias/prints/17_Dgm_WwtNzGD_1.jpg",
+   "doc": "docs/achados/rodada-17.md",
+   "screens": [
+    "dashboard",
+    "lista/tabela",
+    "marca/cor"
+   ],
+   "code": "REF-0278",
+   "media": [
+    {
+     "src": "media/REF-0278/1.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": null,
+     "orig": "referencias/prints/17_Dgm_WwtNzGD_1.jpg"
+    },
+    {
+     "src": "media/REF-0278/2.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": null,
+     "orig": "referencias/prints/17_Dgm_WwtNzGD_2.jpg"
+    }
+   ],
+   "thumb": "media/REF-0278/1.jpg",
+   "thumb_w": 1080,
+   "thumb_h": 1920,
+   "loop": null,
+   "tags": [
+    "@ignat.designer",
+    "GER",
+    "IA",
+    "agentes IA",
+    "botão",
+    "carrossel",
+    "conceito",
+    "dark mode",
+    "dashboard",
+    "desktop",
+    "glassmorphism",
+    "gráfico",
+    "lista/tabela",
+    "marca/cor",
+    "referência",
+    "resumo IA",
+    "suporte",
+    "tema escuro",
+    "tipografia",
+    "vidro"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "Dgn29ftvBEE",
+   "name": "Atelier — Workspace criativo com IA",
+   "author": "@rafanagatani",
+   "author_name": "",
+   "url": "https://www.instagram.com/reel/Dgn29ftvBEE/",
+   "what": "App claro monocromático em cinzas com objeto 3D cromado no card principal e títulos em frase ('A little space for big ideas.'). Telas de chat com IA, projetos com fotos P&B, base de conhecimento, equipe, uso de créditos e configurações, mais uma versão escura. Filmado num notebook com a mão rolando o trackpad.",
+   "when": "",
+   "caption": "Mostra como títulos em tom de conversa e um 3D cromado dão calor a um app neutro.",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-14T16:00:00Z",
+   "date_source": "chat",
+   "date_origin": "2026-12-06T21:51:20Z",
+   "duration": null,
+   "aliases": [
+    "17_Dgn29ftvBEE_1.jpg",
+    "17_Dgn29ftvBEE_2.jpg",
+    "17_Dgn29ftvBEE_3.jpg"
+   ],
+   "image": "referencias/prints/17_Dgn29ftvBEE_1.jpg",
+   "doc": "docs/achados/rodada-17.md",
+   "screens": [
+    "dashboard"
+   ],
+   "code": "REF-0279",
+   "media": [
+    {
+     "src": "media/REF-0279/1.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": null,
+     "orig": "referencias/prints/17_Dgn29ftvBEE_1.jpg"
+    },
+    {
+     "src": "media/REF-0279/2.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": null,
+     "orig": "referencias/prints/17_Dgn29ftvBEE_2.jpg"
+    }
+   ],
+   "thumb": "media/REF-0279/1.jpg",
+   "thumb_w": 1080,
+   "thumb_h": 1920,
+   "loop": null,
+   "tags": [
+    "3D",
+    "3D cromado",
+    "@rafanagatani",
+    "GER",
+    "IA",
+    "carrossel",
+    "conceito",
+    "dashboard",
+    "desktop",
+    "mobile",
+    "monocromático",
+    "referência",
+    "workspace"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "DgnF2lqzAay",
+   "name": "Tessel — Carga de trabalho de estúdio de design",
+   "author": "@_code_and_chill_",
+   "author_name": "",
+   "url": "https://www.instagram.com/reel/DgnF2lqzAay/",
+   "what": "App claro em cinza-névoa e verde-petróleo com título central grande por seção (Studio, Clients, Billing, Process, Journal) e nav em pílula no rodapé. Sliders verticais de carga semanal, card com foto de vaso, anéis de entrega, cards de clientes, faturas, agenda semanal e diário com fotos P&B. O vídeo troca de seção com transição suave.",
+   "when": "",
+   "caption": "Mostra uma estética calma, quase editorial, para um app de gestão de estúdio.",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-14T16:00:00Z",
+   "date_source": "chat",
+   "date_origin": "2026-12-06T14:41:14Z",
+   "duration": null,
+   "aliases": [
+    "17_DgnF2lqzAay_1.jpg",
+    "17_DgnF2lqzAay_2.jpg",
+    "17_DgnF2lqzAay_3.jpg"
+   ],
+   "image": "referencias/prints/17_DgnF2lqzAay_1.jpg",
+   "doc": "docs/achados/rodada-17.md",
+   "screens": [
+    "motion"
+   ],
+   "code": "REF-0280",
+   "media": [
+    {
+     "src": "media/REF-0280/1.jpg",
+     "w": 1440,
+     "h": 2560,
+     "t": null,
+     "orig": "referencias/prints/17_DgnF2lqzAay_1.jpg"
+    },
+    {
+     "src": "media/REF-0280/2.jpg",
+     "w": 1440,
+     "h": 2560,
+     "t": null,
+     "orig": "referencias/prints/17_DgnF2lqzAay_2.jpg"
+    }
+   ],
+   "thumb": "media/REF-0280/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 1138,
+   "loop": null,
+   "tags": [
+    "@_code_and_chill_",
+    "GER",
+    "carrossel",
+    "conceito",
+    "desktop",
+    "editorial",
+    "estúdio",
+    "gestão",
+    "mobile",
+    "monocromático",
+    "motion",
+    "nav inferior",
+    "referência"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "DgplIYsksAe",
+   "name": "Zoya — App de casa inteligente",
+   "author": "@juicelab.uiux",
+   "author_name": "",
+   "url": "https://www.instagram.com/p/DgplIYsksAe/",
+   "what": "App escuro em marrom e âmbar com fotos de ambientes à meia-luz: onboarding 'Control Every Corner', controle do ar-condicionado com cards de câmera e volume em dial, player circular de streaming e quarto com anéis de temperatura e consumo de energia.",
+   "when": "",
+   "caption": "Bom exemplo de paleta quente e fotos de interiores para dar atmosfera a um app de controle.",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "mobile"
+   ],
+   "skills": [],
+   "date_added": "2026-12-14T16:00:00Z",
+   "date_source": "chat",
+   "date_origin": "2026-12-07T13:52:37Z",
+   "duration": null,
+   "aliases": [
+    "17_DgplIYsksAe_1.jpg",
+    "17_DgplIYsksAe_2.jpg",
+    "17_DgplIYsksAe_3.jpg",
+    "17_DgplIYsksAe_4.jpg"
+   ],
+   "image": "referencias/prints/17_DgplIYsksAe_1.jpg",
+   "doc": "docs/achados/rodada-17.md",
+   "screens": [
+    "onboarding",
+    "marca/cor"
+   ],
+   "code": "REF-0281",
+   "media": [
+    {
+     "src": "media/REF-0281/1.jpg",
+     "w": 3276,
+     "h": 4095,
+     "t": null,
+     "orig": "referencias/prints/17_DgplIYsksAe_1.jpg"
+    },
+    {
+     "src": "media/REF-0281/2.jpg",
+     "w": 3276,
+     "h": 4095,
+     "t": null,
+     "orig": "referencias/prints/17_DgplIYsksAe_2.jpg"
+    }
+   ],
+   "thumb": "media/REF-0281/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 800,
+   "loop": null,
+   "tags": [
+    "@juicelab.uiux",
+    "GER",
+    "carrossel",
+    "casa inteligente",
+    "conceito",
+    "dark mode",
+    "dial",
+    "marca/cor",
+    "mobile",
+    "mockup na mão",
+    "onboarding",
+    "referência",
+    "tema escuro",
+    "âmbar"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "Dgr9HC_h8Je",
+   "name": "Lading — TMS agêntico para corretores de frete",
+   "author": "@ui.iliasmiah000",
+   "author_name": "",
+   "url": "https://www.instagram.com/reel/Dgr9HC_h8Je/",
+   "what": "Dashboard claro com gradiente menta-pêssego: mapa pontilhado dos EUA com rotas de cargas e alerta de atraso, painel 'Agent workforce' com anéis de progresso por agente e donut de origem das coberturas. Um prompt 'Ask Lading' devolve 3 transportadoras com preço e margem e o botão 'Book Becker Haulage'.",
+   "when": "",
+   "caption": "Mostra como encaixar um agente que responde com opções acionáveis dentro de um painel operacional.",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-14T16:00:00Z",
+   "date_source": "chat",
+   "date_origin": "2026-12-08T12:00:06Z",
+   "duration": null,
+   "aliases": [
+    "17_Dgr9HC_h8Je_1.jpg",
+    "17_Dgr9HC_h8Je_2.jpg",
+    "17_Dgr9HC_h8Je_3.jpg"
+   ],
+   "image": "referencias/prints/17_Dgr9HC_h8Je_1.jpg",
+   "doc": "docs/achados/rodada-17.md",
+   "screens": [
+    "dashboard"
+   ],
+   "code": "REF-0282",
+   "media": [
+    {
+     "src": "media/REF-0282/1.jpg",
+     "w": 1080,
+     "h": 1080,
+     "t": null,
+     "orig": "referencias/prints/17_Dgr9HC_h8Je_1.jpg"
+    },
+    {
+     "src": "media/REF-0282/2.jpg",
+     "w": 1080,
+     "h": 1080,
+     "t": null,
+     "orig": "referencias/prints/17_Dgr9HC_h8Je_2.jpg"
+    }
+   ],
+   "thumb": "media/REF-0282/1.jpg",
+   "thumb_w": 1080,
+   "thumb_h": 1080,
+   "loop": null,
+   "tags": [
+    "@ui.iliasmiah000",
+    "GER",
+    "IA",
+    "agentes IA",
+    "botão",
+    "carrossel",
+    "conceito",
+    "dashboard",
+    "desktop",
+    "frete",
+    "gamificação",
+    "logística",
+    "mapa",
+    "menta",
+    "prompt",
+    "referência"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "DgsJrKFo77Y",
+   "name": "Carewren — Fluxo de clínica ambulatorial",
+   "author": "@buildindex.dev",
+   "author_name": "",
+   "url": "https://www.instagram.com/reel/DgsJrKFo77Y/",
+   "what": "App claro com acento verde-petróleo e roxo: sala de espera com KPIs e colunas por etapa (espera, triagem, consulta, checkout), inbox de pedidos de receita com carimbo 'Approved', agenda por médico e ficha do paciente com sinais vitais. No vídeo o paciente vai para a sala livre e a consulta atrasada muda de médico.",
+   "when": "",
+   "caption": "Bom modelo de quadro operacional de clínica, com estados claros por etapa e ações de um clique.",
+   "segment": "SAU",
+   "segments": [
+    "SAU"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-14T16:00:00Z",
+   "date_source": "chat",
+   "date_origin": "2026-12-08T13:50:53Z",
+   "duration": null,
+   "aliases": [
+    "17_DgsJrKFo77Y_1.jpg",
+    "17_DgsJrKFo77Y_2.jpg",
+    "17_DgsJrKFo77Y_3.jpg"
+   ],
+   "image": "referencias/prints/17_DgsJrKFo77Y_1.jpg",
+   "doc": "docs/achados/rodada-17.md",
+   "screens": [
+    "dashboard",
+    "formulário",
+    "detalhe",
+    "motion",
+    "marca/cor"
+   ],
+   "code": "REF-0283",
+   "media": [
+    {
+     "src": "media/REF-0283/1.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": null,
+     "orig": "referencias/prints/17_DgsJrKFo77Y_1.jpg"
+    },
+    {
+     "src": "media/REF-0283/2.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": null,
+     "orig": "referencias/prints/17_DgsJrKFo77Y_2.jpg"
+    }
+   ],
+   "thumb": "media/REF-0283/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 1138,
+   "loop": null,
+   "tags": [
+    "@buildindex.dev",
+    "SAU",
+    "agenda",
+    "carrossel",
+    "clínica",
+    "conceito",
+    "dashboard",
+    "desktop",
+    "detalhe",
+    "formulário",
+    "marca/cor",
+    "micro-interação",
+    "mobile",
+    "motion",
+    "paleta",
+    "prontuário",
+    "referência",
+    "sala de espera",
+    "template Next.js"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "Dgu-oG2y74f",
+   "name": "Agenvolt — Console de comando de agentes IA",
+   "author": "@soidesmax",
+   "author_name": "",
+   "url": "https://www.instagram.com/reel/Dgu-oG2y74f/",
+   "what": "Console escuro com acento laranja e títulos em caixa alta: visão de operações com gauge de 80,4% e stream de tokens, Patch Bay em matriz de cabos canal × agente, cadeia de aprovação em grafo, parede de agentes em cards, construtor de agente em nós e uso e orçamento com burn bars. O vídeo navega entre as telas em perspectiva.",
+   "when": "",
+   "caption": "Boa referência de metáforas de hardware (patch bay, cabos) para orquestração de agentes.",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-14T16:00:00Z",
+   "date_source": "chat",
+   "date_origin": "2026-12-09T16:12:05Z",
+   "duration": null,
+   "aliases": [
+    "17_Dgu-oG2y74f_1.jpg",
+    "17_Dgu-oG2y74f_2.jpg",
+    "17_Dgu-oG2y74f_3.jpg"
+   ],
+   "image": "referencias/prints/17_Dgu-oG2y74f_1.jpg",
+   "doc": "docs/achados/rodada-17.md",
+   "screens": [
+    "marca/cor"
+   ],
+   "code": "REF-0284",
+   "media": [
+    {
+     "src": "media/REF-0284/1.jpg",
+     "w": 720,
+     "h": 1280,
+     "t": null,
+     "orig": "referencias/prints/17_Dgu-oG2y74f_1.jpg"
+    },
+    {
+     "src": "media/REF-0284/2.jpg",
+     "w": 720,
+     "h": 1280,
+     "t": null,
+     "orig": "referencias/prints/17_Dgu-oG2y74f_2.jpg"
+    }
+   ],
+   "thumb": "media/REF-0284/1.jpg",
+   "thumb_w": 720,
+   "thumb_h": 1280,
+   "loop": null,
+   "tags": [
+    "@soidesmax",
+    "GER",
+    "IA",
+    "agentes IA",
+    "carrossel",
+    "conceito",
+    "dark mode",
+    "desktop",
+    "grafo",
+    "laranja",
+    "marca/cor",
+    "paleta",
+    "patch bay",
+    "referência",
+    "tema escuro",
+    "template"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "Dgu9mSfiL8L",
+   "name": "Orra — Visão geral de operações de agentes IA",
+   "author": "@polishchuk.dsgn",
+   "author_name": "",
+   "url": "https://www.instagram.com/p/Dgu9mSfiL8L/",
+   "what": "Dashboard cinza-claro com título grande 'Operations overview', sidebar preta e dois cards de KPI em gradiente vivo (vermelho-laranja e verde). Lista de agentes com barras de progresso, uso de tokens em barras verticais e consumo por modelo. Apresentado em tablet sobre fundo laranja e com closes desfocados.",
+   "when": "",
+   "caption": "Mostra como dois cards de gradiente saturado podem ser o único ponto de cor num painel neutro.",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-14T16:00:00Z",
+   "date_source": "chat",
+   "date_origin": "2026-12-09T16:02:37Z",
+   "duration": null,
+   "aliases": [
+    "17_Dgu9mSfiL8L_1.jpg",
+    "17_Dgu9mSfiL8L_2.jpg",
+    "17_Dgu9mSfiL8L_3.jpg"
+   ],
+   "image": "referencias/prints/17_Dgu9mSfiL8L_1.jpg",
+   "doc": "docs/achados/rodada-17.md",
+   "screens": [
+    "dashboard",
+    "lista/tabela"
+   ],
+   "code": "REF-0285",
+   "media": [
+    {
+     "src": "media/REF-0285/1.jpg",
+     "w": 720,
+     "h": 900,
+     "t": null,
+     "orig": "referencias/prints/17_Dgu9mSfiL8L_1.jpg"
+    },
+    {
+     "src": "media/REF-0285/2.jpg",
+     "w": 2160,
+     "h": 2700,
+     "t": null,
+     "orig": "referencias/prints/17_Dgu9mSfiL8L_2.jpg"
+    }
+   ],
+   "thumb": "media/REF-0285/1.jpg",
+   "thumb_w": 720,
+   "thumb_h": 900,
+   "loop": null,
+   "tags": [
+    "@polishchuk.dsgn",
+    "GER",
+    "IA",
+    "KPI",
+    "agentes IA",
+    "carrossel",
+    "conceito",
+    "dashboard",
+    "desktop",
+    "gamificação",
+    "gradiente",
+    "gráfico",
+    "lista/tabela",
+    "neutro",
+    "referência",
+    "sidebar",
+    "tablet"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "Dgu_lsDETD6",
+   "name": "Aurela — Sistema de gestão de resort de iglus",
+   "author": "@felvrabr",
+   "author_name": "",
+   "url": "https://www.instagram.com/p/Dgu_lsDETD6/",
+   "what": "Dashboard azul-noite sobre foto aérea de iglus na neve, com pins por iglu e status (dormindo, céu limpo). Card de iglu com chance de aurora e botão 'Wake the guests', sidebar flutuante de vidro, visão do resort com receita, alertas e gauge de ocupação, e anel de mix de estadias.",
+   "when": "",
+   "caption": "Referência de 'OS' operacional sobre foto aérea, com cards de vidro e uma ação temática clara.",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-14T16:00:00Z",
+   "date_source": "chat",
+   "date_origin": "2026-12-09T16:20:01Z",
+   "duration": null,
+   "aliases": [
+    "17_Dgu_lsDETD6_1.jpg",
+    "17_Dgu_lsDETD6_2.jpg",
+    "17_Dgu_lsDETD6_3.jpg",
+    "17_Dgu_lsDETD6_4.jpg"
+   ],
+   "image": "referencias/prints/17_Dgu_lsDETD6_1.jpg",
+   "doc": "docs/achados/rodada-17.md",
+   "screens": [
+    "dashboard"
+   ],
+   "code": "REF-0286",
+   "media": [
+    {
+     "src": "media/REF-0286/1.jpg",
+     "w": 1080,
+     "h": 1350,
+     "t": null,
+     "orig": "referencias/prints/17_Dgu_lsDETD6_1.jpg"
+    },
+    {
+     "src": "media/REF-0286/2.jpg",
+     "w": 1080,
+     "h": 1350,
+     "t": null,
+     "orig": "referencias/prints/17_Dgu_lsDETD6_2.jpg"
+    }
+   ],
+   "thumb": "media/REF-0286/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 800,
+   "loop": null,
+   "tags": [
+    "@felvrabr",
+    "GER",
+    "azul-noite",
+    "botão",
+    "carrossel",
+    "conceito",
+    "dashboard",
+    "desktop",
+    "foto aérea",
+    "glassmorphism",
+    "hospitalidade",
+    "mapa",
+    "referência",
+    "sidebar",
+    "vidro"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "Dguj3_MsZs2",
+   "name": "Clevr AI — Sidebar de vidro fosco recolhível",
+   "author": "@clevr_ai",
+   "author_name": "",
+   "url": "https://www.instagram.com/reel/Dguj3_MsZs2/",
+   "what": "Sidebar em vidro fosco sobre foto de mesa com notebook, com acento verde-limão. Alterna entre trilho de ícones com tooltip e painel expandido com busca ⌘K, grupos Main/Workspace, subitens de projetos com bolinhas coloridas, toggle de modo noturno e perfil. Abre também um painel de mensagens com botão 'New message'.",
+   "when": "",
+   "caption": "Referência de navegação lateral recolhível com estados claros (colapsada, expandida, submenu) e vidro sobre foto.",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-14T16:00:00Z",
+   "date_source": "chat",
+   "date_origin": "2026-12-09T12:18:16Z",
+   "duration": null,
+   "aliases": [
+    "17_Dguj3_MsZs2_1.jpg",
+    "17_Dguj3_MsZs2_2.jpg",
+    "17_Dguj3_MsZs2_3.jpg"
+   ],
+   "image": "referencias/prints/17_Dguj3_MsZs2_1.jpg",
+   "doc": "docs/achados/rodada-17.md",
+   "screens": [
+    "dashboard",
+    "formulário",
+    "detalhe",
+    "motion",
+    "marca/cor"
+   ],
+   "code": "REF-0287",
+   "media": [
+    {
+     "src": "media/REF-0287/1.jpg",
+     "w": 696,
+     "h": 1238,
+     "t": null,
+     "orig": "referencias/prints/17_Dguj3_MsZs2_1.jpg"
+    },
+    {
+     "src": "media/REF-0287/2.jpg",
+     "w": 696,
+     "h": 1238,
+     "t": null,
+     "orig": "referencias/prints/17_Dguj3_MsZs2_2.jpg"
+    }
+   ],
+   "thumb": "media/REF-0287/1.jpg",
+   "thumb_w": 696,
+   "thumb_h": 1238,
+   "loop": null,
+   "tags": [
+    "@clevr_ai",
+    "GER",
+    "IA",
+    "botão",
+    "carrossel",
+    "conceito",
+    "dashboard",
+    "desktop",
+    "detalhe",
+    "formulário",
+    "glassmorphism",
+    "marca/cor",
+    "micro-interação",
+    "motion",
+    "navegação",
+    "paleta",
+    "referência",
+    "sidebar",
+    "verde-limão",
+    "⌘K"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "DgutM49v06k",
+   "name": "Liftlark — Diário de treino de força",
+   "author": "@buildindex.dev",
+   "author_name": "",
+   "url": "https://www.instagram.com/reel/DgutM49v06k/",
+   "what": "App escuro com acento vermelho: barra 3D com anilhas coloridas e números enormes de carga e reps, gráfico de progresso com recordes, plano semanal com próximas cargas e mapa muscular frente/costas de recuperação. No vídeo as anilhas deslizam ao subir 2,5 kg e um carimbo de recorde cai com nuvem de giz.",
+   "when": "",
+   "caption": "Mostra feedback físico e celebrativo (anilhas, carimbo, giz) num app de dados de treino.",
+   "segment": "SAU",
+   "segments": [
+    "SAU"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-14T16:00:00Z",
+   "date_source": "chat",
+   "date_origin": "2026-12-09T13:39:49Z",
+   "duration": null,
+   "aliases": [
+    "17_DgutM49v06k_1.jpg",
+    "17_DgutM49v06k_2.jpg",
+    "17_DgutM49v06k_3.jpg"
+   ],
+   "image": "referencias/prints/17_DgutM49v06k_1.jpg",
+   "doc": "docs/achados/rodada-17.md",
+   "screens": [
+    "lista/tabela",
+    "marca/cor"
+   ],
+   "code": "REF-0288",
+   "media": [
+    {
+     "src": "media/REF-0288/1.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": null,
+     "orig": "referencias/prints/17_DgutM49v06k_1.jpg"
+    },
+    {
+     "src": "media/REF-0288/2.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": null,
+     "orig": "referencias/prints/17_DgutM49v06k_2.jpg"
+    }
+   ],
+   "thumb": "media/REF-0288/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 1138,
+   "loop": null,
+   "tags": [
+    "3D",
+    "@buildindex.dev",
+    "SAU",
+    "carrossel",
+    "celebração",
+    "conceito",
+    "dark mode",
+    "desktop",
+    "fitness",
+    "gamificação",
+    "gráfico",
+    "lista/tabela",
+    "mapa muscular",
+    "marca/cor",
+    "mobile",
+    "paleta",
+    "referência",
+    "tema escuro"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "DgxYffmEvWE",
+   "name": "Produtividade por energia (sem nome) — App de tarefas com insights de…",
+   "author": "@juicelab.uiux",
+   "author_name": "",
+   "url": "https://www.instagram.com/p/DgxYffmEvWE/",
+   "what": "App escuro oliva com acento laranja: onboarding com tarefas flutuando em pilha, tela Insights com energia ativa, gauge de performance e score de bem-estar com ondas, e agenda do dia com recomendação de IA. Títulos em serifa itálica e tab bar de 5 itens.",
+   "when": "",
+   "caption": "Bom exemplo de mistura de serifa itálica com UI escura e gauges para um app pessoal.",
+   "segment": "GER",
+   "segments": [
+    "GER"
+   ],
+   "platforms": [
+    "mobile"
+   ],
+   "skills": [],
+   "date_added": "2026-12-14T16:00:00Z",
+   "date_source": "chat",
+   "date_origin": "2026-12-10T14:36:06Z",
+   "duration": null,
+   "aliases": [
+    "17_DgxYffmEvWE_1.jpg",
+    "17_DgxYffmEvWE_2.jpg",
+    "17_DgxYffmEvWE_3.jpg",
+    "17_DgxYffmEvWE_4.jpg"
+   ],
+   "image": "referencias/prints/17_DgxYffmEvWE_1.jpg",
+   "doc": "docs/achados/rodada-17.md",
+   "screens": [
+    "onboarding",
+    "marca/cor"
+   ],
+   "code": "REF-0289",
+   "media": [
+    {
+     "src": "media/REF-0289/1.jpg",
+     "w": 3276,
+     "h": 4095,
+     "t": null,
+     "orig": "referencias/prints/17_DgxYffmEvWE_1.jpg"
+    },
+    {
+     "src": "media/REF-0289/2.jpg",
+     "w": 3276,
+     "h": 4095,
+     "t": null,
+     "orig": "referencias/prints/17_DgxYffmEvWE_2.jpg"
+    }
+   ],
+   "thumb": "media/REF-0289/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 800,
+   "loop": null,
+   "tags": [
+    "@juicelab.uiux",
+    "GER",
+    "IA",
+    "bem-estar",
+    "carrossel",
+    "conceito",
+    "dark mode",
+    "gauge",
+    "marca/cor",
+    "mobile",
+    "onboarding",
+    "paleta",
+    "produtividade",
+    "referência",
+    "serifa",
+    "tab bar",
+    "tema escuro",
+    "tipografia"
+   ],
+   "cited_by": []
+  },
+  {
+   "type": "reference",
+   "kind": "carrossel",
+   "id_post": "DgyNKsTJMmd",
+   "name": "Brimlark — Receita recorrente como tanque d'água",
+   "author": "@buildindex.dev",
+   "author_name": "",
+   "url": "https://www.instagram.com/reel/DgyNKsTJMmd/",
+   "what": "Dashboard claro em que o MRR é a altura da água num tanque 3D turquesa, com cards de vidro boiando sobre a água. Abas Reservoir, Movements, Leaks e Plans. No vídeo a receita enche o tanque dia a dia, marcar conta em risco racha o vidro e mover cliente de plano desliza as divisórias.",
+   "when": "",
+   "caption": "Metáfora física forte para receita recorrente: entrada, vazamento (churn) e divisão por plano ficam intuitivos.",
+   "segment": "CRI",
+   "segments": [
+    "CRI"
+   ],
+   "platforms": [
+    "desktop"
+   ],
+   "skills": [],
+   "date_added": "2026-12-14T16:00:00Z",
+   "date_source": "chat",
+   "date_origin": "2026-12-10T22:17:02Z",
+   "duration": null,
+   "aliases": [
+    "17_DgyNKsTJMmd_1.jpg",
+    "17_DgyNKsTJMmd_2.jpg",
+    "17_DgyNKsTJMmd_3.jpg"
+   ],
+   "image": "referencias/prints/17_DgyNKsTJMmd_1.jpg",
+   "doc": "docs/achados/rodada-17.md",
+   "screens": [
+    "dashboard",
+    "marca/cor"
+   ],
+   "code": "REF-0290",
+   "media": [
+    {
+     "src": "media/REF-0290/1.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": null,
+     "orig": "referencias/prints/17_DgyNKsTJMmd_1.jpg"
+    },
+    {
+     "src": "media/REF-0290/2.jpg",
+     "w": 1080,
+     "h": 1920,
+     "t": null,
+     "orig": "referencias/prints/17_DgyNKsTJMmd_2.jpg"
+    }
+   ],
+   "thumb": "media/REF-0290/thumb.webp",
+   "thumb_w": 640,
+   "thumb_h": 1138,
+   "loop": null,
+   "tags": [
+    "3D",
+    "@buildindex.dev",
+    "CRI",
+    "MRR",
+    "branding",
+    "carrossel",
+    "conceito",
+    "dashboard",
+    "data viz",
+    "desktop",
+    "glassmorphism",
+    "marca/cor",
+    "metáfora física",
+    "referência",
+    "three.js",
+    "água"
    ],
    "cited_by": []
   }

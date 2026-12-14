@@ -66,8 +66,9 @@ menu por swipe de borda sem sinal quase ninguém descobre (e briga com o voltar 
 aba** (seção vazia explica o porquê); rótulo de 1 palavra; badge só para o crítico; ≤ 5 se for personalizável.
 Vocabulário de comportamentos (rodada 17, `Dg0EdqaB--B`, @de.almeida: "saber o nome do comportamento é metade do
 prompt"): pílula flutuante, cresce e vira menu, desliza entre abas, ícone animado, busca embaixo (perto do polegar),
-gaveta que empurra, atalhos ao segurar a aba, título que encolhe no topo, voltar deslizando. "Encolhe ao rolar" está
-**em validação** (diverge de "sempre visível" acima). Teste a barra com o polegar antes de publicar.
+gaveta que empurra, atalhos ao segurar a aba, título que encolhe no topo, voltar deslizando. "Encolhe ao rolar" (aplicado,
+C5): use a minimização **do sistema** (iOS 26 `tabBarMinimizeBehavior`), que recolhe a barra e a mantém tocável;
+nunca esconda a barra de todo. Teste a barra com o polegar antes de publicar.
 Material — largura **compact < 600dp → navigation bar inferior**; medium 600–839 → bar ou **navigation rail**;
 expanded ≥ 840 → rail (expandida). Troque só componentes equivalentes (bar ↔ rail; bottom sheet ↔ menu).
 
@@ -219,7 +220,7 @@ segundo o HIG (9A). Bibliotecas e camada iOS própria: `references/component-lib
 - [ ] Lista: pull-to-refresh, back restaura posição, "End of results", virtualização.
 - [ ] Dark mode sem #000, texto 87%, contraste AA; reduced motion respeitado.
 - [ ] Total do rodapé bate com o valor do botão; Buy e Sell do mesmo tamanho.
-- [ ] Sem pesos Ultralight/Thin/Light no texto; corpo ≥ 16px na escala 1,2 (17pt no nativo iOS); piso 11pt.
+- [ ] Sem pesos Ultralight/Thin no texto; Light só em título/número ≥ 24px (C3); corpo ≥ 16px na escala 1,2 (17pt no nativo iOS); piso 11pt.
 - [ ] Sheet: 1 por vez, detents medium/large com grabber, Cancel+Done (nunca os três), confirma ao descartar.
 - [ ] Nenhum pedido de cadastro/permissão antes de entregar valor; permissão no contexto com motivo e caminho de volta.
 - [ ] Cada regra marcada [PWA]/[nativo] conferida na plataforma real (Liquid Glass, Dynamic Type, SF Symbols só nativos).

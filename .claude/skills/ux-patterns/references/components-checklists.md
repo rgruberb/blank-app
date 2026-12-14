@@ -194,7 +194,7 @@ Itens marcados **(validar)** divergem de uma regra nossa e ficam fora do checkli
 5. **Tabela: só linhas horizontais**; nada de linhas verticais entre colunas (o alinhamento separa).
 6. **Borda significa estado**: contorno aparece em foco e seleção, não para enfeitar.
 7. **Input mantém a borda, a 3:1** (no frame, um campo a 1,2:1 "looks like text").
-A regra "linhas que sobram a 6–8% de opacidade" é **(validar)**: hoje o checklist pede 3:1 em toda borda.
+8. **Divisor decorativo a 6–8% de opacidade** (aplicado, C2): o 3:1 vale só para a borda que identifica o componente (input, botão contornado, foco), como na WCAG 1.4.11. Linha entre itens não precisa de 3:1.
 
 ### 15.2 Interface chapada demais (`Dgk8e0QR-9j`, @teseria.dev, "Tested, episode 4: flat buttons")
 Duas telas de cobrança iguais; na "AI slop", nada parece tocável. NN/g mediu **22% mais tempo** em páginas com sinais
@@ -237,7 +237,7 @@ seção**; espaço vazio é luxo; repetir as regras (uma fonte, uma paleta, a me
 
 ### 15.7 Cinco erros de tipografia (`DgiTwf_CIo4`, @wejustclick.me)
 Até **2 fontes**; par = título forte + texto simples; **uma coisa se destaca**; misturar pesos (o slide 04 não foi
-visto). A dica "bold + light" é **(validar)**: no checklist, Thin/Light fica fora do texto pequeno e app usa 400/500/600.
+visto). "Bold + light" (aplicado, C3): **Light (300) só em texto ≥ 24px** (título ou número grande); corpo e rótulo continuam ≥ 400, e Thin/Ultralight seguem fora.
 
 ## WCAG 2.2 AA
 A régua das skills é **WCAG 2.2 AA**. Os critérios novos da 2.2, cada um com um teste rápido (comparativo 12/2026:

@@ -59,7 +59,7 @@ e tema. Ex.: densidade alta numa tabela de campanhas mesmo no mobile de consulta
 - Aceitável: prévia animada de anúncio, vídeo e carrossel (são o produto); transição de painel. A Meta recomenda
   "movimento e som" em anúncio de vídeo (Ads Guide).
 - **Nunca animar** (inferência): números de gasto/orçamento enquanto o usuário edita; botão de publicar.
-- Reel/carrossel: ≤ 6 palavras por tela, ~1,2 s cada (`ui-motion/references/motion-for-social-video.md`).
+- Reel/carrossel: ≤ 6 palavras por tela, ~0,2 s por palavra com piso de 1,2 s (6 palavras ≥ 2 s; `ui-motion/references/motion-for-social-video.md`).
 
 **Dados e números**
 - Meta, imagem no Feed: JPG/PNG, **4:5, 1440×1800 px**, texto principal **50–150** caracteres, título **27**,

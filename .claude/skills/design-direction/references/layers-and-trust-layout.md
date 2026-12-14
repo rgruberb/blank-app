@@ -90,6 +90,7 @@ Print `De_FtT3k-tT_3.jpg` ("Kill Pure Black Shadows"):
 - **Erro de iniciante:** `rgba(0,0,0,.25)`: fica "sujo e artificial".
 - **Regra:** pegue o **matiz do fundo/card**, baixe o brilho e use **opacidade baixa** (ex.: navy profundo para cards azuis).
 - **Fórmula:** **blur = 2× o Y-offset**. Exemplo do post: Y 8 px · blur 16 px · opacidade 8%.
+- **Camadas (rodada 17, C1):** em modal e popover, pode empilhar **até 3 camadas tingidas** (ex.: `--shadow-1` + `--shadow-2` + `--shadow-3` com opacidade dividida, ~5–6% cada), à moda das 3 sombras de `DgjKFckxvpO`, mas com o matiz do fundo, nunca preto. Card parado não ganha camadas; se precisar de contorno, use um anel `0 0 0 1px` (R4, `better-ui`).
 
 ```css
 /* complemento: tokens a partir da regra; troque o HSL pelo matiz do seu fundo */

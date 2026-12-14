@@ -12,7 +12,7 @@
 
 **Primeira tela: título primeiro — Dfy7ig_B-FL (@theglidestudio, rodada 3A).** "Uma página em branco por dois segundos parece uma hora." Renderize o título (e o CTA) já no primeiro paint e deixe o resto entrar em cascata (no exemplo, os cartões do calendário). Para o reveal desse resto use `--dur-reveal` (~700 ms) e stagger de 70–100 ms. Reforça o skeleton e o progresso psicológico de `loaders-and-refresh.md`.
 
-**Texto de reel e logo** (mesmo estúdio): texto fica **1,2 s** na tela (= `--dur-scene`) e logo animado dura **~1 s**. Ver `motion-for-social-video.md`.
+**Texto de reel e logo** (mesmo estúdio): texto fica **no mínimo 1,2 s** na tela (= `--dur-scene`; ~0,2 s por palavra, 6 palavras ≥ 2 s, rodada 17 R7) e logo animado dura **~1 s**. Ver `motion-for-social-video.md`.
 
 Outras durações das fontes: card expand 350 ms; success 470 ms; add to cart 500 ms; bell 760 ms; download icon 1,2 s; ícones 300–600 ms; checkout line 400 ms; map pin 200 ms para pousar.
 Interação contínua (arrastar, scroll, pull) **não tem duração**: segue o dedo 1:1 (photo viewer) ou com resistência (35%), e só a soltura usa spring.

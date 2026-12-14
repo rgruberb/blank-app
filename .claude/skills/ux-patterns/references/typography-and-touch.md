@@ -140,7 +140,7 @@ App fitness: "93%" (Workout Quality), "89%" (progresso semanal), "68%" (treino) 
 
 ## Checklist rápido (copie para a auditoria)
 - [ ] Todo alvo ≥ 44pt/48dp (app) ou ≥ 24px com meta 44 (web); área cresce por padding; ≥ 8px entre alvos pequenos. Mínimo Apple 28pt só em controle secundário; ação primária mobile maior (~2 cm, NN/g).
-- [ ] Texto ≥ 11pt (Apple) e nunca em peso Thin/Light/Ultralight em tamanho pequeno; texto escala até 200%.
+- [ ] Texto ≥ 11pt (Apple) e nunca em peso Thin/Light/Ultralight em tamanho pequeno (Light 300 só a partir de 24px, em título ou número grande; rodada 17, C3); texto escala até 200%.
 - [ ] Tamanhos de fonte vêm de **uma** escala (16 × 1,2^n **ou** 16 × 1,25^n, nunca as duas); nenhum tamanho "solto".
 - [ ] Espaçamentos em múltiplos de 8 (4 só em micro); exceções justificadas.
 - [ ] Line-height 1,5 no corpo caindo até 1,1 nos títulos grandes; tracking −0,02em em títulos grandes e +0,05–0,06em em caps.

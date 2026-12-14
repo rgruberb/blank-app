@@ -796,8 +796,20 @@ def probe_size(path):
 ID_RX = r"[A-Za-z0-9_\-]{10,11}"
 MAX_MEDIA_FILES = 509
 MAX_PRINT_IMAGES = 4          # por referência de prints no catálogo (limite de 511 arquivos; a biblioteca mantém todas)
-MAX_IMAGES_BY_ID = {"14_fieldnote": 32}   # kit de telas: o usuário pediu todas as telas no catálogo
+MAX_IMAGES_BY_ID = {"14_fieldnote": 8}    # kit de telas: 8 no catálogo (pedido do usuário, rodada 17, para abrir espaço); a biblioteca mantém as 32
 _SKILL_IMAGES = None
+# Rodada 17 (28 referências): 2 imagens cada no catálogo, para caber no limite de 511 arquivos.
+MAX_IMAGES_BY_ROUND = {17: 2}
+
+
+def round_cap(id_post):
+    for rnd, cap in MAX_IMAGES_BY_ROUND.items():
+        p = os.path.join(ROOT, "docs", "achados", "rodada-%d.json" % rnd)
+        if os.path.exists(p):
+            with open(p, encoding="utf-8") as f:
+                if any(x.get("id_post") == id_post for x in json.load(f).get("itens", [])):
+                    return cap
+    return None
 
 
 def skill_image_names():
@@ -864,7 +876,7 @@ def load_library():
             imgs = [{"path": "referencias/" + x["arquivo"], "w": x["w"], "h": x["h"]} for x in a.get("imagens", [])]
             loop = None
         all_imgs = imgs
-        cap = MAX_IMAGES_BY_ID.get(rec["id_post"], MAX_PRINT_IMAGES)
+        cap = MAX_IMAGES_BY_ID.get(rec["id_post"]) or round_cap(rec["id_post"]) or MAX_PRINT_IMAGES
         if rec["tipo"] != "reel" and len(imgs) > cap:
             # Frames de reel em lote (rodada 11): a capa e os escolhidos pelas skills primeiro; o resto fica
             # só em referencias/prints/ (limite de arquivos por versão do Artifact).

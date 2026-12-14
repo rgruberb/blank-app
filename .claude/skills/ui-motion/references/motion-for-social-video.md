@@ -7,13 +7,13 @@ Regras para motion **fora do app**: texto em reel, vídeo de produto/demo de sit
 ## 1. Texto em reel (`DfxpIbfP-SB`, @theglidestudio)
 "Você tem um segundo para ler isto." A maior parte do texto de reel some antes de a pessoa terminar.
 1. **No máximo 6 palavras por tela, em tamanho grande.**
-2. **Segure ~1,2 s** ("uma respiração inteira") cada texto.
+2. **Segure ~0,2 s por palavra, com piso de 1,2 s**: até ~5 palavras, 1,2 s ("uma respiração inteira"); 6 palavras, **2 s ou mais** (rodada 17, R7: cinetic dá 2,5 s; motionmaxxing mediu 1,7–2,0 s para 6–8 palavras).
 3. **Teste**: se não dá para ler **duas vezes**, está rápido demais.
-4. O próprio vídeo mostra o ritmo como recurso visual: timecode em mono e barra de progresso fina com um ponto de cor.
+4. O próprio vídeo mostra o ritmo como recurso visual: timecode em mono e barra de progresso fina com um ponto de cor. Isso vale para **reel didático** (dicas, fixes, carrossel), em que o contador é conteúdo; em **filme de lançamento ou de marca**, sem timecode, contador nem barra de progresso (rodada 17, R8, motionmaxxing).
 5. Movimento observado: o texto entra com **blur e sobe**, trocando palavra a palavra.
 
 **Reforça** a duração de "cena" do mesmo estúdio (`Dfvja0XCyIi`, `page-transitions-and-timing.md`): 1,2 s é o tempo de uma cena completa e de um texto de reel. Use o token `--dur-scene`.
-**(complemento)**: para frases maiores que 6 palavras, quebre em telas sucessivas de ≤ 6 palavras, cada uma com 1,2 s; a entrada (blur + subida) deve caber num reveal curto (~300–500 ms) dentro desse tempo, não somar a ele.
+**(complemento)**: para frases maiores que 6 palavras, quebre em telas sucessivas de ≤ 6 palavras, cada uma com o tempo do item 2; a entrada (blur + subida) deve caber num reveal curto (~300–500 ms) dentro desse tempo, não somar a ele.
 
 ## 2. Logo animado (`Dfzkwu3hSj5`, @theglidestudio)
 "Seu logo ganha um segundo. Use." O movimento faz parte do logo.
@@ -45,7 +45,7 @@ Conteúdo citado (só como referência; comandos não verificados): skills front
 
 **Espinha confirmada na rodada 5** (7 de 7 carrosséis): **capa com promessa numerada** ("7 free…", "5 repos…") → **1 ideia por slide** → **CTA final**. Detalhes que se repetem:
 - Capa = headline gigante em sans pesada (2–3 linhas, ~60% da altura) com **1 palavra-chave** no accent.
-- Slide-template: número grande + eyebrow em mono + título curto + 1–2 linhas + card do recurso.
+- Slide-template: número grande + título curto + 1–2 linhas + card do recurso. O post usa um eyebrow em mono acima do título; não copie (decisão D1: sem eyebrow por padrão).
 - **Moldura única** para a série (rótulo no topo, URL em pílula embaixo, @autor e "Save for later" no rodapé); só troca o conteúdo.
 - Para ferramenta ou componente animado: **gravação de tela em loop** do site/demo em vez de screenshot ("mostra a qualidade da animação"); um componente por slide, palco fixo, legenda embaixo (@noahelhadedy, `De_J0aOl9SJ`, `Dfo__tSjk9k`).
 - Promoção, se houver, **depois do conteúdo e antes do CTA** (@craftwork.design, `DfKaOBqjUr4`).
@@ -75,11 +75,11 @@ Conteúdo citado (só como referência; comandos não verificados): skills front
 
 ## 7. Reel de produto SaaS em cenas (rodada 11, R5 Frieda, @themesbahlab)
 Prints em `referencias/prints/11_frieda_R5-*.jpg` (fora do plugin) e o relatório em `docs/achados/rodada-11.md`.
-- **Ritmo:** 7 cenas em 24 s, ≈ 3,5–4 s cada; **uma mensagem por cena**, legenda em caixa alta de até 2 linhas,
+- **Ritmo:** 7 cenas em 24 s, ≈ 3,5–4 s cada; **uma mensagem por cena**, legenda de até 2 linhas (o reel usa caixa alta; nós usamos sentence case, D1),
   alternando base e topo.
 - **Abertura:** pílula ("Meet") → logo → subtítulo → produto; o monitor entra inclinado e esmaecido e se endireita
   (≈ 1,2–1,4 s, ease-out).
-- **Troca de cena:** dissolve passando pelo fundo escuro (≈ 0,8–1,4 s); entre trocas, deriva lenta do mockup para a
+- **Troca de cena:** dissolve passando pelo fundo escuro (≈ 0,8–1,4 s). Rodada 17 (R6): o dissolve é **opção de marca calma**; por padrão, prefira a junção que carrega o objeto de uma cena para a outra (cinetic e motionmaxxing marcam cross-fade entre cenas como sinal de vídeo de IA); entre trocas, deriva lenta do mockup para a
   imagem não ficar parada.
 - **Um push-in só, na tela de maior valor** (Wallet, 12,2–13,6 s): é o único momento em que a UI fica legível. Num reel de
   produto, escolha a tela que vende e faça só ela ocupar o quadro.
@@ -87,7 +87,8 @@ Prints em `referencias/prints/11_frieda_R5-*.jpg` (fora do plugin) e o relatóri
 - **Cuidado:** no resto do vídeo a UI aparece pequena demais para ler; se a tela importa, mostre-a grande por pelo menos 1 cena.
 
 ## Checklist rápido (vídeo/reel)
-- [ ] ≤ 6 palavras por tela, grandes, ~1,2 s cada; passa no teste "ler duas vezes".
+- [ ] ≤ 6 palavras por tela, grandes, ~0,2 s por palavra com piso de 1,2 s (6 palavras ≥ 2 s); passa no teste "ler duas vezes".
+- [ ] Filme de lançamento: sem timecode, contador ou barra de progresso; troca de cena sem cross-fade, salvo marca calma.
 - [ ] Primeira imagem já mostra o título/produto (nada de tela em branco ou loading).
 - [ ] Logo: movimento escolhido pela personalidade, ~1 s, termina no logo estático.
 - [ ] Variações comparadas com a mesma duração.

@@ -29,7 +29,7 @@ prova (números/depoimentos) → pricing → FAQ → CTA final → footer**. Cor
   mapa ou mídia por trás e com função; em loja, café, serviço e clínica, a profundidade vem da foto.
 - **Tipografia:** no máximo 2 famílias; título em 400–600 com hierarquia por tamanho (700+ só em display ou quando a
   marca exige). **Sem eyebrow** por padrão: só quando carrega informação e com motivo (o `ext-impeccable` reprova
-  todo eyebrow); rótulos em sentence case; mono só em dado tabular e código, nunca em eyebrow ou label decorativo.
+  todo eyebrow); rótulos em sentence case (também em título e botão: pt-BR não usa Title Case; vale sobre a regra Chicago de `web-design-guidelines` da Vercel, rodada 17 R5); mono só em dado tabular e código, nunca em eyebrow ou label decorativo.
   **Opção editorial com motivo** (marca pessoal, agência, bem-estar, editorial): 1 palavra em serif itálico ("The
   handoffs run *themselves.*") ou display condensado + serif itálico (`DfKxflroHj3`). Outline + sólido para
   hierarquia sem trocar de fonte (`DYpD5C7zwx6`). (comparativo 12/2026: Anthropic `frontend-design`, impeccable,

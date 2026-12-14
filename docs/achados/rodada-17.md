@@ -22,7 +22,7 @@ seguido ou salvo.
 | `DgiPAW0BL4o` | @ale.uiux | grade responsiva 4/8/12, tablet com rail e lista + detalhe | já coberto (`website-ui` §1; `mobile-app-ui`: navigation rail a partir de 600dp); breakpoint pelo conteúdo: C4 |
 | `Dg0EdqaB--B` | @de.almeida | 10 comportamentos de tab bar | `mobile-app-ui` §3 (vocabulário; "encolhe ao rolar": C5) |
 | `Dg0b7hAiE3L` | @nickfrostech | 7 fontes de marca grátis no Google Fonts | `typography-pairing.md` §6 |
-| `DgjKFckxvpO` | @cielowebdesign | 3 sombras empilhadas a ~6% de preto | **não aplicado**: C1 |
+| `DgjKFckxvpO` | @cielowebdesign | 3 sombras empilhadas a ~6% de preto | `design-direction` regra 15 e §4 (até 3 camadas **tingidas**, só no que flutua: C1) |
 
 ### Conflitos para validar
 
@@ -49,7 +49,11 @@ Os clones foram só lidos; nada foi executado nem instalado.
 | Tejashmakwana/motionmaxxing | Apache-2.0 | **só referenciar** (calibrar: 0,2 s por palavra; 1,7–2,0 s para 6–8 palavras) | R8: proíbe timecode, contador e barra de progresso × nossos formatos de reel. Alerta: o script `providers.sh` procura chaves de API em `.env` e `~/.claude.json`; a voz exige ElevenLabs pago |
 | NiazMorshed2007/reanimate | MIT | **só referenciar**; copiar o modelo de "motion spec" | não é vídeo de lançamento: clona animação de site; o modo "pixel-faithful" copia fontes e assets de outras marcas (direito autoral) |
 
-A análise também achou uma contradição interna nossa: `motion-for-social-video.md` §5 usa "eyebrow em mono", o que
+**Decisão do usuário (14/12/2026): C1–C5 e R1–R8 aplicados como recomendado** na última coluna das tabelas. Onde
+vale o nosso (R2, R3, R5), o conflito ficou registrado na tabela de conflitos do `ui-motion` ou em `website-patterns.md`.
+A instalação das `ext-emil-*` e a cópia dos trechos de better-ui, Vercel e cinetic continuam pendentes.
+
+A análise também achou uma contradição interna nossa (corrigida junto): `motion-for-social-video.md` §5 usa "eyebrow em mono", o que
 vai contra a decisão D1 do comparativo.
 
 | Post | Conta | O que lista | Situação |

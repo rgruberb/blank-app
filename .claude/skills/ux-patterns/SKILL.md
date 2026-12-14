@@ -43,7 +43,7 @@ Regras de UX que dá para testar numa tela real, tiradas de 14 reels (@motion_ui
 - Fonte: **uma** escala por projeto: `16 × 1,2^n` (16, 19, 23, 28, 33, 40, 48) para produto denso (em app desktop e painel denso, a mesma razão a partir do corpo 14: `desktop-app-ui` regra 3) **ou** Major Third `16 × 1,25^n` (12,8, 16, 20, 25, 31, 39, 49) para site/editorial (a divisão por tipo de produto é complemento). Line-height **1,5** no corpo caindo até **1,1** nos títulos grandes; tracking **−0,02em** em títulos, **+0,05–0,06em** em caps; linha de **45–75** caracteres (45–60 em formulários), token `--measure: 50ch` (`typography-and-touch.md` §2b).
 - Espaçamento: grade de **8** (8, 16, 24, 32, 48, 64), **4** só para micro; nada de 13 ou 27px.
 - Arraste que muda valor mostra o resultado antes de soltar ("Drag to extend · 4 nights", `components-checklists.md` §8).
-- Contraste: texto e placeholder **4,5:1**; texto grande (24px ou 19px bold), ícones e bordas **3:1**; scrim em texto sobre foto.
+- Contraste: texto e placeholder **4,5:1**; texto grande (24px ou 19px bold), ícones e bordas que identificam o componente (input, botão contornado, foco) **3:1**; divisor decorativo pode ficar a 6–8% (WCAG 1.4.11; rodada 17, C2); scrim em texto sobre foto.
 - Dark mode: sem `#000` (ex.: `#0C1424`), texto a **87%**, accent clareado, elevação por luminosidade.
 - Número grande em card no celular (375px): **1 linha** (`nowrap`), `tabular-nums`, teto **~30px** (`components-checklists.md` §13.5).
 - Header fixo não passa de uma faixa: se come metade da tela, encolha (§13.2). Lista arrastável mostra alça, ergue a linha e abre espaço (§13.3). Accordion escolhido pelo conteúdo (§13.1).
