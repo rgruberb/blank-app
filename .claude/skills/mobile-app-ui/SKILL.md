@@ -64,6 +64,10 @@ rotulada aguenta **4–5** destinos, acima disso o alvo encolhe; hambúrguer esc
 menu por swipe de borda sem sinal quase ninguém descobre (e briga com o voltar do iOS). Apple — tab bar é navegação,
 **ações vão na toolbar**; sempre visível (exceto sob modal); **evite aba "More"**; **nunca desabilite nem esconda
 aba** (seção vazia explica o porquê); rótulo de 1 palavra; badge só para o crítico; ≤ 5 se for personalizável.
+Vocabulário de comportamentos (rodada 17, `Dg0EdqaB--B`, @de.almeida: "saber o nome do comportamento é metade do
+prompt"): pílula flutuante, cresce e vira menu, desliza entre abas, ícone animado, busca embaixo (perto do polegar),
+gaveta que empurra, atalhos ao segurar a aba, título que encolhe no topo, voltar deslizando. "Encolhe ao rolar" está
+**em validação** (diverge de "sempre visível" acima). Teste a barra com o polegar antes de publicar.
 Material — largura **compact < 600dp → navigation bar inferior**; medium 600–839 → bar ou **navigation rail**;
 expanded ≥ 840 → rail (expandida). Troque só componentes equivalentes (bar ↔ rail; bottom sheet ↔ menu).
 

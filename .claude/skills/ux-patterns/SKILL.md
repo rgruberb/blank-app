@@ -75,6 +75,14 @@ Regras de UX que dá para testar numa tela real, tiradas de 14 reels (@motion_ui
 
 **⌘K**: input como maior elemento (44 → 68px) · grupos Actions/Pages/Recent · letras digitadas destacadas · 1º resultado pré-selecionado · atalhos na linha · abre em 150ms e filtra a cada tecla.
 
+**Divisores** (§15.1): espaço ou fundo antes de linha · um divisor por nível, recuado até o texto · tabela só com linhas horizontais · borda = foco/seleção · input mantém a borda a 3:1.
+
+**Sinal de clique** (§15.2): botão principal preenchido · ação em texto sublinhada ou na cor de link · aba ativa marcada (NN/g: +22% de tempo com sinais fracos).
+
+**Ações em linha de tabela** (§15.3): até 3 ícones conhecidos visíveis + o resto em `⋯` · tooltip com o nome · nada de 8 botões com rótulo.
+
+**Loja** (§15.4): barra de compra fixa · total real antes do checkout · prévia ao vivo · busca que perdoa erro · ícone com rótulo · endereço autocompletado · padrão nunca é a opção mais cara · vistos recentemente.
+
 **Toolbar**: 3–5 tools diários · 1 accent · label sob cada ícone · raros em More · grupos por tarefa · atalhos para experts.
 
 **Anti "AI slop"** (`references/dark-patterns.md` §B–D; página inteira em §D "Sinais de página gerada": 5 clusters, sinais por grupo, teste de trocar o nome, copy sem "!"/hype/ponto final, "→" e "A · B · C", emoji como ícone): um accent chapado sem gradiente · número é o herói, sem tiles pastel · 1 métrica primária e 3 secundárias só quando é o dado da tela · bordas hairline, sombra só no que flutua · período nomeado (sem saudação), tabular digits, sparkline só onde a tendência é a informação · fonte do mundo do produto, carregada de verdade, 1 família (máx. 2), pesos 400/500/600 em app, rótulo em sentence case.
@@ -102,7 +110,7 @@ Regras de UX que dá para testar numa tela real, tiradas de 14 reels (@motion_ui
 | Arquivo | Abra quando |
 |---|---|
 | `references/ux-laws.md` | Precisar da definição, falha e correção de qualquer uma das 18 leis, ou citar o número da demonstração |
-| `references/components-checklists.md` | For mexer em botão, settings, paginação, chat, ⌘K, toolbar, micro-interações (sheet, tooltip, toast, file drop, pagamento), tela de decisão (comprar/vender), fluxo de pedido, home com estado vazio, ou os padrões da rodada 10A (§13: accordion, header fixo, arrastar, permissão de notificação, número grande em 375px, 5 fixes antes de recomeçar), WCAG 2.2 AA, overlays (tooltip, modal, diálogo destrutivo), anel de foco e camadas de estado, formulário depois do erro |
+| `references/components-checklists.md` | For mexer em botão, settings, paginação, chat, ⌘K, toolbar, micro-interações (sheet, tooltip, toast, file drop, pagamento), tela de decisão (comprar/vender), fluxo de pedido, home com estado vazio, ou os padrões da rodada 10A (§13: accordion, header fixo, arrastar, permissão de notificação, número grande em 375px, 5 fixes antes de recomeçar), os da rodada 17 (§15: divisores, sinal de clique, ações em linha de tabela, 10 dicas de loja, espaçamento, layout, tipografia), WCAG 2.2 AA, overlays (tooltip, modal, diálogo destrutivo), anel de foco e camadas de estado, formulário depois do erro |
 | `references/typography-and-touch.md` | Precisar de alvo de toque (inclui Apple 44/28pt, Material 48dp + 8dp, NN/g 1 cm), escala e tamanhos de fonte (1,2 vs 1,25 vs escala fixa do Material 3; Apple 17/11pt), line-height, tracking, medida de linha, grade de espaçamento de 8, números em matriz de pontos, contraste mínimo ou dark mode |
 | `references/dark-patterns.md` | Houver fluxo de assinatura, preço, ads ou popups, ou o app ou a página "parecer feito por IA" (dashboard, fonte, §D sinais de página gerada) |
 | `references/perceived-performance.md` | O app parecer lento, ou ao revisar app de vibe coding antes de lançar |

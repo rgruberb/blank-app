@@ -112,6 +112,8 @@ Se o projeto é de um setor, abra primeiro a skill `segmento-*` correspondente.
 - Cabeçalho fixo, dígitos tabulares e números alinhados à direita, chips de status com texto e não só cor
   **(complemento)**. Altura de linha (tabela única das skills): compacta **36–40px**, regular **44–48**, espaçosa
   **52–56**, cabeçalho **40** (comparativo 12/2026: antd ≈ 55/47/39, shadcn ≈ 37 + cabeçalho 40).
+- Só **linhas horizontais** (sem verticais entre colunas) e até **3 ações frequentes visíveis** como ícone com tooltip,
+  o resto em `⋯`; nunca uma fileira de botões com rótulo empurrando as colunas (`ux-patterns` §15.1 e §15.3, rodada 17).
 - Paginação contada ("Page 3 of 48 · 1,187 results"), estado em `?page=&sort=` e back que restaura scroll e linha
   (`ux-patterns` `components-checklists.md` §4). Acima de alguns milhares de linhas: **virtualização** (item 23 de
   `perceived-performance.md`). Detalhes e escolha paginação × virtualização em `references/desktop-patterns.md` §3.

@@ -183,6 +183,62 @@ Fix 2 "Big numbers": **uma linha, tamanho com teto** — `white-space: nowrap; f
 - **Onboarding por convite e dicas em sequência** (`DgX7LReu6JN`): convite com 3 formas de entrar; tooltips numerados
   "n de 3" sobre as ações rápidas da home. Restante do vídeo é falado e não foi verificado.
 
+## 15. Rodada 17 (14/12/2026; salvos do Instagram, relatório em `docs/achados/rodada-17.md`)
+Itens marcados **(validar)** divergem de uma regra nossa e ficam fora do checklist até a decisão (lista no relatório).
+
+### 15.1 Divisores: menos linhas (`Dgsz_x1Bd42`, @designmotionhq, "Your settings page has a dozen borders. It needs one.")
+1. **Espaço, não linha**: entre grupos, o espaço separa (o frame marca "gap 8px + 1px line" como o erro).
+2. **Fundo, não borda**: o grupo vira um bloco com fundo levemente diferente, sem contorno.
+3. **Um divisor por nível**: nunca caixa com borda + linha entre itens + linha embaixo.
+4. **Divisor recuado até o texto** (começa onde o rótulo começa, não na borda do card).
+5. **Tabela: só linhas horizontais**; nada de linhas verticais entre colunas (o alinhamento separa).
+6. **Borda significa estado**: contorno aparece em foco e seleção, não para enfeitar.
+7. **Input mantém a borda, a 3:1** (no frame, um campo a 1,2:1 "looks like text").
+A regra "linhas que sobram a 6–8% de opacidade" é **(validar)**: hoje o checklist pede 3:1 em toda borda.
+
+### 15.2 Interface chapada demais (`Dgk8e0QR-9j`, @teseria.dev, "Tested, episode 4: flat buttons")
+Duas telas de cobrança iguais; na "AI slop", nada parece tocável. NN/g mediu **22% mais tempo** em páginas com sinais
+fracos de clique ("Flat UI Elements Attract Less Attention and Cause Uncertainty"); numa loja, **9 de 24** pessoas não
+viram o link chapado. Três correções: (1) **preencher o botão principal** (o "Upgrade" contornado parecia secundário);
+(2) **ação em texto parece ação**: "Change", "Edit", "Download" e "Manage seats" sublinhados ou na cor de link, não no
+cinza do texto; (3) **marcar a aba ativa** (sublinhado + peso). O vídeo lembra que esconder o sinal de clique às vezes é
+proposital, para enterrar "Recusar" (dark pattern, `dark-patterns.md`). Reforça §1, §2 e as tabs com ≥ 2 indicadores (§12).
+
+### 15.3 Muitas ações por linha de tabela (`DggE2EKtjI0`, @ux_movement, "How to fit 8 action buttons in a table row")
+Antes: 8 botões preenchidos com rótulo em cada linha empurram Pedido, Cliente e E-mail para fora da tela. Correções:
+(1) **ícones conhecidos** no lugar do rótulo (ver, excluir, editar); (2) **3 primárias visíveis + as outras 5 no menu
+`⋯`**; (3) **tooltip com o nome** em cada ícone. Complementa `desktop-app-ui` §4 (ações em `⋯` + hover): com até 3
+ações frequentes, deixe-as visíveis na linha; o tooltip não substitui o nome no toque (overlays: "nunca no toque").
+
+### 15.4 Dez dicas de loja (`Dg5dwfkizu0`, @theecommguy, "10 design tips for better UX and UI")
+1. **Barra de compra fixa** na página de produto (preço + botão acompanham a rolagem; `position: sticky; bottom: 0`).
+2. **Um botão principal** por tela (§2).
+3. **Total real antes do checkout**: subtotal, frete e imposto já no carrinho; o botão mostra o valor ("Checkout · $75.70").
+4. **Prévia ao vivo** da personalização (gravação, cor): muda enquanto digita, sem "Salvar e ver".
+5. **Busca que perdoa erro de digitação**: "sneekers" acha "sneakers" (busca aproximada, Fuse.js com `threshold` ~0,4);
+   zero resultado nunca é beco sem saída.
+6. **Ícone com rótulo** na navegação ("Saved", não só o coração).
+7. **Validação inline** (no blur, §12).
+8. **Endereço autocompletado** (no Brasil, CEP primeiro: `website-ui` → `website-patterns.md` §9).
+9. **Padrões inteligentes**: país pelo idioma, quantidade 1. O padrão **nunca** é a opção mais cara ou a recorrente
+   escondida (no vídeo, "Monthly" pré-selecionado com selo "Recommended" é o limite: com o preço claro e "One-time" ao
+   lado; sem isso vira dark pattern, `dark-patterns.md` §A).
+10. **Vistos recentemente** na busca e na home (os últimos ~8, em `localStorage`).
+
+### 15.5 Espaçamento em 5 regras (`Dgig3Y7J2PI`, @ale.uiux, "UI spacing guide")
+Reforça §6 de `typography-and-touch.md`: uma escala (8, 16, 24); **8px dentro do grupo, 24px entre grupos**; **uma
+margem**, tudo começa na mesma linha; **padding igual nos 4 lados do card**; botões de **48px** com **8px** entre eles.
+"Same content, same colours, only the spacing changed."
+
+### 15.6 Seis regras de layout (`DgjYkyOk2Vz`, @gg.designhub, "6 design rules that make any layout look expensive")
+Hierarquia em 3 níveis (primário, secundário, apoio: "if everything shouts, nothing gets heard"); contraste forte
+(escuro × claro, peso, tamanho); tudo encaixa numa grade e respeita as bordas; **8px = relacionado, 48px = nova
+seção**; espaço vazio é luxo; repetir as regras (uma fonte, uma paleta, a mesma grade) em todas as peças. Reforça §13.6.
+
+### 15.7 Cinco erros de tipografia (`DgiTwf_CIo4`, @wejustclick.me)
+Até **2 fontes**; par = título forte + texto simples; **uma coisa se destaca**; misturar pesos (o slide 04 não foi
+visto). A dica "bold + light" é **(validar)**: no checklist, Thin/Light fica fora do texto pequeno e app usa 400/500/600.
+
 ## WCAG 2.2 AA
 A régua das skills é **WCAG 2.2 AA**. Os critérios novos da 2.2, cada um com um teste rápido (comparativo 12/2026:
 ui-ux-pro-max, plugin87). Contraste e alvo de 24px já estão em `typography-and-touch.md`; anel de foco na seção

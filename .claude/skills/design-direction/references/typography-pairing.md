@@ -86,3 +86,19 @@ sentence case, tracking 0; caixa-alta só como assinatura de marca; eyebrow só 
 - Os pares recomendados do Typewolf ("The Definitive Guide to Free Fonts") **não foram extraídos**; use os 12 pares da §2.
 - Complemento: confira suporte a acentos do português (ã, ç, õ) na página da fonte antes de fechar o par.
 
+## 6. Fontes de marca grátis no Google Fonts (rodada 17, `Dg0b7hAiE3L`, @nickfrostech)
+Para sair da fonte padrão com uma família que já tem cara de marca. O post associa cada uma a uma marca; algumas são a
+própria fonte da marca, outras só lembram o estilo:
+
+| Fonte | Marca citada | Observação |
+|---|---|---|
+| Google Sans | Google | a da própria marca |
+| Bodoni Moda | Vogue | Didone de alto contraste, lembra a capa (a Vogue usa Didot própria); só em título grande |
+| Bebas Neue | Netflix | caixa-alta condensada, lembra o logo (a Netflix usa Netflix Sans); só em título |
+| TikTok Sans | TikTok | a da própria marca |
+| Noto Sans | IKEA | a IKEA usa Noto Sans desde 2019 pela cobertura de idiomas |
+| IBM Plex Mono | IBM | mono da família Plex; em dado e código |
+| Mona Sans | GitHub | a da própria marca, variável (largura e peso) |
+
+Usar a fonte de uma marca conhecida no produto de outra empresa confunde as duas: escolha pela forma (o que ela
+comunica), não pela marca. O limite de 2 famílias continua valendo.

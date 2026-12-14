@@ -124,6 +124,9 @@ prova (números/depoimentos) → pricing → FAQ → CTA final → footer**. Cor
   seção, oclusão (`DYpD5C7zwx6`, `motion-for-social-video.md` §4).
 - (complemento) Preço, variação (tamanho/cor) e disponibilidade acima da dobra no mobile; variações como botões, não
   dropdown escondido; prazo e frete antes do carrinho; JSON-LD `Product` com `offers`.
+- Rodada 17 (`Dg5dwfkizu0`, `ux-patterns` `components-checklists.md` §15.4): **barra de compra fixa** (preço + botão
+  acompanham a rolagem), **prévia ao vivo** da personalização, **busca que perdoa erro de digitação** e nunca termina
+  em zero resultado sem saída, **vistos recentemente**; padrão pré-selecionado nunca é o mais caro nem o recorrente.
 
 ## 9. Vitrine / listagem e checkout de loja
 **Listagem**

@@ -112,4 +112,14 @@ Lidos só no slide/legenda; **nenhum foi aberto, instalado ou auditado**. Mesmas
   para o agente), MotionSites, DesignBookmark, DjectStudio (`DgE2u_KjiC_`); Spline, Remotion, HyperFrames e Mobbin para
   3D, vídeo e referência real (`DgCfkfij01Y`); iconly.pro (ícones outline e animados, `DgFmNWaitX9`). Use o mesmo teste
   de "vazio, carregando, erro e texto longo" antes de adotar.
+- **Rodada 17 (14/12/2026; só slides e legendas, nada instalado nem auditado):** 11 bibliotecas de `Dg0AJ-iCKMu`
+  (@motresku.kosta, "UI libraries you gotta try"), as novas para nós: **Design Minis** (designminis.com: 12 componentes
+  ajustáveis, copiados como código ou como prompt), **Motion Primitives** (motion-primitives.com: texto animado,
+  carrossel, diálogo), **Animate UI** (animate-ui.com: troca o import de Radix, Base UI ou React Aria por versões
+  animadas), **Aceternity UI** (ui.aceternity.com: feixes, spotlight e cards 3D para landing), **Fancy Components**
+  (fancycomponents.dev: componentes "divertidos") e **Meltkit** (meltkit.com: fundos animados); as outras 5 (React Bits,
+  coss ui, Magic UI, Cult UI, SmoothUI) já estavam aqui. De `Dg0mIEvtMoC` (@griffinwooldridge1, 9 bibliotecas) a única
+  nova é **OrbUI** (orbes de voz para assistente de IA); Osmo, Originkit, beUI, Transitions.dev, Bencho, affectUI,
+  BoardUI e HorizonX já estavam listados. Aceternity e Fancy são de Vitrine (landing); em app de trabalho, Animate UI e
+  Motion Primitives são as que respeitam primitivas acessíveis.
 Uso com o Claude (complemento): mande **1 componente + o prompt dele + os tokens desta skill**, não o site inteiro.

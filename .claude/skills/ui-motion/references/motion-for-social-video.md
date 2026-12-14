@@ -58,6 +58,21 @@ Conteúdo citado (só como referência; comandos não verificados): skills front
 - **Reel de demo com código ao lado** (Code & Chill, `@_code_and_chill_`, Facebook, rodada 6): 9:16, ~5 s em loop, título curto no topo, gravação de tela do dashboard no meio e editor de código escuro embaixo com a função da animação (`slidePill`, GSAP). **O cursor aparece clicando a navegação: o movimento é a demonstração**, sem narração nem legenda. 4 telas em 5 s resumem o produto. **(complemento)**: deixe o cursor visível e um pouco maior que o padrão, com clique marcado (anel curto), e faça o loop fechar na tela inicial para não ter corte.
 - **Motion como marca de portfólio** (@uidesignpatterns, `DcyWWw-hCTz`, laurent.fyi): dezenas de miniaturas se reorganizam em formas (círculo, rosto, estrela) com blur de movimento. Só para portfólio/marca pessoal.
 
+- **15 presets de vídeo de lançamento** (rodada 17, `Dgych9EIzJB`, @wevimotion; cada clipe parte de uma página real de
+  produto): switch on, platform roll, screen bloom, tagline build, panel rack, platform reveal, drop into place, scroll
+  select, logo glint, sweep & reveal, screen stack, aura pill, focus sweep, paper feed, deck flip. Use os nomes como
+  vocabulário de cena ao pedir um vídeo (HyperFrames ou Remotion); uma cena por mensagem, como no §7.
+- **Metáfora física como assinatura de produto** (rodada 17, @buildindex.dev: `DgyNKsTJMmd` receita como água num
+  tanque que racha quando a conta está em risco, `DghqoKuBvf_` MRR como planeta de partículas, `DgutM49v06k` anilhas que
+  deslizam e carimbo de recorde com giz, `Dg0t2tXBYzw` saldo rolando numa cédula gravada, `Dg2lv2-he1v` lupa de vidro que
+  segue a seleção num CRM). Um objeto, uma regra: o movimento **mostra a mudança do dado** (entrou, vazou, mudou de plano),
+  não enfeita. Em app de trabalho, só na tela-vitrine ou no onboarding (perfil de animação do grupo).
+- **20 transições de produto que a IA não faz sem pedir** (rodada 17, `Dg0WMxQxsHx`, @charles.unemployed, créditos a
+  Jakub Antalik): 3D tilt, number pop-in, text swap, confetti, gooey plus, icon swap, success check, avatar group hover,
+  card stack hover, error shake, input clear com dissolve, skeleton com blur cross-fade, text reveal, shimmer text,
+  organic shimmer, dropdown morph, toast (sai mais rápido do que entra), like, learn-more hover. É o catálogo do
+  `ext-transitions-dev`: peça pelo nome de lá, com os tokens de `ui-motion` (precedência em `design-direction`).
+
 ## 7. Reel de produto SaaS em cenas (rodada 11, R5 Frieda, @themesbahlab)
 Prints em `referencias/prints/11_frieda_R5-*.jpg` (fora do plugin) e o relatório em `docs/achados/rodada-11.md`.
 - **Ritmo:** 7 cenas em 24 s, ≈ 3,5–4 s cada; **uma mensagem por cena**, legenda em caixa alta de até 2 linhas,

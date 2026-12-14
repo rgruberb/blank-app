@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-14T15:31:38Z",
+ "gerado_em": "2026-12-14T16:03:34Z",
  "fontes": {
   "scratch": "<scratchpad da sessão>",
   "pastas": [
@@ -15045,6 +15045,1593 @@
    },
    "fonte": "r16/jpg",
    "doc": "docs/achados/rodada-16.md"
+  },
+  {
+   "id_post": "Df-dXR9MxV0",
+   "tipo": "carrossel",
+   "autor": "@ignat.designer",
+   "autor_nome": "",
+   "nome": "Nacre — Login web com diafragma de câmera",
+   "legenda": "Ensina a amarrar o progresso de um fluxo de autenticação a uma metáfora visual única.",
+   "legenda_completa": "Ensina a amarrar o progresso de um fluxo de autenticação a uma metáfora visual única.",
+   "url": "https://www.instagram.com/reel/Df-dXR9MxV0/",
+   "data_envio": "2026-12-14T16:00:00Z",
+   "data_envio_fonte": "chat",
+   "data_origem": "2026-11-20T19:58:07Z",
+   "segmentos": [
+    "CRI"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "Fluxo de login em preto com formulário à esquerda e, à direita, um diafragma de câmera em partículas iridescentes com escala de abertura. A cada passo (e-mail, senha, código 2FA, escolha de workspace) o diafragma abre mais e o progresso avança no arco, até virar um hexágono aberto em 'Welcome back, Maya'.",
+   "tags": [
+    "2FA",
+    "conceito",
+    "diafragma",
+    "formulário",
+    "gamificação",
+    "login",
+    "partículas",
+    "progresso",
+    "tema escuro"
+   ],
+   "skills": [],
+   "conceito": true,
+   "so": "web",
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/17_Df-dXR9MxV0_1.jpg",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/17_Df-dXR9MxV0_2.jpg",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/17_Df-dXR9MxV0_3.jpg",
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "imagem": "prints/17_Df-dXR9MxV0_1.jpg"
+   },
+   "fonte": "r17/jpg",
+   "doc": "docs/achados/rodada-17.md"
+  },
+  {
+   "id_post": "DfFC15ztulW",
+   "tipo": "carrossel",
+   "autor": "@buildindex.dev",
+   "autor_nome": "",
+   "nome": "Voyage — Dashboard de operações de viagem",
+   "legenda": "Mostra como um globo interativo e contadores mecânicos dão personalidade a um painel operacional denso.",
+   "legenda_completa": "Mostra como um globo interativo e contadores mecânicos dão personalidade a um painel operacional denso.",
+   "url": "https://www.instagram.com/reel/DfFC15ztulW/",
+   "data_envio": "2026-12-14T16:00:00Z",
+   "data_envio_fonte": "chat",
+   "data_origem": "2026-10-29T12:50:02Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "Dashboard claro com acento verde-petróleo e contadores estilo flip no topo. Globo 3D animado com rotas de voo, lista de partidas, cartão de embarque com código de barras, cards de hotéis ilustrados com heatmap de ocupação e receita por rota. Abas Flights, Bookings, Hotels e Revenue.",
+   "tags": [
+    "3D",
+    "conceito",
+    "contador flip",
+    "dashboard",
+    "globo 3D",
+    "gráfico",
+    "lista/tabela",
+    "motion",
+    "paleta",
+    "template Next.js",
+    "verde-petróleo",
+    "viagem"
+   ],
+   "skills": [],
+   "conceito": true,
+   "so": "web",
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/17_DfFC15ztulW_1.jpg",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/17_DfFC15ztulW_2.jpg",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/17_DfFC15ztulW_3.jpg",
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "imagem": "prints/17_DfFC15ztulW_1.jpg"
+   },
+   "fonte": "r17/jpg",
+   "doc": "docs/achados/rodada-17.md"
+  },
+  {
+   "id_post": "Dg0t2tXBYzw",
+   "tipo": "carrossel",
+   "autor": "@buildindex.dev",
+   "autor_nome": "",
+   "nome": "Billwren — Livro-razão de aluguéis com nota gravada",
+   "legenda": "Metáforas de dinheiro físico (cédula, LED, cupom) deixam um razão financeiro memorável sem perder clareza.",
+   "legenda_completa": "Metáforas de dinheiro físico (cédula, LED, cupom) deixam um razão financeiro memorável sem perder clareza.",
+   "url": "https://www.instagram.com/reel/Dg0t2tXBYzw/",
+   "data_envio": "2026-12-14T16:00:00Z",
+   "data_envio_fonte": "chat",
+   "data_origem": "2026-12-11T21:40:53Z",
+   "segmentos": [
+    "FIN"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "App escuro com acento verde-dinheiro: saldo da conta num card estilo cédula gravada, totais em LED segmentado, lista de transações por dia, tela de pagamento a fornecedor e extrato de aluguel em papel carta com cupom destacável e QR. No vídeo o saldo rola na cédula e os LEDs se atualizam.",
+   "tags": [
+    "LED",
+    "aluguel",
+    "conceito",
+    "cédula",
+    "dark mode",
+    "lista/tabela",
+    "mobile",
+    "paleta",
+    "razão",
+    "tema escuro",
+    "template Next.js"
+   ],
+   "skills": [],
+   "conceito": true,
+   "so": "web",
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/17_Dg0t2tXBYzw_1.jpg",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/17_Dg0t2tXBYzw_2.jpg",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/17_Dg0t2tXBYzw_3.jpg",
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "imagem": "prints/17_Dg0t2tXBYzw_1.jpg"
+   },
+   "fonte": "r17/jpg",
+   "doc": "docs/achados/rodada-17.md"
+  },
+  {
+   "id_post": "Dg2gWmDEkHW",
+   "tipo": "carrossel",
+   "autor": "@juicelab.uiux",
+   "autor_nome": "",
+   "nome": "REALTO — Dashboard de análise imobiliária",
+   "legenda": "Mostra como uma planta 3D pode ser o elemento central de um dashboard de setor, com um só acento quente.",
+   "legenda_completa": "Mostra como uma planta 3D pode ser o elemento central de um dashboard de setor, com um só acento quente.",
+   "url": "https://www.instagram.com/p/Dg2gWmDEkHW/",
+   "data_envio": "2026-12-14T16:00:00Z",
+   "data_envio_fonte": "chat",
+   "data_origem": "2026-12-12T14:21:00Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "Dashboard claro em vidro translúcido com acento amarelo-âmbar, mostrado em tablet, tela inteligente e monitor. Tem KPIs com mini-gráficos, planta baixa 3D do imóvel, snapshot de mercado com gauge e mapa, gráfico de área de distribuição de interesse e precisão de intenção do comprador.",
+   "tags": [
+    "3D",
+    "conceito",
+    "dashboard",
+    "glassmorphism",
+    "gráfico",
+    "imobiliário",
+    "mockup de dispositivo",
+    "paleta",
+    "planta 3D",
+    "vidro",
+    "âmbar"
+   ],
+   "skills": [],
+   "conceito": true,
+   "so": "web",
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/17_Dg2gWmDEkHW_1.jpg",
+      "w": 3276,
+      "h": 4095
+     },
+     {
+      "arquivo": "prints/17_Dg2gWmDEkHW_2.jpg",
+      "w": 3276,
+      "h": 4095
+     },
+     {
+      "arquivo": "prints/17_Dg2gWmDEkHW_3.jpg",
+      "w": 3276,
+      "h": 4095
+     }
+    ],
+    "imagem": "prints/17_Dg2gWmDEkHW_1.jpg"
+   },
+   "fonte": "r17/jpg",
+   "doc": "docs/achados/rodada-17.md"
+  },
+  {
+   "id_post": "Dg2lv2-he1v",
+   "tipo": "carrossel",
+   "autor": "@buildindex.dev",
+   "autor_nome": "",
+   "nome": "Lenspact — CRM de vendas com lente de vidro",
+   "legenda": "Mostra como um único elemento de vidro pode virar a assinatura de movimento de um CRM sem poluir a densidade de dados.",
+   "legenda_completa": "Mostra como um único elemento de vidro pode virar a assinatura de movimento de um CRM sem poluir a densidade de dados.",
+   "url": "https://www.instagram.com/reel/Dg2lv2-he1v/",
+   "data_envio": "2026-12-14T16:00:00Z",
+   "data_envio_fonte": "chat",
+   "data_origem": "2026-12-12T15:08:38Z",
+   "segmentos": [
+    "CRM"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "Dashboard de CRM em cards pretos sobre fundo cinza metálico, com dock inferior em pílula. Uma lente de vidro (loupe) segue a seleção: abas Today, Pipeline, Accounts e Forecast. No vídeo um follow-up é marcado, um deal voa para a próxima etapa e a lupa é arrastada sobre o gráfico de forecast.",
+   "tags": [
+    "CRM",
+    "branding",
+    "conceito",
+    "dashboard",
+    "glassmorphism",
+    "gráfico",
+    "lista/tabela",
+    "lupa",
+    "micro-interação",
+    "motion",
+    "pipeline",
+    "template Next.js"
+   ],
+   "skills": [],
+   "conceito": true,
+   "so": "web",
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/17_Dg2lv2-he1v_1.jpg",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/17_Dg2lv2-he1v_2.jpg",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/17_Dg2lv2-he1v_3.jpg",
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "imagem": "prints/17_Dg2lv2-he1v_1.jpg"
+   },
+   "fonte": "r17/jpg",
+   "doc": "docs/achados/rodada-17.md"
+  },
+  {
+   "id_post": "Dg42KaLIRIv",
+   "tipo": "carrossel",
+   "autor": "@code.xr",
+   "autor_nome": "",
+   "nome": "Merlot — Sidebar magenta com aba recortada",
+   "legenda": "Ensina o padrão de item ativo 'conectado' ao conteúdo, com a forma branca escorrendo entre os itens.",
+   "legenda_completa": "Ensina o padrão de item ativo 'conectado' ao conteúdo, com a forma branca escorrendo entre os itens.",
+   "url": "https://www.instagram.com/reel/Dg42KaLIRIv/",
+   "data_envio": "2026-12-14T16:00:00Z",
+   "data_envio_fonte": "chat",
+   "data_origem": "2026-12-13T12:10:37Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "Sidebar em gradiente magenta-vinho sobre fundo escuro, que se expande de trilho de ícones para menu completo. O item ativo vira uma aba branca que se funde com uma coluna branca à direita (efeito de recorte), com submenu Analyze, badges laranja, card 'Go Pro' e perfil. Abaixo aparece trecho de código React.",
+   "tags": [
+    "IA",
+    "React",
+    "conceito",
+    "dark mode",
+    "detalhe",
+    "gradiente",
+    "item ativo",
+    "magenta",
+    "sidebar"
+   ],
+   "skills": [],
+   "conceito": true,
+   "so": "web",
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/17_Dg42KaLIRIv_1.jpg",
+      "w": 552,
+      "h": 980
+     },
+     {
+      "arquivo": "prints/17_Dg42KaLIRIv_2.jpg",
+      "w": 552,
+      "h": 980
+     },
+     {
+      "arquivo": "prints/17_Dg42KaLIRIv_3.jpg",
+      "w": 552,
+      "h": 980
+     }
+    ],
+    "imagem": "prints/17_Dg42KaLIRIv_1.jpg"
+   },
+   "fonte": "r17/jpg",
+   "doc": "docs/achados/rodada-17.md"
+  },
+  {
+   "id_post": "Dg5sAwqBo3D",
+   "tipo": "carrossel",
+   "autor": "@ui.iliasmiah000",
+   "autor_nome": "",
+   "nome": "ConstructIQ — Relatório diário de obra por voz",
+   "legenda": "Mostra um fluxo de entrada por voz com preenchimento automático e confirmação clara, bom para apps de campo.",
+   "legenda_completa": "Mostra um fluxo de entrada por voz com preenchimento automático e confirmação clara, bom para apps de campo.",
+   "url": "https://www.instagram.com/reel/Dg5sAwqBo3D/",
+   "data_envio": "2026-12-14T16:00:00Z",
+   "data_envio_fonte": "chat",
+   "data_origem": "2026-12-12T20:00:02Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "mobile"
+   ],
+   "o_que_mostra": "App claro com acento laranja: home com card escuro da concretagem do dia, atalhos e agenda. Um bottom sheet 'Capture' tem botão 'Hold to talk' e grade de ações (relatório, foto, ocorrência, inspeção). No vídeo a fala vira texto, o relatório se preenche de 6 fontes (efetivo com steppers, trabalho feito, atrasos) e o botão vira 'Submitted to Marcus'.",
+   "tags": [
+    "bottom sheet",
+    "botão",
+    "conceito",
+    "construção",
+    "dark mode",
+    "dashboard",
+    "formulário",
+    "laranja",
+    "marca/cor",
+    "mobile",
+    "paleta",
+    "tipografia",
+    "voz"
+   ],
+   "skills": [],
+   "conceito": true,
+   "so": "iOS",
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/17_Dg5sAwqBo3D_1.jpg",
+      "w": 1080,
+      "h": 1080
+     },
+     {
+      "arquivo": "prints/17_Dg5sAwqBo3D_2.jpg",
+      "w": 1080,
+      "h": 1080
+     },
+     {
+      "arquivo": "prints/17_Dg5sAwqBo3D_3.jpg",
+      "w": 1080,
+      "h": 1080
+     }
+    ],
+    "imagem": "prints/17_Dg5sAwqBo3D_1.jpg"
+   },
+   "fonte": "r17/jpg",
+   "doc": "docs/achados/rodada-17.md"
+  },
+  {
+   "id_post": "Dg5tWvfJbdJ",
+   "tipo": "carrossel",
+   "autor": "@buildindex.dev",
+   "autor_nome": "",
+   "nome": "Tallylane — Dashboard de fluxo de caixa e faturas",
+   "legenda": "Bom exemplo de cenário 'e se' em finanças: o usuário mexe numa variável e vê o efeito no saldo projetado.",
+   "legenda_completa": "Bom exemplo de cenário 'e se' em finanças: o usuário mexe numa variável e vê o efeito no saldo projetado.",
+   "url": "https://www.instagram.com/reel/Dg5tWvfJbdJ/",
+   "data_envio": "2026-12-14T16:00:00Z",
+   "data_envio_fonte": "chat",
+   "data_origem": "2026-12-13T20:12:49Z",
+   "segmentos": [
+    "FIN"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "App claro com sidebar e acento roxo: Cash forecast com gráfico de área roxo, simulador de pagamento atrasado e donut de saídas. Telas de pipeline de vendas em kanban, registro de faturas com donut 3D, modal de fatura e Financial overview com cofre que vira. No vídeo o atraso de 14 dias move a curva para abaixo da reserva.",
+   "tags": [
+    "3D",
+    "conceito",
+    "dashboard",
+    "faturas",
+    "fluxo de caixa",
+    "forecast",
+    "gráfico",
+    "kanban",
+    "lista/tabela",
+    "mobile",
+    "paleta",
+    "roxo",
+    "sidebar",
+    "template Next.js"
+   ],
+   "skills": [],
+   "conceito": true,
+   "so": "web",
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/17_Dg5tWvfJbdJ_1.jpg",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/17_Dg5tWvfJbdJ_2.jpg",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/17_Dg5tWvfJbdJ_3.jpg",
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "imagem": "prints/17_Dg5tWvfJbdJ_1.jpg"
+   },
+   "fonte": "r17/jpg",
+   "doc": "docs/achados/rodada-17.md"
+  },
+  {
+   "id_post": "Dg7tSsUklqh",
+   "tipo": "carrossel",
+   "autor": "@juicelab.uiux",
+   "autor_nome": "",
+   "nome": "AgentOS — Landing page de plataforma de automação com IA",
+   "legenda": "Bom molde de landing SaaS completa em tema escuro monocromático, com o produto real no hero e um só acento de cor.",
+   "legenda_completa": "Bom molde de landing SaaS completa em tema escuro monocromático, com o produto real no hero e um só acento de cor.",
+   "url": "https://www.instagram.com/p/Dg7tSsUklqh/",
+   "data_envio": "2026-12-14T16:00:00Z",
+   "data_envio_fonte": "chat",
+   "data_origem": "2026-12-14T14:50:16Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "website"
+   ],
+   "o_que_mostra": "Landing escura em verde-esmeralda com hero centralizado, CTA verde neon e mock do dashboard (gauges, KPIs) logo abaixo. Seguem faixa de logos, bento de recursos, nuvem de ícones de integrações, três planos de preço, depoimentos, FAQ, CTA final e rodapé com wordmark gigante. Brilho verde radial dá profundidade às seções.",
+   "tags": [
+    "IA",
+    "SaaS de IA",
+    "bento",
+    "botão",
+    "branding",
+    "conceito",
+    "dashboard",
+    "landing",
+    "landing page",
+    "marca/cor",
+    "pricing",
+    "tema escuro",
+    "verde neon"
+   ],
+   "skills": [],
+   "conceito": true,
+   "so": "web",
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/17_Dg7tSsUklqh_1.jpg",
+      "w": 3276,
+      "h": 4095
+     },
+     {
+      "arquivo": "prints/17_Dg7tSsUklqh_2.jpg",
+      "w": 3276,
+      "h": 4095
+     },
+     {
+      "arquivo": "prints/17_Dg7tSsUklqh_3.jpg",
+      "w": 3276,
+      "h": 4095
+     },
+     {
+      "arquivo": "prints/17_Dg7tSsUklqh_4.jpg",
+      "w": 3276,
+      "h": 4095
+     }
+    ],
+    "imagem": "prints/17_Dg7tSsUklqh_1.jpg"
+   },
+   "fonte": "r17/jpg",
+   "doc": "docs/achados/rodada-17.md"
+  },
+  {
+   "id_post": "DgSOPCPCIUC",
+   "tipo": "carrossel",
+   "autor": "@awedesign_studio",
+   "autor_nome": "",
+   "nome": "Awe (banco digital) — Saldo e transações de banco digital",
+   "legenda": "Referência compacta de home de banco escuro com um só acento e hierarquia clara do saldo.",
+   "legenda_completa": "Referência compacta de home de banco escuro com um só acento e hierarquia clara do saldo.",
+   "url": "https://www.instagram.com/p/DgSOPCPCIUC/",
+   "data_envio": "2026-12-14T16:00:00Z",
+   "data_envio_fonte": "chat",
+   "data_origem": "2026-11-28T12:10:01Z",
+   "segmentos": [
+    "FIN"
+   ],
+   "plataformas": [
+    "mobile"
+   ],
+   "o_que_mostra": "App escuro em roxo-ameixa com acento verde-lima: saldo grande, botões Send e Request, cards de entrada e saída, 'Send again' com avatares e transações recentes. A tela de transações tem gráfico de área com picos e tooltip, e um FAB lima flutua sobre a lista.",
+   "tags": [
+    "FAB",
+    "banco digital",
+    "conceito",
+    "dark mode",
+    "gráfico",
+    "lista/tabela",
+    "mobile",
+    "paleta",
+    "roxo",
+    "saldo",
+    "transações"
+   ],
+   "skills": [],
+   "conceito": true,
+   "so": "iOS",
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/17_DgSOPCPCIUC_1.jpg",
+      "w": 2048,
+      "h": 1536
+     },
+     {
+      "arquivo": "prints/17_DgSOPCPCIUC_2.jpg",
+      "w": 1908,
+      "h": 1431
+     },
+     {
+      "arquivo": "prints/17_DgSOPCPCIUC_3.jpg",
+      "w": 1908,
+      "h": 1431
+     }
+    ],
+    "imagem": "prints/17_DgSOPCPCIUC_1.jpg"
+   },
+   "fonte": "r17/jpg",
+   "doc": "docs/achados/rodada-17.md"
+  },
+  {
+   "id_post": "Dgeiw9sBQUX",
+   "tipo": "carrossel",
+   "autor": "@folitox_ai",
+   "autor_nome": "",
+   "nome": "Folitox (template Pendulum) — Site-currículo com pêndulo animado",
+   "legenda": "Mostra como um único objeto físico animado no hero dá memória a um portfólio simples.",
+   "legenda_completa": "Mostra como um único objeto físico animado no hero dá memória a um portfólio simples.",
+   "url": "https://www.instagram.com/reel/Dgeiw9sBQUX/",
+   "data_envio": "2026-12-14T16:00:00Z",
+   "data_envio_fonte": "chat",
+   "data_origem": "2026-12-03T07:00:05Z",
+   "segmentos": [
+    "MPE"
+   ],
+   "plataformas": [
+    "website"
+   ],
+   "o_que_mostra": "Site-CV de um CMO fictício com hero laranja e tipografia pesada condensada ('NEED PRODUCT-LED GROWTH?'). Um pingente 'DM' balança num fio como pêndulo e as frases do hero se alternam. Seguem seções Experience em timeline escura, Skills em chips e contato 'ASK DANIEL.', filmadas num notebook com teclado RGB.",
+   "tags": [
+    "CV",
+    "conceito",
+    "detalhe",
+    "landing",
+    "laranja",
+    "marca/cor",
+    "motion",
+    "no-code",
+    "portfólio",
+    "pêndulo",
+    "tipografia",
+    "tipografia pesada"
+   ],
+   "skills": [],
+   "conceito": true,
+   "so": "web",
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/17_Dgeiw9sBQUX_1.jpg",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/17_Dgeiw9sBQUX_2.jpg",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/17_Dgeiw9sBQUX_3.jpg",
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "imagem": "prints/17_Dgeiw9sBQUX_1.jpg"
+   },
+   "fonte": "r17/jpg",
+   "doc": "docs/achados/rodada-17.md"
+  },
+  {
+   "id_post": "DghqoKuBvf_",
+   "tipo": "carrossel",
+   "autor": "@buildindex.dev",
+   "autor_nome": "",
+   "nome": "Orbit — MRR como planeta de partículas",
+   "legenda": "Mostra uma data viz unitária (um ponto por valor) que faz o número abstrato virar objeto.",
+   "legenda_completa": "Mostra uma data viz unitária (um ponto por valor) que faz o número abstrato virar objeto.",
+   "url": "https://www.instagram.com/reel/DghqoKuBvf_/",
+   "data_envio": "2026-12-14T16:00:00Z",
+   "data_envio_fonte": "chat",
+   "data_origem": "2026-12-04T12:07:31Z",
+   "segmentos": [
+    "CRI"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "Dashboard azul-noite em que o MRR é um planeta de partículas (cada ponto = US$ 64), dividido por plano. Ao redor ficam crescimento de MRR em área roxa, movimentos de receita em barras empilhadas, atividade ao vivo e quick ratio em gauge. O vídeo monta os cards em 3D com caixas de seleção e fecha no código do planeta.",
+   "tags": [
+    "3D",
+    "MRR",
+    "azul-noite",
+    "conceito",
+    "dashboard",
+    "data viz",
+    "gráfico",
+    "partículas"
+   ],
+   "skills": [],
+   "conceito": true,
+   "so": "web",
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/17_DghqoKuBvf__1.jpg",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/17_DghqoKuBvf__2.jpg",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/17_DghqoKuBvf__3.jpg",
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "imagem": "prints/17_DghqoKuBvf__1.jpg"
+   },
+   "fonte": "r17/jpg",
+   "doc": "docs/achados/rodada-17.md"
+  },
+  {
+   "id_post": "DgjnDo2SUqj",
+   "tipo": "carrossel",
+   "autor": "@soidesmax",
+   "autor_nome": "",
+   "nome": "Resolva — Workspace de agentes IA de suporte",
+   "legenda": "Referência de admin escuro denso para suporte com IA, com custo e qualidade lado a lado.",
+   "legenda_completa": "Referência de admin escuro denso para suporte com IA, com custo e qualidade lado a lado.",
+   "url": "https://www.instagram.com/reel/DgjnDo2SUqj/",
+   "data_envio": "2026-12-14T16:00:00Z",
+   "data_envio_fonte": "chat",
+   "data_origem": "2026-12-05T06:16:38Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "Dashboard escuro grafite com fundo de seda cinza: painel de resolução com KPIs em vidro, analytics de confiança e calendário de 30 dias, custo e economia em barras, CSAT com gauge, saúde da base de conhecimento e equipe em cards. Sidebar longa com muitas rotas.",
+   "tags": [
+    "IA",
+    "agentes IA",
+    "analytics",
+    "conceito",
+    "dark mode",
+    "dashboard",
+    "glassmorphism",
+    "gráfico",
+    "sidebar",
+    "suporte",
+    "tema escuro",
+    "template"
+   ],
+   "skills": [],
+   "conceito": true,
+   "so": "web",
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/17_DgjnDo2SUqj_1.jpg",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "arquivo": "prints/17_DgjnDo2SUqj_2.jpg",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "arquivo": "prints/17_DgjnDo2SUqj_3.jpg",
+      "w": 720,
+      "h": 1280
+     }
+    ],
+    "imagem": "prints/17_DgjnDo2SUqj_1.jpg"
+   },
+   "fonte": "r17/jpg",
+   "doc": "docs/achados/rodada-17.md"
+  },
+  {
+   "id_post": "DgkzTI_x2lN",
+   "tipo": "carrossel",
+   "autor": "@felvrabr",
+   "autor_nome": "",
+   "nome": "Fjora — Sistema de gestão de criação de salmão",
+   "legenda": "Mostra um 'OS' de setor sobre foto aérea com alerta contextual no próprio mapa.",
+   "legenda_completa": "Mostra um 'OS' de setor sobre foto aérea com alerta contextual no próprio mapa.",
+   "url": "https://www.instagram.com/reel/DgkzTI_x2lN/",
+   "data_envio": "2026-12-14T16:00:00Z",
+   "data_envio_fonte": "chat",
+   "data_origem": "2026-12-05T17:21:31Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "Dashboard azul-petróleo sobre foto aérea de um tanque circular de salmão, com pins de sensores e alerta 'Pen 04 · Low oxygen'. Painéis de vidro com mix de estoque em anel, plano de colheita em barras, visão do site com biomassa, tanques numerados e gauge de sobrevivência. O vídeo dá zoom com desfoque de movimento e alterna camadas (oxigênio, temperatura).",
+   "tags": [
+    "aquicultura",
+    "azul-petróleo",
+    "conceito",
+    "dashboard",
+    "foto aérea",
+    "glassmorphism",
+    "gráfico",
+    "landing",
+    "sensores",
+    "vidro"
+   ],
+   "skills": [],
+   "conceito": true,
+   "so": "web",
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/17_DgkzTI_x2lN_1.jpg",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/17_DgkzTI_x2lN_2.jpg",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/17_DgkzTI_x2lN_3.jpg",
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "imagem": "prints/17_DgkzTI_x2lN_1.jpg"
+   },
+   "fonte": "r17/jpg",
+   "doc": "docs/achados/rodada-17.md"
+  },
+  {
+   "id_post": "Dgm_WwtNzGD",
+   "tipo": "carrossel",
+   "autor": "@ignat.designer",
+   "autor_nome": "",
+   "nome": "Fogbow (Wrenfield) — Visão geral de suporte com agentes IA",
+   "legenda": "Bom exemplo de resumo em linguagem natural acima dos gráficos e de botão metálico como único destaque.",
+   "legenda_completa": "Bom exemplo de resumo em linguagem natural acima dos gráficos e de botão metálico como único destaque.",
+   "url": "https://www.instagram.com/reel/Dgm_WwtNzGD/",
+   "data_envio": "2026-12-14T16:00:00Z",
+   "data_envio_fonte": "chat",
+   "data_origem": "2026-12-06T13:44:48Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "Dashboard escuro grafite com cards de vidro e linhas finas brancas: taxa de resolução autônoma com gráfico de linha e tooltip, fontes das respostas em gauge, conversas de hoje vs previsão e fila 'Waiting for your team' em trilhas de pontos. Card 'Fogbow brief' resume em texto com mini-gráfico inline e botão cromado 'Review 6 drafts'. O vídeo faz zoom e troca de filtro.",
+   "tags": [
+    "IA",
+    "agentes IA",
+    "botão",
+    "conceito",
+    "dark mode",
+    "dashboard",
+    "glassmorphism",
+    "gráfico",
+    "lista/tabela",
+    "marca/cor",
+    "resumo IA",
+    "suporte",
+    "tema escuro",
+    "tipografia",
+    "vidro"
+   ],
+   "skills": [],
+   "conceito": true,
+   "so": "web",
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/17_Dgm_WwtNzGD_1.jpg",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/17_Dgm_WwtNzGD_2.jpg",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/17_Dgm_WwtNzGD_3.jpg",
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "imagem": "prints/17_Dgm_WwtNzGD_1.jpg"
+   },
+   "fonte": "r17/jpg",
+   "doc": "docs/achados/rodada-17.md"
+  },
+  {
+   "id_post": "Dgn29ftvBEE",
+   "tipo": "carrossel",
+   "autor": "@rafanagatani",
+   "autor_nome": "",
+   "nome": "Atelier — Workspace criativo com IA",
+   "legenda": "Mostra como títulos em tom de conversa e um 3D cromado dão calor a um app neutro.",
+   "legenda_completa": "Mostra como títulos em tom de conversa e um 3D cromado dão calor a um app neutro.",
+   "url": "https://www.instagram.com/reel/Dgn29ftvBEE/",
+   "data_envio": "2026-12-14T16:00:00Z",
+   "data_envio_fonte": "chat",
+   "data_origem": "2026-12-06T21:51:20Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "App claro monocromático em cinzas com objeto 3D cromado no card principal e títulos em frase ('A little space for big ideas.'). Telas de chat com IA, projetos com fotos P&B, base de conhecimento, equipe, uso de créditos e configurações, mais uma versão escura. Filmado num notebook com a mão rolando o trackpad.",
+   "tags": [
+    "3D",
+    "3D cromado",
+    "IA",
+    "conceito",
+    "dashboard",
+    "mobile",
+    "monocromático",
+    "workspace"
+   ],
+   "skills": [],
+   "conceito": true,
+   "so": "web",
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/17_Dgn29ftvBEE_1.jpg",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/17_Dgn29ftvBEE_2.jpg",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/17_Dgn29ftvBEE_3.jpg",
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "imagem": "prints/17_Dgn29ftvBEE_1.jpg"
+   },
+   "fonte": "r17/jpg",
+   "doc": "docs/achados/rodada-17.md"
+  },
+  {
+   "id_post": "DgnF2lqzAay",
+   "tipo": "carrossel",
+   "autor": "@_code_and_chill_",
+   "autor_nome": "",
+   "nome": "Tessel — Carga de trabalho de estúdio de design",
+   "legenda": "Mostra uma estética calma, quase editorial, para um app de gestão de estúdio.",
+   "legenda_completa": "Mostra uma estética calma, quase editorial, para um app de gestão de estúdio.",
+   "url": "https://www.instagram.com/reel/DgnF2lqzAay/",
+   "data_envio": "2026-12-14T16:00:00Z",
+   "data_envio_fonte": "chat",
+   "data_origem": "2026-12-06T14:41:14Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "App claro em cinza-névoa e verde-petróleo com título central grande por seção (Studio, Clients, Billing, Process, Journal) e nav em pílula no rodapé. Sliders verticais de carga semanal, card com foto de vaso, anéis de entrega, cards de clientes, faturas, agenda semanal e diário com fotos P&B. O vídeo troca de seção com transição suave.",
+   "tags": [
+    "conceito",
+    "editorial",
+    "estúdio",
+    "gestão",
+    "mobile",
+    "monocromático",
+    "motion",
+    "nav inferior"
+   ],
+   "skills": [],
+   "conceito": true,
+   "so": "web",
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/17_DgnF2lqzAay_1.jpg",
+      "w": 1440,
+      "h": 2560
+     },
+     {
+      "arquivo": "prints/17_DgnF2lqzAay_2.jpg",
+      "w": 1440,
+      "h": 2560
+     },
+     {
+      "arquivo": "prints/17_DgnF2lqzAay_3.jpg",
+      "w": 1440,
+      "h": 2560
+     }
+    ],
+    "imagem": "prints/17_DgnF2lqzAay_1.jpg"
+   },
+   "fonte": "r17/jpg",
+   "doc": "docs/achados/rodada-17.md"
+  },
+  {
+   "id_post": "DgplIYsksAe",
+   "tipo": "carrossel",
+   "autor": "@juicelab.uiux",
+   "autor_nome": "",
+   "nome": "Zoya — App de casa inteligente",
+   "legenda": "Bom exemplo de paleta quente e fotos de interiores para dar atmosfera a um app de controle.",
+   "legenda_completa": "Bom exemplo de paleta quente e fotos de interiores para dar atmosfera a um app de controle.",
+   "url": "https://www.instagram.com/p/DgplIYsksAe/",
+   "data_envio": "2026-12-14T16:00:00Z",
+   "data_envio_fonte": "chat",
+   "data_origem": "2026-12-07T13:52:37Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "mobile"
+   ],
+   "o_que_mostra": "App escuro em marrom e âmbar com fotos de ambientes à meia-luz: onboarding 'Control Every Corner', controle do ar-condicionado com cards de câmera e volume em dial, player circular de streaming e quarto com anéis de temperatura e consumo de energia.",
+   "tags": [
+    "casa inteligente",
+    "conceito",
+    "dark mode",
+    "dial",
+    "mobile",
+    "mockup na mão",
+    "onboarding",
+    "tema escuro",
+    "âmbar"
+   ],
+   "skills": [],
+   "conceito": true,
+   "so": "iOS",
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/17_DgplIYsksAe_1.jpg",
+      "w": 3276,
+      "h": 4095
+     },
+     {
+      "arquivo": "prints/17_DgplIYsksAe_2.jpg",
+      "w": 3276,
+      "h": 4095
+     },
+     {
+      "arquivo": "prints/17_DgplIYsksAe_3.jpg",
+      "w": 3276,
+      "h": 4095
+     },
+     {
+      "arquivo": "prints/17_DgplIYsksAe_4.jpg",
+      "w": 3276,
+      "h": 4095
+     }
+    ],
+    "imagem": "prints/17_DgplIYsksAe_1.jpg"
+   },
+   "fonte": "r17/jpg",
+   "doc": "docs/achados/rodada-17.md"
+  },
+  {
+   "id_post": "Dgr9HC_h8Je",
+   "tipo": "carrossel",
+   "autor": "@ui.iliasmiah000",
+   "autor_nome": "",
+   "nome": "Lading — TMS agêntico para corretores de frete",
+   "legenda": "Mostra como encaixar um agente que responde com opções acionáveis dentro de um painel operacional.",
+   "legenda_completa": "Mostra como encaixar um agente que responde com opções acionáveis dentro de um painel operacional.",
+   "url": "https://www.instagram.com/reel/Dgr9HC_h8Je/",
+   "data_envio": "2026-12-14T16:00:00Z",
+   "data_envio_fonte": "chat",
+   "data_origem": "2026-12-08T12:00:06Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "Dashboard claro com gradiente menta-pêssego: mapa pontilhado dos EUA com rotas de cargas e alerta de atraso, painel 'Agent workforce' com anéis de progresso por agente e donut de origem das coberturas. Um prompt 'Ask Lading' devolve 3 transportadoras com preço e margem e o botão 'Book Becker Haulage'.",
+   "tags": [
+    "IA",
+    "agentes IA",
+    "botão",
+    "conceito",
+    "dashboard",
+    "frete",
+    "gamificação",
+    "logística",
+    "mapa",
+    "menta",
+    "prompt"
+   ],
+   "skills": [],
+   "conceito": true,
+   "so": "web",
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/17_Dgr9HC_h8Je_1.jpg",
+      "w": 1080,
+      "h": 1080
+     },
+     {
+      "arquivo": "prints/17_Dgr9HC_h8Je_2.jpg",
+      "w": 1080,
+      "h": 1080
+     },
+     {
+      "arquivo": "prints/17_Dgr9HC_h8Je_3.jpg",
+      "w": 1080,
+      "h": 1080
+     }
+    ],
+    "imagem": "prints/17_Dgr9HC_h8Je_1.jpg"
+   },
+   "fonte": "r17/jpg",
+   "doc": "docs/achados/rodada-17.md"
+  },
+  {
+   "id_post": "DgsJrKFo77Y",
+   "tipo": "carrossel",
+   "autor": "@buildindex.dev",
+   "autor_nome": "",
+   "nome": "Carewren — Fluxo de clínica ambulatorial",
+   "legenda": "Bom modelo de quadro operacional de clínica, com estados claros por etapa e ações de um clique.",
+   "legenda_completa": "Bom modelo de quadro operacional de clínica, com estados claros por etapa e ações de um clique.",
+   "url": "https://www.instagram.com/reel/DgsJrKFo77Y/",
+   "data_envio": "2026-12-14T16:00:00Z",
+   "data_envio_fonte": "chat",
+   "data_origem": "2026-12-08T13:50:53Z",
+   "segmentos": [
+    "SAU"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "App claro com acento verde-petróleo e roxo: sala de espera com KPIs e colunas por etapa (espera, triagem, consulta, checkout), inbox de pedidos de receita com carimbo 'Approved', agenda por médico e ficha do paciente com sinais vitais. No vídeo o paciente vai para a sala livre e a consulta atrasada muda de médico.",
+   "tags": [
+    "agenda",
+    "clínica",
+    "conceito",
+    "dashboard",
+    "formulário",
+    "micro-interação",
+    "mobile",
+    "paleta",
+    "prontuário",
+    "sala de espera",
+    "template Next.js"
+   ],
+   "skills": [],
+   "conceito": true,
+   "so": "web",
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/17_DgsJrKFo77Y_1.jpg",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/17_DgsJrKFo77Y_2.jpg",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/17_DgsJrKFo77Y_3.jpg",
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "imagem": "prints/17_DgsJrKFo77Y_1.jpg"
+   },
+   "fonte": "r17/jpg",
+   "doc": "docs/achados/rodada-17.md"
+  },
+  {
+   "id_post": "Dgu-oG2y74f",
+   "tipo": "carrossel",
+   "autor": "@soidesmax",
+   "autor_nome": "",
+   "nome": "Agenvolt — Console de comando de agentes IA",
+   "legenda": "Boa referência de metáforas de hardware (patch bay, cabos) para orquestração de agentes.",
+   "legenda_completa": "Boa referência de metáforas de hardware (patch bay, cabos) para orquestração de agentes.",
+   "url": "https://www.instagram.com/reel/Dgu-oG2y74f/",
+   "data_envio": "2026-12-14T16:00:00Z",
+   "data_envio_fonte": "chat",
+   "data_origem": "2026-12-09T16:12:05Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "Console escuro com acento laranja e títulos em caixa alta: visão de operações com gauge de 80,4% e stream de tokens, Patch Bay em matriz de cabos canal × agente, cadeia de aprovação em grafo, parede de agentes em cards, construtor de agente em nós e uso e orçamento com burn bars. O vídeo navega entre as telas em perspectiva.",
+   "tags": [
+    "IA",
+    "agentes IA",
+    "conceito",
+    "dark mode",
+    "grafo",
+    "laranja",
+    "paleta",
+    "patch bay",
+    "tema escuro",
+    "template"
+   ],
+   "skills": [],
+   "conceito": true,
+   "so": "web",
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/17_Dgu-oG2y74f_1.jpg",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "arquivo": "prints/17_Dgu-oG2y74f_2.jpg",
+      "w": 720,
+      "h": 1280
+     },
+     {
+      "arquivo": "prints/17_Dgu-oG2y74f_3.jpg",
+      "w": 720,
+      "h": 1280
+     }
+    ],
+    "imagem": "prints/17_Dgu-oG2y74f_1.jpg"
+   },
+   "fonte": "r17/jpg",
+   "doc": "docs/achados/rodada-17.md"
+  },
+  {
+   "id_post": "Dgu9mSfiL8L",
+   "tipo": "carrossel",
+   "autor": "@polishchuk.dsgn",
+   "autor_nome": "",
+   "nome": "Orra — Visão geral de operações de agentes IA",
+   "legenda": "Mostra como dois cards de gradiente saturado podem ser o único ponto de cor num painel neutro.",
+   "legenda_completa": "Mostra como dois cards de gradiente saturado podem ser o único ponto de cor num painel neutro.",
+   "url": "https://www.instagram.com/p/Dgu9mSfiL8L/",
+   "data_envio": "2026-12-14T16:00:00Z",
+   "data_envio_fonte": "chat",
+   "data_origem": "2026-12-09T16:02:37Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "Dashboard cinza-claro com título grande 'Operations overview', sidebar preta e dois cards de KPI em gradiente vivo (vermelho-laranja e verde). Lista de agentes com barras de progresso, uso de tokens em barras verticais e consumo por modelo. Apresentado em tablet sobre fundo laranja e com closes desfocados.",
+   "tags": [
+    "IA",
+    "KPI",
+    "agentes IA",
+    "conceito",
+    "dashboard",
+    "gamificação",
+    "gradiente",
+    "gráfico",
+    "lista/tabela",
+    "neutro",
+    "sidebar",
+    "tablet"
+   ],
+   "skills": [],
+   "conceito": true,
+   "so": "web",
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/17_Dgu9mSfiL8L_1.jpg",
+      "w": 720,
+      "h": 900
+     },
+     {
+      "arquivo": "prints/17_Dgu9mSfiL8L_2.jpg",
+      "w": 2160,
+      "h": 2700
+     },
+     {
+      "arquivo": "prints/17_Dgu9mSfiL8L_3.jpg",
+      "w": 2160,
+      "h": 2700
+     }
+    ],
+    "imagem": "prints/17_Dgu9mSfiL8L_1.jpg"
+   },
+   "fonte": "r17/jpg",
+   "doc": "docs/achados/rodada-17.md"
+  },
+  {
+   "id_post": "Dgu_lsDETD6",
+   "tipo": "carrossel",
+   "autor": "@felvrabr",
+   "autor_nome": "",
+   "nome": "Aurela — Sistema de gestão de resort de iglus",
+   "legenda": "Referência de 'OS' operacional sobre foto aérea, com cards de vidro e uma ação temática clara.",
+   "legenda_completa": "Referência de 'OS' operacional sobre foto aérea, com cards de vidro e uma ação temática clara.",
+   "url": "https://www.instagram.com/p/Dgu_lsDETD6/",
+   "data_envio": "2026-12-14T16:00:00Z",
+   "data_envio_fonte": "chat",
+   "data_origem": "2026-12-09T16:20:01Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "Dashboard azul-noite sobre foto aérea de iglus na neve, com pins por iglu e status (dormindo, céu limpo). Card de iglu com chance de aurora e botão 'Wake the guests', sidebar flutuante de vidro, visão do resort com receita, alertas e gauge de ocupação, e anel de mix de estadias.",
+   "tags": [
+    "azul-noite",
+    "botão",
+    "conceito",
+    "dashboard",
+    "foto aérea",
+    "glassmorphism",
+    "hospitalidade",
+    "mapa",
+    "sidebar",
+    "vidro"
+   ],
+   "skills": [],
+   "conceito": true,
+   "so": "web",
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/17_Dgu_lsDETD6_1.jpg",
+      "w": 1080,
+      "h": 1350
+     },
+     {
+      "arquivo": "prints/17_Dgu_lsDETD6_2.jpg",
+      "w": 1080,
+      "h": 1350
+     },
+     {
+      "arquivo": "prints/17_Dgu_lsDETD6_3.jpg",
+      "w": 1080,
+      "h": 1350
+     },
+     {
+      "arquivo": "prints/17_Dgu_lsDETD6_4.jpg",
+      "w": 1080,
+      "h": 1350
+     }
+    ],
+    "imagem": "prints/17_Dgu_lsDETD6_1.jpg"
+   },
+   "fonte": "r17/jpg",
+   "doc": "docs/achados/rodada-17.md"
+  },
+  {
+   "id_post": "Dguj3_MsZs2",
+   "tipo": "carrossel",
+   "autor": "@clevr_ai",
+   "autor_nome": "",
+   "nome": "Clevr AI — Sidebar de vidro fosco recolhível",
+   "legenda": "Referência de navegação lateral recolhível com estados claros (colapsada, expandida, submenu) e vidro sobre foto.",
+   "legenda_completa": "Referência de navegação lateral recolhível com estados claros (colapsada, expandida, submenu) e vidro sobre foto.",
+   "url": "https://www.instagram.com/reel/Dguj3_MsZs2/",
+   "data_envio": "2026-12-14T16:00:00Z",
+   "data_envio_fonte": "chat",
+   "data_origem": "2026-12-09T12:18:16Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "Sidebar em vidro fosco sobre foto de mesa com notebook, com acento verde-limão. Alterna entre trilho de ícones com tooltip e painel expandido com busca ⌘K, grupos Main/Workspace, subitens de projetos com bolinhas coloridas, toggle de modo noturno e perfil. Abre também um painel de mensagens com botão 'New message'.",
+   "tags": [
+    "IA",
+    "botão",
+    "conceito",
+    "dashboard",
+    "detalhe",
+    "formulário",
+    "glassmorphism",
+    "micro-interação",
+    "navegação",
+    "paleta",
+    "sidebar",
+    "verde-limão",
+    "⌘K"
+   ],
+   "skills": [],
+   "conceito": true,
+   "so": "web",
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/17_Dguj3_MsZs2_1.jpg",
+      "w": 696,
+      "h": 1238
+     },
+     {
+      "arquivo": "prints/17_Dguj3_MsZs2_2.jpg",
+      "w": 696,
+      "h": 1238
+     },
+     {
+      "arquivo": "prints/17_Dguj3_MsZs2_3.jpg",
+      "w": 696,
+      "h": 1238
+     }
+    ],
+    "imagem": "prints/17_Dguj3_MsZs2_1.jpg"
+   },
+   "fonte": "r17/jpg",
+   "doc": "docs/achados/rodada-17.md"
+  },
+  {
+   "id_post": "DgutM49v06k",
+   "tipo": "carrossel",
+   "autor": "@buildindex.dev",
+   "autor_nome": "",
+   "nome": "Liftlark — Diário de treino de força",
+   "legenda": "Mostra feedback físico e celebrativo (anilhas, carimbo, giz) num app de dados de treino.",
+   "legenda_completa": "Mostra feedback físico e celebrativo (anilhas, carimbo, giz) num app de dados de treino.",
+   "url": "https://www.instagram.com/reel/DgutM49v06k/",
+   "data_envio": "2026-12-14T16:00:00Z",
+   "data_envio_fonte": "chat",
+   "data_origem": "2026-12-09T13:39:49Z",
+   "segmentos": [
+    "SAU"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "App escuro com acento vermelho: barra 3D com anilhas coloridas e números enormes de carga e reps, gráfico de progresso com recordes, plano semanal com próximas cargas e mapa muscular frente/costas de recuperação. No vídeo as anilhas deslizam ao subir 2,5 kg e um carimbo de recorde cai com nuvem de giz.",
+   "tags": [
+    "3D",
+    "celebração",
+    "conceito",
+    "dark mode",
+    "fitness",
+    "gamificação",
+    "gráfico",
+    "mapa muscular",
+    "mobile",
+    "paleta",
+    "tema escuro"
+   ],
+   "skills": [],
+   "conceito": true,
+   "so": "web",
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/17_DgutM49v06k_1.jpg",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/17_DgutM49v06k_2.jpg",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/17_DgutM49v06k_3.jpg",
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "imagem": "prints/17_DgutM49v06k_1.jpg"
+   },
+   "fonte": "r17/jpg",
+   "doc": "docs/achados/rodada-17.md"
+  },
+  {
+   "id_post": "DgxYffmEvWE",
+   "tipo": "carrossel",
+   "autor": "@juicelab.uiux",
+   "autor_nome": "",
+   "nome": "Produtividade por energia (sem nome) — App de tarefas com insights de bem-estar",
+   "legenda": "Bom exemplo de mistura de serifa itálica com UI escura e gauges para um app pessoal.",
+   "legenda_completa": "Bom exemplo de mistura de serifa itálica com UI escura e gauges para um app pessoal.",
+   "url": "https://www.instagram.com/p/DgxYffmEvWE/",
+   "data_envio": "2026-12-14T16:00:00Z",
+   "data_envio_fonte": "chat",
+   "data_origem": "2026-12-10T14:36:06Z",
+   "segmentos": [
+    "GER"
+   ],
+   "plataformas": [
+    "mobile"
+   ],
+   "o_que_mostra": "App escuro oliva com acento laranja: onboarding com tarefas flutuando em pilha, tela Insights com energia ativa, gauge de performance e score de bem-estar com ondas, e agenda do dia com recomendação de IA. Títulos em serifa itálica e tab bar de 5 itens.",
+   "tags": [
+    "IA",
+    "bem-estar",
+    "conceito",
+    "dark mode",
+    "gauge",
+    "mobile",
+    "onboarding",
+    "paleta",
+    "produtividade",
+    "serifa",
+    "tab bar",
+    "tema escuro",
+    "tipografia"
+   ],
+   "skills": [],
+   "conceito": true,
+   "so": "iOS",
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/17_DgxYffmEvWE_1.jpg",
+      "w": 3276,
+      "h": 4095
+     },
+     {
+      "arquivo": "prints/17_DgxYffmEvWE_2.jpg",
+      "w": 3276,
+      "h": 4095
+     },
+     {
+      "arquivo": "prints/17_DgxYffmEvWE_3.jpg",
+      "w": 3276,
+      "h": 4095
+     },
+     {
+      "arquivo": "prints/17_DgxYffmEvWE_4.jpg",
+      "w": 3276,
+      "h": 4095
+     }
+    ],
+    "imagem": "prints/17_DgxYffmEvWE_1.jpg"
+   },
+   "fonte": "r17/jpg",
+   "doc": "docs/achados/rodada-17.md"
+  },
+  {
+   "id_post": "DgyNKsTJMmd",
+   "tipo": "carrossel",
+   "autor": "@buildindex.dev",
+   "autor_nome": "",
+   "nome": "Brimlark — Receita recorrente como tanque d'água",
+   "legenda": "Metáfora física forte para receita recorrente: entrada, vazamento (churn) e divisão por plano ficam intuitivos.",
+   "legenda_completa": "Metáfora física forte para receita recorrente: entrada, vazamento (churn) e divisão por plano ficam intuitivos.",
+   "url": "https://www.instagram.com/reel/DgyNKsTJMmd/",
+   "data_envio": "2026-12-14T16:00:00Z",
+   "data_envio_fonte": "chat",
+   "data_origem": "2026-12-10T22:17:02Z",
+   "segmentos": [
+    "CRI"
+   ],
+   "plataformas": [
+    "desktop"
+   ],
+   "o_que_mostra": "Dashboard claro em que o MRR é a altura da água num tanque 3D turquesa, com cards de vidro boiando sobre a água. Abas Reservoir, Movements, Leaks e Plans. No vídeo a receita enche o tanque dia a dia, marcar conta em risco racha o vidro e mover cliente de plano desliza as divisórias.",
+   "tags": [
+    "3D",
+    "MRR",
+    "branding",
+    "conceito",
+    "dashboard",
+    "data viz",
+    "glassmorphism",
+    "metáfora física",
+    "three.js",
+    "água"
+   ],
+   "skills": [],
+   "conceito": true,
+   "so": "web",
+   "arquivos": {
+    "imagens": [
+     {
+      "arquivo": "prints/17_DgyNKsTJMmd_1.jpg",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/17_DgyNKsTJMmd_2.jpg",
+      "w": 1080,
+      "h": 1920
+     },
+     {
+      "arquivo": "prints/17_DgyNKsTJMmd_3.jpg",
+      "w": 1080,
+      "h": 1920
+     }
+    ],
+    "imagem": "prints/17_DgyNKsTJMmd_1.jpg"
+   },
+   "fonte": "r17/jpg",
+   "doc": "docs/achados/rodada-17.md"
   }
  ]
 }
