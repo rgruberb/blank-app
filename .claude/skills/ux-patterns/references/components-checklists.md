@@ -239,6 +239,46 @@ seção**; espaço vazio é luxo; repetir as regras (uma fonte, uma paleta, a me
 Até **2 fontes**; par = título forte + texto simples; **uma coisa se destaca**; misturar pesos (o slide 04 não foi
 visto). "Bold + light" (aplicado, C3): **Light (300) só em texto ≥ 24px** (título ou número grande); corpo e rótulo continuam ≥ 400, e Thin/Ultralight seguem fora.
 
+## 16. Detalhes de código web (rodada 17; `web-design-guidelines` da Vercel, `better-ui` e `mobile-native`, MIT, trechos traduzidos)
+
+Só o que ainda não estava nas nossas skills. A Vercel pede Title Case e "&" em inglês; aqui vale sentence case (R5).
+
+**Microtipografia**
+- [ ] Reticências com `…` (não `...`); aspas curvas “ ” (não `"`).
+- [ ] Espaço fixo entre número e unidade e em atalho: `10&nbsp;MB`, `R$&nbsp;120`, `⌘&nbsp;K`; também dentro de nome de marca.
+- [ ] Estado de carregamento termina com `…`: "Carregando…", "Salvando…".
+
+**Motion em CSS**
+- [ ] Nunca `transition: all`: liste as propriedades (`transition: transform 160ms, opacity 160ms`).
+- [ ] SVG: transform no `<g>` com `transform-box: fill-box; transform-origin: center`.
+- [ ] Loop decorativo mudo para sob `prefers-reduced-motion`.
+
+**Texto longo**
+- [ ] Filho de flex com texto que trunca precisa de `min-width: 0` (`min-w-0`); use `truncate`, `line-clamp-*` ou `break-words`.
+- [ ] Título com `text-wrap: balance` (ou `pretty` no parágrafo) para não deixar palavra sozinha na última linha.
+
+**Toque e overlay**
+- [ ] `overscroll-behavior: contain` em modal, drawer, sheet e menu roláveis (a página de trás não rola junto).
+- [ ] `touch-action: manipulation` nos controles; `-webkit-tap-highlight-color: transparent` só onde o controle já desenha o próprio press.
+- [ ] Campo com fonte **≥ 16px** no celular: o Safari do iOS dá zoom em input/select/textarea abaixo disso e não volta. Nunca
+      `maximum-scale=1` no viewport (bloqueia o zoom de quem precisa). Se o desktop usa campo menor, suba para 16px só em
+      `@media (pointer: coarse)`.
+- [ ] Durante arrasto: sem seleção de texto e `inert` no que está sendo arrastado; gesto (swipe, pinça) tem alternativa por toque e teclado.
+
+**Tema escuro nativo**
+- [ ] `color-scheme: dark` no `<html>` do tema escuro (barra de rolagem e inputs nativos seguem o tema).
+- [ ] `<meta name="theme-color">` igual ao fundo da página.
+- [ ] `<select>` nativo com `background-color` e `color` explícitos (o Windows em modo escuro erra sem isso).
+
+**Idioma e formato**
+- [ ] Datas com `Intl.DateTimeFormat('pt-BR', …)` e valores com `Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' })`; nunca formato montado à mão.
+- [ ] Idioma pelo navegador (`navigator.languages`), não por IP.
+- [ ] `translate="no"` em nome de marca, código e identificador (a tradução automática estraga).
+
+**Hidratação (React/Next)**
+- [ ] Input com `value` tem `onChange` (ou use `defaultValue`); data e hora renderizadas no cliente não divergem do servidor;
+      `suppressHydrationWarning` só onde não há outra saída.
+
 ## WCAG 2.2 AA
 A régua das skills é **WCAG 2.2 AA**. Os critérios novos da 2.2, cada um com um teste rápido (comparativo 12/2026:
 ui-ux-pro-max, plugin87). Contraste e alvo de 24px já estão em `typography-and-touch.md`; anel de foco na seção

@@ -136,6 +136,23 @@ Tokens **(complemento)**: `--space-1: 4px` (micro) · `--space-2: 8px` · `--spa
 ## 7. Números em fonte de matriz de pontos (`DffCenmFASU`, @shohan.designs, rodada 7)
 App fitness: "93%" (Workout Quality), "89%" (progresso semanal), "68%" (treino) em **fonte de matriz de pontos**, contrastando com o título bold. Dá identidade de "medidor" ao score sem ilustração. **(complemento)**: só para **1 número-herói** por tela (Von Restorff); use dígitos de largura fixa para não pular quando o valor muda e confira a legibilidade em tamanho pequeno. Para loader em matriz de pontos, veja `ext-transitions-dev` ("matrix dot loaders").
 
+## 8. Ícone ao lado de texto (rodada 17; `better-ui` de jakubkrehel/skills, MIT, trecho traduzido)
+
+| Texto ao lado | Traço renderizado |
+|---|---|
+| Regular (400), 14–16px | **1,5px** |
+| Medium ou Semibold (500–600) | **2px** |
+| Bold (700) ou ícone sozinho com ênfase | **2,5px** |
+
+- O traço é em pixel **renderizado**: ícone da grade de 24 desenhado em 16px reduz o traço a 16/24
+  (`stroke-width="2"` pinta ~1,33px). Use a opção de traço absoluto da biblioteca (Lucide: `absoluteStrokeWidth`) ou
+  `vector-effect: non-scaling-stroke`. Biblioteca sem variação de traço: mantenha o nativo e dê ênfase por tamanho ou cor.
+- Ícone em linha mede **1em–1,25em** do texto ao lado, para os dois escalarem juntos. Uma biblioteca de ícones por superfície.
+- **Um SVG, recolorido por estado**: `currentColor`, e hover, selecionado e desabilitado vêm de cor e opacidade no
+  CSS, nunca de outro arquivo. **Contorno no padrão, preenchido no ativo** (tab bar, sidebar).
+- Em `dir="rtl"`, espelhe só o ícone cujo sentido segue a leitura (voltar, avançar, lista com recuo), nunca relógio,
+  play ou marca.
+
 ---
 
 ## Checklist rápido (copie para a auditoria)

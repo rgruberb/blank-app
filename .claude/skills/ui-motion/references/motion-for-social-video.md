@@ -86,6 +86,43 @@ Prints em `referencias/prints/11_frieda_R5-*.jpg` (fora do plugin) e o relatóri
 - **Fechamento:** produto em laptop + celular, título, pílula de URL e cartão final.
 - **Cuidado:** no resto do vídeo a UI aparece pequena demais para ler; se a tela importa, mostre-a grande por pelo menos 1 cena.
 
+## 8. Filme de lançamento: números (rodada 17; `cinetic` de Leonxlnx, MIT, trechos traduzidos; calibrado com `motionmaxxing`)
+
+Vale para **filme** (lançamento, feature, sting, teaser, brand film). O reel didático de dicas (§1, §5, §6) mantém o
+contador e a barra de progresso (R8).
+
+| Formato | Duração | Final |
+|---|---|---|
+| Lançamento | 30–45 s (até 60 s; 15–20 s só se pedirem) | logo + assinatura em até 2,5 s, e no máximo 1/5 do filme |
+| Feature | 20–30 s | igual ao lançamento |
+| Atualização de feature | 8–20 s | nome pequeno com o CTA, ou o produto trabalhando |
+| Loop | 4–12 s | sem final: o último quadro é o primeiro |
+| Sting de logo | 3–5 s (máx. 7) | a marca é o filme |
+| Teaser vertical (1080×1920) | 8–15 s | nome + data ou CTA, segurado pelo tempo de leitura |
+| Explainer | 45–90 s (30 s na versão curta) | cartão final de 3–4 s com o CTA |
+| Brand film | 25–50 s | cartão final calmo de 3–4 s |
+
+- **Zona segura vertical**: texto e assunto fora dos **12% de cima** e dos **20% de baixo** (a interface da plataforma
+  ocupa essas faixas); a faixa central forte fica em y 0,40–0,52. **Legenda ligada**: quase todo mundo assiste sem som.
+- **Tempo de leitura**: ~0,2 s por palavra com piso de 1,2 s (§1). A fórmula do cinetic (`palavras / 3 + 0,5 s`) dá
+  2,5 s para 6 palavras e é o teto confortável. No teaser vertical, 2–3 palavras por linha.
+- **Tamanho do tipo pela quantidade de palavras** (quadro 1920 px de altura): 5–6 palavras em **84–100 px**; 1–2 palavras
+  em **160–240 px**. Nada de tudo no mesmo tamanho médio, nem 6 palavras a 200 px.
+- **Ritmo**: um beat a cada ~0,8–2,2 s; a troca de cena carrega o assunto (sem cross-fade, salvo marca calma: §7, R6);
+  cartão final parado por no máximo ~1,4 s; nunca mais de 3 quadros vazios seguidos.
+- **Som** (entrega web): **−14 a −19 LUFS** integrados (mix calma/premium em −19 a −22), pico real **≤ −1 dBTP**; trilha
+  **8–12 dB abaixo** da voz; efeito de UI (clique, tique) **+3 a +9 dB** sobre a trilha e pelo menos 6 dB abaixo do
+  momento mais alto; nada acima de +14 dB.
+- **Sinais de vídeo feito por IA** (evite): nenhum assunto em foco; texto borrado ou minúsculo de fundo; paleta creme +
+  acento quente em todo filme; um card chapado com sombra cinza; vidro sem nada atrás; rótulo pequeno acima do título
+  (eyebrow, D1); tudo no mesmo tamanho; frase inteira na tela; "Revolucione", "Potencializado por IA", "10x"; texto
+  subindo 20 px com stagger de 100 ms e cena em cross-fade; easing simétrico em toda junção; quique e overshoot em
+  dado, preço e barra de progresso.
+
+O kit do cinetic roda em Remotion (grátis só até 3 pessoas). Não foi instalado: a descrição dele pega "qualquer vídeo
+ou animação" e disputaria o gatilho com esta skill. O `motionmaxxing` (Apache-2.0) fica só como referência: o som pede
+ElevenLabs pago e um script dele procura chaves de API em `.env` e `~/.claude.json`.
+
 ## Checklist rápido (vídeo/reel)
 - [ ] ≤ 6 palavras por tela, grandes, ~0,2 s por palavra com piso de 1,2 s (6 palavras ≥ 2 s); passa no teste "ler duas vezes".
 - [ ] Filme de lançamento: sem timecode, contador ou barra de progresso; troca de cena sem cross-fade, salvo marca calma.

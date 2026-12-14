@@ -102,3 +102,23 @@ Camada da cor do conteúdo sobreposta à superfície, com o mesmo token em toda 
 
 Focus e pressed são 10% na versão atual do M3; a versão antiga (12%) está desatualizada. A tabela de estados por
 componente fica em `ux-patterns/references/components-checklists.md` § "Anel de foco e camadas de estado".
+
+## 7. Detalhes de superfície (rodada 17; `better-ui` de jakubkrehel/skills, MIT, trechos traduzidos)
+
+- **Raio concêntrico**: superfícies aninhadas com recuo igual e visível seguem
+  `raio externo = raio interno + padding + borda` (ex.: botão de raio 8 dentro de card com padding 12 → card com 20).
+  Acima de **24px** de padding, ou com padding assimétrico de propósito, são superfícies separadas e cada uma fica com o
+  seu token de raio. Isso generaliza a regra que antes só estava em `segmento-marca-pessoal`.
+- **Contorno de imagem**: imagem de conteúdo ganha `outline: 1px solid` com `outline-offset: -1px`, em
+  **preto a 10%** no claro (`oklch(0 0 0 / .1)`) e **branco a 10%** no escuro. Nunca neutro tingido, quase-preto da
+  paleta ou acento: a cor aparece como franja na borda da foto. Não vale para logo e ilustração com fundo transparente.
+- **Anel no lugar da borda**: card parado que precisa de contorno pode usar `box-shadow: 0 0 0 1px` (anel), sem
+  camadas de elevação (rodada 17, R4). Mantenha `border: 1px solid transparent` sob o anel: o modo de cores forçadas
+  (alto contraste do Windows) remove toda `box-shadow`, e a borda transparente volta a desenhar a aresta.
+  Borda de verdade continua em divisor, célula de tabela, seleção e input (3:1).
+- **Alinhamento óptico**: botão com texto + ícone começa com **2px a menos** de padding no lado do ícone
+  (ex.: 16px no texto, 14px no ícone) e o ajuste final é no olho; o triângulo de play vai para a ponta
+  (`ui-motion` → `micro-interactions.md`).
+- **Ao terminar, procure:** pai e filho com padding e o mesmo `border-radius`; anel `0 0 0 1px` sem borda transparente;
+  `outline` cinza/hex em `img`; `fill="#…"`/`stroke="#…"` dentro do SVG de ícone (troque por `currentColor`);
+  overlay rolável sem `overscroll-behavior: contain`.

@@ -51,7 +51,10 @@ Os clones foram só lidos; nada foi executado nem instalado.
 
 **Decisão do usuário (14/12/2026): C1–C5 e R1–R8 aplicados como recomendado** na última coluna das tabelas. Onde
 vale o nosso (R2, R3, R5), o conflito ficou registrado na tabela de conflitos do `ui-motion` ou em `website-patterns.md`.
-A instalação das `ext-emil-*` e a cópia dos trechos de better-ui, Vercel e cinetic continuam pendentes.
+Também aplicado (14/12/2026): as 5 `ext-emil-*` entraram em `scripts/install-external-skills.sh` (3º campo = prefixo)
+e na precedência das skills; trechos copiados de better-ui (`tokens.md` §7, `typography-and-touch.md` §8), Vercel e
+mobile-native (`components-checklists.md` §16), refero (reference lock em `claude-web-design-workflow.md`) e cinetic
+(`motion-for-social-video.md` §8).
 
 A análise também achou uma contradição interna nossa (corrigida junto): `motion-for-social-video.md` §5 usa "eyebrow em mono", o que
 vai contra a decisão D1 do comparativo.

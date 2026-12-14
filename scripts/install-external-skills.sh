@@ -24,14 +24,18 @@ SKILLS=(
   "microsoft/playwright-cli|skills/playwright-cli"
   "Jakubantalik/transitions.dev|skills/transitions-dev skills/transitions-polish skills/transitions-ui-generation"
   "Manavarya09/design-extract|skills/extract-design"
+  # Emil Kowalski (MIT; rodada 17): só 5 das 21 skills, instaladas como ext-emil-*. Valores de motion: valem os de ui-motion.
+  "emilkowalski/skills|skills/emil-design-eng skills/review-animations skills/interrupt-ui skills/mobile-native skills/break-ui|emil-"
 )
 
 for entry in "${SKILLS[@]}"; do
-  repo="${entry%%|*}"; paths="${entry#*|}"
+  IFS='|' read -r repo paths prefix <<< "$entry"
   echo "→ $repo"
   git clone -q --depth 1 "https://github.com/$repo" "$TMP/$repo"
   for p in $paths; do
     name="$(basename "$p")"
+    # prefixo opcional (3º campo), sem repetir quando o nome já começa com ele
+    [ -n "${prefix:-}" ] && [ "${name#"$prefix"}" = "$name" ] && name="$prefix$name"
     rm -rf "${DEST:?}/ext-$name"
     cp -R "$TMP/$repo/$p" "$DEST/ext-$name"
     echo "   instalada: ext-$name"

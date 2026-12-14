@@ -156,6 +156,19 @@ Lidos na legenda e em parte dos slides; **nenhum repositório foi instalado**.
   5. **Why does it look cheap?**: 3 motivos, a causa raiz (tipo, espaço, cor ou layout), **a única correção de maior efeito**, 3 mudanças para parecer mais caro e 1 coisa que já funciona.
   Checklist humano equivalente: `ux-patterns` → `components-checklists.md` §13.6 (5 fixes da @gg.designhub).
 
+## Travar a referência (rodada 17; `refero-design`, MIT, trecho traduzido)
+
+Antes de codar a partir de referências:
+1. **Escolha uma referência primária** e escreva de **3 a 5 traços** dela que o resultado precisa preservar.
+2. Liste **1 ou 2 empréstimos** de outras referências, e só isso.
+3. Liste o que **rejeitar** (o que a referência tem e não serve ao projeto).
+4. **Não faça média de referências**: misturar várias leva tudo para o meio (o escuro vira creme, o ácido vira argila).
+5. **O papel do token faz parte do token**: a cor que na referência só aparece em CTA não vira fundo.
+6. Antes de entregar, compare o render com a referência travada, traço por traço.
+
+O MCP da Refero (busca ao vivo, plano pago) está em `reference-apis.md`; a skill não foi instalada porque se declara a
+skill padrão e passaria por cima da nossa precedência.
+
 ## Repositórios citados (não instalados)
 
 Os 16 repositórios dos carrosséis de @gut1n (`Df4SUQYHWZA` e `DgDhbRvIG-T`, rodada 10A), conferidos no GitHub em
