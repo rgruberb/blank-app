@@ -1,5 +1,6 @@
 import { MODULES, CATEGORIES, USER, HUB_BASE, icon } from './data.js';
 import { createLogo3D } from './logo3d.js';
+import { initGestao } from './gestao.js';
 
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -14,8 +15,11 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;',
 // ---------------- estado
 let favs = store.get('hub-favs', MODULES.filter(m => m.fav).map(m => m.id));
 const auto = store.get('hub-auto', { whatsapp: true, risco: true });
-let layout = (location.hash.slice(1) || store.get('hub-layout', 'A')).toUpperCase();
-if (!'ABCD'.includes(layout) || layout.length !== 1) layout = 'A';
+const hashLayout = () => { const h = location.hash.slice(1).toLowerCase(); return h === 'gestao' ? 'G' : h.toUpperCase(); };
+let layout = hashLayout() || store.get('hub-layout', 'A');
+if (!'ABCDG'.includes(layout) || layout.length !== 1) layout = 'A';
+let portal = layout === 'G' ? store.get('hub-portal', 'A') : layout; // último layout do portal, para "Automações"
+if (!'ABCD'.includes(portal) || portal.length !== 1) portal = 'A';
 const numB = {};
 let cFilter = 'todas', cQuery = '', dCat = 'risco';
 
@@ -47,10 +51,10 @@ const switches = () => `
 const userBtn = () => `<button class="avatar press" data-act="menu" aria-haspopup="menu"><i>${USER.iniciais}</i><span><strong>${USER.nome}</strong><small>${USER.perfil} · ${USER.setor}</small></span></button>`;
 const themeBtn = () => `<button class="icon-btn press" data-act="theme" aria-label="Trocar tema">${icon(document.documentElement.dataset.theme === 'light' ? 'moon' : 'sun')}</button>`;
 const searchBtn = () => `<button class="search-btn" data-act="palette">${icon('search')}<span>Buscar módulo</span><kbd>Ctrl K</kbd></button>`;
-const topbar = () => `
+const topbar = (g = false) => `
   <header class="topbar">
     <a class="brand" href="#"><img src="assets/logo-previa.png" alt=""><span>Hub <b>Previa</b></span></a>
-    <nav class="nav" aria-label="Principal"><a href="#" aria-current="page">Automações</a><a href="${HUB_BASE}/admin" data-act="gestao">Painel de Gestão</a></nav>
+    <nav class="nav" aria-label="Principal"><a href="#" data-act="portal" ${g ? '' : 'aria-current="page"'}>Automações</a><a href="#gestao" data-act="gestao" ${g ? 'aria-current="page"' : ''}>Painel de Gestão</a></nav>
     <span class="spacer"></span>
     ${searchBtn()}
     <div class="switches">${switches()}</div>
@@ -60,7 +64,7 @@ const topbar = () => `
 
 // ---------------- render
 function renderAll() {
-  $$('[data-slot="topbar"]').forEach(el => (el.innerHTML = topbar()));
+  $$('[data-slot="topbar"]').forEach(el => (el.innerHTML = topbar(!!el.closest('.G'))));
   renderPins();
   // A
   $('[data-slot="areas"]').innerHTML = CATEGORIES.map(c => `
@@ -165,13 +169,12 @@ function setHot(id) {
   if (layout === 'D' && (!m || m.cat === dCat)) showDetail(m);
 }
 const catPose = id => MODULES.find(m => m.cat === id).pose;
-// B: ponto ao lado do módulo (uma onda ao entrar) e marcador do anel apontando para ele
-let ringA = 0, ringT = null;
+// B: ponto ao lado do módulo, com uma onda ao entrar
 function aimB(m) {
   const dot = $('[data-bdot]');
   const row = m && layout === 'B' && $(`.B .row[data-mod="${m.id}"]`);
-  if (!row) { dot.classList.remove('on'); ringT = null; return; }
-  const box = $('.B .scope').getBoundingClientRect(), r = row.getBoundingClientRect(), rg = $('.B .rings').getBoundingClientRect();
+  if (!row) { dot.classList.remove('on'); return; }
+  const box = $('.B .scope').getBoundingClientRect(), r = row.getBoundingClientRect();
   const right = row.closest('.col').classList.contains('right');
   const grow = row.querySelector('.nm').offsetWidth * 0.2;          // o nome cresce 20% no hover
   row.parentElement.style.setProperty('--grow', `${right ? -grow : grow}px`);
@@ -179,25 +182,6 @@ function aimB(m) {
   const x = (right ? r.left - grow - star - 12 : r.right + grow + star + 12) - box.left, y = r.top + r.height / 2 - box.top;
   dot.style.transform = `translate(${x}px, ${y}px)`;
   dot.classList.remove('on', 'ping'); void dot.offsetWidth; dot.classList.add('on', 'ping');
-  const cy = rg.top + rg.height * 0.46, cx = rg.left + rg.width / 2;
-  let t = Math.atan2(r.top + r.height / 2 - cy, (right ? r.left : r.right) - cx) + Math.PI / 2;
-  while (t - ringA > Math.PI) t -= 2 * Math.PI;
-  while (t - ringA < -Math.PI) t += 2 * Math.PI;
-  ringT = t;
-}
-{ // anel tracejado: gira devagar em repouso; no hover vai até o módulo e para
-  const still = matchMedia('(prefers-reduced-motion: reduce)');
-  let last = performance.now();
-  const tick = now => {
-    const dt = Math.min(0.05, (now - last) / 1000); last = now;
-    if (layout === 'B' && !document.hidden) {
-      if (ringT == null) { if (!still.matches) ringA += dt * 0.06; }
-      else ringA += (ringT - ringA) * (still.matches ? 1 : 1 - Math.exp(-dt * 8));
-      const ring = $('[data-ring]'); if (ring) ring.style.transform = `rotate(${ringA}rad)`;
-    }
-    requestAnimationFrame(tick);
-  };
-  requestAnimationFrame(tick);
 }
 const modOf = e => e.target.closest?.('[data-mod]');
 document.addEventListener('pointerover', e => { const el = modOf(e); if (el) setHot(el.dataset.mod); });
@@ -256,10 +240,19 @@ function askSwitch(key) {
 $('[data-c="yes"]', confirmDlg).addEventListener('click', () => confirmDlg.close('yes'));
 $('[data-c="no"]', confirmDlg).addEventListener('click', () => confirmDlg.close('cancel'));
 
+// confirmação genérica (usada pela gestão)
+function ask(title, text, yes) {
+  return new Promise(res => {
+    $('[data-c="t"]', confirmDlg).textContent = title; $('[data-c="p"]', confirmDlg).textContent = text; $('[data-c="yes"]', confirmDlg).textContent = yes;
+    confirmDlg.onclose = () => res(confirmDlg.returnValue === 'yes');
+    confirmDlg.returnValue = ''; confirmDlg.showModal(); $('[data-c="no"]', confirmDlg).focus();
+  });
+}
+
 const menu = $('#usermenu');
 menu.innerHTML = `<header><strong>${USER.nome}</strong><br><small>Logado no Hub Previa</small><br><span class="tag">${USER.perfil}</span><span class="tag">${USER.setor}</span></header>
   <a role="menuitem" href="${HUB_BASE}/conta">${icon('users')}Minha conta</a>
-  <a role="menuitem" href="${HUB_BASE}/admin">${icon('gear')}Painel de Gestão</a>
+  <a role="menuitem" href="#gestao" data-act="gestao">${icon('gear')}Painel de Gestão</a>
   <a role="menuitem" class="danger" href="${HUB_BASE}/logout">${icon('logout')}Sair</a>`;
 function openMenu(btn) {
   const r = btn.getBoundingClientRect();
@@ -281,7 +274,8 @@ document.addEventListener('click', e => {
   else if (t.dataset.act === 'theme') toggleTheme();
   else if (t.dataset.act === 'menu') { e.preventDefault(); menu.classList.contains('open') ? closeMenu() : openMenu(t); }
   else if (t.dataset.act === 'palette') openPalette();
-  else if (t.dataset.act === 'gestao') { e.preventDefault(); toast('Painel de Gestão: o redesenho vem na próxima etapa'); }
+  else if (t.dataset.act === 'gestao') { e.preventDefault(); closeMenu(); if (layout !== 'G') go('G'); }
+  else if (t.dataset.act === 'portal') { e.preventDefault(); if (layout !== portal) go(portal); }
 });
 $('[data-slot="csearch"]').addEventListener('input', e => { cQuery = e.target.value; renderC(); });
 
@@ -315,7 +309,7 @@ addEventListener('keydown', e => {
   if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); pal.open ? pal.close() : openPalette(); return; }
   if (e.key === 'Escape') closeMenu();
   if (!typing && !e.ctrlKey && !e.metaKey && !e.altKey && e.key.toLowerCase() === 'f' && e.target.matches?.('.B .row')) { e.preventDefault(); toggleFav(e.target.dataset.mod); return; }
-  if (!typing && !e.ctrlKey && !e.metaKey && !e.altKey && /^[1-4]$/.test(e.key) && !pal.open && !confirmDlg.open) go('ABCD'[+e.key - 1]);
+  if (!typing && !e.ctrlKey && !e.metaKey && !e.altKey && /^[1-5]$/.test(e.key) && !$('dialog[open]')) go('ABCDG'[+e.key - 1]);
 });
 
 // ---------------- troca de layout (transição de navegação principal)
@@ -324,7 +318,8 @@ function go(next, first = false) {
   const show = () => {
     $$('.view').forEach(v => v.classList.remove('active', 'leaving', 'arriving', 'entered'));
     const v = $(`.view[data-layout="${next}"]`);
-    layout = next; store.set('hub-layout', next); history.replaceState(null, '', '#' + next);
+    layout = next; store.set('hub-layout', next); history.replaceState(null, '', '#' + (next === 'G' ? 'gestao' : next));
+    if (next !== 'G') { portal = next; store.set('hub-portal', next); }
     v.classList.add('active'); if (!first) v.classList.add('arriving');
     $$('.proto [data-go]').forEach(b => b.setAttribute('aria-pressed', b.dataset.go === next));
     hot = null; setHot(null); mountLogo(); if (next === 'D') logo.setPose(catPose(dCat));
@@ -335,5 +330,6 @@ function go(next, first = false) {
 }
 
 renderAll();
+initGestao($('[data-slot="gestao"]'), { toast, ask });
 go(layout, true);
 addEventListener('resize', () => hot && aimB(byId[hot]));

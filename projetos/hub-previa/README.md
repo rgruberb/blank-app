@@ -9,13 +9,15 @@ Precisa de um servidor HTTP (o navegador bloqueia módulos ES e o `.glb` em `fil
 
     cd projetos/hub-previa && python3 -m http.server 8790
 
-Abra `http://localhost:8790`. Troque de layout pela barra do protótipo ou pelas teclas 1–4. `Ctrl K` abre a busca.
+Abra `http://localhost:8790`. Troque de layout pela barra do protótipo ou pelas teclas 1–4 (5 abre o Painel de Gestão). `Ctrl K` abre a busca.
 
 ## Layouts
 - **A · Palco** — coluna fixa com saudação, palco 3D e fixados; grade por área à direita.
-- **B · Mira** — monocromático, logo no centro, módulos em volta e linha-guia até o logo.
+- **B · Mira** — monocromático, logo no centro e módulos em volta; no hover, nome maior e um ponto ao lado. Estrela (ou tecla F) fixa o app.
 - **C · Sidebar** — busca, áreas com contagem, arrastar para fixar, tiles.
 - **D · Vidro** — logo como cena de fundo, painéis de vidro e cartão de detalhe.
+- **Painel de Gestão** (`#gestao`, `js/gestao.js`) — usuários, perfis, setores, login no GER, apps e carteiras.
+  Só **dados fictícios** e nada é enviado: criar, editar e desativar valem só na tela.
 
 ## Logo 3D
 - Montado no código (`js/logo3d.js`, Three.js): disco cinza com borda arredondada e 3 faixas vermelhas **planas**,

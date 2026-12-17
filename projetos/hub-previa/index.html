@@ -60,7 +60,6 @@
     <div class="corner tr">17 MÓDULOS · 5 ÁREAS<br>SERVIDOR 10.64.16.135</div>
     <div class="col left" data-slot="colL"></div>
     <div class="center">
-      <div class="rings"><i class="ring r1"></i><i class="ring r2" data-ring><b class="mark"></b></i><span class="cross-v"></span></div>
     </div>
     <div class="col right" data-slot="colR"></div>
     <div class="hud" data-hud>
@@ -118,6 +117,12 @@
   </div>
 </section>
 
+<!-- G · Painel de Gestão -->
+<section class="view G" data-layout="G" aria-label="Painel de Gestão">
+  <div data-slot="topbar"></div>
+  <div data-slot="gestao"></div>
+</section>
+
 <!-- comuns -->
 <dialog id="palette" aria-label="Buscar módulo">
   <div class="palette">
@@ -142,6 +147,7 @@
   <button data-go="B" aria-pressed="false">B · Mira</button>
   <button data-go="C" aria-pressed="false">C · Sidebar</button>
   <button data-go="D" aria-pressed="false">D · Vidro</button>
+  <button data-go="G" aria-pressed="false">Gestão</button>
 </nav>
 
 <script type="module" src="js/app.js"></script>
