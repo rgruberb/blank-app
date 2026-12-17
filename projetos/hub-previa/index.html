@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hub Previa · Suas automações</title>
+<link rel="icon" href="assets/logo-previa.png">
+<link rel="preload" href="vendor/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/logo-previa.glb" as="fetch" crossorigin>
+<link rel="stylesheet" href="css/hub.css">
+<script>
+  // tema salvo antes de pintar (evita piscar)
+  try { const t = localStorage.getItem('hub-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+<script type="importmap">
+  { "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<a class="sr" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- A · Palco -->
+<section class="view A" data-layout="A" aria-label="Layout A, Palco">
+  <div data-slot="topbar"></div>
+  <main id="conteudo">
+    <div class="side">
+      <p class="date enter" style="--i:0" data-slot="date"></p>
+      <h1 class="enter" style="--i:1" data-slot="greet"></h1>
+      <div class="stagecard enter" style="--i:2">
+        <span class="chip" data-slot="chip">Central de automações</span>
+        <div class="stage" data-stage="A"></div>
+        <div class="readout">
+          <div>
+            <p class="k" data-ro="k">Hub Previa</p>
+            <p class="v" data-ro="v">17 automações, 5 áreas</p>
+            <p class="d" data-ro="d">Passe o mouse sobre um módulo para ver o que ele faz.</p>
+          </div>
+          <div class="count"><b class="num" data-ro="n">17</b><span data-ro="nl">liberados</span></div>
+        </div>
+      </div>
+      <div class="pins enter" style="--i:3">
+        <h2>Fixados</h2>
+        <div data-slot="pins" class="pin-list"></div>
+      </div>
+    </div>
+    <div class="areas">
+      <header class="enter" style="--i:1"><h2>Suas <em>automações</em></h2><span class="meta" data-slot="ameta">17 módulos · 5 áreas</span></header>
+      <div data-slot="areas" class="areas-list"></div>
+    </div>
+  </main>
+  <footer class="src">Hub Previa · Central de automações FIDC · protótipo de redesenho, dados do levantamento de 17/12/2026</footer>
+</section>
+
+<!-- B · Mira -->
+<section class="view B" data-layout="B" aria-label="Layout B, Mira">
+  <div data-slot="topbar"></div>
+  <div class="scope">
+    <div class="stage" data-stage="B"></div>
+    <div class="corner tl"><span data-slot="date"></span><h1 data-slot="greet"></h1></div>
+    <div class="corner tr">17 MÓDULOS · 5 ÁREAS<br>SERVIDOR 10.64.16.135</div>
+    <div class="col left" data-slot="colL"></div>
+    <div class="center">
+      <div class="rings"><i></i><i></i><div class="cross"></div></div>
+    </div>
+    <div class="col right" data-slot="colR"></div>
+    <div class="hud">
+      <div class="k" data-ro="k">Aponte para um módulo</div>
+      <div class="v" data-ro="v">Hub Previa</div>
+      <p class="d" data-ro="d">Cada área faz o logo girar para um lado e as faixas ondularem em outro ritmo.</p>
+      <a class="open press" data-ro="open" target="_blank" rel="noopener">Abrir módulo <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></a>
+    </div>
+    <svg class="leader" aria-hidden="true"><path data-leader /><circle r="3" data-leader-dot /></svg>
+  </div>
+</section>
+
+<!-- C · Sidebar -->
+<section class="view C" data-layout="C" aria-label="Layout C, Sidebar">
+  <aside>
+    <a class="brand" href="#"><img src="assets/logo-previa.png" alt=""><span>Hub <b>Previa</b></span></a>
+    <div class="minitile"><div class="stage" data-stage="C"></div><div class="cap" data-ro="cap"><b>Hub Previa</b> · 17 módulos</div></div>
+    <label class="side-search"><span data-icon="search"></span><span class="sr">Buscar módulo</span><input type="search" placeholder="Buscar módulo" data-slot="csearch"><kbd>Ctrl K</kbd></label>
+    <nav class="tree" aria-label="Áreas"><h2>Áreas</h2><div data-slot="ctree"></div></nav>
+    <div class="side-foot">
+      <a href="#" data-act="gestao"><span data-icon="grid"></span>Painel de Gestão</a>
+      <button data-act="theme"><span data-icon="sun"></span>Trocar tema</button>
+      <button data-act="menu"><span data-icon="logout"></span>Rafael · conta e saída</button>
+    </div>
+  </aside>
+  <main id="conteudo-c">
+    <div class="main-top">
+      <h1 data-slot="greet"></h1>
+      <div class="switches" data-slot="switches"></div>
+    </div>
+    <div class="dock" data-slot="dock" aria-label="Fixados"></div>
+    <div class="filters" data-slot="cfilters" role="group" aria-label="Filtrar por área"></div>
+    <div class="grid" data-slot="cgrid"></div>
+  </main>
+</section>
+
+<!-- D · Vidro -->
+<section class="view D" data-layout="D" aria-label="Layout D, Vidro">
+  <div class="scene"><div class="stage" data-stage="D"></div></div>
+  <div class="layer">
+    <div class="bar glass" data-slot="dbar"></div>
+    <nav class="rail glass" data-slot="rail" aria-label="Áreas"></nav>
+    <div class="list glass">
+      <h1 data-slot="dtitle">Risco e monitoramento</h1>
+      <p class="sub" data-slot="dsub"></p>
+      <div data-slot="dlist" role="list"></div>
+    </div>
+    <div class="detail glass" aria-live="polite">
+      <div class="k" data-ro="k">Área</div>
+      <h2 data-ro="v">Risco e monitoramento</h2>
+      <p data-ro="d"></p>
+      <dl><dt>Quem usa</dt><dd data-ro="quem">—</dd><dt>Abre em</dt><dd data-ro="onde">nova aba</dd></dl>
+      <a class="btn-primary press" data-ro="open" target="_blank" rel="noopener">Abrir módulo</a>
+    </div>
+  </div>
+</section>
+
+<!-- comuns -->
+<dialog id="palette" aria-label="Buscar módulo">
+  <div class="palette">
+    <div class="field"><span data-icon="search"></span><input type="text" placeholder="Buscar módulo, área ou o que ele faz" aria-controls="palette-list" aria-autocomplete="list"></div>
+    <ul id="palette-list" role="listbox"></ul>
+    <footer><span><kbd>↑</kbd> <kbd>↓</kbd> navegar</span><span><kbd>Enter</kbd> abrir</span><span><kbd>Esc</kbd> fechar</span></footer>
+  </div>
+</dialog>
+<dialog id="confirm">
+  <div class="confirm">
+    <h2 data-c="t"></h2>
+    <p data-c="p"></p>
+    <div class="actions"><button class="btn-ghost press" value="cancel" data-c="no">Cancelar</button><button class="btn-primary press" data-c="yes"></button></div>
+  </div>
+</dialog>
+<div class="menu" id="usermenu" role="menu"></div>
+<div class="toast" role="status" aria-live="polite"></div>
+
+<nav class="proto" aria-label="Layouts do protótipo">
+  <span>Protótipo · layout</span>
+  <button data-go="A" aria-pressed="false">A · Palco</button>
+  <button data-go="B" aria-pressed="false">B · Mira</button>
+  <button data-go="C" aria-pressed="false">C · Sidebar</button>
+  <button data-go="D" aria-pressed="false">D · Vidro</button>
+</nav>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
