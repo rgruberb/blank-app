@@ -25,7 +25,7 @@ export function createLogo3D() {
   renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   renderer.toneMapping = THREE.NeutralToneMapping;   // preserva o vermelho da marca
-  renderer.toneMappingExposure = 1.0;
+  renderer.toneMappingExposure = 0.8;            // um pouco mais escuro
 
   const scene = new THREE.Scene();
   scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture;
@@ -34,6 +34,9 @@ export function createLogo3D() {
   const key = new THREE.DirectionalLight(0xffffff, 1.5); key.position.set(-2.5, 3, 4); scene.add(key);
   const rim = new THREE.DirectionalLight(0xff4a3d, 2.0); rim.position.set(3, 1.5, -2.5); scene.add(rim);
   const fill = new THREE.HemisphereLight(0xdfe6ff, 0x2a1416, 0.35); scene.add(fill);
+  // luzes de brilho perto da frente: o reflexo corre pelas faixas planas quando o logo gira (acabamento laqueado)
+  const shine = new THREE.PointLight(0xfff4ee, 2.4, 0, 2); shine.position.set(-0.55, 0.75, 1.05); scene.add(shine);
+  const shine2 = new THREE.PointLight(0xffe2dc, 0.8, 0, 2); shine2.position.set(0.7, -0.35, 1.2); scene.add(shine2);
 
   // brilho atrás do logo, tinge com a cor do módulo
   const glowTex = (() => {
@@ -56,17 +59,18 @@ export function createLogo3D() {
   for (let i = 0; i <= steps; i++) { const a = (i / steps) * (Math.PI / 2); prof.push(new THREE.Vector2(1 - br + Math.cos(a) * br, FACE - br + Math.sin(a) * br)); }
   prof.push(new THREE.Vector2(0, FACE));
   const discGeo = new THREE.LatheGeometry(prof, 96); discGeo.rotateX(Math.PI / 2);
-  const disc = new THREE.Mesh(discGeo, new THREE.MeshPhysicalMaterial({ color: 0xb4b7bd, roughness: 0.5, metalness: 0.06, clearcoat: 0.35, clearcoatRoughness: 0.4 }));
+  const disc = new THREE.Mesh(discGeo, new THREE.MeshPhysicalMaterial({ color: 0x9a9da3, roughness: 0.34, metalness: 0.03, clearcoat: 0.55, clearcoatRoughness: 0.22, envMapIntensity: 0.9 }));
   logo.add(disc);
 
   const shapeOf = pts => new THREE.Shape(pts.map(([x, y]) => new THREE.Vector2(x, y)));
   const extrude = (pts, depth, bevel) => {
-    const g = new THREE.ExtrudeGeometry(shapeOf(pts), { depth, bevelEnabled: bevel > 0, bevelThickness: bevel, bevelSize: bevel, bevelSegments: 2, curveSegments: 1 });
+    const g = new THREE.ExtrudeGeometry(shapeOf(pts), { depth, bevelEnabled: bevel > 0, bevelThickness: bevel * 3.5, bevelSize: bevel, bevelSegments: 6, curveSegments: 1 });
     g.computeVertexNormals(); return g;
   };
   // faixas: peças planas, cada uma com o próprio material (opacidade na entrada)
   const ribbons = RIBBONS.map(p => {
-    const mat = new THREE.MeshPhysicalMaterial({ color: 0xb5121b, roughness: 0.46, metalness: 0.02, clearcoat: 0.2, clearcoatRoughness: 0.5, envMapIntensity: 0.6, transparent: true, opacity: 1 });
+    // acabamento laqueado: verniz forte e reflexos marcados, borda arredondada (bevel alto em z, contorno igual)
+    const mat = new THREE.MeshPhysicalMaterial({ color: 0xa50f18, roughness: 0.22, metalness: 0.02, clearcoat: 1, clearcoatRoughness: 0.06, envMapIntensity: 1.15, transparent: true, opacity: 1 });
     const m = new THREE.Mesh(extrude(p, RIB_T, 0.006), mat); m.position.z = FACE; logo.add(m); return m;   // encostada na face, sem folga
   });
   // centraliza e normaliza o tamanho (o conjunto ocupa ~1,9 unidades na maior dimensão)
