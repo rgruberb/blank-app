@@ -6,7 +6,7 @@ import * as THREE from 'three';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { RIBBONS } from './logo-shape.js';
 
-const IDLE = { ry: -0.32, rx: -0.04, spread: 0, speed: 1, lead: 0, tone: '#ff4a3d' };
+const IDLE = { ry: 0.32, rx: -0.04, spread: 0, speed: 1, lead: 0, tone: '#ff4a3d' };
 const reduce = matchMedia('(prefers-reduced-motion: reduce)');
 const DISC_T = 0.22;            // espessura do disco
 const FACE = DISC_T / 2;        // z da face da frente

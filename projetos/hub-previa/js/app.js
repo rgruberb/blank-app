@@ -70,11 +70,12 @@ function renderAll() {
     </section>`).join('');
   // B
   let n = 0;
-  const grp = c => `<div class="group enter" style="--i:${n}"><h2>${esc(c.nome)}</h2><ol>${MODULES.filter(m => m.cat === c.id)
-    .map(m => `<li><a class="row" href="${m.href}" target="_blank" rel="noopener" data-mod="${m.id}"><span class="n">${String(++n).padStart(2, '0')}</span>${esc(m.nome)}</a></li>`).join('')}</ol></div>`;
+  const grp = c => `<div class="group enter" data-cat="${c.id}" style="--i:${n}"><h2>${esc(c.nome)}</h2><ol>${MODULES.filter(m => m.cat === c.id)
+    .map(m => `<li><a class="row" href="${m.href}" target="_blank" rel="noopener" data-mod="${m.id}"><span class="n">${String(++n).padStart(2, '0')}</span><span class="nm">${esc(m.nome)}</span><span class="fav" data-bfav="${m.id}" title="Fixado" aria-label="${favs.includes(m.id) ? 'fixado' : ''}">${icon('star')}</span></a></li>`).join('')}</ol></div>`;
   $('[data-slot="colL"]').innerHTML = ['risco', 'operacao', 'comercial'].map(id => grp(cat[id])).join('');
   $('[data-slot="colR"]').innerHTML = ['cobranca', 'lastro'].map(id => grp(cat[id])).join('');
   $$('.B .row').forEach(r => (numB[r.dataset.mod] = r.querySelector('.n').textContent));
+  markBFavs();
   // C
   $('[data-slot="switches"]').innerHTML = switches();
   renderC();
@@ -83,6 +84,9 @@ function renderAll() {
     <span class="spacer"></span>${searchBtn()}<div class="switches">${switches()}</div>${themeBtn()}${userBtn()}`;
   $('[data-slot="rail"]').innerHTML = CATEGORIES.map(c => `<button class="press" data-dcat="${c.id}" aria-pressed="${c.id === dCat}" aria-label="${esc(c.nome)}">${icon(MODULES.find(m => m.cat === c.id).icon)}<span class="tip">${esc(c.nome)}</span></button>`).join('');
   renderD();
+}
+function markBFavs() {
+  $$('[data-bfav]').forEach(el => { const on = favs.includes(el.dataset.bfav); el.classList.toggle('on', on); el.setAttribute('aria-label', on ? 'fixado' : ''); });
 }
 function renderPins() {
   const list = favs.map(id => byId[id]).filter(Boolean);
@@ -149,27 +153,52 @@ function setHot(id) {
   const B = k => $(`.B [data-ro="${k}"]`);
   B('k').textContent = m ? `${numB[m.id]} · ${cat[m.cat].nome}` : 'Aponte para um módulo';
   B('v').textContent = m ? m.nome : 'Hub Previa';
-  B('d').textContent = m ? m.desc : 'Cada área faz o logo girar para um lado e as faixas ondularem em outro ritmo.';
+  B('d').textContent = m ? m.desc : 'Cada área gira o logo para um lado e muda a cor do brilho.';
   const o = B('open'); if (m) { o.href = m.href; o.classList.add('show'); } else o.classList.remove('show');
-  drawLeader(m);
+  const hud = $('[data-hud]'); hud.classList.remove('swap'); void hud.offsetWidth; hud.classList.add('swap');   // troca com deslize
+  $('.B .scope').classList.toggle('has-hot', !!m);
+  $$('.B .group').forEach(g => g.classList.toggle('hot', !!m && g.dataset.cat === m.cat));
+  aimB(m);
   // C
   $('.C [data-ro="cap"]').innerHTML = m ? `<b>${esc(m.nome)}</b> · ${esc(cat[m.cat].curto)}` : '<b>Hub Previa</b> · 17 módulos';
   // D
   if (layout === 'D' && (!m || m.cat === dCat)) showDetail(m);
 }
 const catPose = id => MODULES.find(m => m.cat === id).pose;
-function drawLeader(m) {
-  const path = $('[data-leader]'), dot = $('[data-leader-dot]');
-  const row = m && $(`.B .row[data-mod="${m.id}"]`);
-  if (!row || layout !== 'B') { path.classList.remove('on'); dot.classList.remove('on'); return; }
-  const box = $('.B .scope').getBoundingClientRect(), r = row.getBoundingClientRect(), st = $('[data-stage="B"]').getBoundingClientRect();
+// B: ponto ao lado do módulo (uma onda ao entrar), mira desliza até a altura dele, marcador do anel aponta para ele
+let ringA = 0, ringT = null;
+function aimB(m) {
+  const dot = $('[data-bdot]'), cross = $('[data-cross]');
+  const row = m && layout === 'B' && $(`.B .row[data-mod="${m.id}"]`);
+  if (!row) { dot.classList.remove('on'); cross.style.transform = ''; ringT = null; return; }
+  const box = $('.B .scope').getBoundingClientRect(), r = row.getBoundingClientRect(), rg = $('.B .rings').getBoundingClientRect();
   const right = row.closest('.col').classList.contains('right');
-  const x1 = (right ? r.left - 8 : r.right + 8) - box.left, y1 = r.top + r.height / 2 - box.top;
-  const cx = st.left + st.width / 2 - box.left, cy = st.top + st.height / 2 - box.top;
-  const xm = right ? Math.max(cx + 120, x1 - 60) : Math.min(cx - 120, x1 + 60);
-  path.setAttribute('d', `M${x1},${y1} H${xm} L${cx + (right ? 70 : -70)},${cy}`);
-  dot.setAttribute('cx', x1); dot.setAttribute('cy', y1);
-  path.classList.add('on'); dot.classList.add('on');
+  const grow = row.querySelector('.nm').offsetWidth * 0.2;          // o nome cresce 20% no hover
+  row.style.setProperty('--grow', `${right ? -grow : grow}px`);
+  const x = (right ? r.left - grow - 14 : r.right + grow + 14) - box.left, y = r.top + r.height / 2 - box.top;
+  dot.style.transform = `translate(${x}px, ${y}px)`;
+  dot.classList.remove('on', 'ping'); void dot.offsetWidth; dot.classList.add('on', 'ping');
+  const cy = rg.top + rg.height * 0.46, cx = rg.left + rg.width / 2;
+  const lim = rg.height * 0.4, dy = Math.max(-lim, Math.min(lim, r.top + r.height / 2 - cy));
+  cross.style.transform = `translateY(${dy}px)`;
+  let t = Math.atan2(r.top + r.height / 2 - cy, (right ? r.left : r.right) - cx) + Math.PI / 2;
+  while (t - ringA > Math.PI) t -= 2 * Math.PI;
+  while (t - ringA < -Math.PI) t += 2 * Math.PI;
+  ringT = t;
+}
+{ // anel tracejado: gira devagar em repouso; no hover vai até o módulo e para
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
+  let last = performance.now();
+  const tick = now => {
+    const dt = Math.min(0.05, (now - last) / 1000); last = now;
+    if (layout === 'B' && !document.hidden) {
+      if (ringT == null) { if (!still.matches) ringA += dt * 0.06; }
+      else ringA += (ringT - ringA) * (still.matches ? 1 : 1 - Math.exp(-dt * 8));
+      const ring = $('[data-ring]'); if (ring) ring.style.transform = `rotate(${ringA}rad)`;
+    }
+    requestAnimationFrame(tick);
+  };
+  requestAnimationFrame(tick);
 }
 const modOf = e => e.target.closest?.('[data-mod]');
 document.addEventListener('pointerover', e => { const el = modOf(e); if (el) setHot(el.dataset.mod); });
@@ -204,7 +233,7 @@ function toggleFav(id) {
   favs = favs.includes(id) ? favs.filter(f => f !== id) : [...favs, id];
   store.set('hub-favs', favs);
   $$(`[data-star="${id}"]`).forEach(b => { b.setAttribute('aria-pressed', favs.includes(id)); b.setAttribute('aria-label', `${favs.includes(id) ? 'Desafixar' : 'Fixar'} ${byId[id].nome}`); });
-  renderPins();
+  renderPins(); markBFavs();
   toast(favs.includes(id) ? `${byId[id].nome} fixado` : `${byId[id].nome} saiu dos fixados`);
 }
 
@@ -307,4 +336,4 @@ function go(next, first = false) {
 
 renderAll();
 go(layout, true);
-addEventListener('resize', () => hot && drawLeader(byId[hot]));
+addEventListener('resize', () => hot && aimB(byId[hot]));

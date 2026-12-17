@@ -262,22 +262,60 @@ kbd { font: 500 11px var(--font-ui); padding: 2px 7px; border-radius: 6px; borde
 .B .group ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
 .B .row {
   display: inline-flex; align-items: baseline; gap: 12px; padding: 7px 10px; border-radius: 8px; cursor: pointer;
-  color: var(--text-2); font-size: 16px; transition: color var(--dur-hover-out), background var(--dur-hover-out);
+  color: var(--text-2); font-size: 16px; transition: color var(--dur-hover-out), opacity var(--dur-hover-out);
 }
 .B .col.right .row { flex-direction: row-reverse; }
-.B .row .n { font: 500 11px var(--font-mono); color: var(--text-3); }
-.B .row.is-hot { color: var(--text-1); background: var(--surface-1); }
+.B .row .n { font: 500 11px var(--font-mono); color: var(--text-3); transition: color var(--dur-hover-out); }
+.B .row .nm { display: inline-block; transform-origin: left center; transition: transform 220ms var(--ease-out), text-shadow 220ms var(--ease-out); }
+.B .col.right .row .nm { transform-origin: right center; }
+.B .row .fav { display: none; color: var(--warn); align-self: center; }
+.B .row .fav.on { display: inline-flex; }
+.B .row .fav { transition: transform 220ms var(--ease-out); }
+.B .row.is-hot .fav { transform: translateX(var(--grow, 0px)); }
+.B .row .fav .ic { width: 14px; height: 14px; fill: currentColor; }
+/* foco: o módulo em hover cresce e acende; os outros recuam */
+.B .row.is-hot { color: #fff; }
+:root[data-theme='light'] .B .row.is-hot { color: var(--text-1); }
+.B .row.is-hot .nm { transform: scale(1.2); text-shadow: 0 0 18px rgba(255, 255, 255, .35); }
+:root[data-theme='light'] .B .row.is-hot .nm { text-shadow: none; }
 .B .row.is-hot .n { color: var(--brand-text); }
+.B .has-hot .row:not(.is-hot) { opacity: .42; }
+.B .group h2 { transition: color var(--dur-hover-out); }
+.B .group.hot h2 { color: var(--brand-text); }
 .B .center { position: relative; display: grid; place-items: center; }
 .B > .scope > .stage { position: absolute; inset: 0; z-index: 0; }
 .B .rings { position: absolute; inset: 4% 0 22%; display: grid; place-items: center; pointer-events: none; }
-.B .rings i { position: absolute; border: 1px solid var(--line-2); border-radius: 50%; aspect-ratio: 1; }
-.B .rings i:nth-child(1) { width: 62%; }
-.B .rings i:nth-child(2) { width: 86%; border-style: dashed; opacity: .6; }
-.B .rings .cross { position: absolute; inset: 0; }
-.B .rings .cross::before, .B .rings .cross::after { content: ''; position: absolute; background: var(--line-2); }
-.B .rings .cross::before { left: 50%; top: 8%; bottom: 8%; width: 1px; }
-.B .rings .cross::after { top: 46%; left: 4%; right: 4%; height: 1px; }
+.B .ring { position: absolute; border: 1px solid var(--line-2); border-radius: 50%; aspect-ratio: 1; }
+.B .r1 { width: 62%; }
+.B .r2 { width: 86%; border-style: dashed; opacity: .7; }
+.B .r2 .mark { position: absolute; left: 50%; top: -5px; width: 2px; height: 10px; margin-left: -1px; border-radius: 2px; background: var(--brand-text); }
+.B .cross-v, .B .cross-h { position: absolute; background: var(--line-2); }
+.B .cross-v { left: 50%; top: 8%; bottom: 8%; width: 1px; }
+.B .cross-h { top: 46%; left: 4%; right: 4%; height: 1px; transition: transform 350ms var(--ease-out); }
+.B .has-hot .cross-h { background: color-mix(in srgb, var(--brand-text) 55%, transparent); }
+/* ponto ao lado do módulo, com uma onda única ao entrar */
+.B .bdot { position: absolute; left: 0; top: 0; width: 0; height: 0; z-index: 3; pointer-events: none; opacity: 0; transition: opacity var(--dur-hover-out); }
+.B .bdot.on { opacity: 1; transition-duration: var(--dur-hover-in); }
+.B .bdot::before, .B .bdot i { content: ''; position: absolute; left: -3.5px; top: -3.5px; width: 7px; height: 7px; border-radius: 50%; background: var(--brand-text); }
+.B .bdot i { background: none; border: 1.5px solid var(--brand-text); opacity: 0; }
+.B .bdot.ping i { animation: ping 650ms var(--ease-out) 1; }
+@keyframes ping { from { transform: scale(1); opacity: .9; } to { transform: scale(4.2); opacity: 0; } }
+/* leitura central troca com deslize */
+.B .hud.swap .v, .B .hud.swap .d, .B .hud.swap .k { animation: swapin 260ms var(--ease-out); }
+@keyframes swapin { from { opacity: 0; transform: translateY(6px); } }
+/* entrada: anéis se desenham do centro, mira se estende, listas entram pelas laterais */
+.B .ring, .B .cross-v, .B .cross-h { opacity: 0; }
+.B.entered .ring { animation: ringin 700ms var(--ease-out) both; }
+.B.entered .r2 { animation-delay: 120ms; }
+.B.entered .cross-v { animation: growy 600ms var(--ease-out) 200ms both; }
+.B.entered .cross-h { animation: growx 600ms var(--ease-out) 260ms both; }
+@keyframes ringin { from { opacity: 0; scale: .82; } to { opacity: 1; scale: 1; } }
+@keyframes growy { from { opacity: 0; scale: 1 0; } to { opacity: 1; scale: 1 1; } }
+@keyframes growx { from { opacity: 0; scale: 0 1; } to { opacity: 1; scale: 1 1; } }
+.B.entered .r2 { opacity: .7; }
+.B .col.left .group.enter { transform: translateX(-16px); }
+.B .col.right .group.enter { transform: translateX(16px); }
+.B.entered .col .group.enter { transform: none; }
 .B .hud { position: absolute; left: 50%; bottom: 28px; transform: translateX(-50%); width: min(560px, 90%); text-align: center; z-index: 2; }
 .B .hud .k { font: 500 11px var(--font-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--text-3); }
 .B .hud .v { font: 400 34px/1.15 var(--font-display); margin: 6px 0; }
@@ -287,10 +325,6 @@ kbd { font: 500 11px var(--font-ui); padding: 2px 7px; border-radius: 6px; borde
 .B .corner { position: absolute; font: 500 11px var(--font-mono); color: var(--text-3); letter-spacing: .08em; z-index: 2; }
 .B .corner.tl { top: 22px; left: 40px; } .B .corner.tr { top: 22px; right: 40px; text-align: right; }
 .B .corner.tl h1 { font: 400 40px/1.05 var(--font-display); color: var(--text-1); letter-spacing: -.02em; margin: 6px 0 0; text-transform: none; }
-.B svg.leader { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; }
-.B svg.leader path { fill: none; stroke: var(--brand-text); stroke-width: 1; stroke-dasharray: 3 4; opacity: 0; transition: opacity var(--dur-hover-out); }
-.B svg.leader path.on { opacity: .9; transition-duration: var(--dur-hover-in); }
-.B svg.leader circle { fill: var(--brand-text); opacity: 0; } .B svg.leader circle.on { opacity: 1; }
 
 /* =========================================================
    C · SIDEBAR — busca, áreas, fixados e tiles
@@ -421,5 +455,9 @@ footer.src { max-width: 1360px; margin: 0 auto; padding: 0 32px 96px; color: var
   *, *::before, *::after { animation-duration: 1ms !important; animation-iteration-count: 1 !important; }
   .enter, .entered .enter { opacity: 1; transform: none; transition: opacity 150ms; }
   .view.arriving { animation: none; }
+  .B .ring, .B .cross-v, .B .cross-h { opacity: 1; animation: none !important; }
+  .B .r2 { opacity: .7; }
+  .B .cross-h, .B .row .nm { transition: none; }
+  .B .bdot.ping i { animation: none; }
   .press:active, .mod.is-hot .go .ic { transform: none; }
 }
