@@ -18,10 +18,12 @@ Abra `http://localhost:8790`. Troque de layout pela barra do protótipo ou pelas
 - **D · Vidro** — logo como cena de fundo, painéis de vidro e cartão de detalhe.
 
 ## Logo 3D
-- `assets/logo-previa.glb`: malha `white_mesh_2.glb` (gerada por IA) preparada por `tools/bake-logo.mjs`, que separa a
-  esfera e as 3 faixas (atributo `_PART`), grava a posição ao longo da faixa (`_U`) e abaula a frente do disco.
-- `js/logo3d.js`: cor, onda das faixas, pose por módulo, entrada e paralaxe; um único canvas WebGL por página.
-- Pose de cada módulo em `js/data.js` (`pose`). Com `prefers-reduced-motion`, sem giro nem onda.
-- Sem WebGL, cai para `assets/logo-previa.png`.
+- Montado no código (`js/logo3d.js`, Three.js): disco cinza com borda arredondada e 3 faixas vermelhas **planas**,
+  em bandeira com sulcos (os vãos do logo foram fechados até sobrar um sulco fino).
+- O contorno das faixas vem do próprio logo: `tools/trace-logo.py` mede `assets/logo-previa.png` e gera
+  `js/logo-shape.js`. Os modelos gerados por IA (Hunyuan3D/TRELLIS) serviram de referência, mas não são usados.
+- As faixas nunca se deformam no eixo Z. No hover, o logo gira para a pose do módulo, o brilho muda de cor e as faixas
+  abrem um leque leve no próprio plano. A pose de cada módulo fica em `js/data.js` (`pose`).
+- Com `prefers-reduced-motion`, sem giro nem leque (só a cor muda). Sem WebGL, cai para `assets/logo-previa.png`.
 
 Tudo é local (Three.js r170 e fontes Inter / Source Serif 4 em `vendor/`), para funcionar na rede interna sem internet.

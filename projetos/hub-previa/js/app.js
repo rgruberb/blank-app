@@ -278,7 +278,7 @@ function openPalette() { pin_.value = ''; pSel = 0; renderPalette(); pal.showMod
 pin_.addEventListener('input', () => { pSel = 0; renderPalette(); });
 pin_.addEventListener('keydown', e => {
   if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); pSel = (pSel + (e.key === 'ArrowDown' ? 1 : -1) + pItems.length) % pItems.length; renderPalette(); $('[aria-selected="true"]', plist)?.scrollIntoView({ block: 'nearest' }); }
-  if (e.key === 'Enter' && pItems[pSel]) { window.open(pItems[pSel].href, '_blank', 'noopener'); pal.close(); }
+  if (e.key === 'Enter' && pItems[pSel]) { e.preventDefault(); $(`#po-${pItems[pSel].id}`)?.click(); pal.close(); }
 });
 pal.addEventListener('click', e => { if (e.target === pal) pal.close(); if (e.target.closest('a')) pal.close(); });
 
