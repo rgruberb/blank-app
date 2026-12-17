@@ -1,9 +1,10 @@
 // Logo PREVIA em 3D, montado no código a partir do contorno do símbolo (js/logo-shape.js):
-// disco cinza com borda arredondada + 3 faixas vermelhas PLANAS (bandeira com sulcos).
+// disco cinza com borda arredondada + 3 faixas vermelhas PLANAS, com o contorno e os vãos do logo original,
+// encostadas na face do disco.
 // As faixas nunca se deformam: no hover, o logo gira e cada faixa só desliza no próprio plano (x/y).
 import * as THREE from 'three';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
-import { RIBBONS, GROOVES } from './logo-shape.js';
+import { RIBBONS } from './logo-shape.js';
 
 const IDLE = { ry: -0.32, rx: -0.04, spread: 0, speed: 1, lead: 0, tone: '#ff4a3d' };
 const reduce = matchMedia('(prefers-reduced-motion: reduce)');
@@ -63,13 +64,10 @@ export function createLogo3D({ fallback = 'assets/logo-previa.png' } = {}) {
     const g = new THREE.ExtrudeGeometry(shapeOf(pts), { depth, bevelEnabled: bevel > 0, bevelThickness: bevel, bevelSize: bevel, bevelSegments: 2, curveSegments: 1 });
     g.computeVertexNormals(); return g;
   };
-  // fundo dos sulcos: tiras vermelho-escuras, um pouco abaixo das faixas
-  const grooveMat = new THREE.MeshStandardMaterial({ color: 0x5e0a0f, roughness: 0.7, metalness: 0 });
-  GROOVES.forEach(p => { const m = new THREE.Mesh(extrude(p, RIB_T * 0.55, 0), grooveMat); m.position.z = FACE + 0.002; logo.add(m); });
   // faixas: peças planas, cada uma com o próprio material (opacidade na entrada)
   const ribbons = RIBBONS.map(p => {
     const mat = new THREE.MeshPhysicalMaterial({ color: 0xb5121b, roughness: 0.46, metalness: 0.02, clearcoat: 0.2, clearcoatRoughness: 0.5, envMapIntensity: 0.6, transparent: true, opacity: 1 });
-    const m = new THREE.Mesh(extrude(p, RIB_T, 0.006), mat); m.position.z = FACE + 0.004; logo.add(m); return m;
+    const m = new THREE.Mesh(extrude(p, RIB_T, 0.006), mat); m.position.z = FACE; logo.add(m); return m;   // encostada na face, sem folga
   });
   // centraliza e normaliza o tamanho (o conjunto ocupa ~1,9 unidades na maior dimensão)
   const box = new THREE.Box3().setFromObject(logo), size = box.getSize(new THREE.Vector3()), ctr = box.getCenter(new THREE.Vector3());
@@ -136,7 +134,7 @@ export function createLogo3D({ fallback = 'assets/logo-previa.png' } = {}) {
       ribbons.forEach((m, i) => {
         const n = i + 1, lag = cur.lead ? Math.abs(n - cur.lead) * 0.6 : (n - 1) * 0.35;
         const pulse = still ? 0 : 0.5 - 0.5 * Math.cos(t * cur.speed * 1.6 - lag);   // 0..1, suave
-        const fan = cur.spread * (2 - n) * 0.022 * (0.55 + 0.45 * pulse);
+        const fan = cur.spread * (2 - n) * 0.012 * (0.55 + 0.45 * pulse);
         const ki = ease(intro01 * 1.7 - i * 0.28);
         m.position.x = -(1 - ki) * 0.9;
         m.position.y = still ? 0 : fan;

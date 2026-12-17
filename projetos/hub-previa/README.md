@@ -19,7 +19,7 @@ Abra `http://localhost:8790`. Troque de layout pela barra do protótipo ou pelas
 
 ## Logo 3D
 - Montado no código (`js/logo3d.js`, Three.js): disco cinza com borda arredondada e 3 faixas vermelhas **planas**,
-  em bandeira com sulcos (os vãos do logo foram fechados até sobrar um sulco fino).
+  com a altura, o comprimento e os vãos do logo original, encostadas na face do disco.
 - O contorno das faixas vem do próprio logo: `tools/trace-logo.py` mede `assets/logo-previa.png` e gera
   `js/logo-shape.js`. Os modelos gerados por IA (Hunyuan3D/TRELLIS) serviram de referência, mas não são usados.
 - As faixas nunca se deformam no eixo Z. No hover, o logo gira para a pose do módulo, o brilho muda de cor e as faixas

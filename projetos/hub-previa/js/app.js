@@ -123,7 +123,7 @@ function showDetail(m) {
 
 // ---------------- logo 3D (um só por página; muda de palco)
 const logo = createLogo3D();
-const FRAMING = { A: { fit: .8, x: -.06, y: 0 }, B: { fit: .62, x: 0, y: .1 }, C: { fit: .82, x: 0, y: 0 }, D: { fit: .56, x: .34, y: .04 } };
+const FRAMING = { A: { fit: .8, x: -.06, y: 0 }, B: { fit: .62, x: 0, y: .1 }, C: { fit: .82, x: 0, y: 0 }, D: { fit: .56, x: .34, y: .2 } };
 function mountLogo() {
   const stage = $(`[data-stage="${layout}"]`); if (stage) logo.mount(stage, FRAMING[layout]);
   logo.setTheme(document.documentElement.dataset.theme !== 'light');
