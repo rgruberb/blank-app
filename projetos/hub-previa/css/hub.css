@@ -193,7 +193,8 @@ kbd { font: 500 11px var(--font-ui); padding: 2px 7px; border-radius: 6px; borde
 @keyframes arrive { from { opacity: 0; transform: translateY(12px) scale(.995); } }
 
 .logo3d-canvas { display: block; width: 100% !important; height: 100% !important; }
-.logo3d-fallback { width: 70%; height: 70%; object-fit: contain; margin: auto; display: block; }
+.logo3d-fallback { position: absolute; inset: 0; display: grid; place-items: center; }
+.logo3d-fallback svg { width: 62%; height: 62%; }
 .stage { position: relative; }
 
 /* =========================================================
@@ -411,7 +412,7 @@ footer.src { max-width: 1360px; margin: 0 auto; padding: 0 32px 96px; color: var
   .A main { grid-template-columns: 380px minmax(0, 1fr); gap: 28px; }
   .A .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .avatar span { display: none; }
-  .switches .switch span.lbl { display: none; }
+  .switches .switch b { display: none; }
   .search-btn { width: 220px; }
   .D .layer { grid-template-columns: 76px 360px 1fr 340px; }
 }

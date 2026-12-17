@@ -12,7 +12,7 @@ const DISC_T = 0.22;            // espessura do disco
 const FACE = DISC_T / 2;        // z da face da frente
 const RIB_T = 0.05;             // espessura das faixas
 
-export function createLogo3D({ fallback = 'assets/logo-previa.png' } = {}) {
+export function createLogo3D() {
   const canvas = document.createElement('canvas');
   canvas.className = 'logo3d-canvas';
   canvas.setAttribute('aria-hidden', 'true');
@@ -20,7 +20,7 @@ export function createLogo3D({ fallback = 'assets/logo-previa.png' } = {}) {
   try {
     renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
   } catch (e) {
-    return fallbackApi(fallback);
+    return fallbackApi();
   }
   renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
   renderer.outputColorSpace = THREE.SRGBColorSpace;
@@ -156,7 +156,10 @@ export function createLogo3D({ fallback = 'assets/logo-previa.png' } = {}) {
   return { mount, setPose, setPointer, intro, setTheme, ready: Promise.resolve(), canvas };
 }
 
-function fallbackApi(src) {
-  const img = document.createElement('img'); img.src = src; img.alt = ''; img.className = 'logo3d-fallback';
-  return { mount(el) { el.appendChild(img); }, setPose() {}, setPointer() {}, intro() {}, setTheme() {}, ready: Promise.resolve(), canvas: img };
+// Sem WebGL: o símbolo plano em SVG, com o mesmo contorno das faixas.
+function fallbackApi() {
+  const d = RIBBONS.map(r => 'M' + r.map(([x, y]) => `${x},${-y}`).join('L') + 'Z').join('');
+  const wrap = document.createElement('div'); wrap.className = 'logo3d-fallback';
+  wrap.innerHTML = `<svg viewBox="-2.15 -1.1 3.3 2.2" aria-hidden="true"><circle r="1" fill="#b4b7bd"/><path d="${d}" fill="#b5121b"/></svg>`;
+  return { mount(el) { el.appendChild(wrap); }, setPose() {}, setPointer() {}, intro() {}, setTheme() {}, ready: Promise.resolve(), canvas: wrap };
 }

@@ -24,6 +24,6 @@ Abra `http://localhost:8790`. Troque de layout pela barra do protótipo ou pelas
   `js/logo-shape.js`. Os modelos gerados por IA (Hunyuan3D/TRELLIS) serviram de referência, mas não são usados.
 - As faixas nunca se deformam no eixo Z. No hover, o logo gira para a pose do módulo, o brilho muda de cor e as faixas
   abrem um leque leve no próprio plano. A pose de cada módulo fica em `js/data.js` (`pose`).
-- Com `prefers-reduced-motion`, sem giro nem leque (só a cor muda). Sem WebGL, cai para `assets/logo-previa.png`.
+- Com `prefers-reduced-motion`, sem giro nem leque (só a cor muda). Sem WebGL, mostra o símbolo plano em SVG.
 
 Tudo é local (Three.js r170 e fontes Inter / Source Serif 4 em `vendor/`), para funcionar na rede interna sem internet.
