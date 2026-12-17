@@ -71,7 +71,7 @@ function renderAll() {
   // B
   let n = 0;
   const grp = c => `<div class="group enter" data-cat="${c.id}" style="--i:${n}"><h2>${esc(c.nome)}</h2><ol>${MODULES.filter(m => m.cat === c.id)
-    .map(m => `<li><a class="row" href="${m.href}" target="_blank" rel="noopener" data-mod="${m.id}"><span class="n">${String(++n).padStart(2, '0')}</span><span class="nm">${esc(m.nome)}</span><span class="fav" data-bfav="${m.id}" title="Fixado" aria-label="${favs.includes(m.id) ? 'fixado' : ''}">${icon('star')}</span></a></li>`).join('')}</ol></div>`;
+    .map(m => `<li class="brow"><a class="row" href="${m.href}" target="_blank" rel="noopener" data-mod="${m.id}" aria-keyshortcuts="F"><span class="n">${String(++n).padStart(2, '0')}</span><span class="nm">${esc(m.nome)}</span></a><button class="bstar press" data-star="${m.id}" data-mod="${m.id}" aria-pressed="${favs.includes(m.id)}" aria-label="${favs.includes(m.id) ? 'Desafixar' : 'Fixar'} ${esc(m.nome)}" title="Fixar (tecla F)">${icon('star')}</button></li>`).join('')}</ol></div>`;
   $('[data-slot="colL"]').innerHTML = ['risco', 'operacao', 'comercial'].map(id => grp(cat[id])).join('');
   $('[data-slot="colR"]').innerHTML = ['cobranca', 'lastro'].map(id => grp(cat[id])).join('');
   $$('.B .row').forEach(r => (numB[r.dataset.mod] = r.querySelector('.n').textContent));
@@ -86,7 +86,7 @@ function renderAll() {
   renderD();
 }
 function markBFavs() {
-  $$('[data-bfav]').forEach(el => { const on = favs.includes(el.dataset.bfav); el.classList.toggle('on', on); el.setAttribute('aria-label', on ? 'fixado' : ''); });
+  $$('.B .bstar').forEach(el => { const on = favs.includes(el.dataset.star); el.setAttribute('aria-pressed', on); el.setAttribute('aria-label', `${on ? 'Desafixar' : 'Fixar'} ${byId[el.dataset.star].nome}`); });
 }
 function renderPins() {
   const list = favs.map(id => byId[id]).filter(Boolean);
@@ -165,22 +165,21 @@ function setHot(id) {
   if (layout === 'D' && (!m || m.cat === dCat)) showDetail(m);
 }
 const catPose = id => MODULES.find(m => m.cat === id).pose;
-// B: ponto ao lado do módulo (uma onda ao entrar), mira desliza até a altura dele, marcador do anel aponta para ele
+// B: ponto ao lado do módulo (uma onda ao entrar) e marcador do anel apontando para ele
 let ringA = 0, ringT = null;
 function aimB(m) {
-  const dot = $('[data-bdot]'), cross = $('[data-cross]');
+  const dot = $('[data-bdot]');
   const row = m && layout === 'B' && $(`.B .row[data-mod="${m.id}"]`);
-  if (!row) { dot.classList.remove('on'); cross.style.transform = ''; ringT = null; return; }
+  if (!row) { dot.classList.remove('on'); ringT = null; return; }
   const box = $('.B .scope').getBoundingClientRect(), r = row.getBoundingClientRect(), rg = $('.B .rings').getBoundingClientRect();
   const right = row.closest('.col').classList.contains('right');
   const grow = row.querySelector('.nm').offsetWidth * 0.2;          // o nome cresce 20% no hover
-  row.style.setProperty('--grow', `${right ? -grow : grow}px`);
-  const x = (right ? r.left - grow - 14 : r.right + grow + 14) - box.left, y = r.top + r.height / 2 - box.top;
+  row.parentElement.style.setProperty('--grow', `${right ? -grow : grow}px`);
+  const star = row.parentElement.querySelector('.bstar').offsetWidth + 6;   // o ponto fica depois da estrela
+  const x = (right ? r.left - grow - star - 12 : r.right + grow + star + 12) - box.left, y = r.top + r.height / 2 - box.top;
   dot.style.transform = `translate(${x}px, ${y}px)`;
   dot.classList.remove('on', 'ping'); void dot.offsetWidth; dot.classList.add('on', 'ping');
   const cy = rg.top + rg.height * 0.46, cx = rg.left + rg.width / 2;
-  const lim = rg.height * 0.4, dy = Math.max(-lim, Math.min(lim, r.top + r.height / 2 - cy));
-  cross.style.transform = `translateY(${dy}px)`;
   let t = Math.atan2(r.top + r.height / 2 - cy, (right ? r.left : r.right) - cx) + Math.PI / 2;
   while (t - ringA > Math.PI) t -= 2 * Math.PI;
   while (t - ringA < -Math.PI) t += 2 * Math.PI;
@@ -315,6 +314,7 @@ addEventListener('keydown', e => {
   const typing = e.target.matches('input, textarea, [contenteditable]');
   if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); pal.open ? pal.close() : openPalette(); return; }
   if (e.key === 'Escape') closeMenu();
+  if (!typing && !e.ctrlKey && !e.metaKey && !e.altKey && e.key.toLowerCase() === 'f' && e.target.matches?.('.B .row')) { e.preventDefault(); toggleFav(e.target.dataset.mod); return; }
   if (!typing && !e.ctrlKey && !e.metaKey && !e.altKey && /^[1-4]$/.test(e.key) && !pal.open && !confirmDlg.open) go('ABCD'[+e.key - 1]);
 });
 
