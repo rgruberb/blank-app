@@ -1,0 +1,208 @@
+/* Menu lateral recolhível, botão de vidro « », selo de atualização, abas sem rolagem,
+   brilho de carregamento e pequenos movimentos (só transform e opacity). Carregado por último. */
+
+/* ---------- coluna do menu: 248px aberta, 76px recolhida */
+.frame { --sidecol: 248px; position: relative; grid-template-columns: var(--sidecol) minmax(0, 1fr); }
+@media (max-width: 1280px) { .frame { --sidecol: 224px; } }
+.side-mini .frame { --sidecol: 76px; }
+[data-ref='synthex'] .frame { --sidecol: 264px; }
+.side-mini[data-ref='synthex'] .frame { --sidecol: 84px; }
+
+/* ---------- recolher/abrir: ícone discreto na linha do logo, sem fundo */
+.brand-row { display: flex; align-items: center; justify-content: space-between; gap: 6px; padding-bottom: 14px; }
+.brand-row .brand { padding-bottom: 0; min-width: 0; }
+.brand-row .brand span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.side-tg { flex: none; width: 28px; height: 28px; display: grid; place-items: center; border: 0; border-radius: 8px; background: transparent; color: var(--t3); cursor: pointer;
+  transition: transform var(--dur-press) var(--ease-out), color var(--dur-hover), background var(--dur-hover); }
+.side-tg .ic { width: 16px; height: 16px; }
+.side-tg:focus-visible { outline: 2px solid var(--brand-t); outline-offset: 1px; }
+@media (hover: hover) { .side-tg:hover { color: var(--t1); background: var(--s2); } }
+
+/* ---------- menu recolhido: só ícones (o texto vira dica no title) */
+.side-mini .side { padding-left: 12px; padding-right: 12px; }
+.side-mini .side :is(.brand span, .ws > span, .ws > .ic:last-child, .nv span, .nv-group, .side-card, .me > span:nth-child(2), .me > .icon-btn, .sbox input, .tiles span, .t-h, .side-foot .btn.dark span) { display: none; }
+.side-mini .side .brand-row { flex-direction: column; gap: 8px; }
+.side-mini .side .brand { justify-content: center; padding: 4px 0; }
+.side-mini .side .ws { justify-content: center; padding: 10px 0; }
+.side-mini .side .nv { justify-content: center; padding: 10px 0; position: relative; }
+.side-mini .side .nv .bdg { position: absolute; top: 2px; right: 6px; min-width: 18px; height: 16px; padding: 0 4px; font-size: 10px; }
+.side-mini .side .t-i[data-tree] { display: none; }
+.side-mini .side .tree { gap: 4px; }
+.side-mini .side .sbox { justify-content: center; padding: 0; }
+.side-mini .side .tiles { grid-template-columns: 1fr; }
+.side-mini .side .tile { padding: 12px 0; position: relative; }
+.side-mini .side .tile .bdg { position: absolute; top: 4px; right: 6px; min-width: 18px; height: 16px; padding: 0 4px; font-size: 10px; }
+.side-mini .side .mini-btns { grid-template-columns: 1fr; }
+.side-mini .side .me { justify-content: center; flex-direction: column; }
+.side-mini .side .me .btn.dark { width: 44px; padding: 0; justify-content: center; }
+.side-mini .side .me .btn.dark .ic { margin: 0; }
+.side-mini[data-ref='orbit'] .side .me { padding: 6px; background: none; border: 0; }
+.tile { position: relative; }
+.tile .bdg { position: absolute; top: 8px; right: 8px; }
+
+/* ---------- selo "Atualizado" que também é botão */
+.synced { display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 10px; border-radius: 999px; border: 1px solid var(--line); background: none; color: var(--t2); font: 500 12px/1 var(--font); cursor: pointer; white-space: nowrap; transition: background var(--dur-hover), color var(--dur-hover); }
+.synced .ic { width: 14px; height: 14px; color: var(--ok); }
+.synced-t { font-size: 12px; color: var(--t3); white-space: nowrap; }
+@media (hover: hover) { .synced:hover { background: var(--s2); color: var(--t1); } }
+
+/* ---------- carregando: brilho que atravessa os painéis (transform) e conteúdo esmaecido */
+.page.refreshing :is(.panel, .card, .glass, .lot, .cnt, .kpi, .mkpi) { position: relative; overflow: hidden; }
+.page.refreshing :is(.panel, .card, .glass, .lot, .cnt, .kpi, .mkpi) > * { opacity: .45; transition: opacity 150ms var(--ease-out); }
+.page.refreshing :is(.panel, .card, .glass, .lot, .cnt, .kpi, .mkpi)::after { content: ''; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(100deg, transparent 30%, rgba(255, 255, 255, .09) 50%, transparent 70%); transform: translateX(-100%); animation: shimmer 700ms var(--ease-out) both; }
+[data-theme='light'] .page.refreshing :is(.panel, .card, .glass, .lot, .cnt, .kpi, .mkpi)::after { background: linear-gradient(100deg, transparent 30%, rgba(255, 255, 255, .7) 50%, transparent 70%); }
+@keyframes shimmer { to { transform: translateX(100%); } }
+
+/* ---------- abas: maiores, sem rolagem (quebram linha se faltar espaço) e com sublinhado que desliza */
+.tabs { position: relative; flex-wrap: wrap; overflow: visible; gap: 2px 6px; }
+.tabs button { padding: 11px 12px 12px; font-size: 13.5px; line-height: 1.2; }
+.tabs.sm button { padding: 10px 10px 11px; font-size: 13px; }
+.tabs.has-ink button[aria-selected='true'] { border-color: transparent; }
+.tab-ink { position: absolute; left: 0; bottom: -1px; width: 1px; height: 2px; background: var(--brand-t); transform-origin: 0 0; pointer-events: none; border-radius: 2px; }
+.tab-ink.go { transition: transform 260ms cubic-bezier(.2, .8, .2, 1); }
+
+/* ---------- cartões levantam 2px no hover (mouse) */
+@media (hover: hover) {
+  :is(.kpi, .ch, .pcard, .lot, .cnt, .mkpi, .saved button, .fn) { transition: transform var(--dur-hover) var(--ease-out), box-shadow var(--dur-hover) var(--ease-out), background var(--dur-hover), border-color var(--dur-hover); }
+  :is(button.kpi, .ch, .pcard, .cnt, button.fn):not(:disabled):hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(0, 0, 0, .18); }
+}
+
+/* ---------- barra de seleção (propostas marcadas) */
+.selbar { position: fixed; left: 50%; bottom: 76px; z-index: 40; display: flex; align-items: center; gap: 10px; padding: 8px 8px 8px 16px; border-radius: 999px;
+  background: var(--ink, #1c1d21); color: var(--ink-t, #fff); box-shadow: 0 16px 40px rgba(0, 0, 0, .35); transform: translateX(-50%); font-size: 13px; white-space: nowrap; }
+.selbar b { font-variant-numeric: tabular-nums; }
+.selbar .btn { height: 32px; }
+.selbar.in { animation: selin 180ms var(--ease-out) both; }
+.selbar.out { animation: selout 140ms var(--ease-out) both; }
+@keyframes selin { from { opacity: 0; transform: translate(-50%, 16px); } }
+@keyframes selout { to { opacity: 0; transform: translate(-50%, 12px); } }
+
+/* ---------- arquivo recém-chegado e confirmação */
+.files li.new { animation: rowin 180ms var(--ease-out) both; }
+@keyframes rowin { from { opacity: 0; transform: translateY(6px); } }
+.files li.f-ok .f-ic.pop { animation: pop 260ms cubic-bezier(.3, 1.4, .5, 1) both; }
+@keyframes pop { from { transform: scale(.4); opacity: 0; } }
+
+/* ---------- linha do gráfico se desenha (clip que cresce com scaleX) dentro do momento da página */
+.moment .draw-clip rect { transform-box: fill-box; transform-origin: 0 50%; animation: drawx 700ms var(--ease-out) both; }
+.quiet .moment .draw-clip rect { animation: none; }
+@keyframes drawx { from { transform: scaleX(0); } }
+
+/* ---------- cenário B entra deslizando */
+.conds .in-b { animation: rowin 200ms var(--ease-out) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .tab-ink.go, .side-tg { transition: none; }
+  .page.refreshing :is(.panel, .card, .glass, .lot, .cnt, .kpi, .mkpi)::after, .selbar.in, .selbar.out, .files li.new, .files li.f-ok .f-ic.pop, .moment .draw-clip rect, .conds .in-b { animation: none; }
+  :is(button.kpi, .ch, .pcard, .cnt, button.fn):hover { transform: none; }
+}
+
+/* ---------- Fluxo: contadores por etapa */
+.etapas { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+.et { display: grid; gap: 4px; text-align: left; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--line); background: color-mix(in srgb, var(--c) 6%, transparent); color: var(--t1); cursor: pointer; min-width: 0;
+  transition: transform 160ms var(--ease-out), border-color 160ms, background 160ms; }
+.et:hover { border-color: color-mix(in srgb, var(--c) 55%, var(--line)); }
+.et:active { transform: scale(.97); }
+.et.on { border-color: var(--c); background: color-mix(in srgb, var(--c) 16%, transparent); }
+.et.zero { opacity: .62; }
+.et-h { display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--t2); min-width: 0; }
+.et-h > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.et-h i { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--c); }
+.et-v { display: flex; align-items: center; justify-content: space-between; }
+.et-v b { font-size: 20px; font-weight: 650; }
+.et-v svg { width: 15px; height: 15px; color: var(--t2); }
+.et small { color: var(--t2); font-size: 12px; }
+.et-more { grid-column: 1 / -1; justify-self: start; }
+.esp-lg { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; margin: 2px 0 10px; font-size: 12px; color: var(--t2); }
+.esp-lg svg { width: 14px; height: 14px; }
+.esp-lg span { margin-right: 10px; }
+
+/* ---------- risco, seleção na tabela */
+.risk { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; white-space: nowrap; color: var(--rc); }
+.risk svg { width: 15px; height: 15px; }
+.risk small { color: var(--t1); font-size: 12px; }
+.r-baixo { --rc: var(--st-pago); } .r-medio { --rc: var(--st-tesouraria); } .r-alto { --rc: var(--st-diretoria); }
+.tbl th.ck, .tbl td.ck { width: 34px; padding-right: 0; cursor: default; }
+.tbl input[type=checkbox] { width: 16px; height: 16px; accent-color: var(--accent, #f0565b); cursor: pointer; }
+.tbl tr.is-sel td { background: color-mix(in srgb, var(--accent, #f0565b) 9%, transparent); }
+.selbar { bottom: 78px; padding: 6px 6px 6px 16px; }
+.sb-btn { display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 12px; border-radius: 999px; border: 0; background: rgba(255,255,255,.1); color: inherit; font: inherit; cursor: pointer; transition: background 140ms, transform 140ms var(--ease-out); }
+.sb-btn:hover { background: rgba(255,255,255,.18); } .sb-btn:active, .sb-x:active { transform: scale(.96); }
+.sb-btn svg, .sb-x svg { width: 15px; height: 15px; }
+.sb-x { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; border: 0; background: transparent; color: inherit; cursor: pointer; }
+[data-theme='light'] .selbar { background: #1c1d21; color: #fff; }
+
+/* ---------- lote: ações no cabeçalho, aviso do WhatsApp */
+.lot-r { display: inline-flex; align-items: center; gap: 8px; flex: none; }
+.row-c { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+.row-sb { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top: 8px; }
+.note.wa { display: flex; gap: 10px; align-items: flex-start; }
+.note.wa p { margin: 4px 0 0; }
+
+/* ---------- tabela larga: cabe em 1440 com o menu aberto; o resto rola só na tabela */
+.tbl:has(th.ck) th, .tbl:has(th.ck) td { padding-left: 8px; padding-right: 8px; }
+.tbl .wait { max-width: 132px; }
+.tbl .wait { overflow: hidden; text-overflow: ellipsis; }
+.risk svg { width: 17px; height: 17px; }
+
+/* painel lateral sempre opaco (as superfícies de vidro deixavam o fundo aparecer) */
+.drawer .dr { background: linear-gradient(var(--s1), var(--s1)), var(--bg); }
+
+/* ---------- Simulador: mais condições, IOF, feriados */
+.more-c { margin-top: 10px; border-top: 1px dashed var(--line); padding-top: 8px; }
+.more-c > summary { display: flex; align-items: center; gap: 8px; cursor: pointer; list-style: none; font-size: 13px; font-weight: 550; padding: 6px 0; }
+.more-c > summary::-webkit-details-marker { display: none; }
+.more-c > summary svg { width: 15px; height: 15px; transition: transform 200ms var(--ease-out); transform: rotate(-90deg); }
+.more-c[open] > summary svg { transform: none; }
+.more-c > summary small { color: var(--t3); font-weight: 400; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.more-c[open] > .conds { animation: rowin 200ms var(--ease-out) both; }
+.sw { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--t2); min-height: 36px; }
+.sw input { width: 16px; height: 16px; accent-color: var(--accent, #f0565b); }
+.fer { display: flex; align-items: center; gap: 6px; margin: 10px 0 0; font-size: 12px; color: var(--t3); }
+.fer svg { width: 14px; height: 14px; color: var(--st-pago); }
+@media (prefers-reduced-motion: reduce) { .more-c[open] > .conds, .more-c > summary svg { animation: none; transition: none; } }
+
+/* ---------- Assertiva: formato aceito */
+.fmt { margin-top: 10px; font-size: 13px; color: var(--t2); }
+.fmt > summary { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; list-style: none; color: var(--t2); }
+.fmt > summary::-webkit-details-marker { display: none; }
+.fmt > summary svg, .fmt .link svg { width: 14px; height: 14px; }
+.fmt ul { margin: 8px 0; padding-left: 18px; display: grid; gap: 4px; }
+.fmt[open] ul { animation: rowin 180ms var(--ease-out) both; }
+.fmt .link { display: inline-flex; align-items: center; gap: 6px; }
+@media (prefers-reduced-motion: reduce) { .fmt[open] ul { animation: none; } }
+
+/* ---------- Simulador: a data e o sacado cabem inteiros na linha do título */
+.trows .tr { grid-template-columns: 22px minmax(92px, 1fr) minmax(142px, 1fr) minmax(0, 1.2fr) 30px; }
+.trows input { padding: 0 10px; }
+.trows input[type=date] { padding-right: 6px; font-variant-numeric: tabular-nums; }
+.tabs + .tabp { margin-top: 14px; }
+
+/* ---------- tabelas: colunas secundárias saem quando o painel estreita (os valores seguem no detalhe) */
+.tbl-wrap { container-type: inline-size; }
+@container (max-width: 1130px) { .tbl .c-bd { display: none; } }
+@container (max-width: 1050px) { .tbl .c-pg { display: none; } }
+@container (max-width: 960px) { .tbl .c-ap { display: none; } }
+@container (max-width: 860px) { .tbl .c-rk { display: none; } }
+@container (max-width: 920px) { .tbl .c-por, .tbl .c-nt { display: none; } }
+@container (max-width: 1000px) { .tbl .c-doc { display: none; } }
+@container (max-width: 900px) { .tbl .c-cob { display: none; } }
+
+/* ---------- linhas de 3 painéis: decidem pela largura do conteúdo, não da janela */
+.page { container: page / inline-size; }
+@container page (max-width: 1160px) {
+  .g3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .g3 > :nth-child(3):last-child { grid-column: 1 / -1; }
+}
+@container page (max-width: 720px) { .g3 { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 1280px) { .g3 > :nth-child(3):last-child { grid-column: 1 / -1; } }
+.vbars { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+.vbar > * { min-width: 0; }
+.vbar .lb, .vbar small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.donut-row { flex-wrap: wrap; justify-content: center; }
+.donut-row .lgd { min-width: 200px; }
+.lgd span, .lgd button { white-space: nowrap; }
+
+/* segmentado no tamanho do conteúdo, não esticado na largura do formulário */
+.fgrid > .seg { justify-self: start; }

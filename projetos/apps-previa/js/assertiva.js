@@ -11,7 +11,7 @@ const mes = ASSERT_HIST.filter(h => h.quando.getMonth() === NOW.getMonth());
 function addFiles(list) {
   const novos = [...list].filter(f => /\.txt$/i.test(f.name || f.nome));
   const recusados = [...list].length - novos.length;
-  novos.forEach(f => A.files.push({ nome: f.name || f.nome, tam: f.size ?? f.tam, st: 'pronto', p: 0 }));
+  novos.forEach(f => A.files.push({ nome: f.name || f.nome, tam: f.size ?? f.tam, st: 'pronto', p: 0, fresh: true }));
   if (recusados) toast(`${recusados} arquivo(s) ignorado(s): só aceita .txt (Cliente TXT do WinFact).`);
   if (A.phase === 'done') A.phase = 'idle';
 }
@@ -23,14 +23,19 @@ const dropzone = (big = false) => `
     <span class="dz-ic">${icon('upload')}</span>
     <p><b>Arraste os arquivos aqui</b> ou clique para escolher<br><small>Cliente TXT do WinFact · pode mandar vários de uma vez</small></p>
     <button type="button" class="link" data-ax="exemplo">Usar arquivos de exemplo</button>
-  </label>`;
+  </label>
+  <details class="fmt"><summary>${icon('info')}Formato aceito</summary>
+    <ul><li><b>.txt</b> exportado em <i>Relatórios › Cliente TXT</i> no WinFact</li><li>uma linha por sacado, campos separados por <code>;</code></li><li>CNPJ do cedente na 1ª linha · até 20 MB por arquivo</li></ul>
+    <button type="button" class="link" data-ax="modelo">${icon('download')}Baixar arquivo de exemplo</button></details>`;
 
 const fileList = () => A.files.length ? `<ul class="files">${A.files.map((f, i) => `
-  <li class="f-${f.st}"><span class="f-ic">${icon(f.st === 'ok' ? 'check' : f.st === 'erro' ? 'alert' : 'file')}</span>
+  <li class="f-${f.st}${f.fresh ? ' new' : ''}"><span class="f-ic${f.pop ? ' pop' : ''}">${icon(f.st === 'ok' ? 'check' : f.st === 'erro' ? 'alert' : 'file')}</span>
     <div><b>${esc(f.nome)}</b><small>${kb(f.tam)}${f.st === 'lendo' ? ` · processando ${Math.round(f.p * 100)}%` : f.st === 'ok' ? ` · ${N(f.linhas)} linhas · ${N(f.inc)} sacados incluídos em ${f.grupos} grupos` : f.st === 'erro' ? ' · 12 linhas fora do layout (linhas 88, 141, 203…)' : f.st === 'fila' ? ' · na fila' : ' · pronto para processar'}</small>
       ${f.st === 'lendo' || f.st === 'fila' ? `<span class="prog"><i style="transform:scaleX(${f.p})"></i></span>` : ''}</div>
     ${f.st === 'ok' ? `<button class="btn ghost sm" data-ax="baixar:${i}">${icon('download')}Baixar layout</button>` : f.st === 'erro' ? `<button class="btn ghost sm" data-ax="erros:${i}">Ver linhas</button>` : A.phase === 'idle' ? `<button class="icon-btn sm" data-ax="rm:${i}" aria-label="Tirar ${esc(f.nome)}">${icon('x')}</button>` : ''}
   </li>`).join('')}</ul>` : '<p class="dim files-empty">Nenhum arquivo escolhido ainda.</p>';
+// a animação de entrada/confirmação roda uma vez: depois de pintar, as marcas saem
+const settle = () => A.files.forEach(f => { f.fresh = false; f.pop = false; });
 
 const actions = () => `
   <div class="row-sb acts">${A.files.length && A.phase === 'idle' ? `<button class="link danger" data-ax="limpar">Limpar lista</button>` : '<span></span>'}
@@ -110,7 +115,7 @@ function historico(page, ctx) {
 }
 
 export default {
-  screens: () => [{ group: 'Assertiva' }, { id: 'processar', label: 'Processar arquivos', icon: 'upload' }, { id: 'historico', label: 'Histórico', icon: 'clock', badge: ASSERT_HIST.length }],
+  screens: () => [{ group: 'Assertiva' }, { id: 'processar', label: 'Processar arquivos', short: 'Processar', icon: 'upload' }, { id: 'historico', label: 'Histórico', icon: 'clock', badge: ASSERT_HIST.length }],
   title: s => s === 'historico' ? 'Histórico' : 'Processar arquivos',
   tree: () => [{ label: 'Resultado', icon: 'chart', items: [{ v: 'ok', label: 'Sem avisos', n: ASSERT_HIST.filter(h => !h.erro).length }, { v: 'erro', label: 'Com avisos', n: ASSERT_HIST.filter(h => h.erro).length }] }],
   sideCard: ref => ref !== 'orbit' ? '' : `<div class="side-card"><p><span>Execuções no mês</span><b class="pill t-green">ok</b></p><b class="num sc-v">${mes.length}</b>${miniBars(ASSERT_30.slice(-12).map(d => d.n + 0.2), { hi: 11 })}</div>`,
@@ -119,7 +124,7 @@ export default {
     page.innerHTML = PAGES[ctx.ref]();
     const stopGlobe = ctx.ref === 'orbit' ? globe($('[data-globe]', page)) : null;
     const update = () => {
-      $$('[data-o="files"]', page).forEach(el => (el.innerHTML = fileList()));
+      $$('[data-o="files"]', page).forEach(el => (el.innerHTML = fileList())); settle();
       $$('[data-o="acts"]', page).forEach(el => (el.innerHTML = actions()));
       $$('[data-o="cnt"]', page).forEach(el => (el.textContent = A.files.length ? `${A.files.length} arquivo(s) · ${kb(A.files.reduce((s, f) => s + f.tam, 0))}` : 'nenhum arquivo'));
     };
@@ -137,13 +142,14 @@ export default {
       A.timer = setInterval(() => {
         const f = A.files[i]; if (!f) { clearInterval(A.timer); A.phase = 'done'; update(); toast('Processamento terminado. Protótipo: os arquivos não foram enviados.'); return; }
         f.st = 'lendo'; f.p = Math.min(1, f.p + (still ? 1 : 0.2));
-        if (f.p >= 1) { const err = /02/.test(f.nome); f.st = err ? 'erro' : 'ok'; f.linhas = Math.round(f.tam / 140); f.inc = Math.round(f.linhas * 0.58); f.grupos = 4 + (f.linhas % 9); i++; }
+        if (f.p >= 1) { const err = /02/.test(f.nome); f.st = err ? 'erro' : 'ok'; f.pop = !err; f.linhas = Math.round(f.tam / 140); f.inc = Math.round(f.linhas * 0.58); f.grupos = 4 + (f.linhas % 9); i++; }
         if (page.isConnected) update(); else clearInterval(A.timer);
       }, 160);
     };
     page.onclick = async e => {
       const b = e.target.closest('[data-ax]'); if (!b) return;
       const [k, v] = b.dataset.ax.split(':');
+      if (k === 'modelo') { e.preventDefault(); toast('Protótipo: no app real, baixa um TXT de exemplo com dados fictícios.'); return; }
       if (k === 'exemplo') { e.preventDefault(); addFiles(ARQ_EXEMPLO); update(); }
       else if (k === 'pick') input.click();
       else if (k === 'rm') { A.files.splice(+v, 1); update(); }

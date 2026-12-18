@@ -39,3 +39,41 @@ As rotas usam hash, no formato `#app/direção/tela`. Exemplo: `#simulador/orbit
 - **Mostrar mais:** listas a partir de 6 itens mostram 3 a 4, com fade embaixo. Nos lotes da Fila, os títulos colapsam a partir de 4.
 - **Paginação:** tabelas e listas com mais de 10 itens. Propostas e Histórico vêm de 10 em 10, cartões de 12 em 12 e lotes da Fila de 5 em 5.
 - Filtros e busca voltam para a página 1. Repintar a mesma tela não repete o reveal nem o momento.
+
+## Menu lateral
+
+- O Hub Previa saiu do menu. Cada app mostra só as próprias telas.
+- O botão de vidro « / » na borda do menu (ou `Ctrl+[`) recolhe o menu para um trilho de ícones. A escolha fica salva em `ap-side`.
+- O conteúdo desliza para a nova posição em 240 ms (FLIP, só `transform`).
+
+## Funções por app
+
+- **Fluxo do dia:**
+  - contadores por etapa (qtd, valor e quem move), com as etapas vazias escondidas;
+  - colunas Risco e Borderô; período (Hoje, Ontem, 7 dias);
+  - marcar propostas, com barra flutuante (total, Copiar números, Exportar CSV);
+  - no detalhe: conta liberada pela Tesouraria e o aviso de WhatsApp ao cedente.
+- **Fila de instruções:**
+  - filtro por solicitante e por data de criação; status por título;
+  - detalhe do lote com o caminho do pedido e Aprovar / Rejeitar;
+  - na Nova solicitação: grupo do sacado, e "Ler e casar títulos" liberado depois de escolher o cedente.
+- **Simulador:**
+  - "Mais condições": taxa de serviço, ISS, IOF ao dia (0,0041% por dia, até 365 dias, + 0,38%) e c/c negativa;
+  - coluna Doc. e o bruto na contagem de títulos;
+  - aviso de feriados carregados.
+- **Assertiva:** bloco "Formato aceito" com "Baixar arquivo de exemplo".
+- Todas as ações acima terminam em aviso "Protótipo"; nada é gravado.
+
+## Movimento novo
+
+- **Abas:** sublinhado que desliza.
+- **Paginação:** a página nova entra de lado.
+- **Atualizar:** o ícone gira e os painéis piscam (shimmer).
+- **Gráfico de linha:** a linha se desenha no momento da página.
+- **Seleção e arquivos:**
+  - a barra de seleção sobe e desce;
+  - arquivos novos entram na lista;
+  - o ✓ do arquivo pronto aparece com um pop;
+  - o cenário B entra deslizando.
+- **Hover:** cartões clicáveis sobem 2 px.
+- Tudo respeita `prefers-reduced-motion`.

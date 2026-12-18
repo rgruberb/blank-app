@@ -30,6 +30,8 @@ export function simular({ data, titulos, c }) {
     serasa: { qtd: sacados, un: c.serasa, v: sacados * c.serasa },
     tac: { v: tac }, outros: { v: c.outros || 0 },
     servico: { v: bruto * (c.servico || 0) / 100 }, iss: { v: bruto * (c.servico || 0) / 100 * (c.iss || 0) / 100 },
+    // IOF ao dia (pessoa jurídica): 0,0041% por dia, até 365 dias, mais 0,38% fixo, título a título
+    iof: { v: c.iof ? ok.reduce((s, l) => s + l.valor * (0.000041 * Math.min(l.dias, 365) + 0.0038), 0) : 0 },
   };
   const fixos = Object.values(custos).reduce((s, x) => s + x.v, 0);
   const prazo = bruto ? ok.reduce((s, l) => s + l.valor * l.dias, 0) / bruto : 0;
@@ -37,7 +39,7 @@ export function simular({ data, titulos, c }) {
   const liquido = bruto - desagio - fixos - (c.ccNeg || 0);
   const custoTotal = desagio + fixos;
   return {
-    linhas, ok, bruto, desagio, fixos, custos, liquido, custoTotal, sacados,
+    linhas, ok, bruto, desagio, fixos, custos, liquido, cc: c.ccNeg || 0, custoTotal, sacados,
     prazo, prazoSemD, taxaCheia: bruto && prazo ? (custoTotal / bruto) / (prazo / 30) * 100 : 0,
     pctLiquido: bruto ? liquido / bruto * 100 : 0, pctDesagio: bruto ? desagio / bruto * 100 : 0, pctCusto: bruto ? custoTotal / bruto * 100 : 0,
     avisos: [

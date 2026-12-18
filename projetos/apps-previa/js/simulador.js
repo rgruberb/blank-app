@@ -1,6 +1,6 @@
 import { $, $$, esc, icon, R$, R$k, N, pct, dec, dmy, hm, toast, ask, reveal, popMenu, initials, mx, moreBox, pager, tab, tabBar, tabCls } from './ui.js';
 import { lineChart, donut, gauge, miniBars, sparkline, globe } from './charts.js';
-import { SIM_PADRAO, SIM_TITULOS, SIM_SALVAS, CEDENTES_BUSCA, NOW } from './data.js';
+import { SIM_PADRAO, SIM_TITULOS, SIM_SALVAS, CEDENTES_BUSCA, NOW, FERIADOS } from './data.js';
 import { simular } from './calc.js';
 
 const isoD = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
@@ -46,25 +46,30 @@ const titulosForm = () => `
   : `<div class="dropzone sm">${icon(S.modo === 'ger' ? 'db' : 'file')}<p><b>${S.modo === 'ger' ? 'Digite o nº da proposta no GER' : 'Arraste o arquivo CNAB ou XML'}</b><br><small>${S.modo === 'ger' ? 'os títulos vêm da proposta; nada muda no GER' : '.rem · .txt · .xml'}</small></p></div>`}`;
 
 const CONDS = [['taxa', 'Taxa', '% a.m.'], ['dplus', 'D+', 'dias úteis'], ['custoTitulo', 'Custo por título', 'R$'], ['ted', 'TED/DOC', 'R$'], ['nTed', 'Nº de TEDs', ''], ['serasa', 'Serasa', 'R$ por consulta'], ['tacAte', 'TAC até R$ 4.999,99', 'R$'], ['tacAcima', 'TAC acima', 'R$'], ['outros', 'Outros custos', 'R$']];
+const MAIS = [['servico', 'Taxa de serviço', '% do bruto'], ['iss', 'ISS', '% da taxa de serviço'], ['iof', 'IOF ao dia', '0,0041%/dia + 0,38%'], ['ccNeg', 'c/c negativa', 'R$ abatido do líquido']];
 const condForm = (cols = Object.keys(S.cen)) => `
   <div class="conds" style="--n:${cols.length}">
-    <span></span>${cols.map(k => `<b class="ch">${k === 'A' ? '<i class="tagA">A</i>' : '<i class="tagB">B</i>'}Cenário ${k}</b>`).join('')}
+    <span></span>${cols.map(k => `<b class="ch ${k === 'B' && S.justB ? 'in-b' : ''}">${k === 'A' ? '<i class="tagA">A</i>' : '<i class="tagB">B</i>'}Cenário ${k}</b>`).join('')}
     ${CONDS.map(([key, l, u]) => `<span class="cl">${l}<small>${u}</small></span>${cols.map(k => `<input inputmode="decimal" value="${dec(S.cen[k][key], ['dplus', 'nTed'].includes(key) ? 0 : 2)}" data-c="${k}:${key}" aria-label="${l}, cenário ${k}">`).join('')}`).join('')}
   </div>
+  <details class="more-c" ${S.maisC ? 'open' : ''} data-mc><summary>${icon('chev')}Mais condições <small>taxa de serviço, ISS, IOF, c/c negativa</small></summary>
+    <div class="conds" style="--n:${cols.length}"><span></span>${cols.map(() => '<span></span>').join('')}
+    ${MAIS.map(([key, l, u]) => `<span class="cl">${l}<small>${u}</small></span>${cols.map(k => key === 'iof' ? `<label class="sw"><input type="checkbox" ${S.cen[k].iof ? 'checked' : ''} data-c="${k}:iof" aria-label="${l}, cenário ${k}"><span>${S.cen[k].iof ? 'cobrar' : 'não cobrar'}</span></label>` : `<input inputmode="decimal" value="${dec(S.cen[k][key], 2)}" data-c="${k}:${key}" aria-label="${l}, cenário ${k}">`).join('')}`).join('')}</div></details>
   <div class="row-sb"><div class="btns">${temB() ? `<button class="btn ghost sm" data-sx="igualar">Igualar B ao A</button><button class="btn ghost sm" data-sx="semB">Tirar o B</button>` : `<button class="btn ghost sm" data-sx="addB">${icon('plus')}Cenário B para comparar</button>`}</div>
-    <details class="how"><summary>${icon('info')}Como a conta é feita</summary><p>Taxa por título, “por fora”: valor × taxa × dias ÷ 30. Os dias contam da data da operação até a cobrança (dia útil seguinte, se cair em fim de semana ou feriado), mais o D+ em dias úteis. Serasa: uma consulta por sacado. TAC de tabela. É a mesma conta do GER.</p></details></div>`;
+    <details class="how"><summary>${icon('info')}Como a conta é feita</summary><p>Taxa por título, “por fora”: valor × taxa × dias ÷ 30. Os dias contam da data da operação até a cobrança (dia útil seguinte, se cair em fim de semana ou feriado), mais o D+ em dias úteis. Serasa: uma consulta por sacado. TAC de tabela. É a mesma conta do GER.</p></details></div>
+  <p class="fer">${icon('check')}Feriados nacionais de ${NOW.getFullYear()} e ${NOW.getFullYear() + 1} carregados (${FERIADOS.length})</p>`;
 
 const custosList = r => {
-  const rows = [['Custo por título', r.custos.titulo], ['TED/DOC', r.custos.ted], ['Serasa', r.custos.serasa], ['TAC', r.custos.tac], ['Outros', r.custos.outros]];
+  const rows = [['Custo por título', r.custos.titulo], ['TED/DOC', r.custos.ted], ['Serasa', r.custos.serasa], ['TAC', r.custos.tac], ['Outros', r.custos.outros], ['Taxa de serviço', r.custos.servico], ['ISS', r.custos.iss], ['IOF', r.custos.iof]].filter(([l, x], i) => i < 5 || x.v > 0);
   const max = Math.max(...rows.map(x => x[1].v)) || 1;
   return `<ul class="hbars">${rows.map(([l, x]) => `<li><span>${l}${x.qtd != null ? ` <small>${x.qtd} × ${R$(x.un)}</small>` : ''}</span><span class="hb"><i style="--w:${(x.v / max) * 100}%"></i></span><b class="num">${R$(x.v)}</b></li>`).join('')}
-    <li class="tot"><span>Total de custos fixos <small>entra no líquido como DB no GER</small></span><span></span><b class="num">${R$(r.fixos)}</b></li></ul>`;
+    <li class="tot"><span>Total de custos fixos <small>entra no líquido como DB no GER</small></span><span></span><b class="num">${R$(r.fixos)}</b></li>${r.cc ? `<li class="tot"><span>c/c negativa <small>abatida do líquido</small></span><span></span><b class="num">${R$(r.cc)}</b></li>` : ''}</ul>`;
 };
 
 const tituloTabela = r => r.ok.length ? `<div class="tbl-wrap"><table class="tbl">
-  <thead><tr><th>#</th><th>Sacado</th><th class="r">Valor</th><th>Vencimento</th><th>Cobrança</th><th class="r">Dias</th><th class="r">Deságio</th><th class="r">Líquido</th></tr></thead>
-  <tbody>${r.ok.map(l => `<tr><td class="num">${l.i + 1}</td><td>${esc(l.sacado || '—')}</td><td class="r num">${R$(l.valor)}</td><td class="num">${dmy(l.venc)}${l.naoUtil ? ' <span class="pill t-amber">não útil</span>' : ''}</td><td class="num">${dmy(l.cob)}</td><td class="r num">${l.dias}</td><td class="r num">${R$(l.desagio)}</td><td class="r num">${R$(l.liquido)}</td></tr>`).join('')}</tbody>
-  <tfoot><tr><td colspan="2">Somas</td><td class="r num">${R$(r.bruto)}</td><td colspan="2"></td><td class="r num">${dec(r.prazo, 1)}</td><td class="r num">${R$(r.desagio)}</td><td class="r num">${R$(r.bruto - r.desagio)}</td></tr></tfoot></table></div>
+  <thead><tr><th>#</th><th class="c-doc">Doc.</th><th>Sacado</th><th class="r">Valor</th><th>Vencimento</th><th class="c-cob">Cobrança</th><th class="r">Dias</th><th class="r">Deságio</th><th class="r">Líquido</th></tr></thead>
+  <tbody>${r.ok.map(l => `<tr><td class="num">${l.i + 1}</td><td class="num dim c-doc">${String(55100 + l.i * 7)}-${(l.i % 3) + 1}</td><td>${esc(l.sacado || '—')}</td><td class="r num">${R$(l.valor)}</td><td class="num">${dmy(l.venc)}${l.naoUtil ? ' <span class="pill t-amber">não útil</span>' : ''}</td><td class="num c-cob">${dmy(l.cob)}</td><td class="r num">${l.dias}</td><td class="r num">${R$(l.desagio)}</td><td class="r num">${R$(l.liquido)}</td></tr>`).join('')}</tbody>
+  <tfoot><tr><td>Somas</td><td class="c-doc"></td><td></td><td class="r num">${R$(r.bruto)}</td><td></td><td class="c-cob"></td><td class="r num">${dec(r.prazo, 1)}</td><td class="r num">${R$(r.desagio)}</td><td class="r num">${R$(r.bruto - r.desagio)}</td></tr></tfoot></table></div>
   <div class="row-end"><button class="btn ghost sm" data-sx="copiar">${icon('copy')}Copiar resumo</button><button class="btn ghost sm" data-sx="imprimir">${icon('print')}Imprimir proposta</button></div>`
   : `<div class="empty">${icon('calc')}<p><b>Digite pelo menos um título com valor e vencimento.</b><br>O resultado aparece na hora.</p></div>`;
 
@@ -185,7 +190,7 @@ const PAGE = {
 };
 
 export default {
-  screens: () => [{ group: 'Comercial' }, { id: 'simular', label: 'Simular operação', icon: 'calc' }, { id: 'salvas', label: 'Simulações salvas', icon: 'save', badge: SIM_SALVAS.length }],
+  screens: () => [{ group: 'Comercial' }, { id: 'simular', label: 'Simular operação', short: 'Simular', icon: 'calc' }, { id: 'salvas', label: 'Simulações salvas', short: 'Salvas', icon: 'save', badge: SIM_SALVAS.length }],
   title: s => s === 'salvas' ? 'Simulações salvas' : 'Simular operação',
   tree: () => [{ label: 'Cenários', icon: 'layers', items: [{ v: 'A', label: 'Cenário A', on: true }, ...(temB() ? [{ v: 'B', label: 'Cenário B' }] : [])] }],
   sideCard: ref => ref !== 'orbit' ? '' : `<div class="side-card"><p><span>Simulações no mês</span><b class="pill t-green">+4</b></p><b class="num sc-v">${SIM_SALVAS.filter(s => s.quando.getMonth() === NOW.getMonth()).length}</b>${miniBars([1, 2, 1, 3, 2, 2, 4, 1, 3, 2, 3, 4], { hi: 11 })}</div>`,
@@ -197,7 +202,7 @@ export default {
     const update = () => {
       $$('[data-o]', page).forEach(el => {
         const k = el.dataset.o;
-        if (k === 'ntit') { const n = res('A').ok.length; el.textContent = `${n} título${n === 1 ? '' : 's'}`; return; }
+        if (k === 'ntit') { const n = res('A').ok.length; el.textContent = `${n} título${n === 1 ? '' : 's'} · ${R$(res('A').bruto)}`; return; }
         if (out[k]) el.innerHTML = out[k]();
       });
     };
@@ -208,8 +213,9 @@ export default {
       const t = e.target;
       if (t.dataset.s) { S[t.dataset.s] = t.value; if (t.dataset.s === 'cedente') { const c = CEDENTES_BUSCA.find(x => x.nome === t.value); if (c) { S.cen.A.taxa = c.taxa; S.cen.A.dplus = c.dplus; paintAll(); toast(`Condições que ${c.nome} já pratica: ${pct(c.taxa, 2)} · D+${c.dplus}`); return; } } update(); }
       else if (t.dataset.t) { const [i, k] = t.dataset.t.split(':'); S.titulos[+i][k] = k === 'valor' ? num(t.value) : t.value; update(); }
-      else if (t.dataset.c) { const [c, k] = t.dataset.c.split(':'); S.cen[c][k] = num(t.value); update(); }
+      else if (t.dataset.c) { const [c, k] = t.dataset.c.split(':'); S.cen[c][k] = k === 'iof' ? t.checked : num(t.value); if (k === 'iof') t.nextElementSibling.textContent = t.checked ? 'cobrar' : 'não cobrar'; update(); }
     };
+    page.addEventListener('toggle', e => { if (e.target.matches?.('[data-mc]')) S.maisC = e.target.open; }, true);
     page.onchange = e => { if (e.target.dataset.s) { S[e.target.dataset.s] = e.target.value; update(); } };
     page.onclick = async e => {
       const b = e.target.closest('[data-sx]'); if (!b) return;
@@ -224,7 +230,7 @@ export default {
         if (!tot) { toast('Informe o valor total.'); $('[data-h="valor"]', page).focus(); return; }
         S.titulos = Array.from({ length: n }, (_, i) => ({ valor: Math.round(tot / n * 100) / 100, venc: isoD(new Date(v1.getTime() + i * int * 864e5)), sacado: '' })); S.modo = 'digitar'; paintAll();
       }
-      else if (k === 'addB') { if (!temB()) { S.cen.B = { ...S.cen.A, taxa: Math.round((S.cen.A.taxa - 0.3) * 100) / 100 }; paintAll(); } }
+      else if (k === 'addB') { if (!temB()) { S.cen.B = { ...S.cen.A, taxa: Math.round((S.cen.A.taxa - 0.3) * 100) / 100 }; S.justB = true; paintAll(); S.justB = false; } }
       else if (k === 'semB') { delete S.cen.B; paintAll(); }
       else if (k === 'igualar') { S.cen.B = { ...S.cen.A }; paintAll(); }
       else if (k === 'aplicar') { const [t, d] = v.split('|'); S.cen.A.taxa = +t; S.cen.A.dplus = +d; paintAll(); toast(`Cenário A agora com ${pct(+t, 1)} e D+${d}.`); }
@@ -245,8 +251,8 @@ function salvasPage(page, ctx) {
     const { items, bar } = pager('sim-salvas', SIM_SALVAS, 10, paint);
     page.innerHTML = `<header class="ph">${ctx.ref === 'resolva' ? '<p class="eyebrow">Previa · Comercial</p>' : ''}<div><h1>${ctx.ref === 'resolva' ? 'O que o time já simulou.' : 'Simulações salvas'}</h1><p class="sub">${SIM_SALVAS.length} simulações de ${dmy(SIM_SALVAS.at(-1).quando)} a ${dmy(SIM_SALVAS[0].quando)}.</p></div>
     <div class="ph-actions"><a class="btn primary sm" href="#simulador/${ctx.ref}/simular">${icon('plus')}Nova simulação</a></div></header>
-    <section class="${ctx.ref === 'synthex' ? 'glass' : ctx.ref === 'orbit' ? 'card' : 'panel'}"><div class="tbl-wrap"><table class="tbl"><thead><tr><th>Cedente</th><th>Quando</th><th>Por</th><th class="r">Títulos</th><th class="r">Bruto</th><th class="r">Taxa</th><th class="r">Líquido</th><th></th></tr></thead>
-    <tbody>${items.map(s => `<tr><td><b>${esc(s.cedente)}</b></td><td class="num">${dmy(s.quando)} ${hm(s.quando)}</td><td>${esc(s.por)}</td><td class="r num">${s.titulos}</td><td class="r num">${R$(s.bruto)}</td><td class="r num">${pct(s.taxa, 2)}</td><td class="r num">${R$(s.liquido)}</td><td><button class="btn ghost sm" data-ab="${s.id}">Abrir</button></td></tr>`).join('')}</tbody></table></div>${bar}</section>`;
+    <section class="${ctx.ref === 'synthex' ? 'glass' : ctx.ref === 'orbit' ? 'card' : 'panel'}"><div class="tbl-wrap"><table class="tbl"><thead><tr><th>Cedente</th><th>Quando</th><th class="c-por">Por</th><th class="r c-nt">Títulos</th><th class="r">Bruto</th><th class="r">Taxa</th><th class="r">Líquido</th><th></th></tr></thead>
+    <tbody>${items.map(s => `<tr><td><b>${esc(s.cedente)}</b></td><td class="num">${dmy(s.quando)} ${hm(s.quando)}</td><td class="c-por">${esc(s.por)}</td><td class="r num c-nt">${s.titulos}</td><td class="r num">${R$(s.bruto)}</td><td class="r num">${pct(s.taxa, 2)}</td><td class="r num">${R$(s.liquido)}</td><td><button class="btn ghost sm" data-ab="${s.id}">Abrir</button></td></tr>`).join('')}</tbody></table></div>${bar}</section>`;
     reveal(page);
   };
   paint();

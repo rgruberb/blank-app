@@ -1,4 +1,4 @@
-import { $, $$, esc, icon, toast } from './ui.js';
+import { $, $$, esc, icon, toast, ask, popMenu, inkTabs } from './ui.js';
 import { SHELLS, APPS, REFS } from './shell.js';
 import assertiva from './assertiva.js';
 import fluxo from './fluxo.js';
@@ -27,10 +27,12 @@ function render() {
   cleanup?.(); cleanup = null;
   document.documentElement.dataset.ref = st.ref;
   document.documentElement.dataset.theme = store.get(`ap-theme-${st.ref}`, st.ref === 'synthex' ? 'light' : 'dark');
+  document.documentElement.classList.toggle('side-mini', store.get('ap-side', 'full') === 'mini');
   document.title = `${mod.title(st.screen)} · ${app.nome} · protótipo`;
   const html = SHELLS[st.ref]({ app, screens: mod.screens(), screen: st.screen, title: mod.title(st.screen), tree: mod.tree?.(st.screen), sideCard: mod.sideCard?.(st.ref) || '' }).replaceAll('{ref}', st.ref);
   const go = () => {
     root.innerHTML = html;
+    syncToggle();
     const page = $('[data-page]', root);
     page.classList.add('enter');
     cleanup = mod.render(page, { ref: st.ref, screen: st.screen, rerender: render }) || null;
@@ -60,15 +62,13 @@ document.addEventListener('click', e => {
   const t = e.target.closest('[data-act]'); if (!t) return;
   const a = t.dataset.act;
   if (a === 'hub') { e.preventDefault(); toast('No app real, volta para o Hub Previa.'); }
-  else if (a === 'theme') {
-    const next = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';
-    document.documentElement.dataset.theme = next; store.set(`ap-theme-${cur.ref}`, next);
-  }
+  else if (a === 'theme') flipTheme();
   else if (a === 'search') openPalette();
   else if (a === 'apps') { e.preventDefault(); openPalette(); }
-  else if (a === 'user') toast('Usuário Exemplo · Administrador · Time IA');
+  else if (a === 'user') userMenu(t);
+  else if (a === 'side') toggleSide();
   else if (a === 'feedback') toast('Protótipo: a sugestão iria para o Time IA.');
-  else if (a === 'refresh') { toast('Dados atualizados às 10:47 (exemplo).'); }
+  else if (a === 'refresh') refresh(t);
   else if (a === 'bell') toast('Sem avisos novos.');
   else if (a === 'help') toast('Ajuda: cada número tem uma explicação ao passar o mouse.');
   else if (a === 'noop') toast('Fora do escopo deste protótipo.');
@@ -101,4 +101,57 @@ render();
 
 // Mapa de calor: marca as células fracas (.lo) para o tema claro usar texto escuro nelas.
 const tagHeat = () => document.querySelectorAll('.hc:not(.nil)').forEach(c => c.classList.toggle('lo', parseFloat(c.style.getPropertyValue('--a')) < 0.65));
-new MutationObserver(tagHeat).observe(document.getElementById('app'), { childList: true, subtree: true }); tagHeat();
+new MutationObserver(() => { tagHeat(); inkTabs(); }).observe(document.getElementById('app'), { childList: true, subtree: true }); tagHeat(); inkTabs();
+
+
+// ---------- menu lateral recolhível (« / »)
+// O menu troca de largura de uma vez; o conteúdo principal desliza da posição antiga para a nova
+// (só transform, 240ms) e os rótulos do menu aparecem com fade. Nada de animar largura.
+const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+function syncToggle() {
+  const mini = document.documentElement.classList.contains('side-mini');
+  $$('.side-tg').forEach(b => { b.innerHTML = icon(mini ? 'dchevr' : 'dchevl'); b.setAttribute('aria-label', mini ? 'Abrir o menu' : 'Recolher o menu'); b.title = b.getAttribute('aria-label'); b.setAttribute('aria-expanded', !mini); });
+}
+function toggleSide() {
+  const main = $('.main'), side = $('.side'), x0 = main?.getBoundingClientRect().left ?? 0;
+  const mini = !document.documentElement.classList.contains('side-mini');
+  document.documentElement.classList.toggle('side-mini', mini);
+  store.set('ap-side', mini ? 'mini' : 'full'); syncToggle();
+  if (reduced() || !main) return;
+  const dx = x0 - main.getBoundingClientRect().left;
+  main.animate([{ transform: `translateX(${dx}px)` }, { transform: 'none' }], { duration: 240, easing: 'cubic-bezier(.2, .8, .2, 1)' });
+  if (!mini) side?.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 200, delay: 60, easing: 'ease-out', fill: 'backwards' });
+}
+document.addEventListener('keydown', e => { if (e.key === '[' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); toggleSide(); } });
+
+// ---------- Atualizar: o ícone gira uma vez, os painéis mostram um brilho de carregamento e a hora troca
+let syncMin = 47;
+function refresh(btn) {
+  const page = $('[data-page]');
+  if (!page || page.classList.contains('refreshing')) return;
+  btn.querySelector('.ic')?.animate([{ transform: 'rotate(0)' }, { transform: 'rotate(360deg)' }], { duration: reduced() ? 0 : 600, easing: 'cubic-bezier(.4, 0, .2, 1)' });
+  page.classList.add('refreshing'); page.setAttribute('aria-busy', 'true');
+  setTimeout(() => {
+    page.classList.remove('refreshing'); page.removeAttribute('aria-busy');
+    syncMin = Math.min(59, syncMin + 1);
+    $$('[data-synced]').forEach(el => { el.textContent = `Atualizado 10:${syncMin}`; el.animate?.([{ opacity: 0 }, { opacity: 1 }], { duration: 150 }); });
+    toast(`Espelho do GER atualizado às 10:${syncMin} (exemplo).`);
+  }, reduced() ? 200 : 700);
+}
+
+function flipTheme() { const n = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light'; document.documentElement.dataset.theme = n; store.set(`ap-theme-${cur.ref}`, n); }
+
+// ---------- menu do usuário (perfil, tema, sair)
+function userMenu(anchor) {
+  popMenu(anchor, [
+    { v: 'perfil', label: 'Usuário Exemplo · Administrador' },
+    { v: 'tema', label: document.documentElement.dataset.theme === 'light' ? 'Usar tema escuro' : 'Usar tema claro' },
+    { v: 'menu', label: document.documentElement.classList.contains('side-mini') ? 'Abrir o menu lateral' : 'Recolher o menu lateral' },
+    { v: 'sair', label: 'Sair' },
+  ], async v => {
+    if (v === 'perfil') toast('Perfil Administrador · vê todos os gerentes.');
+    if (v === 'tema') flipTheme();
+    if (v === 'menu') toggleSide();
+    if (v === 'sair' && await ask({ title: 'Sair do Hub Previa?', text: 'Você volta para a tela de entrada. Simulações não salvas se perdem.', yes: 'Sair', danger: true })) toast('Protótipo: a sessão não foi encerrada.');
+  });
+}

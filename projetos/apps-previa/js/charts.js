@@ -31,8 +31,9 @@ export function lineChart({ w = 640, h = 220, series, labels = [], yTicks = 4, f
   const mk = marker != null && series[0].values[marker] != null ? `<g class="mk"><line x1="${X(marker)}" x2="${X(marker)}" y1="${pt}" y2="${pt + ih}"/><circle cx="${X(marker)}" cy="${Y(series[0].values[marker])}" r="4.5"/></g>` : '';
   return `<svg class="chart line" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" role="img">
     <defs><linearGradient id="${id}a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="s0"/><stop offset="1" class="s1"/></linearGradient>
-    <pattern id="${id}h" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" class="hatch"/></pattern></defs>
-    ${grid}${xs}${body}${mk}</svg>`;
+    <pattern id="${id}h" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" class="hatch"/></pattern>
+    <clipPath id="${id}c" class="draw-clip"><rect x="${pl - 6}" y="0" width="${iw + 12}" height="${h}"/></clipPath></defs>
+    ${grid}${xs}<g clip-path="url(#${id}c)">${body}${mk}</g></svg>`;
 }
 
 export function sparkline(values, { w = 120, h = 32, cls = '' } = {}) {

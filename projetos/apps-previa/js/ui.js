@@ -38,6 +38,8 @@ const P = {
   chev: '<path d="m6 9 6 6 6-6"/>',
   chevr: '<path d="m9 6 6 6-6 6"/>',
   chevl: '<path d="m15 6-6 6 6 6"/>',
+  dchevl: '<path d="m11 17-5-5 5-5"/><path d="m18 17-5-5 5-5"/>',
+  dchevr: '<path d="m6 17 5-5-5-5"/><path d="m13 17 5-5-5-5"/>',
   back: '<path d="M19 12H5M11 6l-6 6 6 6"/>',
   ext: '<path d="M7 17 17 7"/><path d="M9 7h8v8"/>',
   search: '<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/>',
@@ -62,6 +64,7 @@ const P = {
   doc: '<path d="M7 3.5h10a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-13a2 2 0 0 1 2-2Z"/><path d="M8.5 8h7M8.5 12h7M8.5 16h4"/>',
   play: '<path d="M8 5.5v13l10-6.5Z"/>',
   feedback: '<path d="M5 5h14v10H9l-4 4Z"/>',
+  gauge: '<path d="M4.5 17a8.5 8.5 0 1 1 15 0"/><path d="m12 13 3.5-4"/><circle cx="12" cy="13.5" r="1.2"/>',
   db: '<ellipse cx="12" cy="6" rx="7" ry="2.5"/><path d="M5 6v12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5V6M5 12c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5"/>',
 };
 export const icon = (n, cls = '') => `<svg class="ic ${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${P[n] || ''}</svg>`;
@@ -165,8 +168,11 @@ document.addEventListener('click', e => {
   }
   const g = e.target.closest('[data-pg]');
   if (g && !g.disabled) {
-    const [key, n] = g.dataset.pg.split(':'); PG[key] = +n; e.stopPropagation();
+    const [key, n] = g.dataset.pg.split(':'); const dir = +n > (PG[key] || 1) ? 1 : -1; PG[key] = +n; e.stopPropagation();
     RP['pg:' + key]?.();
+    const nav = document.querySelector(`[data-pgbox="${key}"]`), host = nav?.parentElement;
+    const tgt = host?.querySelector('tbody') || host?.querySelector('.pcards') || (host?.classList.contains('lots') ? host : null);
+    if (tgt && !matchMedia('(prefers-reduced-motion: reduce)').matches) tgt.animate([{ opacity: 0, transform: `translateX(${dir * 12}px)` }, { opacity: 1, transform: 'none' }], { duration: 200, easing: 'cubic-bezier(.2, .8, .2, 1)' });
     const box = document.querySelector(`[data-pgbox="${key}"]`)?.closest('section, .panel, .card, .glass');
     if (box && box.getBoundingClientRect().top < 0) box.scrollIntoView({ block: 'start' });
     return;
@@ -200,3 +206,25 @@ export function popMenu(anchor, items, onPick) {
   m.addEventListener('click', e => { const b = e.target.closest('button'); if (b) { onPick(b.dataset.v); done(); } });
   addEventListener('pointerdown', off, true); addEventListener('keydown', key);
 }
+
+
+// ---------- sublinhado das abas que desliza entre a aba antiga e a nova (transform: translateX + scaleX)
+const INK = new Map();
+const tabKey = el => el.dataset.inkKey || el.getAttribute('aria-label') || el.querySelector('[data-tab]')?.dataset.tab.split(':')[0] || el.querySelector('[data-sx]')?.dataset.sx.split(':')[0] || 'tabs';
+function placeInk(el, animate) {
+  const on = el.querySelector('[aria-selected="true"]'); let ink = el.querySelector(':scope > .tab-ink');
+  if (!on) { ink?.remove(); return; }
+  if (!ink) { ink = document.createElement('i'); ink.className = 'tab-ink'; ink.setAttribute('aria-hidden', 'true'); el.appendChild(ink); el.classList.add('has-ink'); }
+  const x = on.offsetLeft, w = on.offsetWidth, y = on.offsetTop + on.offsetHeight - 2, key = tabKey(el), prev = INK.get(key);
+  const to = `translate(${x}px, ${y}px) scaleX(${w})`;
+  ink.style.top = '0'; ink.style.bottom = 'auto';
+  if (animate && prev && prev !== to && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    ink.classList.remove('go'); ink.style.transform = prev;
+    requestAnimationFrame(() => requestAnimationFrame(() => { ink.classList.add('go'); ink.style.transform = to; }));
+  } else ink.style.transform = to;
+  INK.set(key, to);
+}
+export function inkTabs(root = document) {
+  root.querySelectorAll('.tabs').forEach(el => { if (el.dataset.inked) return; el.dataset.inked = '1'; placeInk(el, true); });
+}
+addEventListener('resize', () => document.querySelectorAll('.tabs').forEach(el => placeInk(el, false)));
