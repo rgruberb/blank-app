@@ -1,0 +1,78 @@
+/* ============ 3 · Órbita (REF-0237 Orbit) ============
+   Grafite quase preto, brilho vermelho no lugar do azul, globo de pontos, funil com volume e mapa de calor. */
+[data-ref='orbit'] {
+  --bg: #07080a; --s1: #0f1013; --s2: rgba(255, 255, 255, .045); --s3: rgba(255, 255, 255, .085);
+  --line: rgba(255, 255, 255, .07); --line2: rgba(255, 255, 255, .14);
+  --t1: #eef0f3; --t2: #a9acb4; --t3: #777a83; --ink: #1d1f24; --ink-t: #e9eaed;
+}
+[data-ref='orbit'][data-theme='light'] {
+  --bg: #eceef1; --s1: #ffffff; --s2: rgba(15, 16, 19, .04); --s3: rgba(15, 16, 19, .08);
+  --line: rgba(15, 16, 19, .08); --line2: rgba(15, 16, 19, .16);
+  --t1: #121317; --t2: #474a51; --t3: #6f727a; --ink: #121317; --ink-t: #fff; --brand-t: #b5121b;
+}
+[data-ref='orbit'] body { background: radial-gradient(50% 40% at 30% 0%, rgba(181, 18, 27, .12), transparent 70%), var(--bg); }
+[data-ref='orbit'] .frame { margin: 14px; min-height: calc(100vh - 28px); border-radius: 22px; border: 1px solid var(--line2); background: #0b0c0f; overflow: clip; box-shadow: 0 0 0 1px rgba(0, 0, 0, .6), 0 40px 90px rgba(0, 0, 0, .6); }
+[data-ref='orbit'][data-theme='light'] .frame { background: #f6f7f9; box-shadow: 0 30px 70px rgba(20, 22, 28, .12); }
+[data-ref='orbit'] .side { height: calc(100vh - 28px); top: 14px; background: #08090b; border-right: 1px solid var(--line); }
+[data-ref='orbit'][data-theme='light'] .side { background: #eef0f3; }
+[data-ref='orbit'] .brand { font-size: 14px; }
+[data-ref='orbit'] .ws { background: var(--s2); border: 1px solid var(--line); color: var(--t1); }
+[data-ref='orbit'] .ws > i { width: 32px; height: 32px; border-radius: 9px; display: grid; place-items: center; background: linear-gradient(140deg, #f0565b, #8c0e15); color: #fff; box-shadow: 0 0 18px rgba(240, 86, 91, .35); }
+[data-ref='orbit'] .ws small, [data-ref='orbit'] .nv-group, [data-ref='orbit'] .crumb span, [data-ref='orbit'] .crumb i, [data-ref='orbit'] .ph .sub, [data-ref='orbit'] .panel-h small, [data-ref='orbit'] .panel-h .meta, [data-ref='orbit'] .me small, [data-ref='orbit'] .side-card p, [data-ref='orbit'] .kpi .l, [data-ref='orbit'] .kpi .s, [data-ref='orbit'] .fn-h small, [data-ref='orbit'] .hx, [data-ref='orbit'] .hy, [data-ref='orbit'] .scale, [data-ref='orbit'] .vtl small { color: var(--t3); }
+[data-ref='orbit'] .nv { color: var(--t2); }
+[data-ref='orbit'] .nv[aria-current] { color: var(--t1); background: linear-gradient(90deg, rgba(240, 86, 91, .16), rgba(240, 86, 91, .02)); border-color: rgba(240, 86, 91, .25); }
+[data-ref='orbit'] .nv[aria-current] .ic { color: var(--brand-t); }
+[data-ref='orbit'] .bdg { background: rgba(240, 86, 91, .16); color: var(--brand-t); }
+[data-ref='orbit'] .side-card { background: linear-gradient(180deg, rgba(240, 86, 91, .1), rgba(255, 255, 255, .02)); border: 1px solid var(--line); }
+[data-ref='orbit'] .side-card .minibars rect { fill: var(--brand-t); opacity: .4; } [data-ref='orbit'] .side-card .minibars rect.hi { opacity: 1; }
+[data-ref='orbit'] .me { background: var(--s2); border: 1px solid var(--line); }
+[data-ref='orbit'] .top { border-bottom: 1px solid var(--line); padding-block: 12px; }
+[data-ref='orbit'] .search { background: var(--s2); border: 1px solid var(--line); color: var(--t3); min-width: 300px; }
+[data-ref='orbit'] .synced { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: var(--t3); padding: 0 10px; height: 32px; border-radius: 999px; border: 1px solid var(--line); }
+[data-ref='orbit'] .synced .ic { width: 14px; height: 14px; color: var(--ok); }
+[data-ref='orbit'] .page { padding-top: 22px; }
+[data-ref='orbit'] .ph h1 { font-size: 24px; }
+[data-ref='orbit'] .card, [data-ref='orbit'] .lot, [data-ref='orbit'] .cnt { background: linear-gradient(180deg, rgba(255, 255, 255, .04), rgba(255, 255, 255, .012)); border: 1px solid var(--line); border-radius: 16px; }
+[data-ref='orbit'][data-theme='light'] :is(.card, .lot, .cnt) { background: #fff; }
+[data-ref='orbit'] .card { padding: 18px 20px; }
+[data-ref='orbit'] .kpi { border-radius: 16px; padding: 16px 18px; cursor: default; }
+[data-ref='orbit'] button.kpi { cursor: pointer; }
+[data-ref='orbit'] .kpi .v { font-size: 24px; }
+[data-ref='orbit'] .kpi.on, [data-ref='orbit'] .kpi.hi, [data-ref='orbit'] .cnt.on { background: linear-gradient(150deg, #c81d26 0%, #6d0a10 100%); border-color: rgba(255, 120, 125, .45); box-shadow: 0 12px 40px rgba(200, 29, 38, .28), inset 0 1px 0 rgba(255, 255, 255, .18); color: #fff; }
+[data-ref='orbit'] :is(.kpi.on, .kpi.hi) :is(.l, .s), [data-ref='orbit'] .cnt.on span { color: rgba(255, 255, 255, .78); }
+[data-ref='orbit'] .cnt.on b { color: #fff; }
+[data-ref='orbit'] .kpi.on .pill, [data-ref='orbit'] .kpi.hi .pill { background: rgba(255, 255, 255, .18); color: #fff; }
+[data-ref='orbit'] .globe-card { padding: 22px 24px; background: radial-gradient(60% 70% at 80% 50%, rgba(240, 86, 91, .16), transparent 70%), linear-gradient(180deg, rgba(255, 255, 255, .04), rgba(255, 255, 255, .01)); }
+[data-ref='orbit'] .globe-card .hero-n { font-size: 38px; }
+[data-ref='orbit'] .chart .ln.a { stroke: var(--brand-t); }
+[data-ref='orbit'] .chart .s0 { stop-color: var(--brand-t); stop-opacity: .35; } [data-ref='orbit'] .chart .s1 { stop-color: var(--brand-t); stop-opacity: 0; }
+[data-ref='orbit'] .hero-s { color: var(--ok); font-size: 15px; }
+/* funil com volume: face de cima mais clara */
+[data-ref='orbit'] .fn-bar i { position: relative; background: linear-gradient(180deg, rgba(240, 86, 91, .85), rgba(120, 12, 18, .55)); box-shadow: 0 0 30px rgba(240, 86, 91, .18); }
+[data-ref='orbit'] .fn-bar i::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 10px; border-radius: 10px 10px 0 0; background: linear-gradient(180deg, rgba(255, 200, 200, .55), transparent); }
+[data-ref='orbit'] .fn:not(.on) .fn-bar i { background: linear-gradient(180deg, rgba(180, 184, 192, .38), rgba(90, 94, 102, .14)); box-shadow: none; }
+[data-ref='orbit'] .funnel:not(:has(.fn.on)) .fn .fn-bar i { background: linear-gradient(180deg, rgba(240, 86, 91, .85), rgba(120, 12, 18, .5)); }
+[data-ref='orbit'] .fn-conv { background: var(--ink); color: var(--t2); border: 1px solid var(--line2); }
+/* mapa de calor */
+[data-ref='orbit'] .hc { background: rgba(240, 86, 91, var(--a)); color: #fff; }
+[data-ref='orbit'] .hc.nil { background: var(--s2); }
+[data-ref='orbit'] .hc.cur { outline: 2px solid #fff; outline-offset: -2px; }
+[data-ref='orbit'][data-theme='light'] .hc { color: #fff; } [data-ref='orbit'][data-theme='light'] .hc.nil { background: var(--s2); }
+[data-ref='orbit'] .scale i { background: linear-gradient(90deg, rgba(240, 86, 91, .15), rgba(240, 86, 91, 1)); }
+[data-ref='orbit'] .tbl th { text-transform: uppercase; font-size: 10.5px; letter-spacing: .08em; }
+[data-ref='orbit'] .moment canvas { animation: globein 700ms var(--ease-out) both; }
+[data-ref='orbit'] .globe-card.moment { animation: none; }
+@keyframes globein { from { opacity: 0; transform: translateY(-50%) scale(.9); } }
+@media (hover: hover) and (pointer: fine) {
+  [data-ref='orbit'] .nv:not([aria-current]):hover { background: var(--s2); color: var(--t1); }
+  [data-ref='orbit'] .fn:hover .fn-bar i { filter: brightness(1.15); }
+  [data-ref='orbit'] button.hc:not(:disabled):hover { outline: 2px solid rgba(255, 255, 255, .6); outline-offset: -2px; }
+}
+@media (prefers-reduced-motion: reduce) { [data-ref='orbit'] .moment canvas { animation: none; } }
+[data-ref='orbit'] .frame { background: linear-gradient(90deg, #08090b 0 var(--sidecol), var(--line) var(--sidecol) calc(var(--sidecol) + 1px), transparent 0), #0b0c0f; }
+[data-ref='orbit'][data-theme='light'] .frame { background: linear-gradient(90deg, #eef0f3 0 var(--sidecol), var(--line) var(--sidecol) calc(var(--sidecol) + 1px), transparent 0), #f6f7f9; }
+[data-ref='orbit'] .side, [data-ref='orbit'][data-theme='light'] .side { background: none; border-right: 0; }
+/* tema claro: vermelho mais fundo e texto escuro nas células fracas (contraste 4,5:1) */
+[data-ref='orbit'][data-theme='light'] .hc { background: rgba(150, 12, 20, var(--a)); color: #fff; }
+[data-ref='orbit'][data-theme='light'] .hc.lo { color: #4a070b; }
+[data-ref='orbit'][data-theme='light'] .hc.cur { outline-color: #1c1d21; }

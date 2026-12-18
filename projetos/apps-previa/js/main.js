@@ -1,0 +1,104 @@
+import { $, $$, esc, icon, toast } from './ui.js';
+import { SHELLS, APPS, REFS } from './shell.js';
+import assertiva from './assertiva.js';
+import fluxo from './fluxo.js';
+import simulador from './simulador.js';
+
+const MODS = { assertiva, fluxo, simulador };
+const root = $('#app');
+const store = { get: (k, d) => { try { return localStorage.getItem(k) ?? d; } catch { return d; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch {} } };
+let cleanup = null, cur = {};
+
+function parse() {
+  const [a, r, s] = location.hash.slice(1).split('/');
+  const app = MODS[a] ? a : store.get('ap-app', 'fluxo');
+  const ref = REFS.some(x => x.id === r) ? r : store.get('ap-ref', 'resolva');
+  const screens = MODS[app].screens().filter(x => x.id);
+  const screen = screens.some(x => x.id === s) ? s : screens[0].id;
+  return { app, ref, screen };
+}
+
+function render() {
+  const st = parse(), mod = MODS[st.app], app = APPS.find(a => a.id === st.app);
+  const shellChanged = st.app !== cur.app || st.ref !== cur.ref;
+  store.set('ap-app', st.app); store.set('ap-ref', st.ref);
+  const want = `#${st.app}/${st.ref}/${st.screen}`;
+  if (location.hash !== want) history.replaceState(null, '', want);
+  cleanup?.(); cleanup = null;
+  document.documentElement.dataset.ref = st.ref;
+  document.documentElement.dataset.theme = store.get(`ap-theme-${st.ref}`, st.ref === 'synthex' ? 'light' : 'dark');
+  document.title = `${mod.title(st.screen)} · ${app.nome} · protótipo`;
+  const html = SHELLS[st.ref]({ app, screens: mod.screens(), screen: st.screen, title: mod.title(st.screen), tree: mod.tree?.(st.screen), sideCard: mod.sideCard?.(st.ref) || '' }).replaceAll('{ref}', st.ref);
+  const go = () => {
+    root.innerHTML = html;
+    const page = $('[data-page]', root);
+    page.classList.add('enter');
+    cleanup = mod.render(page, { ref: st.ref, screen: st.screen, rerender: render }) || null;
+    requestAnimationFrame(() => page.classList.add('entered'));
+    if (!shellChanged) page.focus({ preventScroll: true });
+    scrollTo(0, 0); $('.page', root)?.scrollTo?.(0, 0);
+  };
+  // troca de tela: fade curto da página; troca de app/referência: troca direta
+  const old = $('[data-page]', root);
+  if (old && !shellChanged && !matchMedia('(prefers-reduced-motion: reduce)').matches) { old.classList.add('leaving'); setTimeout(go, 120); } else go();
+  cur = st;
+  paintProto(st);
+}
+
+// ---------- barra do protótipo
+const proto = document.createElement('nav');
+proto.className = 'proto'; proto.setAttribute('aria-label', 'Protótipo');
+document.body.appendChild(proto);
+function paintProto(st) {
+  proto.innerHTML = `<span class="tag">Protótipo</span>
+    <div role="group" aria-label="App">${APPS.map(a => `<a href="#${a.id}/${st.ref}" aria-current="${a.id === st.app}">${esc(a.curto)}</a>`).join('')}</div>
+    <div role="group" aria-label="Referência">${REFS.map((r, i) => `<a href="#${st.app}/${r.id}/${st.screen}" aria-current="${r.id === st.ref}" title="${r.ref}">${i + 1} · ${esc(r.nome)}</a>`).join('')}</div>`;
+}
+
+// ---------- ações globais da moldura
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-act]'); if (!t) return;
+  const a = t.dataset.act;
+  if (a === 'hub') { e.preventDefault(); toast('No app real, volta para o Hub Previa.'); }
+  else if (a === 'theme') {
+    const next = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';
+    document.documentElement.dataset.theme = next; store.set(`ap-theme-${cur.ref}`, next);
+  }
+  else if (a === 'search') openPalette();
+  else if (a === 'apps') { e.preventDefault(); openPalette(); }
+  else if (a === 'user') toast('Usuário Exemplo · Administrador · Time IA');
+  else if (a === 'feedback') toast('Protótipo: a sugestão iria para o Time IA.');
+  else if (a === 'refresh') { toast('Dados atualizados às 10:47 (exemplo).'); }
+  else if (a === 'bell') toast('Sem avisos novos.');
+  else if (a === 'help') toast('Ajuda: cada número tem uma explicação ao passar o mouse.');
+  else if (a === 'noop') toast('Fora do escopo deste protótipo.');
+});
+
+// ---------- Ctrl K: telas e apps
+const pal = document.createElement('dialog');
+pal.className = 'palette'; pal.setAttribute('aria-label', 'Buscar');
+pal.innerHTML = `<div class="pbox"><label class="pfield">${icon('search')}<input type="text" placeholder="Ir para tela ou app" aria-label="Buscar tela ou app"></label><ul role="listbox"></ul></div>`;
+document.body.appendChild(pal);
+const pin = $('input', pal), pul = $('ul', pal);
+function items() {
+  return APPS.flatMap(a => MODS[a.id].screens().filter(s => s.id).map(s => ({ href: `#${a.id}/${cur.ref}/${s.id}`, label: `${s.label}`, sub: a.nome, icon: s.icon })));
+}
+function paintPal() {
+  const q = pin.value.trim().toLowerCase();
+  const list = items().filter(i => !q || (i.label + ' ' + i.sub).toLowerCase().includes(q));
+  pul.innerHTML = list.map((i, k) => `<li><a role="option" href="${i.href}" aria-selected="${k === 0}">${icon(i.icon)}<span><b>${esc(i.label)}</b><small>${esc(i.sub)}</small></span></a></li>`).join('') || '<li class="empty">Nada com esse nome.</li>';
+}
+function openPalette() { pin.value = ''; paintPal(); pal.showModal(); pin.focus(); }
+pin.addEventListener('input', paintPal);
+pin.addEventListener('keydown', e => { if (e.key === 'Enter') { $('a', pul)?.click(); } });
+pal.addEventListener('click', e => { if (e.target === pal || e.target.closest('a')) pal.close(); });
+addEventListener('keydown', e => {
+  if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); pal.open ? pal.close() : openPalette(); }
+});
+
+addEventListener('hashchange', render);
+render();
+
+// Mapa de calor: marca as células fracas (.lo) para o tema claro usar texto escuro nelas.
+const tagHeat = () => document.querySelectorAll('.hc:not(.nil)').forEach(c => c.classList.toggle('lo', parseFloat(c.style.getPropertyValue('--a')) < 0.65));
+new MutationObserver(tagHeat).observe(document.getElementById('app'), { childList: true, subtree: true }); tagHeat();

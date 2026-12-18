@@ -1,0 +1,100 @@
+/* ============ 2 · Névoa (REF-0262 Synthex) ============
+   Claro e arejado: névoa cinza-quente, vidro branco, números finos, pílulas grafite escuras e o vermelho Previa como acento. */
+[data-ref='synthex'] {
+  --bg: #e7e8ea; --s1: rgba(255, 255, 255, .55); --s2: rgba(255, 255, 255, .62); --s3: rgba(28, 29, 33, .07);
+  --line: rgba(28, 29, 33, .08); --line2: rgba(28, 29, 33, .16);
+  --t1: #1c1d21; --t2: #4a4c53; --t3: #7b7e86; --ink: #1c1d21; --ink-t: #f4f4f5; --brand-t: #b5121b;
+  --st-comercial: #8b8e96; --st-cobranca: #b68a3c; --st-tesouraria: #d07a2c; --st-assinatura: #5b7394; --st-pago: #23966b;
+  --ok: #23966b; --warn: #c46a1c;
+}
+[data-ref='synthex'][data-theme='dark'] {
+  --bg: #15161a; --s1: rgba(40, 42, 48, .55); --s2: rgba(255, 255, 255, .06); --s3: rgba(255, 255, 255, .1);
+  --line: rgba(255, 255, 255, .08); --line2: rgba(255, 255, 255, .16);
+  --t1: #eef0f2; --t2: #b9bcc3; --t3: #8a8d95; --ink: #eef0f2; --ink-t: #16171a; --brand-t: #f0565b; --ok: #4fc79a; --warn: #f5a35b;
+}
+[data-ref='synthex'] body {
+  font-weight: 400;
+  background:
+    radial-gradient(55% 45% at 0% 0%, rgba(181, 18, 27, .07), transparent 60%),
+    radial-gradient(60% 50% at 100% 0%, rgba(160, 170, 180, .35), transparent 60%),
+    linear-gradient(180deg, #d9dcdf 0%, #e9eaec 35%, #f4f4f5 100%);
+
+}
+[data-ref='synthex'][data-theme='dark'] body { background: radial-gradient(55% 45% at 0% 0%, rgba(181, 18, 27, .14), transparent 60%), linear-gradient(180deg, #1d1f24, #121316); }
+[data-ref='synthex'] .side { padding: 20px 18px; }
+[data-ref='synthex'] .brand { font-weight: 500; font-size: 14px; }
+[data-ref='synthex'] .sbox, [data-ref='synthex'] .tile, [data-ref='synthex'] .mini-btns button { background: rgba(255, 255, 255, .45); border: 1px solid rgba(255, 255, 255, .7); color: var(--t2); box-shadow: 0 6px 18px rgba(40, 44, 52, .06); }
+[data-ref='synthex'][data-theme='dark'] .sbox, [data-ref='synthex'][data-theme='dark'] .tile, [data-ref='synthex'][data-theme='dark'] .mini-btns button { background: var(--s2); border-color: var(--line); }
+[data-ref='synthex'] .sbox input { color: var(--t1); }
+[data-ref='synthex'] .tile[aria-current] { background: rgba(255, 255, 255, .85); color: var(--t1); }
+[data-ref='synthex'] .tile .ic { width: 20px; height: 20px; }
+[data-ref='synthex'] .t-h { color: var(--t3); font-weight: 400; }
+[data-ref='synthex'] .nv { color: var(--t2); font-weight: 400; position: relative; }
+[data-ref='synthex'] .nv[aria-current], [data-ref='synthex'] .nv[aria-pressed='true'] { color: var(--t1); font-weight: 500; background: rgba(255, 255, 255, .5); }
+[data-ref='synthex'] .nv[aria-current]::before, [data-ref='synthex'] .nv[aria-pressed='true']::before { content: ''; position: absolute; left: 2px; top: 8px; bottom: 8px; width: 4px; border-radius: 4px; background: var(--ink); }
+[data-ref='synthex'] .bdg { background: var(--ink); color: var(--ink-t); font-weight: 500; }
+[data-ref='synthex'] .menubar a { color: var(--t3); } [data-ref='synthex'] .menubar a[aria-current] { color: var(--t1); font-weight: 600; }
+[data-ref='synthex'] .sheet { background: linear-gradient(180deg, rgba(255, 255, 255, .5), rgba(255, 255, 255, .28)); border: 1px solid rgba(255, 255, 255, .75); box-shadow: 0 30px 70px rgba(40, 44, 52, .1); backdrop-filter: blur(18px); }
+[data-ref='synthex'][data-theme='dark'] .sheet { background: rgba(255, 255, 255, .03); border-color: var(--line); }
+[data-ref='synthex'] .top { padding: 22px 28px 6px; }
+[data-ref='synthex'] .top h1 { font-size: 24px; font-weight: 400; letter-spacing: -.01em; margin-left: 6px; }
+[data-ref='synthex'] .top .icon-btn { background: rgba(255, 255, 255, .6); border-color: rgba(255, 255, 255, .8); }
+[data-ref='synthex'] .pill-btn { display: inline-flex; align-items: center; gap: 8px; height: 38px; padding: 0 16px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, .8); background: rgba(255, 255, 255, .55); cursor: pointer; color: var(--t1); }
+[data-ref='synthex'] .page { padding: 6px 28px 110px; }
+[data-ref='synthex'] .ph h1 { font-weight: 400; font-size: 26px; }
+[data-ref='synthex'] .ph .sub, [data-ref='synthex'] .panel-h small, [data-ref='synthex'] .big-l > small, [data-ref='synthex'] .chart-t small, [data-ref='synthex'] .mets dt, [data-ref='synthex'] .mkpi .l, [data-ref='synthex'] .mkpi .s, [data-ref='synthex'] .stk > small, [data-ref='synthex'] .float-delta small, [data-ref='synthex'] .tbars small, [data-ref='synthex'] .arcwrap small { color: var(--t3); }
+[data-ref='synthex'] .glass, [data-ref='synthex'] .stk, [data-ref='synthex'] .peek, [data-ref='synthex'] .float-delta, [data-ref='synthex'] .mkpi, [data-ref='synthex'] .pcard, [data-ref='synthex'] .lot, [data-ref='synthex'] .cnt, [data-ref='synthex'] .panel, [data-ref='synthex'] .card {
+  background: linear-gradient(160deg, rgba(255, 255, 255, .7), rgba(255, 255, 255, .38)); border: 1px solid rgba(255, 255, 255, .85); box-shadow: 0 10px 30px rgba(40, 44, 52, .07), inset 0 1px 0 #fff; }
+[data-ref='synthex'][data-theme='dark'] :is(.glass, .stk, .peek, .float-delta, .mkpi, .pcard, .lot, .cnt, .panel, .card) { background: linear-gradient(160deg, rgba(255, 255, 255, .07), rgba(255, 255, 255, .02)); border-color: var(--line); box-shadow: none; }
+[data-ref='synthex'] .glass, [data-ref='synthex'] .panel, [data-ref='synthex'] .card { border-radius: 26px; padding: 22px 24px; }
+[data-ref='synthex'] .glass.big { padding: 26px 28px; }
+[data-ref='synthex'] .panel-h h2 { font-size: 17px; font-weight: 400; }
+[data-ref='synthex'] .lot { border-radius: 22px; }
+[data-ref='synthex'] .cnt { border-radius: 18px; }
+[data-ref='synthex'] .cnt.on { background: var(--ink); color: var(--ink-t); border-color: var(--ink); } [data-ref='synthex'] .cnt.on b { color: var(--ink-t); }
+[data-ref='synthex'] .peek { box-shadow: 0 14px 30px rgba(40, 44, 52, .14); background: #fff; }
+[data-ref='synthex'][data-theme='dark'] .peek { background: #2a2c32; }
+[data-ref='synthex'] .stk.on { background: rgba(255, 255, 255, .82); }
+[data-ref='synthex'] .stk.add { background: rgba(255, 255, 255, .45); }
+[data-ref='synthex'] .stk.add .ic { color: var(--t1); }
+[data-ref='synthex'] .stk.drop { color: var(--t3); }
+[data-ref='synthex'] .stk.drop.over { border-color: var(--brand-t); color: var(--t1); }
+[data-ref='synthex'] .stk.drop.ready { border-color: var(--t2); }
+[data-ref='synthex'] .datechip { background: var(--ink); color: var(--ink-t); border-color: var(--ink); height: 36px; padding: 0 16px; }
+[data-ref='synthex'] .fpill, [data-ref='synthex'] .qbox, [data-ref='synthex'] .seg, [data-ref='synthex'] .dchip { background: rgba(255, 255, 255, .55); border-color: rgba(255, 255, 255, .85); }
+[data-ref='synthex'][data-theme='dark'] :is(.fpill, .qbox, .seg, .dchip) { background: var(--s2); border-color: var(--line); }
+[data-ref='synthex'] .fpill.on { background: var(--ink); color: var(--ink-t); border-color: var(--ink); } [data-ref='synthex'] .fpill.on b { color: var(--ink-t); }
+[data-ref='synthex'] .seg button[aria-pressed='true'], [data-ref='synthex'] .seg button[aria-checked='true'] { background: var(--ink); color: var(--ink-t); }
+[data-ref='synthex'] .hero-n, [data-ref='synthex'] .mets dd, [data-ref='synthex'] .mkpi .v, [data-ref='synthex'] .float-delta b { font-weight: 300; }
+[data-ref='synthex'] .chart .ln.a { stroke: var(--t1); stroke-width: 1.4; }
+[data-ref='synthex'] .chart .dot { fill: var(--t1); }
+[data-ref='synthex'] .chart .hatch { stroke: var(--t2); opacity: .35; }
+[data-ref='synthex'] .float-delta { backdrop-filter: blur(10px); }
+[data-ref='synthex'] .dock { background: rgba(255, 255, 255, .6); border: 1px solid rgba(255, 255, 255, .9); box-shadow: 0 14px 34px rgba(40, 44, 52, .14); backdrop-filter: blur(16px); }
+[data-ref='synthex'][data-theme='dark'] .dock { background: rgba(40, 42, 48, .8); border-color: var(--line); }
+[data-ref='synthex'] .dock button { color: var(--t2); }
+[data-ref='synthex'] .dock button[aria-pressed='true'], [data-ref='synthex'] .dock button.on { background: #fff; color: var(--t1); box-shadow: 0 4px 12px rgba(40, 44, 52, .12); }
+[data-ref='synthex'][data-theme='dark'] .dock button[aria-pressed='true'], [data-ref='synthex'][data-theme='dark'] .dock button.on { background: var(--s3); }
+[data-ref='synthex'] .tbl th { font-weight: 400; }
+[data-ref='synthex'] .tbl .ced, [data-ref='synthex'] .pcard > b { font-weight: 500; }
+[data-ref='synthex'] .wait.who { background: var(--ink); color: var(--ink-t); border-color: var(--ink); } [data-ref='synthex'] .wait.who .ic { color: #f0565b; }
+[data-ref='synthex'] .btn.primary { background: var(--ink); color: var(--ink-t); }
+[data-ref='synthex'] .toast { background: var(--ink); color: var(--ink-t); }
+/* a pilha de abas: as miniaturas sobem para fora do cartão (o momento da página) */
+[data-ref='synthex'] .stack.moment { animation: none; }
+[data-ref='synthex'] .stack.moment .peek { animation: peek 700ms var(--ease-out) both; }
+[data-ref='synthex'] .stack.moment .stk:nth-child(3) .peek { animation-delay: 90ms; }
+@keyframes peek { from { opacity: 0; transform: translateY(34px) rotate(0deg); } }
+@media (hover: hover) and (pointer: fine) {
+  [data-ref='synthex'] .nv:not([aria-current]):hover, [data-ref='synthex'] .tile:hover { color: var(--t1); background: rgba(255, 255, 255, .55); }
+  [data-ref='synthex'] .stk:not(.drop):hover { background: rgba(255, 255, 255, .9); }
+  [data-ref='synthex'] .btn.primary:hover:not(:disabled) { background: #000; }
+  [data-ref='synthex'] .pcard:hover { background: rgba(255, 255, 255, .9); }
+}
+@media (prefers-reduced-motion: reduce) { [data-ref='synthex'] .stack.moment .peek { animation: none; } }
+/* tema escuro: estados ativos em vidro escuro (antes ficavam brancos com texto claro) */
+[data-ref='synthex'][data-theme='dark'] .tile[aria-current], [data-ref='synthex'][data-theme='dark'] .stk.on { background: rgba(255, 255, 255, .14); color: var(--t1); }
+[data-ref='synthex'][data-theme='dark'] .stk.add { background: rgba(255, 255, 255, .06); }
+@media (hover: hover) {
+  [data-ref='synthex'][data-theme='dark'] .stk:not(.drop):hover, [data-ref='synthex'][data-theme='dark'] .nv:not([aria-current]):hover, [data-ref='synthex'][data-theme='dark'] .tile:hover { background: rgba(255, 255, 255, .1); }
+}
