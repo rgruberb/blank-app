@@ -142,14 +142,14 @@ const PAGE = {
       <div class="ph-actions"><button class="btn ghost sm" data-sx="novo">${icon('refresh')}Recomeçar</button><button class="btn primary sm" data-sx="salvar">${icon('save')}Salvar simulação</button></div></header>
     <div class="sim-grid">
       <div class="sim-in">
-        <section class="panel"><div class="panel-h"><h2>Cliente</h2></div>${cedenteForm()}</section>
-        <section class="panel"><div class="panel-h"><h2>Títulos</h2><span class="pill t-ink" data-o="ntit"></span></div>${titulosForm()}</section>
+        <section class="panel rv"><div class="panel-h"><h2>Cliente</h2></div>${cedenteForm()}</section>
+        <section class="panel rv"><div class="panel-h"><h2>Títulos</h2><span class="pill t-ink" data-o="ntit"></span></div>${titulosForm()}</section>
         <section class="panel rv"><div class="panel-h"><h2>Simulações salvas</h2><span class="meta">${SIM_SALVAS.length}</span></div>${salvas()}</section>
       </div>
       <div class="sim-out">
         <section class="panel hero moment" data-o="hero"></section>
         <div data-o="avisos"></div>
-        <section class="panel"><div class="panel-h"><h2>Condições</h2><span class="meta">mexa aqui · o resultado muda na hora</span></div>${condForm()}</section>
+        <section class="panel rv"><div class="panel-h"><h2>Condições</h2><span class="meta">mexa aqui · o resultado muda na hora</span></div>${condForm()}</section>
       </div>
     </div>
     <section class="panel rv"><div class="panel-h"><h2>Detalhe da conta</h2><span class="meta">dia útil de cobrança, dias, deságio e custos</span></div><div data-o="detalhe"></div></section>`,
@@ -173,7 +173,7 @@ const PAGE = {
       <div class="ph-actions"><button class="btn ghost sm" data-sx="novo">Recomeçar</button><button class="btn primary sm" data-sx="salvar">${icon('save')}Salvar</button></div></header>
     <div class="og-top">
       <section class="card globe-card moment"><canvas data-globe aria-hidden="true"></canvas><div class="gc-in" data-o="hero"></div></section>
-      <section class="card"><div class="panel-h"><h2>Cliente e operação</h2></div>${cedenteForm()}</section>
+      <section class="card rv"><div class="panel-h"><h2>Cliente e operação</h2></div>${cedenteForm()}</section>
     </div>
     <div class="kpis5" data-o="kpis"></div>
     <div data-o="avisos"></div>

@@ -7,6 +7,7 @@ import { PROPOSTAS, ETAPAS, ETAPA, AREAS_FLUXO, GERENTES, EMPRESAS, HORAS, SERIE
 const f = { empresa: 'todas', gerente: 'todos', etapa: 'todas', area: 'todas', espera: 'todos', q: '', ordem: 'fluxo', view: 'tabela' };
 const ff = { status: 'todos', tipo: 'todos', q: '', solic: 'todos' };
 const sel = new Set(); // propostas marcadas na tabela
+const decididos = new Map(); // lotes aprovados/rejeitados nesta sessão (protótipo: só na tela)
 const nova = { step: 1, cedente: '', achados: [], marcados: new Set(), tipo: 'Prorrogação', novoVenc: '', motivo: '' };
 
 const AREA_CLS = { Comercial: 'comercial', Diretoria: 'diretoria', Tesouraria: 'tesouraria', Cobrança: 'cobranca', Assinatura: 'assinatura', Pago: 'pago', Fim: 'fim' };
@@ -19,12 +20,12 @@ function lista() {
   const l = PROPOSTAS.filter(p =>
     (f.empresa === 'todas' || p.empresa === f.empresa) && (f.gerente === 'todos' || p.gerente === f.gerente) &&
     (f.etapa === 'todas' || p.status === f.etapa) && (f.area === 'todas' || ETAPA[p.status].area === f.area) &&
-    (f.espera === 'todos' || ETAPA[p.status].quem === f.espera) &&
+    (f.espera === 'todos' || ETAPA[p.status].quem === f.espera) && (!f.aprov || p.aprovado > 0) &&
     (!q || `${p.cedente} ${p.gerente} ${p.id}`.toLowerCase().includes(q)));
   return f.ordem === 'parada' ? l.sort((a, b) => b.parada - a.parada) : l.sort((a, b) => ETAPAS.indexOf(ETAPA[a.status]) - ETAPAS.indexOf(ETAPA[b.status]) || b.parada - a.parada);
 }
 const soma = (l, k) => l.reduce((s, p) => s + p[k], 0);
-const filtrosAtivos = () => ['empresa', 'gerente', 'etapa', 'area', 'espera'].filter(k => !['todas', 'todos'].includes(f[k])).length + (f.q ? 1 : 0);
+const filtrosAtivos = () => ['empresa', 'gerente', 'etapa', 'area', 'espera'].filter(k => !['todas', 'todos'].includes(f[k])).length + (f.q ? 1 : 0) + (f.aprov ? 1 : 0);
 
 // ---------------- peças
 const statusPill = p => `<span class="stp ${stCls(p.status)}"><i></i>${esc(ETAPA[p.status].n ? ETAPA[p.status].n + ' · ' : '')}${esc(ETAPA[p.status].nome)}</span>`;
@@ -158,8 +159,8 @@ export default {
       const row = e.target.closest('[data-prop]'); if (row) { detalhe(PROPOSTAS.find(p => p.id === +row.dataset.prop)); return; }
       const fx = e.target.closest('[data-fx]'); if (!fx) return;
       const [k, v] = fx.dataset.fx.split(':');
-      if (['limpar', 'etapa', 'area', 'espera', 'emp', 'ordem'].includes(k)) { resetPage('fluxo'); if (ctx.ref !== 'synthex' && ctx.screen === 'fluxo' && fx.closest('.tabp') && naAba('resumo')) setTab('fluxo', 'propostas'); }
-      if (k === 'limpar') Object.assign(f, { empresa: 'todas', gerente: 'todos', etapa: 'todas', area: 'todas', espera: 'todos', q: '' });
+      if (['limpar', 'etapa', 'area', 'espera', 'emp', 'ordem', 'aprov'].includes(k)) { resetPage('fluxo'); if (ctx.ref !== 'synthex' && ctx.screen === 'fluxo' && fx.closest('.tabp') && naAba('resumo')) setTab('fluxo', 'propostas'); }
+      if (k === 'limpar') Object.assign(f, { empresa: 'todas', gerente: 'todos', etapa: 'todas', area: 'todas', espera: 'todos', q: '', aprov: false });
       else if (k === 'etapa') f.etapa = f.etapa === v ? 'todas' : v;
       else if (k === 'area') f.area = f.area === v ? 'todas' : v;
       else if (k === 'espera') f.espera = f.espera === v ? 'todos' : v;
@@ -168,6 +169,7 @@ export default {
       else if (k === 'view') f.view = v;
       else if (k === 'pop') { pop(fx, v); return; }
       else if (k === 'vazias') f.vazias = !f.vazias;
+      else if (k === 'aprov') f.aprov = !f.aprov;
       else return;
       paint();
     };
@@ -244,10 +246,10 @@ function fluxoResolva(page, ctx, paint) {
         <button class="btn ghost sm" data-prop="${p.id}">Ver proposta</button>${gerLink(p.id, 'Abrir no GER')}</li>`).join('')}</ul>`)}
     </section></div>` : `<div class="${tabCls('fluxo')}" role="tabpanel">
     <section class="panel"><div class="panel-h"><h2>Por etapa</h2><span class="meta">clique para filtrar</span></div>${etapasStrip()}</section>
-    <section class="panel"><div class="panel-h"><h2>Todas as propostas</h2><span class="meta">${l.length} de ${T.n}</span></div>
+    <section class="panel"><div class="panel-h"><h2>Todas as propostas</h2><span class="meta"><span data-tick="fx-n">${l.length}</span> de ${T.n}</span></div>
       <div class="toolbar">${buscaInput('Buscar cedente, gerente ou nº')}${filtroPills()}</div>${legendaEspera}
       ${tabelaPag(l, paint)}
-      <div class="totline"><span>Na tela <b class="num">${l.length}</b></span><span>Proposto <b class="num">${R$(soma(l, 'proposto'))}</b></span><span>Aprovado <b class="num">${R$(soma(l, 'aprovado'))}</b></span><span>Pago <b class="num">${R$(soma(l, 'pago'))}</b></span><span>Cob. simples <b class="num">${l.filter(p => p.status === 'simples').length}</b></span></div>
+      <div class="totline"><span>Na tela <b class="num" data-tick="fx-tela">${l.length}</b></span><span>Proposto <b class="num">${R$(soma(l, 'proposto'))}</b></span><span>Aprovado <b class="num">${R$(soma(l, 'aprovado'))}</b></span><span>Pago <b class="num">${R$(soma(l, 'pago'))}</b></span><span>Cob. simples <b class="num">${l.filter(p => p.status === 'simples').length}</b></span></div>
     </section></div>`}`;
   bindBusca(page, paint);
 }
@@ -330,11 +332,11 @@ function fluxoOrbit(page, ctx, paint) {
         <div class="gc-in"><p class="k">${icon('flow')}Proposto hoje <span class="pill t-brand">${hoje >= media ? '+' : ''}${pct((hoje / media - 1) * 100, 0)} vs média</span></p>
           <p class="hero-n num">${R$(T.proposto)}</p><p class="dim">${T.n} propostas · ${PROPOSTAS.filter(p => p.pago).length} já pagas</p>
           <a class="btn ghost sm" href="#" data-ger="FLUXO">Abrir o Fluxo no GER ${icon('ext')}</a></div></section>
-      <div class="og-r">
+      <div class="og-r rv">
         <div class="kpis3">
           <button class="card kpi ${f.espera === 'pessoa' ? 'on' : ''}" data-fx="espera:pessoa"><span class="l">Esperando pessoa <b class="pill t-brand">agir</b></span><b class="v num">${T.esperando}</b><span class="s">parada média ${dur(T.paradaMedia)}</span></button>
-          <div class="card kpi"><span class="l">Aprovado</span><b class="v num">${R$k(T.aprovado)}</b><span class="s">${pct(T.aprovado / T.proposto * 100, 0)} do proposto</span></div>
-          <div class="card kpi"><span class="l">Pago</span><b class="v num">${R$k(T.pago)}</b><span class="s">${PROPOSTAS.filter(p => p.pago).length} propostas</span></div>
+          <button class="card kpi ${f.aprov ? 'on' : ''}" data-fx="aprov" aria-pressed="${!!f.aprov}"><span class="l">Aprovado</span><b class="v num">${R$k(T.aprovado)}</b><span class="s">${pct(T.aprovado / T.proposto * 100, 0)} do proposto</span></button>
+          <button class="card kpi ${f.etapa === 'pago' ? 'on' : ''}" data-fx="etapa:pago" aria-pressed="${f.etapa === 'pago'}"><span class="l">Pago</span><b class="v num">${R$k(T.pago)}</b><span class="s">${PROPOSTAS.filter(p => p.pago).length} propostas</span></button>
         </div>
         <section class="card"><div class="panel-h"><h2>Entrada no fluxo</h2><span class="meta"><b class="hero-s num">+${R$k(hoje)}</b> até ${hm(NOW)}</span></div>
           ${lineChart({ w: 620, h: 150, series: [{ values: SERIE_DIA, cls: 'a' }, { values: SERIE_MEDIA, cls: 'b' }], labels: HORAS.map(h => `${h}h`), fmt: v => R$k(v).replace('R$ ', ''), yTicks: 3 })}</section>
@@ -357,9 +359,9 @@ function fluxoOrbit(page, ctx, paint) {
         <ol class="vtl">${ordem.slice(0, 5).map((a, i) => `<li class="st-${AREA_CLS[a]}"><i></i><b>${a}</b><span class="num">${dur(tempos[i])}</span><small>${PROPOSTAS.filter(p => ETAPA[p.status].area === a).length} agora</small></li>`).join('')}<li class="st-pago end"><i></i><b>Pago</b><span class="num">${dur(tempos.reduce((s, x) => s + x, 0))}</span><small>total médio</small></li></ol></section>
     </div></div>` : `<div class="${tabCls('fluxo')}" role="tabpanel">
     <section class="card"><div class="panel-h"><div><h2>Por etapa</h2><small>clique para filtrar</small></div></div>${etapasStrip()}</section>
-    <section class="card"><div class="panel-h"><div><h2>Propostas</h2><small>${l.length} de ${T.n}</small></div>${buscaInput('Buscar cedente, gerente ou nº')}</div>
+    <section class="card"><div class="panel-h"><div><h2>Propostas</h2><small><span data-tick="fx-n">${l.length}</span> de ${T.n}</small></div>${buscaInput('Buscar cedente, gerente ou nº')}</div>
       ${filtroPills()}${legendaEspera}${tabelaPag(l, paint)}
-      <div class="totline"><span>Na tela <b class="num">${l.length}</b></span><span>Proposto <b class="num">${R$(soma(l, 'proposto'))}</b></span><span>Aprovado <b class="num">${R$(soma(l, 'aprovado'))}</b></span><span>Pago <b class="num">${R$(soma(l, 'pago'))}</b></span><span>Cob. simples <b class="num">${l.filter(p => p.status === 'simples').length}</b></span></div></section></div>`}`;
+      <div class="totline"><span>Na tela <b class="num" data-tick="fx-tela">${l.length}</b></span><span>Proposto <b class="num">${R$(soma(l, 'proposto'))}</b></span><span>Aprovado <b class="num">${R$(soma(l, 'aprovado'))}</b></span><span>Pago <b class="num">${R$(soma(l, 'pago'))}</b></span><span>Cob. simples <b class="num">${l.filter(p => p.status === 'simples').length}</b></span></div></section></div>`}`;
   bindBusca(page, paint);
   const g = $('[data-globe]', page);
   return g ? globe(g) : null;
@@ -368,8 +370,8 @@ function fluxoOrbit(page, ctx, paint) {
 // ================= Fila de instruções (as 3 referências; o CSS da referência dá o visual)
 function fila(page, ctx, paint) {
   const q = ff.q.trim().toLowerCase();
-  const l = LOTES.filter(x => (ff.status === 'todos' || x.status === ff.status) && (ff.tipo === 'todos' || x.tipo === ff.tipo) && (ff.solic === 'todos' || x.solicitante === ff.solic) && (!q || `${x.cedente} ${x.solicitante} ${x.id} ${x.titulos.map(t => t.sacado).join(' ')}`.toLowerCase().includes(q)));
-  const cnt = id => LOTES.filter(x => x.status === id).length;
+  const l = LOTES.filter(x => !decididos.has(x.id) && (ff.status === 'todos' || x.status === ff.status) && (ff.tipo === 'todos' || x.tipo === ff.tipo) && (ff.solic === 'todos' || x.solicitante === ff.solic) && (!q || `${x.cedente} ${x.solicitante} ${x.id} ${x.titulos.map(t => t.sacado).join(' ')}`.toLowerCase().includes(q)));
+  const cnt = id => LOTES.filter(x => !decididos.has(x.id) && x.status === id).length;
   const stTone = { simulacao: 't-gray', ag_dir: 't-brand', ag_cob: 't-amber', diverg: 't-amber', rej_dir: 't-gray', rej_cob: 't-gray', exec: 't-green' };
   const stName = Object.fromEntries(FILA_STATUS.map(x => [x.id, x.nome]));
   const pg = pager('fila', l, 5, paint);
@@ -381,8 +383,8 @@ function fila(page, ctx, paint) {
     <header class="ph">${ctx.ref === 'resolva' ? `<p class="eyebrow">Previa · Instruções</p>` : ''}<div><h1>${ctx.ref === 'resolva' ? 'Pedidos esperando decisão.' : 'Fila de instruções'}</h1><p class="sub">Prorrogação, abatimento, quitação, baixa e protesto. Seguem para a Diretoria e depois para a Cobrança.</p></div>
       <div class="ph-actions"><a class="btn primary sm" href="#fluxo/${ctx.ref}/nova">${icon('plus')}Nova solicitação</a></div></header>
     <div class="counters ${ctx.ref === 'orbit' ? 'kpis-row' : ''}" role="group" aria-label="Status">
-      <button class="cnt ${ff.status === 'todos' ? 'on' : ''}" data-ff="status:todos"><span>Todos</span><b class="num">${LOTES.length}</b></button>
-      ${FILA_STATUS.map(s => `<button class="cnt ${ff.status === s.id ? 'on' : ''} ${cnt(s.id) ? '' : 'zero'}" data-ff="status:${s.id}" aria-pressed="${ff.status === s.id}"><span>${s.nome}</span><b class="num">${cnt(s.id)}</b></button>`).join('')}
+      <button class="cnt ${ff.status === 'todos' ? 'on' : ''}" data-ff="status:todos"><span>Todos</span><b class="num" data-tick="ff-todos">${LOTES.length - decididos.size}</b></button>
+      ${FILA_STATUS.map(s => `<button class="cnt ${ff.status === s.id ? 'on' : ''} ${cnt(s.id) ? '' : 'zero'}" data-ff="status:${s.id}" aria-pressed="${ff.status === s.id}"><span>${s.nome}</span><b class="num" data-tick="ff-${s.id}">${cnt(s.id)}</b></button>`).join('')}
     </div>
     ${heat}
     <div class="toolbar"><label class="qbox">${icon('search')}<span class="sr">Buscar</span><input type="search" placeholder="Cedente, sacado, CNPJ, solicitante ou nº do lote" value="${esc(ff.q)}" data-fq></label>
@@ -390,7 +392,7 @@ function fila(page, ctx, paint) {
       <button class="fpill press ${ff.solic !== 'todos' ? 'on' : ''}" data-ff="solic" aria-haspopup="menu">${icon('user')}Solicitante${ff.solic !== 'todos' ? `: <b>${esc(ff.solic)}</b>` : ''}${icon('chev')}</button>
       <button class="fpill press" data-ff="criada" aria-haspopup="menu">${icon('clock')}Criadas hoje${icon('chev')}</button><button class="link" data-ff="hist">Histórico completo</button></div>
     <div class="lots">${l.length ? pg.items.map(x => `
-      <article class="lot rv">
+      <article class="lot rv" data-lot="${x.id}">
         <header><div><p class="k">Lote ${x.id} · ${hm(x.criada)} · por ${esc(x.solicitante)}</p><h3>${esc(x.tipo)} · ${x.titulos.length} título${x.titulos.length > 1 ? 's' : ''} · ${esc(x.cedente)}</h3></div><span class="lot-r"><span class="pill ${stTone[x.status]}">${esc(stName[x.status])}</span><button class="btn ghost sm" data-ff="abrir:${x.id}">Abrir ${icon('chevr')}</button></span></header>
         <div class="lot-meta"><span>Total <b class="num">${R$(x.total)}</b></span><span>Custo estimado <b class="num">${R$(x.custo)}</b></span>
           <span class="pill ${x.mercadoria ? 't-green' : 't-amber'}">mercadoria ${x.mercadoria ? 'entregue' : 'não entregue'}</span><span class="pill t-ink">${x.conf === 'oposição' ? 'oposição' : 'confirmado por e-mail'}</span>
@@ -402,7 +404,14 @@ function fila(page, ctx, paint) {
   page.onclick = e => {
     const b = e.target.closest('[data-ff]'); if (!b) return;
     const [k, v] = b.dataset.ff.split(':');
-    if (k === 'abrir') { loteDetalhe(LOTES.find(x => x.id === +v), stName, stTone); return; }
+    if (k === 'abrir') { loteDetalhe(LOTES.find(x => x.id === +v), stName, stTone, (id, ap) => {
+      // o lote sai da fila e os de baixo sobem (FLIP); nada é gravado
+      decididos.set(id, ap); const el = $(`[data-lot="${id}"]`, page), still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const done = () => { const before = new Map($$('[data-lot]', page).map(e => [e.dataset.lot, e.getBoundingClientRect().top])); paint();
+        if (!still) $$('[data-lot]', page).forEach(e => { const t = before.get(e.dataset.lot); if (t != null) { const dy = t - e.getBoundingClientRect().top; if (dy) e.animate([{ transform: `translateY(${dy}px)` }, { transform: 'none' }], { duration: 240, easing: 'cubic-bezier(.2, .8, .2, 1)' }); } });
+        toast(`Lote ${id} ${ap ? 'aprovado' : 'rejeitado'}. Protótipo: saiu só desta tela; nada foi gravado no GER.`); };
+      if (el && !still) el.animate([{ opacity: 1, transform: 'none' }, { opacity: 0, transform: 'translateX(24px) scale(.98)' }], { duration: 220, easing: 'cubic-bezier(.4, 0, 1, 1)', fill: 'forwards' }).finished.then(done); else done();
+    }); return; }
     if (k === 'solic') { popMenu(b, [{ v: 'todos', label: 'Todos os solicitantes' }, ...[...new Set(LOTES.map(x => x.solicitante))].map(n => ({ v: n, label: n, n: LOTES.filter(x => x.solicitante === n).length }))].map(o => ({ ...o, on: ff.solic === o.v })), n => { ff.solic = n; resetPage('fila'); paint(); }); return; }
     if (k === 'criada') { popMenu(b, [{ v: 'hoje', label: 'Criadas hoje', on: true }, { v: '7', label: 'Últimos 7 dias' }, { v: '30', label: 'Últimos 30 dias' }, { v: 'datas', label: 'Escolher datas…' }], n => { if (n !== 'hoje') toast('Protótipo: só há pedidos de hoje. No app real, busca o período.'); }); return; }
     if (k !== 'hist') resetPage('fila');
@@ -417,11 +426,11 @@ function fila(page, ctx, paint) {
 const tituloSt = st => st === 'exec' ? '<span class="pill t-green">executado</span>' : st.startsWith('rej') ? '<span class="pill t-gray">rejeitado</span>' : st === 'diverg' ? '<span class="pill t-amber">divergente</span>' : st === 'simulacao' ? '<span class="pill t-gray">simulação</span>' : '<span class="pill t-ink">aguardando</span>';
 
 // detalhe do lote: por onde passou, títulos e decisão (perfil Administrador)
-function loteDetalhe(x, stName, stTone) {
+function loteDetalhe(x, stName, stTone, onDecide) {
   const ordem = ['criada', 'ag_dir', 'ag_cob', 'exec'], idx = x.status === 'exec' ? 3 : x.status === 'ag_cob' || x.status === 'rej_cob' ? 2 : x.status === 'ag_dir' || x.status === 'rej_dir' || x.status === 'diverg' ? 1 : 0;
   const passos = [['Criada', `por ${x.solicitante} · ${hm(x.criada)}`], ['Diretoria', idx > 1 ? 'aprovou' : x.status === 'rej_dir' ? 'rejeitou' : 'decide agora'], ['Cobrança', idx > 2 ? 'executou no GER' : x.status === 'rej_cob' ? 'rejeitou' : idx === 2 ? 'executa agora' : 'depois da Diretoria'], ['Executada', idx > 2 ? 'feito no GER' : '—']];
   const decide = ['ag_dir', 'ag_cob'].includes(x.status);
-  drawer(`<header class="dr-h"><div><p class="k">Lote ${x.id} · ${esc(x.tipo)}</p><h2>${esc(x.cedente)}</h2><p class="meta"><span class="pill ${stTone[x.status]}">${esc(stName[x.status])}</span></p></div><button class="icon-btn press" data-close aria-label="Fechar">${icon('x')}</button></header>
+  const dr = drawer(`<header class="dr-h"><div><p class="k">Lote ${x.id} · ${esc(x.tipo)}</p><h2>${esc(x.cedente)}</h2><p class="meta"><span class="pill ${stTone[x.status]}">${esc(stName[x.status])}</span></p></div><button class="icon-btn press" data-close aria-label="Fechar">${icon('x')}</button></header>
     <div class="dr-b">
       <div class="dr-kpis"><div><span>Total</span><b class="num">${R$(x.total)}</b></div><div><span>Custo estimado</span><b class="num">${R$(x.custo)}</b></div><div><span>Títulos</span><b class="num">${x.titulos.length}</b></div><div><span>c/c devedor</span><b class="num">${x.ccDevedor ? R$(x.ccDevedor) : '—'}</b></div></div>
       <section><h3>Por onde o pedido passou</h3><ol class="tl">${passos.map(([n, d], i) => `<li class="${i === idx ? 'now' : ''} ${i <= idx ? 'st-pago' : ''}"><time>${i < idx || i === 0 ? hm(x.criada) : ''}</time><i></i><div><b>${n}</b><small>${esc(d)}</small></div></li>`).join('')}</ol></section>
@@ -431,7 +440,7 @@ function loteDetalhe(x, stName, stTone) {
     </div>`, { label: `Lote ${x.id}`, wide: true, onOpen: d => d.addEventListener('click', async e => {
       const b = e.target.closest('[data-lx]'); if (!b) return;
       const ap = b.dataset.lx === 'aprovar';
-      if (await ask({ title: ap ? 'Aprovar o pedido?' : 'Rejeitar o pedido?', text: ap ? `O lote ${x.id} segue para a ${x.status === 'ag_dir' ? 'Cobrança' : 'execução no GER'}.` : `O lote ${x.id} volta para ${x.solicitante} com a rejeição.`, yes: ap ? 'Aprovar' : 'Rejeitar', danger: !ap })) toast('Protótipo: nada foi gravado.');
+      if (await ask({ title: ap ? 'Aprovar o pedido?' : 'Rejeitar o pedido?', text: ap ? `O lote ${x.id} segue para a ${x.status === 'ag_dir' ? 'Cobrança' : 'execução no GER'}.` : `O lote ${x.id} volta para ${x.solicitante} com a rejeição.`, yes: ap ? 'Aprovar' : 'Rejeitar', danger: !ap })) { dr.close(); setTimeout(() => onDecide?.(x.id, ap), 160); }
     }) });
 }
 

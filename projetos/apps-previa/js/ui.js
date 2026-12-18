@@ -151,10 +151,19 @@ export const setTab = (key, v) => { TB[key] = v; };
 let FRESH = null;
 /** classe do painel da aba: fade de 150ms só na troca de aba */
 export const tabCls = key => `tabp ${FRESH === key ? 'fade' : ''}`;
+// contagem que muda com um filtro rola para o novo valor (só contagens, nunca valor em reais)
+const TK = new Map();
+export function ticks(root = document) {
+  root.querySelectorAll('[data-tick]').forEach(el => {
+    const k = el.dataset.tick, v = el.textContent.trim();
+    if (TK.has(k) && TK.get(k) !== v && !el.classList.contains('tick')) { el.classList.add('tick'); if (TK.get(k) !== undefined) el.dataset.dir = +v < +TK.get(k) ? 'down' : 'up'; }
+    TK.set(k, v);
+  });
+}
 export function tabBar(key, items, def, repaint) {
   RP['tb:' + key] = repaint;
   const cur = tab(key, def);
-  return `<div class="tabs ptabs" role="tablist">${items.map(t => `<button role="tab" aria-selected="${cur === t.v}" tabindex="${cur === t.v ? 0 : -1}" data-tab="${key}:${t.v}">${esc(t.label)}${t.n != null ? ` <small class="num">${t.n}</small>` : ''}</button>`).join('')}</div>`;
+  return `<div class="tabs ptabs" role="tablist">${items.map(t => `<button role="tab" aria-selected="${cur === t.v}" tabindex="${cur === t.v ? 0 : -1}" data-tab="${key}:${t.v}">${esc(t.label)}${t.n != null ? ` <small class="num" data-tick="tb:${key}:${t.v}">${t.n}</small>` : ''}</button>`).join('')}</div>`;
 }
 document.addEventListener('click', e => {
   const m = e.target.closest('[data-mw-btn]');

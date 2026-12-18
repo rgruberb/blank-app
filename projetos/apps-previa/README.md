@@ -76,4 +76,13 @@ As rotas usam hash, no formato `#app/direção/tela`. Exemplo: `#simulador/orbit
   - o ✓ do arquivo pronto aparece com um pop;
   - o cenário B entra deslizando.
 - **Hover:** cartões clicáveis sobem 2 px.
+- **Contagens:** quando um filtro muda uma contagem (aba Propostas, "Na tela", contadores da Fila), o número rola para o novo valor. Valores em reais não animam.
+- **Fila:** ao aprovar ou rejeitar um lote no detalhe, ele sai da lista e os de baixo sobem. É só nesta tela; recarregar traz de volta.
+- **Névoa:** os atalhos do menu se reordenam arrastando (ou com Alt+← / Alt+→), e a ordem fica salva.
 - Tudo respeita `prefers-reduced-motion`.
+
+## Cards nivelados
+
+- Cards lado a lado têm a mesma altura e as mesmas bordas de cima e de baixo; o rodapé de cada card fica na base.
+- Nenhum card anima sozinho: quando um card da linha entra com movimento, os vizinhos entram junto.
+- Os cartões "espiando" da Névoa ficam acima da linha de propósito.

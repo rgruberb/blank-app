@@ -89,7 +89,7 @@ const PAGES = {
     <header class="ph"><div><h1>Motor de inclusão de grupos</h1><p class="sub">Cliente TXT do WinFact → layout do cliente com os grupos de sacados.</p></div></header>
     <div class="og-top">
       <section class="card globe-card moment"><canvas data-globe aria-hidden="true"></canvas><div class="gc-in"><p class="k">${icon('upload')}Linhas no mês <span class="pill t-brand">${mes.length} execuções</span></p><p class="hero-n num">${N(mes.reduce((s, h) => s + h.linhas, 0))}</p><p class="dim">${N(mes.reduce((s, h) => s + h.incluidos, 0))} sacados incluídos em grupos</p></div></section>
-      <section class="card up-card"><div class="panel-h"><h2>Processar agora</h2><span class="meta" data-o="cnt"></span></div>${dropzone()}<div data-o="files"></div><div data-o="acts"></div></section>
+      <section class="card up-card rv"><div class="panel-h"><h2>Processar agora</h2><span class="meta" data-o="cnt"></span></div>${dropzone()}<div data-o="files"></div><div data-o="acts"></div></section>
     </div>
     <section class="card rv"><div class="panel-h"><div><h2>Última execução</h2><small>${dmy(last.quando)} ${hm(last.quando)} · ${esc(last.por)} · ${last.seg}s</small></div><span class="meta">incluídos / lidas <b class="num">${pct(last.incluidos / last.linhas * 100, 1)}</b></span></div>
       <div class="funnel">${fun.map(([l, v], i) => `<div class="fn ${i === 3 ? 'on' : ''}"><span class="fn-h"><small>${l}</small><b class="num">${N(v)}</b></span><span class="fn-bar" style="--h:${v / fun[0][1] * 100}%"><i></i></span></div>${i < 3 ? `<span class="fn-conv">${pct(fun[i + 1][1] / v * 100, 0)}</span>` : ''}`).join('')}</div></section>

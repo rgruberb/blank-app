@@ -1,4 +1,4 @@
-import { $, $$, esc, icon, toast, ask, popMenu, inkTabs } from './ui.js';
+import { $, $$, esc, icon, toast, ask, popMenu, inkTabs, ticks } from './ui.js';
 import { SHELLS, APPS, REFS } from './shell.js';
 import assertiva from './assertiva.js';
 import fluxo from './fluxo.js';
@@ -101,7 +101,7 @@ render();
 
 // Mapa de calor: marca as células fracas (.lo) para o tema claro usar texto escuro nelas.
 const tagHeat = () => document.querySelectorAll('.hc:not(.nil)').forEach(c => c.classList.toggle('lo', parseFloat(c.style.getPropertyValue('--a')) < 0.65));
-new MutationObserver(() => { tagHeat(); inkTabs(); }).observe(document.getElementById('app'), { childList: true, subtree: true }); tagHeat(); inkTabs();
+new MutationObserver(() => { tagHeat(); inkTabs(); ticks(); tileOrder(); }).observe(document.getElementById('app'), { childList: true, subtree: true }); tagHeat(); inkTabs(); ticks(); tileOrder();
 
 
 // ---------- menu lateral recolhível (« / »)
@@ -155,3 +155,33 @@ function userMenu(anchor) {
     if (v === 'sair' && await ask({ title: 'Sair do Hub Previa?', text: 'Você volta para a tela de entrada. Simulações não salvas se perdem.', yes: 'Sair', danger: true })) toast('Protótipo: a sessão não foi encerrada.');
   });
 }
+
+// ---------- Névoa: atalhos do menu reordenam arrastando (ou Alt+← / Alt+→), com FLIP; a ordem fica salva por app
+function TKEY() { return 'ap-tiles-' + (location.hash.slice(1).split('/')[0] || 'fluxo'); }
+function flip(box, fn) {
+  const els = [...box.children], before = new Map(els.map(e => [e, e.getBoundingClientRect()]));
+  fn();
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  els.forEach(e => { const a = before.get(e), b = e.getBoundingClientRect(), dx = a.left - b.left, dy = a.top - b.top; if (dx || dy) e.animate([{ transform: `translate(${dx}px, ${dy}px)` }, { transform: 'none' }], { duration: 220, easing: 'cubic-bezier(.2, .8, .2, 1)' }); });
+}
+function saveTiles(box) { localStorage.setItem(TKEY(), JSON.stringify([...box.children].map(t => t.getAttribute('href').split('/').pop()))); }
+function tileOrder() {
+  const box = document.querySelector('.tiles'); if (!box || box.dataset.ord) return;
+  box.dataset.ord = '1';
+  const ord = JSON.parse(localStorage.getItem(TKEY()) || '[]');
+  [...box.children].sort((a, b) => ord.indexOf(a.getAttribute('href').split('/').pop()) - ord.indexOf(b.getAttribute('href').split('/').pop())).forEach(t => box.appendChild(t));
+  [...box.children].forEach(t => { t.draggable = true; t.title = (t.title || '') .replace(/ · arraste.*$/, '') + ' · arraste para reordenar'; });
+}
+let dragT = null;
+document.addEventListener('dragstart', e => { const t = e.target.closest?.('.tiles .tile'); if (!t) return; dragT = t; t.classList.add('dragging'); e.dataTransfer.effectAllowed = 'move'; });
+document.addEventListener('dragover', e => {
+  const t = e.target.closest?.('.tiles .tile'); if (!dragT || !t || t === dragT) { if (dragT) e.preventDefault(); return; }
+  e.preventDefault(); const box = t.parentElement, after = [...box.children].indexOf(dragT) < [...box.children].indexOf(t);
+  flip(box, () => box.insertBefore(dragT, after ? t.nextSibling : t));
+});
+document.addEventListener('dragend', () => { if (!dragT) return; dragT.classList.remove('dragging'); saveTiles(dragT.parentElement); dragT = null; });
+document.addEventListener('keydown', e => {
+  const t = e.target.closest?.('.tiles .tile'); if (!t || !e.altKey || !['ArrowLeft', 'ArrowRight'].includes(e.key)) return;
+  e.preventDefault(); const box = t.parentElement, sib = e.key === 'ArrowLeft' ? t.previousElementSibling : t.nextElementSibling; if (!sib) return;
+  flip(box, () => box.insertBefore(t, e.key === 'ArrowLeft' ? sib : sib.nextSibling)); saveTiles(box); t.focus();
+});

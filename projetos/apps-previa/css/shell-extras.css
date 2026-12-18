@@ -174,7 +174,8 @@
 @media (prefers-reduced-motion: reduce) { .fmt[open] ul { animation: none; } }
 
 /* ---------- Simulador: a data e o sacado cabem inteiros na linha do título */
-.trows .tr { grid-template-columns: 22px minmax(92px, 1fr) minmax(142px, 1fr) minmax(0, 1.2fr) 30px; }
+.trows .tr { grid-template-columns: 18px minmax(88px, .9fr) minmax(136px, 1fr) minmax(124px, 1.35fr) 28px; gap: 6px; }
+.trows input { font-size: 14px; }
 .trows input { padding: 0 10px; }
 .trows input[type=date] { padding-right: 6px; font-variant-numeric: tabular-nums; }
 .tabs + .tabp { margin-top: 14px; }
@@ -210,3 +211,38 @@
 .fmt ul { padding-left: 16px; }
 .fmt li { overflow-wrap: anywhere; }
 .stk .fmt { align-self: stretch; }
+
+/* ---------- cards lado a lado no mesmo nível */
+/* Névoa: os cartões da pilha acompanham a altura do maior (o conteúdo fica embaixo, o "peek" em cima) */
+.stack { align-items: stretch; }
+/* Seda, Simulador: as duas colunas terminam juntas (o último painel de cada uma estica) */
+.sim-grid { align-items: stretch; }
+.sim-in, .sim-out { display: flex; flex-direction: column; gap: 18px; }
+.sim-in > :last-child, .sim-out > :last-child { flex: 1; }
+
+/* ---------- nenhum card anima sozinho: a pilha da Névoa entra inteira, o "peek" sobe por cima */
+[data-ref='synthex'] .stack.moment > .stk { animation: stkin 400ms var(--ease-out) both; }
+[data-ref='synthex'] .stack.moment > .stk:nth-child(2) { animation-delay: 40ms; }
+[data-ref='synthex'] .stack.moment > .stk:nth-child(3) { animation-delay: 80ms; }
+[data-ref='synthex'] .stack.moment > .stk:nth-child(4) { animation-delay: 120ms; }
+@keyframes stkin { from { opacity: 0; transform: translateY(8px); } }
+.quiet .stack.moment > .stk { animation: none !important; }
+@media (prefers-reduced-motion: reduce) { [data-ref='synthex'] .stack.moment > .stk { animation: none; } }
+
+/* ---------- contagem que muda com o filtro rola para o novo valor */
+.tick { display: inline-block; animation: tickup 260ms var(--ease-out) both; }
+.tick[data-dir='down'] { animation-name: tickdn; }
+@keyframes tickup { from { opacity: 0; transform: translateY(45%); } }
+@keyframes tickdn { from { opacity: 0; transform: translateY(-45%); } }
+/* atalho sendo arrastado (Névoa) */
+.tiles .tile.dragging { opacity: .5; }
+.tiles .tile { -webkit-user-drag: element; }
+@media (prefers-reduced-motion: reduce) { .tick { animation: none; } }
+/* painel estreito: o sacado desce para uma 2ª linha do mesmo título, em vez de cortar o nome */
+.trows { container: trows / inline-size; }
+@container trows (max-width: 460px) {
+  .trows .tr { grid-template-columns: 18px minmax(0, 1fr) minmax(136px, 1fr) 28px; row-gap: 6px; }
+  .trows .tr > [data-t$=':sacado'] { grid-column: 2 / 4; grid-row: 2; }
+  .trows .tr.th > span:nth-child(4) { display: none; }
+  .trows .tr:not(.th) + .tr { padding-top: 6px; border-top: 1px dashed var(--line); }
+}
