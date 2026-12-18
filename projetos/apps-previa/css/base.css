@@ -367,3 +367,25 @@ dialog[open] .ask-box { animation: pop var(--dur-modal) var(--ease-out); }
   .moment, dialog[open] .ask-box, .palette[open] .pbox, .drawer[open] .dr, .drawer.closing .dr { animation: none; }
   .press:active, .btn:active { transform: none; }
 }
+
+/* ---------- mostrar mais (fade na borda de baixo), paginação e abas de página ---------- */
+.mw:not(.open) [data-mx] { display: none; }
+.mw:not(.open) .mw-body { -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 56px), transparent); mask-image: linear-gradient(to bottom, #000 calc(100% - 56px), transparent); }
+.mw.open [data-mx] { animation: mxin 150ms var(--ease-out) both; }
+@keyframes mxin { from { opacity: 0; } }
+.mw-btn { display: flex; align-items: center; justify-content: center; gap: 6px; width: 100%; height: 36px; margin-top: 4px; border: 0; border-radius: 10px; background: none; color: var(--t2); font: 600 13px/1 var(--font); cursor: pointer; transition: background var(--dur-hover), color var(--dur-hover); }
+.mw-btn .ic { width: 16px; height: 16px; transition: transform 150ms var(--ease-out); }
+.mw.open .mw-btn .ic { transform: rotate(180deg); }
+.mw-btn:focus-visible { outline: 2px solid var(--brand-t); outline-offset: 2px; }
+.pager { display: flex; align-items: center; justify-content: flex-end; gap: 4px; margin-top: 12px; }
+.pager .pg-info { margin-right: auto; color: var(--t2); font-size: 13px; }
+.pager .pg { min-width: 32px; height: 32px; padding: 0 8px; border-radius: 9px; border: 1px solid transparent; background: none; color: var(--t2); font: 600 13px/1 var(--font); cursor: pointer; font-variant-numeric: tabular-nums; }
+.pager .pg[aria-current] { background: var(--t1); color: var(--bg); }
+.pager .icon-btn:disabled { opacity: .35; cursor: default; }
+.ptabs { margin: 2px 0 -2px; }
+.ptabs small { margin-left: 4px; padding: 1px 7px; border-radius: 99px; background: var(--s3); color: var(--t2); font-size: 11.5px; font-weight: 600; }
+.tabp { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; }
+.tabp.fade { animation: mxin 150ms var(--ease-out) both; }
+.quiet .moment, .quiet .moment canvas, .quiet .moment .peek { animation: none !important; }
+@media (hover: hover) { .mw-btn:hover { background: var(--s2); color: var(--t1); } .pager .pg:not([aria-current]):hover { background: var(--s2); color: var(--t1); } }
+@media (prefers-reduced-motion: reduce) { .mw.open [data-mx], .tabp.fade { animation: none; } .mw-btn .ic { transition: none; } }

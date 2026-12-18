@@ -32,3 +32,10 @@ As rotas usam hash, no formato `#app/direção/tela`. Exemplo: `#simulador/orbit
 - **Ações sem efeito real:** publicar recado, enviar aprovação, salvar simulação e processar arquivos pedem confirmação e terminam num aviso "Protótipo: nada foi…".
 - **Conta do Simulador:** segue a regra do GER. Cobrança no próximo dia útil, deságio pro rata, TAC por faixa, prazo médio ponderado e taxa cheia.
 - **Movimento:** perfil Médio. Navegação com fade/slide, 1 reveal por seção e 1 momento por página. Com `prefers-reduced-motion` ativo, sobra só o fade.
+
+## Telas longas
+
+- **Abas:** o Fluxo do dia tem as abas Resumo e Propostas. Nas direções Seda e Órbita, clicar num gráfico do Resumo filtra e leva para Propostas. O Simulador junta Título a título, Custos fixos e Composição num painel de 3 abas.
+- **Mostrar mais:** listas a partir de 6 itens mostram 3 a 4, com fade embaixo. Nos lotes da Fila, os títulos colapsam a partir de 4.
+- **Paginação:** tabelas e listas com mais de 10 itens. Propostas e Histórico vêm de 10 em 10, cartões de 12 em 12 e lotes da Fila de 5 em 5.
+- Filtros e busca voltam para a página 1. Repintar a mesma tela não repete o reveal nem o momento.

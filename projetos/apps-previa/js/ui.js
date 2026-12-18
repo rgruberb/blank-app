@@ -37,6 +37,7 @@ const P = {
   x: '<path d="M6 6l12 12M18 6 6 18"/>',
   chev: '<path d="m6 9 6 6 6-6"/>',
   chevr: '<path d="m9 6 6 6-6 6"/>',
+  chevl: '<path d="m15 6-6 6 6 6"/>',
   back: '<path d="M19 12H5M11 6l-6 6 6 6"/>',
   ext: '<path d="M7 17 17 7"/><path d="M9 7h8v8"/>',
   search: '<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/>',
@@ -106,10 +107,80 @@ export function drawer(html, { label, wide = false, onOpen } = {}) {
 // ---------- reveal discreto: uma vez por seção, sem cascata
 let io;
 export function reveal(root) {
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  // Repintura da mesma tela (filtro, aba, página): nada de reveal nem momento de novo, só aparece.
+  const again = root.dataset.seen === location.hash;
+  root.dataset.seen = location.hash;
+  root.classList.toggle('quiet', again);
+  if (again || matchMedia('(prefers-reduced-motion: reduce)').matches) { $$('.rv', root).forEach(el => el.classList.add('in')); return; }
   io ??= new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.08 });
   $$('.rv', root).forEach(el => io.observe(el));
 }
+
+// ---------- "Mostrar mais" com fade, paginação e abas (estado guardado por chave)
+const MW = new Set(), PG = {}, TB = {}, RP = {};
+export const MORE_MIN = 6; // a partir de quantos itens entra o "Mostrar mais"
+/** marca o item i como extra (escondido enquanto o bloco está fechado) */
+export const mx = (i, n, total, min = MORE_MIN) => total >= min && i >= n ? ' data-mx' : '';
+/** envolve uma lista: mostra n itens, fade embaixo e o botão. Sem efeito se total < MORE_MIN. */
+export function moreBox(key, total, n, inner, min = MORE_MIN) {
+  if (total < min) return inner;
+  const open = MW.has(key), rest = total - n;
+  return `<div class="mw ${open ? 'open' : ''}" data-mw="${key}" data-rest="${rest}"><div class="mw-body">${inner}</div>
+    <button type="button" class="mw-btn" data-mw-btn aria-expanded="${open}">${open ? 'Mostrar menos' : `Mostrar mais (${rest})`}${icon('chev')}</button></div>`;
+}
+/** paginação: devolve a fatia da página atual e a barra "1–10 de 20 · ‹ 1 2 ›" */
+export function pager(key, list, per, repaint) {
+  RP['pg:' + key] = repaint;
+  const pages = Math.max(1, Math.ceil(list.length / per));
+  const cur = Math.min(PG[key] || 1, pages); PG[key] = cur;
+  const a = (cur - 1) * per, b = Math.min(list.length, a + per);
+  const bar = list.length <= per ? '' : `<nav class="pager" aria-label="Páginas" data-pgbox="${key}">
+    <span class="pg-info num">${a + 1}–${b} de ${list.length}</span>
+    <button class="icon-btn sm press" data-pg="${key}:${cur - 1}" ${cur === 1 ? 'disabled' : ''} aria-label="Página anterior">${icon('chevl')}</button>
+    ${Array.from({ length: pages }, (_, i) => `<button class="pg press" data-pg="${key}:${i + 1}" ${i + 1 === cur ? 'aria-current="page"' : ''}>${i + 1}</button>`).join('')}
+    <button class="icon-btn sm press" data-pg="${key}:${cur + 1}" ${cur === pages ? 'disabled' : ''} aria-label="Próxima página">${icon('chevr')}</button></nav>`;
+  return { items: list.slice(a, b), bar };
+}
+export const resetPage = key => { PG[key] = 1; };
+/** abas: estado por chave; a troca repinta a tela e o conteúdo entra com fade de 150ms */
+export const tab = (key, def) => TB[key] ?? def;
+export const setTab = (key, v) => { TB[key] = v; };
+let FRESH = null;
+/** classe do painel da aba: fade de 150ms só na troca de aba */
+export const tabCls = key => `tabp ${FRESH === key ? 'fade' : ''}`;
+export function tabBar(key, items, def, repaint) {
+  RP['tb:' + key] = repaint;
+  const cur = tab(key, def);
+  return `<div class="tabs ptabs" role="tablist">${items.map(t => `<button role="tab" aria-selected="${cur === t.v}" tabindex="${cur === t.v ? 0 : -1}" data-tab="${key}:${t.v}">${esc(t.label)}${t.n != null ? ` <small class="num">${t.n}</small>` : ''}</button>`).join('')}</div>`;
+}
+document.addEventListener('click', e => {
+  const m = e.target.closest('[data-mw-btn]');
+  if (m) {
+    const box = m.closest('[data-mw]'), key = box.dataset.mw, open = !box.classList.contains('open');
+    box.classList.toggle('open', open); open ? MW.add(key) : MW.delete(key);
+    m.setAttribute('aria-expanded', open);
+    m.innerHTML = (open ? 'Mostrar menos' : `Mostrar mais (${box.dataset.rest})`) + icon('chev');
+    if (!open && box.getBoundingClientRect().top < 0) box.scrollIntoView({ block: 'start' });
+    e.stopPropagation(); return;
+  }
+  const g = e.target.closest('[data-pg]');
+  if (g && !g.disabled) {
+    const [key, n] = g.dataset.pg.split(':'); PG[key] = +n; e.stopPropagation();
+    RP['pg:' + key]?.();
+    const box = document.querySelector(`[data-pgbox="${key}"]`)?.closest('section, .panel, .card, .glass');
+    if (box && box.getBoundingClientRect().top < 0) box.scrollIntoView({ block: 'start' });
+    return;
+  }
+  const t = e.target.closest('[data-tab]');
+  if (t) { const [key, v] = t.dataset.tab.split(':'); if (TB[key] !== v) { TB[key] = v; FRESH = key; RP['tb:' + key]?.(); FRESH = null; } e.stopPropagation(); }
+}, true);
+document.addEventListener('keydown', e => {
+  // setas trocam de aba, como num tablist
+  const t = e.target.closest?.('[data-tab]'); if (!t || !['ArrowLeft', 'ArrowRight'].includes(e.key)) return;
+  const all = [...t.parentElement.querySelectorAll('[data-tab]')], i = all.indexOf(t) + (e.key === 'ArrowRight' ? 1 : -1);
+  const nx = all[(i + all.length) % all.length]; nx.click();
+  document.querySelector(`[data-tab="${nx.dataset.tab}"]`)?.focus();
+});
 
 // ---------- menu suspenso simples (filtros em pílula)
 export function popMenu(anchor, items, onPick) {

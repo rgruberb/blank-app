@@ -1,4 +1,4 @@
-import { $, $$, esc, icon, N, pct, dmy, hm, toast, ask, reveal } from './ui.js';
+import { $, $$, esc, icon, N, pct, dmy, hm, toast, ask, reveal, pager } from './ui.js';
 import { gauge, lineChart, miniBars, sparkline, globe } from './charts.js';
 import { ASSERT_HIST, ASSERT_30, ARQ_EXEMPLO, NOW } from './data.js';
 
@@ -92,17 +92,21 @@ const PAGES = {
       <section class="card rv"><div class="panel-h"><div><h2>Execuções nos últimos 30 dias</h2><small>cada quadrado é um dia</small></div></div>${cal30()}</section>
       <section class="card rv"><div class="panel-h"><div><h2>Como funciona</h2></div></div>${steps()}</section>
     </div>
-    <section class="card rv"><div class="panel-h"><div><h2>Histórico</h2><small>${ASSERT_HIST.length} execuções</small></div><a class="link" href="#assertiva/orbit/historico">ver tudo</a></div>${histList(5)}</section>`;
+    <section class="card rv"><div class="panel-h"><div><h2>Histórico</h2><small>${ASSERT_HIST.length} execuções</small></div><a class="link" href="#assertiva/orbit/historico">ver tudo</a></div>${histList(4)}</section>`;
   },
 };
 
 function historico(page, ctx) {
-  page.innerHTML = `<header class="ph">${ctx.ref === 'resolva' ? '<p class="eyebrow">Previa · Assertiva</p>' : ''}<div><h1>${ctx.ref === 'resolva' ? 'Tudo o que já foi processado.' : 'Histórico'}</h1><p class="sub">${ASSERT_HIST.length} execuções. O layout gerado fica disponível por 30 dias.</p></div>
+  const paint = () => {
+    const { items, bar } = pager('assert-hist', ASSERT_HIST, 10, paint);
+    page.innerHTML = `<header class="ph">${ctx.ref === 'resolva' ? '<p class="eyebrow">Previa · Assertiva</p>' : ''}<div><h1>${ctx.ref === 'resolva' ? 'Tudo o que já foi processado.' : 'Histórico'}</h1><p class="sub">${ASSERT_HIST.length} execuções. O layout gerado fica disponível por 30 dias.</p></div>
     <div class="ph-actions"><a class="btn primary sm" href="#assertiva/${ctx.ref}/processar">${icon('upload')}Processar arquivos</a></div></header>
     <section class="${ctx.ref === 'synthex' ? 'glass' : ctx.ref === 'orbit' ? 'card' : 'panel'}"><div class="tbl-wrap"><table class="tbl"><thead><tr><th>Execução</th><th>Quando</th><th>Por</th><th class="r">Arquivos</th><th class="r">Linhas</th><th class="r">Incluídos</th><th>Resultado</th><th></th></tr></thead>
-    <tbody>${ASSERT_HIST.map(h => `<tr><td class="num">${h.id}</td><td class="num">${dmy(h.quando)} ${hm(h.quando)}</td><td>${esc(h.por)}</td><td class="r num">${h.arquivos}</td><td class="r num">${N(h.linhas)}</td><td class="r num">${N(h.incluidos)}</td><td>${h.erro ? '<span class="pill t-amber">com avisos</span>' : '<span class="pill t-green">ok</span>'}</td><td><button class="btn ghost sm" data-ax="hist:${h.id}">${icon('download')}Baixar</button></td></tr>`).join('')}</tbody></table></div></section>`;
+    <tbody>${items.map(h => `<tr><td class="num">${h.id}</td><td class="num">${dmy(h.quando)} ${hm(h.quando)}</td><td>${esc(h.por)}</td><td class="r num">${h.arquivos}</td><td class="r num">${N(h.linhas)}</td><td class="r num">${N(h.incluidos)}</td><td>${h.erro ? '<span class="pill t-amber">com avisos</span>' : '<span class="pill t-green">ok</span>'}</td><td><button class="btn ghost sm" data-ax="hist:${h.id}">${icon('download')}Baixar</button></td></tr>`).join('')}</tbody></table></div>${bar}</section>`;
+    reveal(page);
+  };
+  paint();
   page.onclick = e => { if (e.target.closest('[data-ax^="hist"]')) toast('No app real, baixa o layout gerado nessa execução.'); };
-  reveal(page);
 }
 
 export default {

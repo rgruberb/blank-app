@@ -1,4 +1,5 @@
 import { $, $$, esc, icon, R$, R$k, N, pct, dur, hm, dm, dmy, initials, toast, ask, drawer, reveal, popMenu } from './ui.js';
+import { mx, moreBox, pager, resetPage, tab, setTab, tabBar, tabCls } from './ui.js';
 import { lineChart, donut, sparkline, miniBars, globe } from './charts.js';
 import { PROPOSTAS, ETAPAS, ETAPA, AREAS_FLUXO, GERENTES, EMPRESAS, HORAS, SERIE_DIA, SERIE_MEDIA, LOTES, FILA_STATUS, TIPOS, TITULOS_BUSCA, NOW, USER } from './data.js';
 
@@ -49,6 +50,11 @@ function tabela(l, { compact = false } = {}) {
       <td>${p.recado ? `<span class="rec" title="${esc(p.recado)}">${icon('feedback')}<span class="sr">Tem recado</span></span>` : ''}</td>
     </tr>`).join('')}</tbody></table></div>`;
 }
+
+// propostas paginadas: 10 por página
+const tabelaPag = (l, paint, opts) => { const { items, bar } = pager('fluxo', l, 10, paint); return tabela(items, opts) + bar; };
+const abas = (l, paint) => tabBar('fluxo', [{ v: 'resumo', label: 'Resumo' }, { v: 'propostas', label: 'Propostas', n: l.length }], 'resumo', paint);
+const naAba = v => tab('fluxo', 'resumo') === v;
 
 function totais(l) {
   return { n: l.length, proposto: soma(l, 'proposto'), aprovado: soma(l, 'aprovado'), pago: soma(l, 'pago'), esperando: l.filter(p => ETAPA[p.status].quem === 'pessoa').length,
@@ -112,6 +118,7 @@ export default {
       const row = e.target.closest('[data-prop]'); if (row) { detalhe(PROPOSTAS.find(p => p.id === +row.dataset.prop)); return; }
       const fx = e.target.closest('[data-fx]'); if (!fx) return;
       const [k, v] = fx.dataset.fx.split(':');
+      if (['limpar', 'etapa', 'area', 'espera', 'emp', 'ordem'].includes(k)) { resetPage('fluxo'); if (ctx.ref !== 'synthex' && ctx.screen === 'fluxo' && fx.closest('.tabp') && naAba('resumo')) setTab('fluxo', 'propostas'); }
       if (k === 'limpar') Object.assign(f, { empresa: 'todas', gerente: 'todos', etapa: 'todas', area: 'todas', espera: 'todos', q: '' });
       else if (k === 'etapa') f.etapa = f.etapa === v ? 'todas' : v;
       else if (k === 'area') f.area = f.area === v ? 'todas' : v;
@@ -130,9 +137,10 @@ export default {
         etapa: [{ v: 'todas', label: 'Todas as etapas' }, ...ETAPAS.map(x => ({ v: x.id, label: x.nome, n: PROPOSTAS.filter(p => p.status === x.id).length })).filter(x => x.n)],
         espera: [{ v: 'todos', label: 'Qualquer um' }, { v: 'pessoa', label: 'Uma pessoa precisa agir' }, { v: 'sistema', label: 'O GER move sozinho' }, { v: 'fim', label: 'Concluídas' }],
         ordem: [{ v: 'fluxo', label: 'Ordem do fluxo' }, { v: 'parada', label: 'Mais parada primeiro' }] }[which];
-      popMenu(anchor, opts.map(o => ({ ...o, on: f[which] === o.v })), v => { f[which] = v; paint(); });
+      popMenu(anchor, opts.map(o => ({ ...o, on: f[which] === o.v })), v => { f[which] = v; resetPage('fluxo'); paint(); });
     };
     const onTree = e => { const t = e.target.closest('[data-tree]'); if (!t) return; const [k, v] = t.dataset.tree.split(':');
+      resetPage('fluxo'); resetPage('fila'); if (ctx.ref !== 'synthex') setTab('fluxo', 'propostas');
       if (k === 'area') f.area = f.area === v ? 'todas' : v; if (k === 'emp') f.empresa = f.empresa === v ? 'todas' : v; if (k === 'fila') ff.status = ff.status === v ? 'todos' : v;
       ctx.rerender(); };
     const side = document.querySelector('.side');
@@ -152,7 +160,7 @@ const filtroPills = () => `
 const buscaInput = ph => `<label class="qbox">${icon('search')}<span class="sr">${ph}</span><input type="search" value="${esc(f.q)}" placeholder="${ph}" data-q></label>`;
 function bindBusca(page, paint) {
   const i = $('[data-q]', page); if (!i) return;
-  i.addEventListener('input', () => { f.q = i.value; const pos = i.selectionStart; paint(); const n = $('[data-q]', page); n.focus(); n.setSelectionRange(pos, pos); });
+  i.addEventListener('input', () => { f.q = i.value; resetPage('fluxo'); const pos = i.selectionStart; paint(); const n = $('[data-q]', page); n.focus(); n.setSelectionRange(pos, pos); });
 }
 
 // ================= Fluxo · Seda (REF-0276)
@@ -166,7 +174,8 @@ function fluxoResolva(page, ctx, paint) {
     <header class="ph"><p class="eyebrow">Previa · Operação · ${dmy(NOW)}</p><h1>Quem precisa agir agora.</h1>
       <p class="sub">${T.n} propostas hoje · <b>${T.esperando} esperando uma pessoa</b> · espelho do GER atualizado às ${hm(NOW)}</p>
       <div class="ph-actions"><a class="btn ghost sm" href="#" data-ger="FLUXO">Abrir o Fluxo no GER ${icon('ext')}</a></div></header>
-
+    ${abas(l, paint)}
+    ${naAba('resumo') ? `<div class="${tabCls('fluxo')}" role="tabpanel">
     <section class="panel hero moment"><div class="panel-h"><h2>Valor que entrou no fluxo hoje</h2><span class="meta">08h – ${hm(NOW)} · ${R$k(hoje)} · <b class="${hoje >= mediaAgora ? 'up' : 'down'}">${hoje >= mediaAgora ? '+' : ''}${pct((hoje / mediaAgora - 1) * 100, 0)} vs média das 4 semanas</b></span></div>
       <div class="legend"><span><i class="lg a"></i>Hoje</span><span><i class="lg b"></i>Média das 4 semanas</span></div>
       ${lineChart({ w: 900, h: 210, series: [{ values: SERIE_DIA, cls: 'a' }, { values: SERIE_MEDIA, cls: 'b' }], labels: HORAS.map(h => `${h}h`), fmt: v => R$k(v).replace('R$ ', ''), marker: 2 })}
@@ -185,16 +194,15 @@ function fluxoResolva(page, ctx, paint) {
       </section>
     </div>
 
-    <section class="panel rv"><div class="panel-h"><h2>${icon('user')}Esperando uma pessoa · mais parada primeiro</h2><span class="meta">mostrando ${Math.min(4, wait.length)} de ${wait.length}</span></div>
-      <ul class="flag">${wait.slice(0, 4).map(p => `<li><span class="av">${initials(p.cedente)}</span><div><p><b>${esc(p.cedente)}</b>${statusPill(p)}</p><small>parada há <b class="${p.parada >= 120 ? 'hotx' : ''}">${dur(p.parada)}</b> · espera <b>${esc(p.espera)}</b> · ${R$(p.proposto)}${p.recado ? ` · “${esc(p.recado)}”` : ''}</small></div>
-        <button class="btn ghost sm" data-prop="${p.id}">Ver proposta</button>${gerLink(p.id, 'Abrir no GER')}</li>`).join('')}</ul>
-    </section>
-
-    <section class="panel rv"><div class="panel-h"><h2>Todas as propostas</h2><span class="meta">${l.length} de ${T.n}</span></div>
+    <section class="panel rv"><div class="panel-h"><h2>${icon('user')}Esperando uma pessoa · mais parada primeiro</h2><span class="meta">${wait.length} propostas</span></div>
+      ${moreBox('fluxo-wait', wait.length, 4, `<ul class="flag">${wait.map((p, i) => `<li${mx(i, 4, wait.length)}><span class="av">${initials(p.cedente)}</span><div><p><b>${esc(p.cedente)}</b>${statusPill(p)}</p><small>parada há <b class="${p.parada >= 120 ? 'hotx' : ''}">${dur(p.parada)}</b> · espera <b>${esc(p.espera)}</b> · ${R$(p.proposto)}${p.recado ? ` · “${esc(p.recado)}”` : ''}</small></div>
+        <button class="btn ghost sm" data-prop="${p.id}">Ver proposta</button>${gerLink(p.id, 'Abrir no GER')}</li>`).join('')}</ul>`)}
+    </section></div>` : `<div class="${tabCls('fluxo')}" role="tabpanel">
+    <section class="panel"><div class="panel-h"><h2>Todas as propostas</h2><span class="meta">${l.length} de ${T.n}</span></div>
       <div class="toolbar">${buscaInput('Buscar cedente, gerente ou nº')}${filtroPills()}</div>
-      ${tabela(l)}
+      ${tabelaPag(l, paint)}
       <div class="totline"><span>Na tela <b class="num">${l.length}</b></span><span>Proposto <b class="num">${R$(soma(l, 'proposto'))}</b></span><span>Aprovado <b class="num">${R$(soma(l, 'aprovado'))}</b></span><span>Pago <b class="num">${R$(soma(l, 'pago'))}</b></span></div>
-    </section>`;
+    </section></div>`}`;
   bindBusca(page, paint);
 }
 
@@ -215,7 +223,8 @@ function fluxoSynthex(page, ctx, paint) {
       <div class="stk drop" data-drop><span>${icon('layers')}Arraste uma etapa aqui para filtrar</span>${f.etapa !== 'todas' ? `<button class="fpill on" data-fx="etapa:${f.etapa}">${esc(ETAPA[f.etapa].nome)}${icon('x')}</button>` : ''}</div>
     </div>
     <div class="drag-src" aria-label="Etapas (arraste ou clique)">${ETAPAS.filter(e => PROPOSTAS.some(p => p.status === e.id)).map(e => `<button class="dchip ${stCls(e.id)} ${f.etapa === e.id ? 'on' : ''}" draggable="true" data-fx="etapa:${e.id}" data-etapa="${e.id}"><i></i>${esc(e.nome)}<small>${PROPOSTAS.filter(p => p.status === e.id).length}</small></button>`).join('')}</div>
-
+    ${abas(l, paint)}
+    ${naAba('resumo') ? `<div class="${tabCls('fluxo')}" role="tabpanel">
     <section class="glass big rv">
       <div class="big-l"><h2>Valor no fluxo</h2><small>Hoje, com os filtros</small>
         <p class="hero-n num">${R$(T.proposto).replace('R$', '').trim()}<small>R$ proposto</small></p>
@@ -232,16 +241,15 @@ function fluxoSynthex(page, ctx, paint) {
         <div class="arcwrap"><div class="arc" style="--p:${Math.min(1, T.paradaMedia / 120)}"></div><b class="pill t-dark">${T.esperando} agora</b><p class="num">${dur(T.paradaMedia)}<small>média</small></p></div></section>
       <section class="glass rv"><div class="panel-h"><div><h2>Entradas por hora</h2><small>propostas novas no fluxo</small></div></div>
         <div class="tbars">${HORAS.slice(0, 8).map((h, i) => `<span style="--h:${i < 3 ? (porHora[i] / Math.max(...porHora)) * 100 : 6}%" class="${i < 3 ? '' : 'fut'}"><i></i><small>${h}h</small></span>`).join('')}</div></section>
-    </div>
+    </div></div>` : `<div class="${tabCls('fluxo')}" role="tabpanel">
+    <section class="glass"><div class="panel-h"><div><h2>Propostas</h2><small>${l.length} de ${all.n} · clique para ver a linha do tempo</small></div>${filtroPills()}</div>
+      ${cards ? (() => { const { items, bar } = pager('fluxo', l, 12, paint); return `<div class="pcards">${items.map(p => `<button class="pcard" data-prop="${p.id}"><span class="row-sb"><small>${p.id} · ${p.empresa}</small>${paradaTxt(p)}</span><b>${esc(p.cedente)}</b>${statusPill(p)}<span class="row-sb"><span class="num">${R$(p.proposto)}</span>${esperaPill(p)}</span></button>`).join('') || '<p class="dim">Nada com esses filtros.</p>'}</div>${bar}`; })() : tabelaPag(l, paint, { compact: true })}
+    </section></div>`}
 
-    <section class="glass rv"><div class="panel-h"><div><h2>Propostas</h2><small>${l.length} de ${all.n} · clique para ver a linha do tempo</small></div></div>
-      ${cards ? `<div class="pcards">${l.map(p => `<button class="pcard" data-prop="${p.id}"><span class="row-sb"><small>${p.id} · ${p.empresa}</small>${paradaTxt(p)}</span><b>${esc(p.cedente)}</b>${statusPill(p)}<span class="row-sb"><span class="num">${R$(p.proposto)}</span>${esperaPill(p)}</span></button>`).join('') || '<p class="dim">Nada com esses filtros.</p>'}</div>` : tabela(l, { compact: true })}
-    </section>
-
-    <div class="dock" role="group" aria-label="Como mostrar as propostas">
+    ${naAba('propostas') ? `<div class="dock" role="group" aria-label="Como mostrar as propostas">
       ${[['cards', 'grid', 'Cartões'], ['tabela', 'table', 'Tabela']].map(([v, i, t]) => `<button class="press" data-fx="view:${v}" aria-pressed="${f.view === v}" aria-label="${t}" title="${t}">${icon(i)}</button>`).join('')}
       <button class="press" data-fx="ordem:${f.ordem === 'parada' ? 'fluxo' : 'parada'}" aria-pressed="${f.ordem === 'parada'}" title="Mais parada primeiro" aria-label="Mais parada primeiro">${icon('clock')}</button>
-    </div>`;
+    </div>` : ''}`;
   bindBusca(page, paint);
   // arrastar etapa para a zona tracejada
   const drop = $('[data-drop]', page);
@@ -269,7 +277,8 @@ function fluxoOrbit(page, ctx, paint) {
   page.innerHTML = `
     <header class="ph"><div><h1>Fluxo de operações</h1><p class="sub">Espelho do GER · ${T.n} propostas hoje · ${T.esperando} esperando uma pessoa</p></div>
       <div class="seg" role="group" aria-label="Período"><button aria-pressed="true">Hoje</button><button data-act="noop">Semana</button><button data-act="noop">Mês</button></div></header>
-
+    ${abas(l, paint)}
+    ${naAba('resumo') ? `<div class="${tabCls('fluxo')}" role="tabpanel">
     <div class="og-top">
       <section class="card globe-card moment"><canvas data-globe aria-hidden="true"></canvas>
         <div class="gc-in"><p class="k">${icon('flow')}Proposto hoje <span class="pill t-brand">${hoje >= media ? '+' : ''}${pct((hoje / media - 1) * 100, 0)} vs média</span></p>
@@ -300,12 +309,12 @@ function fluxoOrbit(page, ctx, paint) {
           ${GERENTES.map((g, r) => `<small class="hy">${esc(g)}</small>${heat[r].map((v, c) => `<span class="hc ${v == null ? 'nil' : ''}" style="--a:${v == null ? 0 : 0.15 + 0.85 * (v / hmax)}" title="${esc(g)} · ${areas[c]}: ${v == null ? 'sem proposta parada' : dur(v)}">${v == null ? '' : dur(v)}</span>`).join('')}`).join('')}</div></section>
       <section class="card rv"><div class="panel-h"><div><h2>Tempo em cada etapa</h2><small>média das que já passaram hoje</small></div></div>
         <ol class="vtl">${ordem.slice(0, 5).map((a, i) => `<li class="st-${AREA_CLS[a]}"><i></i><b>${a}</b><span class="num">${dur(tempos[i])}</span><small>${PROPOSTAS.filter(p => ETAPA[p.status].area === a).length} agora</small></li>`).join('')}<li class="st-pago end"><i></i><b>Pago</b><span class="num">${dur(tempos.reduce((s, x) => s + x, 0))}</span><small>total médio</small></li></ol></section>
-    </div>
-
-    <section class="card rv"><div class="panel-h"><div><h2>Propostas</h2><small>${l.length} de ${T.n}</small></div>${buscaInput('Buscar cedente, gerente ou nº')}</div>
-      ${filtroPills()}${tabela(l)}</section>`;
+    </div></div>` : `<div class="${tabCls('fluxo')}" role="tabpanel">
+    <section class="card"><div class="panel-h"><div><h2>Propostas</h2><small>${l.length} de ${T.n}</small></div>${buscaInput('Buscar cedente, gerente ou nº')}</div>
+      ${filtroPills()}${tabelaPag(l, paint)}</section></div>`}`;
   bindBusca(page, paint);
-  return globe($('[data-globe]', page));
+  const g = $('[data-globe]', page);
+  return g ? globe(g) : null;
 }
 
 // ================= Fila de instruções (as 3 referências; o CSS da referência dá o visual)
@@ -315,6 +324,7 @@ function fila(page, ctx, paint) {
   const cnt = id => LOTES.filter(x => x.status === id).length;
   const stTone = { simulacao: 't-gray', ag_dir: 't-brand', ag_cob: 't-amber', diverg: 't-amber', rej_dir: 't-gray', rej_cob: 't-gray', exec: 't-green' };
   const stName = Object.fromEntries(FILA_STATUS.map(x => [x.id, x.nome]));
+  const pg = pager('fila', l, 5, paint);
   const heat = ctx.ref === 'orbit' ? `
     <section class="card rv"><div class="panel-h"><div><h2>Pedidos por tipo e status</h2><small>clique numa célula para filtrar</small></div></div>
       <div class="heat" style="--cols:${FILA_STATUS.length}"><span></span>${FILA_STATUS.map(s => `<small class="hx">${s.nome}</small>`).join('')}
@@ -330,25 +340,26 @@ function fila(page, ctx, paint) {
     <div class="toolbar"><label class="qbox">${icon('search')}<span class="sr">Buscar</span><input type="search" placeholder="Cedente, sacado, CNPJ, solicitante ou nº do lote" value="${esc(ff.q)}" data-fq></label>
       <div class="seg" role="group" aria-label="Tipo"><button data-ff="tipo:todos" aria-pressed="${ff.tipo === 'todos'}">Todos</button>${TIPOS.map(t => `<button data-ff="tipo:${t}" aria-pressed="${ff.tipo === t}">${t}</button>`).join('')}</div>
       <span class="datechip">${icon('clock')}Criadas hoje</span><button class="link" data-ff="hist">Histórico completo</button></div>
-    <div class="lots">${l.length ? l.map(x => `
+    <div class="lots">${l.length ? pg.items.map(x => `
       <article class="lot rv">
         <header><div><p class="k">Lote ${x.id} · ${hm(x.criada)} · por ${esc(x.solicitante)}</p><h3>${esc(x.tipo)} · ${x.titulos.length} título${x.titulos.length > 1 ? 's' : ''} · ${esc(x.cedente)}</h3></div><span class="pill ${stTone[x.status]}">${esc(stName[x.status])}</span></header>
         <div class="lot-meta"><span>Total <b class="num">${R$(x.total)}</b></span><span>Custo estimado <b class="num">${R$(x.custo)}</b></span>
           <span class="pill ${x.mercadoria ? 't-green' : 't-amber'}">mercadoria ${x.mercadoria ? 'entregue' : 'não entregue'}</span><span class="pill t-ink">${x.conf === 'oposição' ? 'oposição' : 'confirmado por e-mail'}</span>
           ${x.ccDevedor ? `<span class="pill t-amber" title="O cedente deve esse valor na conta corrente.">${icon('alert')}c/c devedor ${R$(x.ccDevedor)}</span>` : ''}</div>
         <p class="motivo">“${esc(x.motivo)}”</p>
-        <table class="tbl mini"><thead><tr><th>Título</th><th>Sacado</th><th>Cobrança</th><th class="r">Valor</th><th>Instrução</th></tr></thead>
-          <tbody>${x.titulos.map(t => `<tr><td class="num">${t.n}</td><td><b>${esc(t.sacado)}</b><small>${t.cnpj}</small></td><td>${t.cobranca}</td><td class="r num">${R$(t.valor)}</td><td>${esc(t.detalhe)}</td></tr>`).join('')}</tbody></table>
-      </article>`).join('') : `<div class="empty">${icon('inbox')}<p><b>Nenhum pedido com esses filtros.</b><br>Limpe os filtros ou veja o histórico completo.</p><button class="btn ghost sm" data-ff="limpar">Limpar (volta para hoje)</button></div>`}</div>`;
+        ${moreBox('lote-' + x.id, x.titulos.length, 3, `<table class="tbl mini"><thead><tr><th>Título</th><th>Sacado</th><th>Cobrança</th><th class="r">Valor</th><th>Instrução</th></tr></thead>
+          <tbody>${x.titulos.map((t, i) => `<tr${mx(i, 3, x.titulos.length, 4)}><td class="num">${t.n}</td><td><b>${esc(t.sacado)}</b><small>${t.cnpj}</small></td><td>${t.cobranca}</td><td class="r num">${R$(t.valor)}</td><td>${esc(t.detalhe)}</td></tr>`).join('')}</tbody></table>`, 4)}
+      </article>`).join('') + pg.bar : `<div class="empty">${icon('inbox')}<p><b>Nenhum pedido com esses filtros.</b><br>Limpe os filtros ou veja o histórico completo.</p><button class="btn ghost sm" data-ff="limpar">Limpar (volta para hoje)</button></div>`}</div>`;
   page.onclick = e => {
     const b = e.target.closest('[data-ff]'); if (!b) return;
     const [k, v] = b.dataset.ff.split(':');
+    if (k !== 'hist') resetPage('fila');
     if (k === 'status') ff.status = v; else if (k === 'tipo') ff.tipo = v; else if (k === 'limpar') Object.assign(ff, { status: 'todos', tipo: 'todos', q: '' });
     else if (k === 'cell') { const [t, s] = v.split('|'); ff.tipo = t; ff.status = s; } else if (k === 'hist') { toast('No app real, mostra todos os dias.'); return; }
     paint();
   };
   const i = $('[data-fq]', page);
-  i.addEventListener('input', () => { ff.q = i.value; const pos = i.selectionStart; paint(); const n = $('[data-fq]', page); n.focus(); n.setSelectionRange(pos, pos); });
+  i.addEventListener('input', () => { ff.q = i.value; resetPage('fila'); const pos = i.selectionStart; paint(); const n = $('[data-fq]', page); n.focus(); n.setSelectionRange(pos, pos); });
 }
 
 // ================= Nova solicitação: 4 passos

@@ -1,4 +1,4 @@
-import { $, $$, esc, icon, R$, R$k, N, pct, dec, dmy, hm, toast, ask, reveal, popMenu, initials } from './ui.js';
+import { $, $$, esc, icon, R$, R$k, N, pct, dec, dmy, hm, toast, ask, reveal, popMenu, initials, mx, moreBox, pager, tab, tabBar, tabCls } from './ui.js';
 import { lineChart, donut, gauge, miniBars, sparkline, globe } from './charts.js';
 import { SIM_PADRAO, SIM_TITULOS, SIM_SALVAS, CEDENTES_BUSCA, NOW } from './data.js';
 import { simular } from './calc.js';
@@ -79,7 +79,14 @@ const kpis = (r, cls = 'kpi') => [
   ['Custo total', pct(r.pctCusto, 2), R$(r.custoTotal), 'Deságio + custos fixos sobre o bruto.'],
 ].map(([l, v, s, h]) => `<div class="${cls}" title="${h}"><span class="l">${l}</span><b class="v num">${v}</b><span class="s">${s}</span></div>`).join('');
 
-const salvas = (n = 13) => `<ul class="saved">${SIM_SALVAS.slice(0, n).map(s => `<li><button data-sx="abrir:${s.id}"><span class="av sm">${initials(s.cedente)}</span><span><b>${esc(s.cedente)}</b><small>${dmy(s.quando)} · ${esc(s.por)} · ${s.titulos} títulos</small></span><span class="r"><b class="num">${R$k(s.liquido)}</b><small>${pct(s.taxa, 2)} a.m.</small></span></button></li>`).join('')}</ul>`;
+const salvas = (n = 3) => moreBox('sim-salvas', SIM_SALVAS.length, n, `<ul class="saved">${SIM_SALVAS.map((s, i) => `<li${mx(i, n, SIM_SALVAS.length)}><button data-sx="abrir:${s.id}"><span class="av sm">${initials(s.cedente)}</span><span><b>${esc(s.cedente)}</b><small>${dmy(s.quando)} · ${esc(s.por)} · ${s.titulos} títulos</small></span><span class="r"><b class="num">${R$k(s.liquido)}</b><small>${pct(s.taxa, 2)} a.m.</small></span></button></li>`).join('')}</ul>`);
+
+const comp = () => { const a = res('A'); return a.bruto ? `<div class="donut-row">${donut([{ v: a.liquido, cls: 'c3' }, { v: a.desagio, cls: 'c1' }, { v: a.fixos, cls: 'c2' }], { size: 112, stroke: 10, center: pct(a.pctLiquido, 0), sub: 'fica com o cliente' })}<ul class="lgd">${[['Líquido', a.liquido, 'c3'], ['Deságio', a.desagio, 'c1'], ['Custos fixos', a.fixos, 'c2']].map(([l, v, c]) => `<li><span><i class="${c}"></i>${l}<b class="num">${R$(v)}</b><small>${pct(v / a.bruto * 100, 1)}</small></span></li>`).join('')}</ul></div>` : '<p class="dim">Sem títulos ainda.</p>'; };
+
+// painel com 3 abas: detalhe da conta (o repaint é o update da tela)
+let repaintSim = () => {};
+const detalhe = () => { const a = res('A'), cur = tab('sim', 'tabela'); return `${tabBar('sim', [{ v: 'tabela', label: 'Título a título', n: a.ok.length }, { v: 'custos', label: 'Custos fixos', n: null }, { v: 'comp', label: 'Composição do bruto', n: null }], 'tabela', () => repaintSim())}
+  <div class="${tabCls('sim')}" role="tabpanel">${cur === 'custos' ? custosList(a) : cur === 'comp' ? comp() : tituloTabela(a)}</div>`; };
 
 // curva: líquido em função da taxa (para os gráficos de Névoa)
 const curva = () => { const xs = [2.4, 2.6, 2.8, 3.0, 3.2, 3.4, 3.6, 3.8, 4.0]; return { xs, ys: xs.map(t => simular({ data: S.data + 'T12:00', titulos: S.titulos, c: { ...S.cen.A, taxa: t } }).liquido) }; };
@@ -89,10 +96,10 @@ const OUT = {
   resolva: {
     hero: () => { const a = res('A'), b = temB() ? res('B') : null; return `
       <div class="res-h"><div><p class="k"><i class="tagA">A</i>Líquido a pagar</p><p class="hero-n num">${R$(a.liquido)}</p><p class="dim">${pct(a.pctLiquido, 2)} do bruto · custo total ${R$(a.custoTotal)}</p></div>
-        ${b ? `<div class="vsB"><p class="k"><i class="tagB">B</i>Líquido no cenário B</p><p class="num lg">${R$(b.liquido)}</p><p class="${b.liquido >= a.liquido ? 'up' : 'down'}">${b.liquido >= a.liquido ? '+' : ''}${R$(b.liquido - a.liquido)} vs A</p></div>` : ''}
+        ${b ? `<div class="vsB"><p class="k"><i class="tagB">B</i>Líquido no cenário B</p><p class="num vb-n">${R$(b.liquido)}</p><p class="${b.liquido >= a.liquido ? 'up' : 'down'}">${b.liquido >= a.liquido ? '+' : ''}${R$(b.liquido - a.liquido)} vs A</p></div>` : ''}
         ${gauge(a.pctCusto, 15, { size: 150, stroke: 10, center: pct(a.pctCusto, 1), sub: 'custo do bruto' })}</div>
       <div class="kpis6">${kpis(a)}</div>`; },
-    avisos: () => avisos(res('A')), custos: () => custosList(res('A')), tabela: () => tituloTabela(res('A')),
+    avisos: () => avisos(res('A')), detalhe,
   },
   synthex: {
     hero: () => { const a = res('A'), b = temB() ? res('B') : null, c = curva(); return `
@@ -102,7 +109,7 @@ const OUT = {
       <div class="big-r"><p class="chart-t">Líquido conforme a taxa <small>o ponto escuro é a taxa de agora</small></p>
         ${lineChart({ w: 720, h: 220, series: [{ values: c.ys, cls: 'a' }], labels: c.xs.map(x => pct(x, 1)), fmt: v => R$k(v).replace('R$ ', ''), dots: true, hatch: true, marker: c.xs.findIndex(x => Math.abs(x - S.cen.A.taxa) < 0.05) })}
         ${b ? `<div class="float-delta"><b>${b.liquido >= a.liquido ? '+' : ''}${R$k(b.liquido - a.liquido)}</b><small>cenário B vs A</small></div>` : ''}</div>`; },
-    kpis: () => kpis(res('A'), 'mkpi'), avisos: () => avisos(res('A')), custos: () => custosList(res('A')), tabela: () => tituloTabela(res('A')),
+    kpis: () => kpis(res('A'), 'mkpi'), avisos: () => avisos(res('A')), detalhe,
     tabs: () => { const a = res('A'), b = temB() ? res('B') : null; return `
       <button class="stk add" data-sx="addB" aria-label="Adicionar cenário B">${icon('plus')}</button>
       <div class="stk on"><div class="peek">${sparkline([3, 4, 3.5, 5, 4.6, 6])}<b class="num">${R$k(a.liquido)}</b></div><b>Cenário A</b><small>${pct(S.cen.A.taxa, 2)} · D+${S.cen.A.dplus}</small></div>
@@ -118,7 +125,7 @@ const OUT = {
     funnel: () => { const a = res('A'); const steps = [['Bruto', a.bruto], ['Depois do deságio', a.bruto - a.desagio], ['Líquido (depois dos custos)', a.liquido]]; const m = a.bruto || 1; return `<div class="funnel">${steps.map(([l, v], i) => `<div class="fn ${i === 2 ? 'on' : ''}"><span class="fn-h"><small>${l}</small><b class="num">${R$(v)}</b><small class="dim">${pct(v / m * 100, 1)}</small></span><span class="fn-bar" style="--h:${(v / m) * 100}%"><i></i></span></div>${i < 2 ? `<span class="fn-conv">−${R$(steps[i][1] - steps[i + 1][1])}</span>` : ''}`).join('')}</div>`; },
     heat: () => { const taxas = [2.6, 2.8, 3.0, 3.2, 3.4, 3.6, 3.8], ds = [1, 2, 3, 4, 5]; const a = res('A'); return `<div class="heat" style="--cols:${taxas.length}"><span></span>${taxas.map(t => `<small class="hx">${pct(t, 1)}</small>`).join('')}
       ${ds.map(d => `<small class="hy">D+${d}</small>${taxas.map(t => { const r = simular({ data: S.data + 'T12:00', titulos: S.titulos, c: { ...S.cen.A, taxa: t, dplus: d } }); const cur = Math.abs(t - S.cen.A.taxa) < 0.05 && d === S.cen.A.dplus; return `<button class="hc ${cur ? 'cur' : ''}" style="--a:${a.bruto ? Math.max(0.12, (100 - r.pctCusto - 85) / 15) : 0}" data-sx="aplicar:${t}|${d}" title="Taxa ${pct(t, 1)} · D+${d}: líquido ${R$(r.liquido)}">${a.bruto ? pct(r.pctLiquido, 1) : ''}</button>`; }).join('')}`).join('')}</div>`; },
-    avisos: () => avisos(res('A')), custos: () => custosList(res('A')), tabela: () => tituloTabela(res('A')),
+    avisos: () => avisos(res('A')), detalhe,
   },
 };
 
@@ -132,17 +139,15 @@ const PAGE = {
       <div class="sim-in">
         <section class="panel"><div class="panel-h"><h2>Cliente</h2></div>${cedenteForm()}</section>
         <section class="panel"><div class="panel-h"><h2>Títulos</h2><span class="pill t-ink" data-o="ntit"></span></div>${titulosForm()}</section>
-        <section class="panel rv"><div class="panel-h"><h2>Simulações salvas</h2><span class="meta">${SIM_SALVAS.length}</span></div>${salvas(6)}</section>
+        <section class="panel rv"><div class="panel-h"><h2>Simulações salvas</h2><span class="meta">${SIM_SALVAS.length}</span></div>${salvas()}</section>
       </div>
       <div class="sim-out">
         <section class="panel hero moment" data-o="hero"></section>
         <div data-o="avisos"></div>
         <section class="panel"><div class="panel-h"><h2>Condições</h2><span class="meta">mexa aqui · o resultado muda na hora</span></div>${condForm()}</section>
-        <div class="grid g2"><section class="panel rv"><div class="panel-h"><h2>Custos fixos do borderô</h2></div><div data-o="custos"></div></section>
-          <section class="panel rv"><div class="panel-h"><h2>Composição do bruto</h2></div><div data-o="comp"></div></section></div>
       </div>
     </div>
-    <section class="panel rv"><div class="panel-h"><h2>Título a título</h2><span class="meta">dia útil de cobrança, dias e deságio</span></div><div data-o="tabela"></div></section>`,
+    <section class="panel rv"><div class="panel-h"><h2>Detalhe da conta</h2><span class="meta">dia útil de cobrança, dias, deságio e custos</span></div><div data-o="detalhe"></div></section>`,
   synthex: () => `
     <div class="dropline"><label class="qline">${icon('search')}<span class="sr">Cedente</span><input ${S.prospect ? '' : 'list="sim-ced2"'} value="${esc(S.cedente)}" placeholder="${S.prospect ? 'Nome do prospect' : 'Cedente: digite o nome, apelido ou CNPJ'}" data-s="cedente"><datalist id="sim-ced2">${CEDENTES_BUSCA.map(c => `<option value="${c.nome}">`).join('')}</datalist></label>
       <button class="datechip press" data-sx="prospect:${S.prospect ? 0 : 1}">${S.prospect ? 'Prospect' : 'Já opera'}${icon('chev')}</button></div>
@@ -155,9 +160,8 @@ const PAGE = {
       <section class="glass rv"><div class="panel-h"><div><h2>Títulos</h2><small data-o="ntit"></small></div></div>${titulosForm()}</section>
       <section class="glass rv"><div class="panel-h"><div><h2>Condições</h2><small>o resultado muda na hora</small></div></div>${condForm()}</section>
     </div>
-    <div class="grid g2"><section class="glass rv"><div class="panel-h"><div><h2>Custos fixos</h2><small>por borderô</small></div></div><div data-o="custos"></div></section>
-      <section class="glass rv"><div class="panel-h"><div><h2>Simulações salvas</h2><small>${SIM_SALVAS.length} do time</small></div></div>${salvas(5)}</section></div>
-    <section class="glass rv"><div class="panel-h"><div><h2>Título a título</h2><small>dia útil de cobrança, dias e deságio</small></div></div><div data-o="tabela"></div></section>
+    <section class="glass rv"><div class="panel-h"><div><h2>Detalhe da conta</h2><small>dia útil de cobrança, dias, deságio e custos</small></div></div><div data-o="detalhe"></div></section>
+    <section class="glass rv"><div class="panel-h"><div><h2>Simulações salvas</h2><small>${SIM_SALVAS.length} do time</small></div></div>${salvas()}</section>
     <div class="dock" role="group" aria-label="Ações"><button class="press" data-sx="novo" title="Recomeçar" aria-label="Recomeçar">${icon('refresh')}</button><button class="press" data-sx="copiar" title="Copiar resumo" aria-label="Copiar resumo">${icon('copy')}</button><button class="press" data-sx="imprimir" title="Imprimir proposta" aria-label="Imprimir proposta">${icon('print')}</button><button class="press on" data-sx="salvar" title="Salvar simulação" aria-label="Salvar simulação">${icon('save')}</button></div>`,
   orbit: () => `
     <header class="ph"><div><h1>Simulação de operação</h1><p class="sub">A conta é a mesma do GER. Não cria proposta nem borderô e não grava nada no WinFact.</p></div>
@@ -171,21 +175,20 @@ const PAGE = {
     <section class="card rv"><div class="panel-h"><div><h2>Do bruto ao líquido</h2><small>quanto sai em cada etapa da conta</small></div></div><div data-o="funnel"></div></section>
     <div class="grid g-heat">
       <section class="card rv"><div class="panel-h"><div><h2>Líquido por taxa e D+</h2><small>% do bruto que o cliente recebe · clique para usar</small></div><span class="scale"><small>menos</small><i></i><small>mais</small></span></div><div data-o="heat"></div></section>
-      <section class="card rv"><div class="panel-h"><div><h2>Custos fixos</h2></div></div><div data-o="custos"></div></section>
+      <section class="card rv"><div class="panel-h"><div><h2>Simulações salvas</h2><small>${SIM_SALVAS.length} do time · clique para abrir</small></div></div>${salvas()}</section>
     </div>
     <div class="grid g2">
       <section class="card rv"><div class="panel-h"><div><h2>Títulos</h2><small data-o="ntit"></small></div></div>${titulosForm()}</section>
       <section class="card rv"><div class="panel-h"><div><h2>Condições</h2></div></div>${condForm()}</section>
     </div>
-    <section class="card rv"><div class="panel-h"><div><h2>Título a título</h2></div></div><div data-o="tabela"></div></section>
-    <section class="card rv"><div class="panel-h"><div><h2>Simulações salvas</h2><small>${SIM_SALVAS.length} do time · clique para abrir</small></div></div>${salvas()}</section>`,
+    <section class="card rv"><div class="panel-h"><div><h2>Detalhe da conta</h2><small>dia útil de cobrança, dias, deságio e custos</small></div></div><div data-o="detalhe"></div></section>`,
 };
 
 export default {
   screens: () => [{ group: 'Comercial' }, { id: 'simular', label: 'Simular operação', icon: 'calc' }, { id: 'salvas', label: 'Simulações salvas', icon: 'save', badge: SIM_SALVAS.length }],
   title: s => s === 'salvas' ? 'Simulações salvas' : 'Simular operação',
   tree: () => [{ label: 'Cenários', icon: 'layers', items: [{ v: 'A', label: 'Cenário A', on: true }, ...(temB() ? [{ v: 'B', label: 'Cenário B' }] : [])] }],
-  sideCard: ref => ref !== 'orbit' ? '' : `<div class="side-card"><p><span>Simulações no mês</span><b class="pill t-green">+4</b></p><b class="num lg">${SIM_SALVAS.filter(s => s.quando.getMonth() === NOW.getMonth()).length}</b>${miniBars([1, 2, 1, 3, 2, 2, 4, 1, 3, 2, 3, 4], { hi: 11 })}</div>`,
+  sideCard: ref => ref !== 'orbit' ? '' : `<div class="side-card"><p><span>Simulações no mês</span><b class="pill t-green">+4</b></p><b class="num sc-v">${SIM_SALVAS.filter(s => s.quando.getMonth() === NOW.getMonth()).length}</b>${miniBars([1, 2, 1, 3, 2, 2, 4, 1, 3, 2, 3, 4], { hi: 11 })}</div>`,
   render(page, ctx) {
     if (ctx.screen === 'salvas') { return salvasPage(page, ctx); }
     const out = OUT[ctx.ref];
@@ -195,10 +198,10 @@ export default {
       $$('[data-o]', page).forEach(el => {
         const k = el.dataset.o;
         if (k === 'ntit') { const n = res('A').ok.length; el.textContent = `${n} título${n === 1 ? '' : 's'}`; return; }
-        if (k === 'comp') { const a = res('A'); el.innerHTML = a.bruto ? `<div class="donut-row">${donut([{ v: a.liquido, cls: 'c3' }, { v: a.desagio, cls: 'c1' }, { v: a.fixos, cls: 'c2' }], { size: 112, stroke: 10, center: pct(a.pctLiquido, 0), sub: 'fica com o cliente' })}<ul class="lgd">${[['Líquido', a.liquido, 'c3'], ['Deságio', a.desagio, 'c1'], ['Custos fixos', a.fixos, 'c2']].map(([l, v, c]) => `<li><span><i class="${c}"></i>${l}<b class="num">${R$(v)}</b><small>${pct(v / a.bruto * 100, 1)}</small></span></li>`).join('')}</ul></div>` : '<p class="dim">Sem títulos ainda.</p>'; return; }
         if (out[k]) el.innerHTML = out[k]();
       });
     };
+    repaintSim = update;
     paintAll();
     const num = v => parseFloat(String(v).replace(/\./g, '').replace(',', '.')) || 0;
     page.oninput = e => {
@@ -238,10 +241,14 @@ export default {
 
 // tela de simulações salvas (comum às 3)
 function salvasPage(page, ctx) {
-  page.innerHTML = `<header class="ph">${ctx.ref === 'resolva' ? '<p class="eyebrow">Previa · Comercial</p>' : ''}<div><h1>${ctx.ref === 'resolva' ? 'O que o time já simulou.' : 'Simulações salvas'}</h1><p class="sub">${SIM_SALVAS.length} simulações de ${dmy(SIM_SALVAS.at(-1).quando)} a ${dmy(SIM_SALVAS[0].quando)}.</p></div>
+  const paint = () => {
+    const { items, bar } = pager('sim-salvas', SIM_SALVAS, 10, paint);
+    page.innerHTML = `<header class="ph">${ctx.ref === 'resolva' ? '<p class="eyebrow">Previa · Comercial</p>' : ''}<div><h1>${ctx.ref === 'resolva' ? 'O que o time já simulou.' : 'Simulações salvas'}</h1><p class="sub">${SIM_SALVAS.length} simulações de ${dmy(SIM_SALVAS.at(-1).quando)} a ${dmy(SIM_SALVAS[0].quando)}.</p></div>
     <div class="ph-actions"><a class="btn primary sm" href="#simulador/${ctx.ref}/simular">${icon('plus')}Nova simulação</a></div></header>
     <section class="${ctx.ref === 'synthex' ? 'glass' : ctx.ref === 'orbit' ? 'card' : 'panel'}"><div class="tbl-wrap"><table class="tbl"><thead><tr><th>Cedente</th><th>Quando</th><th>Por</th><th class="r">Títulos</th><th class="r">Bruto</th><th class="r">Taxa</th><th class="r">Líquido</th><th></th></tr></thead>
-    <tbody>${SIM_SALVAS.map(s => `<tr><td><b>${esc(s.cedente)}</b></td><td class="num">${dmy(s.quando)} ${hm(s.quando)}</td><td>${esc(s.por)}</td><td class="r num">${s.titulos}</td><td class="r num">${R$(s.bruto)}</td><td class="r num">${pct(s.taxa, 2)}</td><td class="r num">${R$(s.liquido)}</td><td><button class="btn ghost sm" data-ab="${s.id}">Abrir</button></td></tr>`).join('')}</tbody></table></div></section>`;
+    <tbody>${items.map(s => `<tr><td><b>${esc(s.cedente)}</b></td><td class="num">${dmy(s.quando)} ${hm(s.quando)}</td><td>${esc(s.por)}</td><td class="r num">${s.titulos}</td><td class="r num">${R$(s.bruto)}</td><td class="r num">${pct(s.taxa, 2)}</td><td class="r num">${R$(s.liquido)}</td><td><button class="btn ghost sm" data-ab="${s.id}">Abrir</button></td></tr>`).join('')}</tbody></table></div>${bar}</section>`;
+    reveal(page);
+  };
+  paint();
   page.onclick = e => { const b = e.target.closest('[data-ab]'); if (b) toast('No app real, abre a simulação salva.'); };
-  reveal(page);
 }
