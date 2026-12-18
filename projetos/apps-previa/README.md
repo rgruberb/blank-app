@@ -86,3 +86,25 @@ As rotas usam hash, no formato `#app/direção/tela`. Exemplo: `#simulador/orbit
 - Cards lado a lado têm a mesma altura e as mesmas bordas de cima e de baixo; o rodapé de cada card fica na base.
 - Nenhum card anima sozinho: quando um card da linha entra com movimento, os vizinhos entram junto.
 - Os cartões "espiando" da Névoa ficam acima da linha de propósito.
+
+## Verificação de layout
+
+Dois detectores em `tools/` percorrem as 3 direções, todas as telas, 5 larguras (1180 a 1920) e o menu aberto e recolhido. Cada um sobe um servidor próprio para a pasta do projeto, então não precisa de outro rodando. Os dois precisam de Playwright com Chromium.
+
+- `node tools/audit.cjs`: acusa texto cortado sem reticências, elemento que sai do card, texto espremido palavra por palavra, elementos sobrepostos, abas com rolagem e página ou tabela rolando de lado.
+- `node tools/level.cjs`: acusa cards da mesma linha com altura ou bordas diferentes, e card que anima (na entrada ou no hover) sozinho na linha.
+
+Antes de medir, os dois colocam as seções na posição final e ignoram o que está escondido, como o conteúdo de um bloco fechado. Saem com código 1 se acharem algum caso. A rodada completa leva de 10 a 15 minutos.
+
+Filtros opcionais por variável de ambiente:
+
+- `R`: direções, por exemplo `R=orbit`;
+- `W`: larguras, por exemplo `W=1280,1440`;
+- `S`: menu, `full` ou `mini`;
+- `INJECT`: CSS aplicado antes de medir. Serve de controle: injete um defeito e confira se ele é acusado.
+
+Exemplo de controle:
+
+```bash
+R=synthex W=1440 S=full INJECT='.stk:not(.drop){height:110px}' node tools/level.cjs
+```
