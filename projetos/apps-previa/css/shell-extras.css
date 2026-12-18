@@ -206,3 +206,7 @@
 
 /* segmentado no tamanho do conteúdo, não esticado na largura do formulário */
 .fgrid > .seg { justify-self: start; }
+.fmt { text-align: left; }
+.fmt ul { padding-left: 16px; }
+.fmt li { overflow-wrap: anywhere; }
+.stk .fmt { align-self: stretch; }
